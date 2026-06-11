@@ -1,4 +1,5 @@
 # Full Featured English Dictionary
+a pos=det
 aah pos=verb vform=base tense=present
 aah pos=int
 aahed pos=verb root=aah vform=past tense=past
@@ -83617,6 +83618,7 @@ hysterotomies pos=noun root=hysterotomy number=plural
 hysterotomy pos=noun number=singular
 hyte pos=noun number=singular
 i pos=noun number=singular
+i pos=pro
 iamb pos=noun number=singular
 iambi pos=noun root=iamb number=plural
 iambic pos=noun number=singular
