@@ -1,4 +1,6 @@
 dictionary
+  a:
+    m01: pos=det
   aah:
     m01: pos=verb vform=base tense=present
     m02: pos=int
@@ -155788,6 +155790,7 @@ dictionary
     m01: pos=noun number=singular
   i:
     m01: pos=noun number=singular
+    m02: pos=pro
   iamb:
     m01: pos=noun number=singular
   iambi:
