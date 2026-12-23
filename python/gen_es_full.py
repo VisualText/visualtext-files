@@ -38,8 +38,10 @@
 #   accent-folding key.  Accented initials (a with acute, n with tilde ...)
 #   therefore sort after z, and uppercase before lowercase.  That is correct.
 #
-# LICENSE.  FreeLing's data is AGPL (Universitat Politecnica de Catalunya);
-#   the generated files are derived from it.
+# LICENSE.  FreeLing's Spanish dictionary is the Spanish Resource Grammar's,
+#   under the Lesser General Public License for Linguistic Resources (FreeLing's
+#   COPYING, section 2b), and the generated files are derived from it.  See
+#   THIRD-PARTY-NOTICES.md.
 #
 # USAGE
 #   git clone --depth 1 --filter=blob:none --sparse \
@@ -174,7 +176,7 @@ def main(argv):
     n_read = 0
     with open(os.path.join(outdir, "es-full.kbb"), "w", encoding="utf-8", newline="\r\n") as out:
         out.write("# Diccionario español completo -- generado por python/gen_es_full.py\n")
-        out.write("# a partir del diccionario de FreeLing (AGPL).  Atributos y códigos tem=\n")
+        out.write("# a partir del diccionario de FreeLing (LGPL-LR).  Atributos y códigos tem=\n")
         out.write("# como en pt-full.kbb; véase la cabecera de gen_es_full.py.\n")
         out.write("dictionary\n")
         for form in forms:
