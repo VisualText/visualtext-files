@@ -1,0 +1,1 @@
+The full lexicons in this folder (`*-full.dict`, `*-full.kbb`, `*-lemmas-full.kbb`) are derived from FreeLing's dictionary and are **not** under the MIT License. See [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md).

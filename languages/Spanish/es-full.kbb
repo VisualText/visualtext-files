@@ -1,5 +1,5 @@
 # Diccionario español completo -- generado por python/gen_es_full.py
-# a partir del diccionario de FreeLing (AGPL).  Atributos y códigos tem=
+# a partir del diccionario de FreeLing (LGPL-LR).  Atributos y códigos tem=
 # como en pt-full.kbb; véase la cabecera de gen_es_full.py.
 dictionary
   a:
