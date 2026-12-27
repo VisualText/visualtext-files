@@ -199,6 +199,10 @@ To add a new block analyzer to the picker, place it in [`analyzers/`](analyzers/
 
 MIT &mdash; see [LICENSE](LICENSE). Copyright (c) 2021 VisualText and NLP++.
 
+The Portuguese and Spanish full lexicons are the exception: they are derived
+from third-party data and keep its licence (GPL v3 and LGPL-LR). See
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
 ## Related Projects
 
 - [VisualText VSCode Extension](http://vscode.visualtext.org)
