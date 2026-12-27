@@ -30,6 +30,17 @@ by hand.  No dictionary is read.
 
 The verb list and this script are MIT, like the rest of the repository.
 
+Forms pt-full already has.  Each form is one concept in a .kbb and one
+word in a .dict, and when two files in kb/user define the same word the
+engine keeps one file's entry and drops the other's: the verb readings,
+or pt-full's noun and adjective readings, would be lost.  So when
+pt-full.kbb and pt-full.dict sit next to the verb list, a form that
+pt-full.kbb already has is not written to the extra files: its missing
+readings are added to its pt-full.kbb entry instead (numbered after the
+ones it has), and a "pos=v" line to pt-full.dict if it has none.  Running
+the script again adds nothing new.  pt-full stays under its own licence
+(see THIRD-PARTY-NOTICES.md).
+
 Usage as a module:  conjugate("cantar") -> {form: [reading, ...]}
 """
 import os
@@ -485,6 +496,67 @@ def conjugate(inf):
     return readings
 
 
+def reading_text(r):
+    return ", ".join("%s=%s" % kv for kv in r.items())
+
+
+def fold_into_full(folder, forms):
+    """Add the readings of the forms pt-full already has to pt-full.kbb and
+    pt-full.dict in folder.  Returns the set of those forms."""
+    kbb = os.path.join(folder, "pt-full.kbb")
+    dic = os.path.join(folder, "pt-full.dict")
+    if not (os.path.exists(kbb) and os.path.exists(dic)):
+        return set()
+    with open(kbb, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    out, shared, added = [], set(), 0
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        out.append(line)
+        i += 1
+        if not (line.startswith("  ") and not line.startswith("   ") and line.endswith(":")):
+            continue
+        w = line[2:-1]
+        have = []
+        while i < len(lines) and lines[i].startswith("    "):
+            have.append(lines[i].strip().partition(": ")[2])
+            out.append(lines[i])
+            i += 1
+        if w not in forms:
+            continue
+        shared.add(w)
+        n = len(have)
+        for r in forms[w]:
+            t = reading_text(r)
+            if t not in have:
+                n += 1
+                out.append("    m%02d: %s" % (n, t))
+                added += 1
+    if added:
+        with open(kbb, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(out))
+    with open(dic, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    has_v = set(l[:-6] for l in lines if l.endswith(" pos=v"))
+    out, dadded = [], 0
+    for i, line in enumerate(lines):
+        out.append(line)
+        w = line.partition(" ")[0]
+        if line.startswith("#") or w not in shared or w in has_v:
+            continue
+        if i + 1 < len(lines) and lines[i + 1].partition(" ")[0] == w:
+            continue    # add it after the word's last line
+        out.append(w + " pos=v")
+        has_v.add(w)
+        dadded += 1
+    if dadded:
+        with open(dic, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(out))
+    print("pt-full: %d readings added to %s, %d pos=v lines to %s" % (added, kbb, dadded, dic))
+    return shared
+
+
 def main(listfile):
     verbs = []
     for line in open(listfile, encoding="utf-8"):
@@ -497,6 +569,9 @@ def main(listfile):
             for r in readings:
                 if r not in forms.setdefault(form, []):
                     forms[form].append(r)
+    folded = fold_into_full(os.path.dirname(os.path.abspath(listfile)), forms)
+    for w in folded:
+        del forms[w]
     order = sorted(forms, key=lambda w: w.encode("utf-8"))
     base = os.path.splitext(listfile)[0]
     title = "# Portuguese verbs conjugated by python/gen_pt_verbs.py from %s (MIT)\n" % os.path.basename(listfile)
@@ -510,8 +585,10 @@ def main(listfile):
         for w in order:
             f.write("  %s:\n" % w)
             for n, r in enumerate(forms[w], 1):
-                f.write("    m%02d: %s\n" % (n, ", ".join("%s=%s" % kv for kv in r.items())))
+                f.write("    m%02d: %s\n" % (n, reading_text(r)))
     print("%d verbs, %d forms -> %s.dict, %s.kbb" % (len(verbs), len(order), base, base))
+    if folded:
+        print("%d forms pt-full already has were folded into it instead" % len(folded))
 
 
 if __name__ == "__main__":
