@@ -26,3 +26,10 @@ These files are not copies. They reshape FreeLing's `form lemma tag` lines:
 [`python/gen_es_full.py`](python/gen_es_full.py) builds the Spanish files from
 FreeLing's data and says how to fetch it. The Portuguese files were built the
 same way in June 2026; that script is not in this repository yet.
+
+`pt-full.kbb` and `pt-full.dict` also carry verb readings that are not from
+FreeLing: for the forms that both `pt-full` and the verbs of
+`languages/Portuguese/pt-verbs-extra.txt` have (*acesso*, *revista*),
+[`python/gen_pt_verbs.py`](python/gen_pt_verbs.py) adds the missing `pos=v`
+readings to the `pt-full` entry instead of writing the form to
+`pt-verbs-extra`, since the engine keeps only one file's entry for a word.
