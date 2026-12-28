@@ -4,11 +4,11 @@
 
 A finite-state transducer (FST) analyzes words by their form. From one small file it can give the root, tense, person and number of every form of thousands of verbs. It can also guess at words nobody listed. Use one when a dictionary with every form would be too big, or can't be complete.
 
-**NEW 4.4.0**
+**NEW 5.0.0**
 
 ## Using one
 
-Put the transducer, a file ending in **.att**, in the analyzer's **kb/user** folder. That is all. The tokenizer (**dicttok** or **dicttokz**) tries it on every word that has no dictionary entry.
+Put the transducer, a file ending in **.att**, in the analyzer's **kb/user** folder. That is all. The tokenizer (**dicttok** or **dicttokz**) tries it on every word that the dictionary gives no part of speech.
 
 A word it knows gets:
 
@@ -16,7 +16,9 @@ A word it knows gets:
 - The part-of-speech variables, such as "verb", and "pos num".
 - Every other attribute that all of its readings share, such as "root".
 
-The dictionary always wins. To get what the transducers say about a word that is in the dictionary, call [morph](morph.md).
+The dictionary comes first. If it gives the word a part of speech, the transducers are not used. If its entry says something else, such as `acre state=1`, the word keeps that and gets readings as well, but no guesses.
+
+To get what the transducers say about any word, call [morph](morph.md).
 
 ## Writing one
 
@@ -58,7 +60,7 @@ A tag with nothing after it, like **+Cap**, is left out of the readings. If a ta
 
 ## Guessing
 
-Name a transducer with **-guess** at the end, such as **pt-verbs-guess.att**, and it is tried only when no other transducer knows the word. Its readings have **guess=1**. This one takes any stem of two letters or more:
+Name a transducer with **-guess** at the end, such as **pt-verbs-guess.att**, and it is tried only when the dictionary has nothing on the word and no other transducer knows it. Its readings have **guess=1**. This one takes any stem of two letters or more:
 
 ```
 define Stem [? - "+pos=verb" - "+tense=present" - "+number=plural"]^>1;
