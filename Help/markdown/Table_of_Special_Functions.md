@@ -26,7 +26,7 @@ The return types include:  **STR** (string), **INT** (integer), and **BOOL** (B
 | [**isstr(value)**](isstr.md) | **BOOL(1,0)** | True if the value is a string, including "" and digit strings. **(New in 4.2.34)** |
 | [**keepreadings(node,condition)**](keepreadings.md) | **INT** | Rule out the readings that don't fit; returns how many are left. **(New in 4.3.0)** |
 | [**mkdir(dir_str)**](mkdir.md) | **BOOL(1,0)** | Create a directory. Operating system-dependent. |
-| [**morph(word,transducer)**](morph.md) | **ARRAY** | The readings that the analyzer's [transducers](Transducers.md) give a word. **(New in 4.4.0)** |
+| [**morph(word,transducer)**](morph.md) | **ARRAY** | The readings that the analyzer's [transducers](Transducers.md) give a word. **(New in 5.0.0)** |
 | [**permuten(tot_num)**](permuten.md) | **INT ARR** | Permute integers 0 to (tot_num - 1) such that array element k will never be equal to k. |
 | [**readings(node)**](readings.md) | **ARRAY** | The readings (complete analyses) of a word. **(New in 4.3.0)** |
 | [**succeed()**](succeed.md) | **NONE** | In CHECK Region and CODE Region, succeed without executing further code. See fail(). |

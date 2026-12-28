@@ -27,13 +27,13 @@ An array of the word's readings, as [readings](readings.md) gives for a node. Th
 
 ## Remarks
 
-The tokenizer already uses the transducers on words with no dictionary entry. **morph** is for the other cases, as it doesn't look in the dictionary. For example, it gives the verb readings of a word that the dictionary has only as a noun.
+The tokenizer already uses the transducers on words that the dictionary gives no part of speech. **morph** is for the other cases, as it doesn't look in the dictionary. For example, it gives the verb readings of a word that the dictionary has only as a noun.
 
 Transducers that guess (see [Transducers](Transducers.md)) are used only if no other knows the word, or if you name one.
 
 Naming a transducer that isn't there is an error.
 
-**NEW 4.4.0**
+**NEW 5.0.0**
 
 ## Example
 
