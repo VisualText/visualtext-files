@@ -56,4 +56,7 @@ Version 5 is about the **words** themselves.
 **Start here:** [Transducers](../../Transducers.md), for using the ready-made files, or
 [Morphology Files](../../Morphology_Files.md), for writing your own.
 
+**Read the full story, with diagrams:**
+[Inside Version 5 of the VisualText NLP++ Engine](https://visualtext.org/inside-version-5-of-the-visualtext-nlp-engine-now-it-knows-how-words-work/)
+
 _See more on the [Help home](../home.md)._
