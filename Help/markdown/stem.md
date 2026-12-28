@@ -26,7 +26,7 @@ Returns a lowercase string.  If no stem is computed, returns the given string.
 
 Stems English nouns and verbs only: plurals, and verb forms such as **-s**, **-ed** and **-ing**. The given string should be a valid English word, up to 30 characters. A word the engine doesn't know is returned unchanged.
 
-Since engine 4.2.69, **stem** also handles:
+Since engine 4.3.0, **stem** also handles:
 
 - doubled letters and dropped e's: `running` gives `run`, `hoping` gives `hope`
 - irregular forms: `went` gives `go`, `children` gives `child`
