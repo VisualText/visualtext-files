@@ -826,125 +826,124 @@ verb
     m02: pes=3, num=p, tem=ip
   abrangei: raiz=abranger
     m01: pes=2, num=p, tem=ia
-  abra�ar: inf=1
-  abraco: raiz=abra�ar
+  abraçar: inf=1
+  abraço: raiz=abraçar
     m01: pes=1, num=s, tem=p
-  abracas: raiz=abra�ar
+  abraças: raiz=abraçar
     m01: pes=2, num=s, tem=p
-  abraca: raiz=abra�ar
+  abraça: raiz=abraçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  abracamos: raiz=abra�ar
+  abraçamos: raiz=abraçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  abracais: raiz=abra�ar
+  abraçais: raiz=abraçar
     m01: pes=2, num=p, tem=p
-  abracam: raiz=abra�ar
+  abraçam: raiz=abraçar
     m01: pes=3, num=p, tem=p
-  abracava: raiz=abra�ar
+  abraçava: raiz=abraçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  abracavas: raiz=abra�ar
+  abraçavas: raiz=abraçar
     m01: pes=2, num=s, tem=pi
-  abracávamos: raiz=abra�ar
+  abraçávamos: raiz=abraçar
     m01: pes=1, num=p, tem=pi
-  abracáveis: raiz=abra�ar
+  abraçáveis: raiz=abraçar
     m01: pes=2, num=p, tem=pi
-  abracavam: raiz=abra�ar
+  abraçavam: raiz=abraçar
     m01: pes=3, num=p, tem=pi
-  abraquei: raiz=abra�ar
+  abracei: raiz=abraçar
     m01: pes=1, num=s, tem=pp
-  abracaste: raiz=abra�ar
+  abraçaste: raiz=abraçar
     m01: pes=2, num=s, tem=pp
-  abracou: raiz=abra�ar
+  abraçou: raiz=abraçar
     m01: pes=3, num=s, tem=pp
-  abracastes: raiz=abra�ar
+  abraçastes: raiz=abraçar
     m01: pes=2, num=p, tem=pp
-  abracaram: raiz=abra�ar
+  abraçaram: raiz=abraçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  abracara: raiz=abra�ar
+  abraçara: raiz=abraçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  abracaras: raiz=abra�ar
+  abraçaras: raiz=abraçar
     m01: pes=2, num=s, tem=pmp
-  abracáramos: raiz=abra�ar
+  abraçáramos: raiz=abraçar
     m01: pes=1, num=p, tem=pmp
-  abracáreis: raiz=abra�ar
+  abraçáreis: raiz=abraçar
     m01: pes=2, num=p, tem=pmp
-  abracarei: raiz=abra�ar
+  abraçarei: raiz=abraçar
     m01: pes=1, num=s, tem=fps
-  abracarás: raiz=abra�ar
+  abraçarás: raiz=abraçar
     m01: pes=2, num=s, tem=fps
-  abracará: raiz=abra�ar
+  abraçará: raiz=abraçar
     m01: pes=3, num=s, tem=fps
-  abracaremos: raiz=abra�ar
+  abraçaremos: raiz=abraçar
     m01: pes=1, num=p, tem=fps
-  abracareis: raiz=abra�ar
+  abraçareis: raiz=abraçar
     m01: pes=2, num=p, tem=fps
-  abracarão: raiz=abra�ar
+  abraçarão: raiz=abraçar
     m01: pes=3, num=p, tem=fps
-  abracaria: raiz=abra�ar
+  abraçaria: raiz=abraçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  abracarias: raiz=abra�ar
+  abraçarias: raiz=abraçar
     m01: pes=2, num=s, tem=fpt
-  abracaríamos: raiz=abra�ar
+  abraçaríamos: raiz=abraçar
     m01: pes=1, num=p, tem=fpt
-  abracaríeis: raiz=abra�ar
+  abraçaríeis: raiz=abraçar
     m01: pes=2, num=p, tem=fpt
-  abracariam: raiz=abra�ar
+  abraçariam: raiz=abraçar
     m01: pes=3, num=p, tem=fpt
-  abraque: raiz=abra�ar
+  abrace: raiz=abraçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  abraques: raiz=abra�ar
+  abraces: raiz=abraçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  abraquemos: raiz=abra�ar
+  abracemos: raiz=abraçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  abraqueis: raiz=abra�ar
+  abraceis: raiz=abraçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  abraquem: raiz=abra�ar
+  abracem: raiz=abraçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  abracasse: raiz=abra�ar
+  abraçasse: raiz=abraçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  abracasses: raiz=abra�ar
+  abraçasses: raiz=abraçar
     m01: pes=2, num=s, tem=pis
-  abracássemos: raiz=abra�ar
+  abraçássemos: raiz=abraçar
     m01: pes=1, num=p, tem=pis
-  abracásseis: raiz=abra�ar
+  abraçásseis: raiz=abraçar
     m01: pes=2, num=p, tem=pis
-  abracassem: raiz=abra�ar
+  abraçassem: raiz=abraçar
     m01: pes=3, num=p, tem=pis
-  abracar: raiz=abra�ar
+  abraçar: raiz=abraçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  abracares: raiz=abra�ar
+  abraçares: raiz=abraçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  abracarmos: raiz=abra�ar
+  abraçarmos: raiz=abraçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  abracardes: raiz=abra�ar
+  abraçardes: raiz=abraçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  abracarem: raiz=abra�ar
+  abraçarem: raiz=abraçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  abracai: raiz=abra�ar
+  abraçai: raiz=abraçar
     m01: pes=2, num=p, tem=ia
-  abra�ar: inf=1
   abrigar: inf=1
   abrigo: raiz=abrigar
     m01: pes=1, num=s, tem=p
@@ -8512,124 +8511,123 @@ verb
     m02: pes=3, num=p, tem=ip
   alastrai: raiz=alastrar
     m01: pes=2, num=p, tem=ia
-  alcan�ar: inf=1
-  alcan�ar: inf=1
-  alcanço: raiz=alcan�ar
+  alcançar: inf=1
+  alcanço: raiz=alcançar
     m01: pes=1, num=s, tem=p
-  alcanças: raiz=alcan�ar
+  alcanças: raiz=alcançar
     m01: pes=2, num=s, tem=p
-  alcança: raiz=alcan�ar
+  alcança: raiz=alcançar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  alcançamos: raiz=alcan�ar
+  alcançamos: raiz=alcançar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  alcançais: raiz=alcan�ar
+  alcançais: raiz=alcançar
     m01: pes=2, num=p, tem=p
-  alcançam: raiz=alcan�ar
+  alcançam: raiz=alcançar
     m01: pes=3, num=p, tem=p
-  alcançava: raiz=alcan�ar
+  alcançava: raiz=alcançar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  alcançavas: raiz=alcan�ar
+  alcançavas: raiz=alcançar
     m01: pes=2, num=s, tem=pi
-  alcançávamos: raiz=alcan�ar
+  alcançávamos: raiz=alcançar
     m01: pes=1, num=p, tem=pi
-  alcançáveis: raiz=alcan�ar
+  alcançáveis: raiz=alcançar
     m01: pes=2, num=p, tem=pi
-  alcançavam: raiz=alcan�ar
+  alcançavam: raiz=alcançar
     m01: pes=3, num=p, tem=pi
-  alcancei: raiz=alcan�ar
+  alcancei: raiz=alcançar
     m01: pes=1, num=s, tem=pp
-  alcançaste: raiz=alcan�ar
+  alcançaste: raiz=alcançar
     m01: pes=2, num=s, tem=pp
-  alcançou: raiz=alcan�ar
+  alcançou: raiz=alcançar
     m01: pes=3, num=s, tem=pp
-  alcançastes: raiz=alcan�ar
+  alcançastes: raiz=alcançar
     m01: pes=2, num=p, tem=pp
-  alcançaram: raiz=alcan�ar
+  alcançaram: raiz=alcançar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  alcançara: raiz=alcan�ar
+  alcançara: raiz=alcançar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  alcançaras: raiz=alcan�ar
+  alcançaras: raiz=alcançar
     m01: pes=2, num=s, tem=pmp
-  alcançáramos: raiz=alcan�ar
+  alcançáramos: raiz=alcançar
     m01: pes=1, num=p, tem=pmp
-  alcançáreis: raiz=alcan�ar
+  alcançáreis: raiz=alcançar
     m01: pes=2, num=p, tem=pmp
-  alcançarei: raiz=alcan�ar
+  alcançarei: raiz=alcançar
     m01: pes=1, num=s, tem=fps
-  alcançarás: raiz=alcan�ar
+  alcançarás: raiz=alcançar
     m01: pes=2, num=s, tem=fps
-  alcançará: raiz=alcan�ar
+  alcançará: raiz=alcançar
     m01: pes=3, num=s, tem=fps
-  alcançaremos: raiz=alcan�ar
+  alcançaremos: raiz=alcançar
     m01: pes=1, num=p, tem=fps
-  alcançareis: raiz=alcan�ar
+  alcançareis: raiz=alcançar
     m01: pes=2, num=p, tem=fps
-  alcançarão: raiz=alcan�ar
+  alcançarão: raiz=alcançar
     m01: pes=3, num=p, tem=fps
-  alcançaria: raiz=alcan�ar
+  alcançaria: raiz=alcançar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  alcançarias: raiz=alcan�ar
+  alcançarias: raiz=alcançar
     m01: pes=2, num=s, tem=fpt
-  alcançaríamos: raiz=alcan�ar
+  alcançaríamos: raiz=alcançar
     m01: pes=1, num=p, tem=fpt
-  alcançaríeis: raiz=alcan�ar
+  alcançaríeis: raiz=alcançar
     m01: pes=2, num=p, tem=fpt
-  alcançariam: raiz=alcan�ar
+  alcançariam: raiz=alcançar
     m01: pes=3, num=p, tem=fpt
-  alcance: raiz=alcan�ar
+  alcance: raiz=alcançar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  alcances: raiz=alcan�ar
+  alcances: raiz=alcançar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  alcancemos: raiz=alcan�ar
+  alcancemos: raiz=alcançar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  alcanceis: raiz=alcan�ar
+  alcanceis: raiz=alcançar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  alcancem: raiz=alcan�ar
+  alcancem: raiz=alcançar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  alcançasse: raiz=alcan�ar
+  alcançasse: raiz=alcançar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  alcançasses: raiz=alcan�ar
+  alcançasses: raiz=alcançar
     m01: pes=2, num=s, tem=pis
-  alcançássemos: raiz=alcan�ar
+  alcançássemos: raiz=alcançar
     m01: pes=1, num=p, tem=pis
-  alcançásseis: raiz=alcan�ar
+  alcançásseis: raiz=alcançar
     m01: pes=2, num=p, tem=pis
-  alcançassem: raiz=alcan�ar
+  alcançassem: raiz=alcançar
     m01: pes=3, num=p, tem=pis
-  alcançar: raiz=alcan�ar
+  alcançar: raiz=alcançar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  alcançares: raiz=alcan�ar
+  alcançares: raiz=alcançar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  alcançarmos: raiz=alcan�ar
+  alcançarmos: raiz=alcançar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  alcançardes: raiz=alcan�ar
+  alcançardes: raiz=alcançar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  alcançarem: raiz=alcan�ar
+  alcançarem: raiz=alcançar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  alcançai: raiz=alcan�ar
+  alcançai: raiz=alcançar
     m01: pes=2, num=p, tem=ia
   alegar: inf=1
   alego: raiz=alegar
@@ -9103,124 +9101,123 @@ verb
     m02: pes=3, num=p, tem=ip
   aliviai: raiz=aliviar
     m01: pes=2, num=p, tem=ia
-  almo�ar: inf=1
-  almo�ar: inf=1
-  almoço: raiz=almo�ar
+  almoçar: inf=1
+  almoço: raiz=almoçar
     m01: pes=1, num=s, tem=p
-  almoças: raiz=almo�ar
+  almoças: raiz=almoçar
     m01: pes=2, num=s, tem=p
-  almoça: raiz=almo�ar
+  almoça: raiz=almoçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  almoçamos: raiz=almo�ar
+  almoçamos: raiz=almoçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  almoçais: raiz=almo�ar
+  almoçais: raiz=almoçar
     m01: pes=2, num=p, tem=p
-  almoçam: raiz=almo�ar
+  almoçam: raiz=almoçar
     m01: pes=3, num=p, tem=p
-  almoçava: raiz=almo�ar
+  almoçava: raiz=almoçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  almoçavas: raiz=almo�ar
+  almoçavas: raiz=almoçar
     m01: pes=2, num=s, tem=pi
-  almoçávamos: raiz=almo�ar
+  almoçávamos: raiz=almoçar
     m01: pes=1, num=p, tem=pi
-  almoçáveis: raiz=almo�ar
+  almoçáveis: raiz=almoçar
     m01: pes=2, num=p, tem=pi
-  almoçavam: raiz=almo�ar
+  almoçavam: raiz=almoçar
     m01: pes=3, num=p, tem=pi
-  almocei: raiz=almo�ar
+  almocei: raiz=almoçar
     m01: pes=1, num=s, tem=pp
-  almoçaste: raiz=almo�ar
+  almoçaste: raiz=almoçar
     m01: pes=2, num=s, tem=pp
-  almoçou: raiz=almo�ar
+  almoçou: raiz=almoçar
     m01: pes=3, num=s, tem=pp
-  almoçastes: raiz=almo�ar
+  almoçastes: raiz=almoçar
     m01: pes=2, num=p, tem=pp
-  almoçaram: raiz=almo�ar
+  almoçaram: raiz=almoçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  almoçara: raiz=almo�ar
+  almoçara: raiz=almoçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  almoçaras: raiz=almo�ar
+  almoçaras: raiz=almoçar
     m01: pes=2, num=s, tem=pmp
-  almoçáramos: raiz=almo�ar
+  almoçáramos: raiz=almoçar
     m01: pes=1, num=p, tem=pmp
-  almoçáreis: raiz=almo�ar
+  almoçáreis: raiz=almoçar
     m01: pes=2, num=p, tem=pmp
-  almoçarei: raiz=almo�ar
+  almoçarei: raiz=almoçar
     m01: pes=1, num=s, tem=fps
-  almoçarás: raiz=almo�ar
+  almoçarás: raiz=almoçar
     m01: pes=2, num=s, tem=fps
-  almoçará: raiz=almo�ar
+  almoçará: raiz=almoçar
     m01: pes=3, num=s, tem=fps
-  almoçaremos: raiz=almo�ar
+  almoçaremos: raiz=almoçar
     m01: pes=1, num=p, tem=fps
-  almoçareis: raiz=almo�ar
+  almoçareis: raiz=almoçar
     m01: pes=2, num=p, tem=fps
-  almoçarão: raiz=almo�ar
+  almoçarão: raiz=almoçar
     m01: pes=3, num=p, tem=fps
-  almoçaria: raiz=almo�ar
+  almoçaria: raiz=almoçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  almoçarias: raiz=almo�ar
+  almoçarias: raiz=almoçar
     m01: pes=2, num=s, tem=fpt
-  almoçaríamos: raiz=almo�ar
+  almoçaríamos: raiz=almoçar
     m01: pes=1, num=p, tem=fpt
-  almoçaríeis: raiz=almo�ar
+  almoçaríeis: raiz=almoçar
     m01: pes=2, num=p, tem=fpt
-  almoçariam: raiz=almo�ar
+  almoçariam: raiz=almoçar
     m01: pes=3, num=p, tem=fpt
-  almoce: raiz=almo�ar
+  almoce: raiz=almoçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  almoces: raiz=almo�ar
+  almoces: raiz=almoçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  almocemos: raiz=almo�ar
+  almocemos: raiz=almoçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  almoceis: raiz=almo�ar
+  almoceis: raiz=almoçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  almocem: raiz=almo�ar
+  almocem: raiz=almoçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  almoçasse: raiz=almo�ar
+  almoçasse: raiz=almoçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  almoçasses: raiz=almo�ar
+  almoçasses: raiz=almoçar
     m01: pes=2, num=s, tem=pis
-  almoçássemos: raiz=almo�ar
+  almoçássemos: raiz=almoçar
     m01: pes=1, num=p, tem=pis
-  almoçásseis: raiz=almo�ar
+  almoçásseis: raiz=almoçar
     m01: pes=2, num=p, tem=pis
-  almoçassem: raiz=almo�ar
+  almoçassem: raiz=almoçar
     m01: pes=3, num=p, tem=pis
-  almoçar: raiz=almo�ar
+  almoçar: raiz=almoçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  almoçares: raiz=almo�ar
+  almoçares: raiz=almoçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  almoçarmos: raiz=almo�ar
+  almoçarmos: raiz=almoçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  almoçardes: raiz=almo�ar
+  almoçardes: raiz=almoçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  almoçarem: raiz=almo�ar
+  almoçarem: raiz=almoçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  almoçai: raiz=almo�ar
+  almoçai: raiz=almoçar
     m01: pes=2, num=p, tem=ia
   alongar: inf=1
   alongo: raiz=alongar
@@ -9812,125 +9809,124 @@ verb
     m02: pes=3, num=p, tem=ip
   amai: raiz=amar
     m01: pes=2, num=p, tem=ia
-  amea�ar: inf=1
-  ameaço: raiz=amea�ar
+  ameaçar: inf=1
+  ameaço: raiz=ameaçar
     m01: pes=1, num=s, tem=p
-  ameaças: raiz=amea�ar
+  ameaças: raiz=ameaçar
     m01: pes=2, num=s, tem=p
-  ameaça: raiz=amea�ar
+  ameaça: raiz=ameaçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  ameaçamos: raiz=amea�ar
+  ameaçamos: raiz=ameaçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  ameaçais: raiz=amea�ar
+  ameaçais: raiz=ameaçar
     m01: pes=2, num=p, tem=p
-  ameaçam: raiz=amea�ar
+  ameaçam: raiz=ameaçar
     m01: pes=3, num=p, tem=p
-  ameaçava: raiz=amea�ar
+  ameaçava: raiz=ameaçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  ameaçavas: raiz=amea�ar
+  ameaçavas: raiz=ameaçar
     m01: pes=2, num=s, tem=pi
-  ameaçávamos: raiz=amea�ar
+  ameaçávamos: raiz=ameaçar
     m01: pes=1, num=p, tem=pi
-  ameaçáveis: raiz=amea�ar
+  ameaçáveis: raiz=ameaçar
     m01: pes=2, num=p, tem=pi
-  ameaçavam: raiz=amea�ar
+  ameaçavam: raiz=ameaçar
     m01: pes=3, num=p, tem=pi
-  ameacei: raiz=amea�ar
+  ameacei: raiz=ameaçar
     m01: pes=1, num=s, tem=pp
-  ameaçaste: raiz=amea�ar
+  ameaçaste: raiz=ameaçar
     m01: pes=2, num=s, tem=pp
-  ameaçou: raiz=amea�ar
+  ameaçou: raiz=ameaçar
     m01: pes=3, num=s, tem=pp
-  ameaçastes: raiz=amea�ar
+  ameaçastes: raiz=ameaçar
     m01: pes=2, num=p, tem=pp
-  ameaçaram: raiz=amea�ar
+  ameaçaram: raiz=ameaçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  ameaçara: raiz=amea�ar
+  ameaçara: raiz=ameaçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  ameaçaras: raiz=amea�ar
+  ameaçaras: raiz=ameaçar
     m01: pes=2, num=s, tem=pmp
-  ameaçáramos: raiz=amea�ar
+  ameaçáramos: raiz=ameaçar
     m01: pes=1, num=p, tem=pmp
-  ameaçáreis: raiz=amea�ar
+  ameaçáreis: raiz=ameaçar
     m01: pes=2, num=p, tem=pmp
-  ameaçarei: raiz=amea�ar
+  ameaçarei: raiz=ameaçar
     m01: pes=1, num=s, tem=fps
-  ameaçarás: raiz=amea�ar
+  ameaçarás: raiz=ameaçar
     m01: pes=2, num=s, tem=fps
-  ameaçará: raiz=amea�ar
+  ameaçará: raiz=ameaçar
     m01: pes=3, num=s, tem=fps
-  ameaçaremos: raiz=amea�ar
+  ameaçaremos: raiz=ameaçar
     m01: pes=1, num=p, tem=fps
-  ameaçareis: raiz=amea�ar
+  ameaçareis: raiz=ameaçar
     m01: pes=2, num=p, tem=fps
-  ameaçarão: raiz=amea�ar
+  ameaçarão: raiz=ameaçar
     m01: pes=3, num=p, tem=fps
-  ameaçaria: raiz=amea�ar
+  ameaçaria: raiz=ameaçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  ameaçarias: raiz=amea�ar
+  ameaçarias: raiz=ameaçar
     m01: pes=2, num=s, tem=fpt
-  ameaçaríamos: raiz=amea�ar
+  ameaçaríamos: raiz=ameaçar
     m01: pes=1, num=p, tem=fpt
-  ameaçaríeis: raiz=amea�ar
+  ameaçaríeis: raiz=ameaçar
     m01: pes=2, num=p, tem=fpt
-  ameaçariam: raiz=amea�ar
+  ameaçariam: raiz=ameaçar
     m01: pes=3, num=p, tem=fpt
-  ameace: raiz=amea�ar
+  ameace: raiz=ameaçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  ameaces: raiz=amea�ar
+  ameaces: raiz=ameaçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  ameacemos: raiz=amea�ar
+  ameacemos: raiz=ameaçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  ameaceis: raiz=amea�ar
+  ameaceis: raiz=ameaçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  ameacem: raiz=amea�ar
+  ameacem: raiz=ameaçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  ameaçasse: raiz=amea�ar
+  ameaçasse: raiz=ameaçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  ameaçasses: raiz=amea�ar
+  ameaçasses: raiz=ameaçar
     m01: pes=2, num=s, tem=pis
-  ameaçássemos: raiz=amea�ar
+  ameaçássemos: raiz=ameaçar
     m01: pes=1, num=p, tem=pis
-  ameaçásseis: raiz=amea�ar
+  ameaçásseis: raiz=ameaçar
     m01: pes=2, num=p, tem=pis
-  ameaçassem: raiz=amea�ar
+  ameaçassem: raiz=ameaçar
     m01: pes=3, num=p, tem=pis
-  ameaçar: raiz=amea�ar
+  ameaçar: raiz=ameaçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  ameaçares: raiz=amea�ar
+  ameaçares: raiz=ameaçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  ameaçarmos: raiz=amea�ar
+  ameaçarmos: raiz=ameaçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  ameaçardes: raiz=amea�ar
+  ameaçardes: raiz=ameaçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  ameaçarem: raiz=amea�ar
+  ameaçarem: raiz=ameaçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  ameaçai: raiz=amea�ar
+  ameaçai: raiz=ameaçar
     m01: pes=2, num=p, tem=ia
-  amea�ar: inf=1
   ampliar: inf=1
   amplio: raiz=ampliar
     m01: pes=1, num=s, tem=p
@@ -19152,124 +19148,123 @@ verb
     m02: pes=3, num=p, tem=ip
   avaliai: raiz=avaliar
     m01: pes=2, num=p, tem=ia
-  avan�ar: inf=1
-  avan�ar: inf=1
-  avanço: raiz=avan�ar
+  avançar: inf=1
+  avanço: raiz=avançar
     m01: pes=1, num=s, tem=p
-  avanças: raiz=avan�ar
+  avanças: raiz=avançar
     m01: pes=2, num=s, tem=p
-  avança: raiz=avan�ar
+  avança: raiz=avançar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  avançamos: raiz=avan�ar
+  avançamos: raiz=avançar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  avançais: raiz=avan�ar
+  avançais: raiz=avançar
     m01: pes=2, num=p, tem=p
-  avançam: raiz=avan�ar
+  avançam: raiz=avançar
     m01: pes=3, num=p, tem=p
-  avançava: raiz=avan�ar
+  avançava: raiz=avançar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  avançavas: raiz=avan�ar
+  avançavas: raiz=avançar
     m01: pes=2, num=s, tem=pi
-  avançávamos: raiz=avan�ar
+  avançávamos: raiz=avançar
     m01: pes=1, num=p, tem=pi
-  avançáveis: raiz=avan�ar
+  avançáveis: raiz=avançar
     m01: pes=2, num=p, tem=pi
-  avançavam: raiz=avan�ar
+  avançavam: raiz=avançar
     m01: pes=3, num=p, tem=pi
-  avancei: raiz=avan�ar
+  avancei: raiz=avançar
     m01: pes=1, num=s, tem=pp
-  avançaste: raiz=avan�ar
+  avançaste: raiz=avançar
     m01: pes=2, num=s, tem=pp
-  avançou: raiz=avan�ar
+  avançou: raiz=avançar
     m01: pes=3, num=s, tem=pp
-  avançastes: raiz=avan�ar
+  avançastes: raiz=avançar
     m01: pes=2, num=p, tem=pp
-  avançaram: raiz=avan�ar
+  avançaram: raiz=avançar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  avançara: raiz=avan�ar
+  avançara: raiz=avançar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  avançaras: raiz=avan�ar
+  avançaras: raiz=avançar
     m01: pes=2, num=s, tem=pmp
-  avançáramos: raiz=avan�ar
+  avançáramos: raiz=avançar
     m01: pes=1, num=p, tem=pmp
-  avançáreis: raiz=avan�ar
+  avançáreis: raiz=avançar
     m01: pes=2, num=p, tem=pmp
-  avançarei: raiz=avan�ar
+  avançarei: raiz=avançar
     m01: pes=1, num=s, tem=fps
-  avançarás: raiz=avan�ar
+  avançarás: raiz=avançar
     m01: pes=2, num=s, tem=fps
-  avançará: raiz=avan�ar
+  avançará: raiz=avançar
     m01: pes=3, num=s, tem=fps
-  avançaremos: raiz=avan�ar
+  avançaremos: raiz=avançar
     m01: pes=1, num=p, tem=fps
-  avançareis: raiz=avan�ar
+  avançareis: raiz=avançar
     m01: pes=2, num=p, tem=fps
-  avançarão: raiz=avan�ar
+  avançarão: raiz=avançar
     m01: pes=3, num=p, tem=fps
-  avançaria: raiz=avan�ar
+  avançaria: raiz=avançar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  avançarias: raiz=avan�ar
+  avançarias: raiz=avançar
     m01: pes=2, num=s, tem=fpt
-  avançaríamos: raiz=avan�ar
+  avançaríamos: raiz=avançar
     m01: pes=1, num=p, tem=fpt
-  avançaríeis: raiz=avan�ar
+  avançaríeis: raiz=avançar
     m01: pes=2, num=p, tem=fpt
-  avançariam: raiz=avan�ar
+  avançariam: raiz=avançar
     m01: pes=3, num=p, tem=fpt
-  avance: raiz=avan�ar
+  avance: raiz=avançar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  avances: raiz=avan�ar
+  avances: raiz=avançar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  avancemos: raiz=avan�ar
+  avancemos: raiz=avançar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  avanceis: raiz=avan�ar
+  avanceis: raiz=avançar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  avancem: raiz=avan�ar
+  avancem: raiz=avançar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  avançasse: raiz=avan�ar
+  avançasse: raiz=avançar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  avançasses: raiz=avan�ar
+  avançasses: raiz=avançar
     m01: pes=2, num=s, tem=pis
-  avançássemos: raiz=avan�ar
+  avançássemos: raiz=avançar
     m01: pes=1, num=p, tem=pis
-  avançásseis: raiz=avan�ar
+  avançásseis: raiz=avançar
     m01: pes=2, num=p, tem=pis
-  avançassem: raiz=avan�ar
+  avançassem: raiz=avançar
     m01: pes=3, num=p, tem=pis
-  avançar: raiz=avan�ar
+  avançar: raiz=avançar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  avançares: raiz=avan�ar
+  avançares: raiz=avançar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  avançarmos: raiz=avan�ar
+  avançarmos: raiz=avançar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  avançardes: raiz=avan�ar
+  avançardes: raiz=avançar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  avançarem: raiz=avan�ar
+  avançarem: raiz=avançar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  avançai: raiz=avan�ar
+  avançai: raiz=avançar
     m01: pes=2, num=p, tem=ia
   avir: inf=1
   avenho: raiz=avir
@@ -19749,125 +19744,124 @@ verb
     m02: pes=3, num=p, tem=ip
   baixai: raiz=baixar
     m01: pes=2, num=p, tem=ia
-  balan�ar: inf=1
-  balanço: raiz=balan�ar
+  balançar: inf=1
+  balanço: raiz=balançar
     m01: pes=1, num=s, tem=p
-  balanças: raiz=balan�ar
+  balanças: raiz=balançar
     m01: pes=2, num=s, tem=p
-  balança: raiz=balan�ar
+  balança: raiz=balançar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  balançamos: raiz=balan�ar
+  balançamos: raiz=balançar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  balançais: raiz=balan�ar
+  balançais: raiz=balançar
     m01: pes=2, num=p, tem=p
-  balançam: raiz=balan�ar
+  balançam: raiz=balançar
     m01: pes=3, num=p, tem=p
-  balançava: raiz=balan�ar
+  balançava: raiz=balançar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  balançavas: raiz=balan�ar
+  balançavas: raiz=balançar
     m01: pes=2, num=s, tem=pi
-  balançávamos: raiz=balan�ar
+  balançávamos: raiz=balançar
     m01: pes=1, num=p, tem=pi
-  balançáveis: raiz=balan�ar
+  balançáveis: raiz=balançar
     m01: pes=2, num=p, tem=pi
-  balançavam: raiz=balan�ar
+  balançavam: raiz=balançar
     m01: pes=3, num=p, tem=pi
-  balancei: raiz=balan�ar
+  balancei: raiz=balançar
     m01: pes=1, num=s, tem=pp
-  balançaste: raiz=balan�ar
+  balançaste: raiz=balançar
     m01: pes=2, num=s, tem=pp
-  balançou: raiz=balan�ar
+  balançou: raiz=balançar
     m01: pes=3, num=s, tem=pp
-  balançastes: raiz=balan�ar
+  balançastes: raiz=balançar
     m01: pes=2, num=p, tem=pp
-  balançaram: raiz=balan�ar
+  balançaram: raiz=balançar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  balançara: raiz=balan�ar
+  balançara: raiz=balançar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  balançaras: raiz=balan�ar
+  balançaras: raiz=balançar
     m01: pes=2, num=s, tem=pmp
-  balançáramos: raiz=balan�ar
+  balançáramos: raiz=balançar
     m01: pes=1, num=p, tem=pmp
-  balançáreis: raiz=balan�ar
+  balançáreis: raiz=balançar
     m01: pes=2, num=p, tem=pmp
-  balançarei: raiz=balan�ar
+  balançarei: raiz=balançar
     m01: pes=1, num=s, tem=fps
-  balançarás: raiz=balan�ar
+  balançarás: raiz=balançar
     m01: pes=2, num=s, tem=fps
-  balançará: raiz=balan�ar
+  balançará: raiz=balançar
     m01: pes=3, num=s, tem=fps
-  balançaremos: raiz=balan�ar
+  balançaremos: raiz=balançar
     m01: pes=1, num=p, tem=fps
-  balançareis: raiz=balan�ar
+  balançareis: raiz=balançar
     m01: pes=2, num=p, tem=fps
-  balançarão: raiz=balan�ar
+  balançarão: raiz=balançar
     m01: pes=3, num=p, tem=fps
-  balançaria: raiz=balan�ar
+  balançaria: raiz=balançar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  balançarias: raiz=balan�ar
+  balançarias: raiz=balançar
     m01: pes=2, num=s, tem=fpt
-  balançaríamos: raiz=balan�ar
+  balançaríamos: raiz=balançar
     m01: pes=1, num=p, tem=fpt
-  balançaríeis: raiz=balan�ar
+  balançaríeis: raiz=balançar
     m01: pes=2, num=p, tem=fpt
-  balançariam: raiz=balan�ar
+  balançariam: raiz=balançar
     m01: pes=3, num=p, tem=fpt
-  balance: raiz=balan�ar
+  balance: raiz=balançar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  balances: raiz=balan�ar
+  balances: raiz=balançar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  balancemos: raiz=balan�ar
+  balancemos: raiz=balançar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  balanceis: raiz=balan�ar
+  balanceis: raiz=balançar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  balancem: raiz=balan�ar
+  balancem: raiz=balançar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  balançasse: raiz=balan�ar
+  balançasse: raiz=balançar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  balançasses: raiz=balan�ar
+  balançasses: raiz=balançar
     m01: pes=2, num=s, tem=pis
-  balançássemos: raiz=balan�ar
+  balançássemos: raiz=balançar
     m01: pes=1, num=p, tem=pis
-  balançásseis: raiz=balan�ar
+  balançásseis: raiz=balançar
     m01: pes=2, num=p, tem=pis
-  balançassem: raiz=balan�ar
+  balançassem: raiz=balançar
     m01: pes=3, num=p, tem=pis
-  balançar: raiz=balan�ar
+  balançar: raiz=balançar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  balançares: raiz=balan�ar
+  balançares: raiz=balançar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  balançarmos: raiz=balan�ar
+  balançarmos: raiz=balançar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  balançardes: raiz=balan�ar
+  balançardes: raiz=balançar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  balançarem: raiz=balan�ar
+  balançarem: raiz=balançar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  balançai: raiz=balan�ar
+  balançai: raiz=balançar
     m01: pes=2, num=p, tem=ia
-  balan�ar: inf=1
   balbuciar: inf=1
   balbucio: raiz=balbuciar
     m01: pes=1, num=s, tem=p
@@ -24730,124 +24724,123 @@ verb
     m02: pes=3, num=p, tem=ip
   causai: raiz=causar
     m01: pes=2, num=p, tem=ia
-  ca�ar: inf=1
-  ca�ar: inf=1
-  caço: raiz=ca�ar
+  caçar: inf=1
+  caço: raiz=caçar
     m01: pes=1, num=s, tem=p
-  caças: raiz=ca�ar
+  caças: raiz=caçar
     m01: pes=2, num=s, tem=p
-  caça: raiz=ca�ar
+  caça: raiz=caçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  caçamos: raiz=ca�ar
+  caçamos: raiz=caçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  caçais: raiz=ca�ar
+  caçais: raiz=caçar
     m01: pes=2, num=p, tem=p
-  caçam: raiz=ca�ar
+  caçam: raiz=caçar
     m01: pes=3, num=p, tem=p
-  caçava: raiz=ca�ar
+  caçava: raiz=caçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  caçavas: raiz=ca�ar
+  caçavas: raiz=caçar
     m01: pes=2, num=s, tem=pi
-  caçávamos: raiz=ca�ar
+  caçávamos: raiz=caçar
     m01: pes=1, num=p, tem=pi
-  caçáveis: raiz=ca�ar
+  caçáveis: raiz=caçar
     m01: pes=2, num=p, tem=pi
-  caçavam: raiz=ca�ar
+  caçavam: raiz=caçar
     m01: pes=3, num=p, tem=pi
-  cacei: raiz=ca�ar
+  cacei: raiz=caçar
     m01: pes=1, num=s, tem=pp
-  caçaste: raiz=ca�ar
+  caçaste: raiz=caçar
     m01: pes=2, num=s, tem=pp
-  caçou: raiz=ca�ar
+  caçou: raiz=caçar
     m01: pes=3, num=s, tem=pp
-  caçastes: raiz=ca�ar
+  caçastes: raiz=caçar
     m01: pes=2, num=p, tem=pp
-  caçaram: raiz=ca�ar
+  caçaram: raiz=caçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  caçara: raiz=ca�ar
+  caçara: raiz=caçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  caçaras: raiz=ca�ar
+  caçaras: raiz=caçar
     m01: pes=2, num=s, tem=pmp
-  caçáramos: raiz=ca�ar
+  caçáramos: raiz=caçar
     m01: pes=1, num=p, tem=pmp
-  caçáreis: raiz=ca�ar
+  caçáreis: raiz=caçar
     m01: pes=2, num=p, tem=pmp
-  caçarei: raiz=ca�ar
+  caçarei: raiz=caçar
     m01: pes=1, num=s, tem=fps
-  caçarás: raiz=ca�ar
+  caçarás: raiz=caçar
     m01: pes=2, num=s, tem=fps
-  caçará: raiz=ca�ar
+  caçará: raiz=caçar
     m01: pes=3, num=s, tem=fps
-  caçaremos: raiz=ca�ar
+  caçaremos: raiz=caçar
     m01: pes=1, num=p, tem=fps
-  caçareis: raiz=ca�ar
+  caçareis: raiz=caçar
     m01: pes=2, num=p, tem=fps
-  caçarão: raiz=ca�ar
+  caçarão: raiz=caçar
     m01: pes=3, num=p, tem=fps
-  caçaria: raiz=ca�ar
+  caçaria: raiz=caçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  caçarias: raiz=ca�ar
+  caçarias: raiz=caçar
     m01: pes=2, num=s, tem=fpt
-  caçaríamos: raiz=ca�ar
+  caçaríamos: raiz=caçar
     m01: pes=1, num=p, tem=fpt
-  caçaríeis: raiz=ca�ar
+  caçaríeis: raiz=caçar
     m01: pes=2, num=p, tem=fpt
-  caçariam: raiz=ca�ar
+  caçariam: raiz=caçar
     m01: pes=3, num=p, tem=fpt
-  cace: raiz=ca�ar
+  cace: raiz=caçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  caces: raiz=ca�ar
+  caces: raiz=caçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  cacemos: raiz=ca�ar
+  cacemos: raiz=caçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  caceis: raiz=ca�ar
+  caceis: raiz=caçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  cacem: raiz=ca�ar
+  cacem: raiz=caçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  caçasse: raiz=ca�ar
+  caçasse: raiz=caçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  caçasses: raiz=ca�ar
+  caçasses: raiz=caçar
     m01: pes=2, num=s, tem=pis
-  caçássemos: raiz=ca�ar
+  caçássemos: raiz=caçar
     m01: pes=1, num=p, tem=pis
-  caçásseis: raiz=ca�ar
+  caçásseis: raiz=caçar
     m01: pes=2, num=p, tem=pis
-  caçassem: raiz=ca�ar
+  caçassem: raiz=caçar
     m01: pes=3, num=p, tem=pis
-  caçar: raiz=ca�ar
+  caçar: raiz=caçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  caçares: raiz=ca�ar
+  caçares: raiz=caçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  caçarmos: raiz=ca�ar
+  caçarmos: raiz=caçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  caçardes: raiz=ca�ar
+  caçardes: raiz=caçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  caçarem: raiz=ca�ar
+  caçarem: raiz=caçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  caçai: raiz=ca�ar
+  caçai: raiz=caçar
     m01: pes=2, num=p, tem=ia
   ceder: inf=1
   cedo: raiz=ceder
@@ -28870,124 +28863,123 @@ verb
     m02: pes=3, num=p, tem=ip
   cometei: raiz=cometer
     m01: pes=2, num=p, tem=ia
-  come�ar: inf=1
-  come�ar: inf=1
-  começo: raiz=come�ar
+  começar: inf=1
+  começo: raiz=começar
     m01: pes=1, num=s, tem=p
-  começas: raiz=come�ar
+  começas: raiz=começar
     m01: pes=2, num=s, tem=p
-  começa: raiz=come�ar
+  começa: raiz=começar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  começamos: raiz=come�ar
+  começamos: raiz=começar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  começais: raiz=come�ar
+  começais: raiz=começar
     m01: pes=2, num=p, tem=p
-  começam: raiz=come�ar
+  começam: raiz=começar
     m01: pes=3, num=p, tem=p
-  começava: raiz=come�ar
+  começava: raiz=começar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  começavas: raiz=come�ar
+  começavas: raiz=começar
     m01: pes=2, num=s, tem=pi
-  começávamos: raiz=come�ar
+  começávamos: raiz=começar
     m01: pes=1, num=p, tem=pi
-  começáveis: raiz=come�ar
+  começáveis: raiz=começar
     m01: pes=2, num=p, tem=pi
-  começavam: raiz=come�ar
+  começavam: raiz=começar
     m01: pes=3, num=p, tem=pi
-  comecei: raiz=come�ar
+  comecei: raiz=começar
     m01: pes=1, num=s, tem=pp
-  começaste: raiz=come�ar
+  começaste: raiz=começar
     m01: pes=2, num=s, tem=pp
-  começou: raiz=come�ar
+  começou: raiz=começar
     m01: pes=3, num=s, tem=pp
-  começastes: raiz=come�ar
+  começastes: raiz=começar
     m01: pes=2, num=p, tem=pp
-  começaram: raiz=come�ar
+  começaram: raiz=começar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  começara: raiz=come�ar
+  começara: raiz=começar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  começaras: raiz=come�ar
+  começaras: raiz=começar
     m01: pes=2, num=s, tem=pmp
-  começáramos: raiz=come�ar
+  começáramos: raiz=começar
     m01: pes=1, num=p, tem=pmp
-  começáreis: raiz=come�ar
+  começáreis: raiz=começar
     m01: pes=2, num=p, tem=pmp
-  começarei: raiz=come�ar
+  começarei: raiz=começar
     m01: pes=1, num=s, tem=fps
-  começarás: raiz=come�ar
+  começarás: raiz=começar
     m01: pes=2, num=s, tem=fps
-  começará: raiz=come�ar
+  começará: raiz=começar
     m01: pes=3, num=s, tem=fps
-  começaremos: raiz=come�ar
+  começaremos: raiz=começar
     m01: pes=1, num=p, tem=fps
-  começareis: raiz=come�ar
+  começareis: raiz=começar
     m01: pes=2, num=p, tem=fps
-  começarão: raiz=come�ar
+  começarão: raiz=começar
     m01: pes=3, num=p, tem=fps
-  começaria: raiz=come�ar
+  começaria: raiz=começar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  começarias: raiz=come�ar
+  começarias: raiz=começar
     m01: pes=2, num=s, tem=fpt
-  começaríamos: raiz=come�ar
+  começaríamos: raiz=começar
     m01: pes=1, num=p, tem=fpt
-  começaríeis: raiz=come�ar
+  começaríeis: raiz=começar
     m01: pes=2, num=p, tem=fpt
-  começariam: raiz=come�ar
+  começariam: raiz=começar
     m01: pes=3, num=p, tem=fpt
-  comece: raiz=come�ar
+  comece: raiz=começar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  comeces: raiz=come�ar
+  comeces: raiz=começar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  comecemos: raiz=come�ar
+  comecemos: raiz=começar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  comeceis: raiz=come�ar
+  comeceis: raiz=começar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  comecem: raiz=come�ar
+  comecem: raiz=começar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  começasse: raiz=come�ar
+  começasse: raiz=começar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  começasses: raiz=come�ar
+  começasses: raiz=começar
     m01: pes=2, num=s, tem=pis
-  começássemos: raiz=come�ar
+  começássemos: raiz=começar
     m01: pes=1, num=p, tem=pis
-  começásseis: raiz=come�ar
+  começásseis: raiz=começar
     m01: pes=2, num=p, tem=pis
-  começassem: raiz=come�ar
+  começassem: raiz=começar
     m01: pes=3, num=p, tem=pis
-  começar: raiz=come�ar
+  começar: raiz=começar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  começares: raiz=come�ar
+  começares: raiz=começar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  começarmos: raiz=come�ar
+  começarmos: raiz=começar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  começardes: raiz=come�ar
+  começardes: raiz=começar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  começarem: raiz=come�ar
+  começarem: raiz=começar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  começai: raiz=come�ar
+  começai: raiz=começar
     m01: pes=2, num=p, tem=ia
   comparar: inf=1
   comparo: raiz=comparar
@@ -38567,124 +38559,123 @@ verb
     m02: pes=3, num=p, tem=ip
   costumai: raiz=costumar
     m01: pes=2, num=p, tem=ia
-  co�ar: inf=1
-  co�ar: inf=1
-  coco: raiz=co�ar
+  coçar: inf=1
+  coço: raiz=coçar
     m01: pes=1, num=s, tem=p
-  cocas: raiz=co�ar
+  coças: raiz=coçar
     m01: pes=2, num=s, tem=p
-  coca: raiz=co�ar
+  coça: raiz=coçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  cocamos: raiz=co�ar
+  coçamos: raiz=coçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  cocais: raiz=co�ar
+  coçais: raiz=coçar
     m01: pes=2, num=p, tem=p
-  cocam: raiz=co�ar
+  coçam: raiz=coçar
     m01: pes=3, num=p, tem=p
-  cocava: raiz=co�ar
+  coçava: raiz=coçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  cocavas: raiz=co�ar
+  coçavas: raiz=coçar
     m01: pes=2, num=s, tem=pi
-  cocávamos: raiz=co�ar
+  coçávamos: raiz=coçar
     m01: pes=1, num=p, tem=pi
-  cocáveis: raiz=co�ar
+  coçáveis: raiz=coçar
     m01: pes=2, num=p, tem=pi
-  cocavam: raiz=co�ar
+  coçavam: raiz=coçar
     m01: pes=3, num=p, tem=pi
-  coquei: raiz=co�ar
+  cocei: raiz=coçar
     m01: pes=1, num=s, tem=pp
-  cocaste: raiz=co�ar
+  coçaste: raiz=coçar
     m01: pes=2, num=s, tem=pp
-  cocou: raiz=co�ar
+  coçou: raiz=coçar
     m01: pes=3, num=s, tem=pp
-  cocastes: raiz=co�ar
+  coçastes: raiz=coçar
     m01: pes=2, num=p, tem=pp
-  cocaram: raiz=co�ar
+  coçaram: raiz=coçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  cocara: raiz=co�ar
+  coçara: raiz=coçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  cocaras: raiz=co�ar
+  coçaras: raiz=coçar
     m01: pes=2, num=s, tem=pmp
-  cocáramos: raiz=co�ar
+  coçáramos: raiz=coçar
     m01: pes=1, num=p, tem=pmp
-  cocáreis: raiz=co�ar
+  coçáreis: raiz=coçar
     m01: pes=2, num=p, tem=pmp
-  cocarei: raiz=co�ar
+  coçarei: raiz=coçar
     m01: pes=1, num=s, tem=fps
-  cocarás: raiz=co�ar
+  coçarás: raiz=coçar
     m01: pes=2, num=s, tem=fps
-  cocará: raiz=co�ar
+  coçará: raiz=coçar
     m01: pes=3, num=s, tem=fps
-  cocaremos: raiz=co�ar
+  coçaremos: raiz=coçar
     m01: pes=1, num=p, tem=fps
-  cocareis: raiz=co�ar
+  coçareis: raiz=coçar
     m01: pes=2, num=p, tem=fps
-  cocarão: raiz=co�ar
+  coçarão: raiz=coçar
     m01: pes=3, num=p, tem=fps
-  cocaria: raiz=co�ar
+  coçaria: raiz=coçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  cocarias: raiz=co�ar
+  coçarias: raiz=coçar
     m01: pes=2, num=s, tem=fpt
-  cocaríamos: raiz=co�ar
+  coçaríamos: raiz=coçar
     m01: pes=1, num=p, tem=fpt
-  cocaríeis: raiz=co�ar
+  coçaríeis: raiz=coçar
     m01: pes=2, num=p, tem=fpt
-  cocariam: raiz=co�ar
+  coçariam: raiz=coçar
     m01: pes=3, num=p, tem=fpt
-  coque: raiz=co�ar
+  coce: raiz=coçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  coques: raiz=co�ar
+  coces: raiz=coçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  coquemos: raiz=co�ar
+  cocemos: raiz=coçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  coqueis: raiz=co�ar
+  coceis: raiz=coçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  coquem: raiz=co�ar
+  cocem: raiz=coçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  cocasse: raiz=co�ar
+  coçasse: raiz=coçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  cocasses: raiz=co�ar
+  coçasses: raiz=coçar
     m01: pes=2, num=s, tem=pis
-  cocássemos: raiz=co�ar
+  coçássemos: raiz=coçar
     m01: pes=1, num=p, tem=pis
-  cocásseis: raiz=co�ar
+  coçásseis: raiz=coçar
     m01: pes=2, num=p, tem=pis
-  cocassem: raiz=co�ar
+  coçassem: raiz=coçar
     m01: pes=3, num=p, tem=pis
-  cocar: raiz=co�ar
+  coçar: raiz=coçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  cocares: raiz=co�ar
+  coçares: raiz=coçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  cocarmos: raiz=co�ar
+  coçarmos: raiz=coçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  cocardes: raiz=co�ar
+  coçardes: raiz=coçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  cocarem: raiz=co�ar
+  coçarem: raiz=coçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  cocai: raiz=co�ar
+  coçai: raiz=coçar
     m01: pes=2, num=p, tem=ia
   crer: inf=1
   creio: raiz=crer
@@ -40454,124 +40445,123 @@ verb
     m02: pes=3, num=p, tem=ip
   custai: raiz=custar
     m01: pes=2, num=p, tem=ia
-  dan�ar: inf=1
-  dan�ar: inf=1
-  danço: raiz=dan�ar
+  dançar: inf=1
+  danço: raiz=dançar
     m01: pes=1, num=s, tem=p
-  danças: raiz=dan�ar
+  danças: raiz=dançar
     m01: pes=2, num=s, tem=p
-  dança: raiz=dan�ar
+  dança: raiz=dançar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  dançamos: raiz=dan�ar
+  dançamos: raiz=dançar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  dançais: raiz=dan�ar
+  dançais: raiz=dançar
     m01: pes=2, num=p, tem=p
-  dançam: raiz=dan�ar
+  dançam: raiz=dançar
     m01: pes=3, num=p, tem=p
-  dançava: raiz=dan�ar
+  dançava: raiz=dançar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  dançavas: raiz=dan�ar
+  dançavas: raiz=dançar
     m01: pes=2, num=s, tem=pi
-  dançávamos: raiz=dan�ar
+  dançávamos: raiz=dançar
     m01: pes=1, num=p, tem=pi
-  dançáveis: raiz=dan�ar
+  dançáveis: raiz=dançar
     m01: pes=2, num=p, tem=pi
-  dançavam: raiz=dan�ar
+  dançavam: raiz=dançar
     m01: pes=3, num=p, tem=pi
-  dancei: raiz=dan�ar
+  dancei: raiz=dançar
     m01: pes=1, num=s, tem=pp
-  dançaste: raiz=dan�ar
+  dançaste: raiz=dançar
     m01: pes=2, num=s, tem=pp
-  dançou: raiz=dan�ar
+  dançou: raiz=dançar
     m01: pes=3, num=s, tem=pp
-  dançastes: raiz=dan�ar
+  dançastes: raiz=dançar
     m01: pes=2, num=p, tem=pp
-  dançaram: raiz=dan�ar
+  dançaram: raiz=dançar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  dançara: raiz=dan�ar
+  dançara: raiz=dançar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  dançaras: raiz=dan�ar
+  dançaras: raiz=dançar
     m01: pes=2, num=s, tem=pmp
-  dançáramos: raiz=dan�ar
+  dançáramos: raiz=dançar
     m01: pes=1, num=p, tem=pmp
-  dançáreis: raiz=dan�ar
+  dançáreis: raiz=dançar
     m01: pes=2, num=p, tem=pmp
-  dançarei: raiz=dan�ar
+  dançarei: raiz=dançar
     m01: pes=1, num=s, tem=fps
-  dançarás: raiz=dan�ar
+  dançarás: raiz=dançar
     m01: pes=2, num=s, tem=fps
-  dançará: raiz=dan�ar
+  dançará: raiz=dançar
     m01: pes=3, num=s, tem=fps
-  dançaremos: raiz=dan�ar
+  dançaremos: raiz=dançar
     m01: pes=1, num=p, tem=fps
-  dançareis: raiz=dan�ar
+  dançareis: raiz=dançar
     m01: pes=2, num=p, tem=fps
-  dançarão: raiz=dan�ar
+  dançarão: raiz=dançar
     m01: pes=3, num=p, tem=fps
-  dançaria: raiz=dan�ar
+  dançaria: raiz=dançar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  dançarias: raiz=dan�ar
+  dançarias: raiz=dançar
     m01: pes=2, num=s, tem=fpt
-  dançaríamos: raiz=dan�ar
+  dançaríamos: raiz=dançar
     m01: pes=1, num=p, tem=fpt
-  dançaríeis: raiz=dan�ar
+  dançaríeis: raiz=dançar
     m01: pes=2, num=p, tem=fpt
-  dançariam: raiz=dan�ar
+  dançariam: raiz=dançar
     m01: pes=3, num=p, tem=fpt
-  dance: raiz=dan�ar
+  dance: raiz=dançar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  dances: raiz=dan�ar
+  dances: raiz=dançar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  dancemos: raiz=dan�ar
+  dancemos: raiz=dançar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  danceis: raiz=dan�ar
+  danceis: raiz=dançar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  dancem: raiz=dan�ar
+  dancem: raiz=dançar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  dançasse: raiz=dan�ar
+  dançasse: raiz=dançar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  dançasses: raiz=dan�ar
+  dançasses: raiz=dançar
     m01: pes=2, num=s, tem=pis
-  dançássemos: raiz=dan�ar
+  dançássemos: raiz=dançar
     m01: pes=1, num=p, tem=pis
-  dançásseis: raiz=dan�ar
+  dançásseis: raiz=dançar
     m01: pes=2, num=p, tem=pis
-  dançassem: raiz=dan�ar
+  dançassem: raiz=dançar
     m01: pes=3, num=p, tem=pis
-  dançar: raiz=dan�ar
+  dançar: raiz=dançar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  dançares: raiz=dan�ar
+  dançares: raiz=dançar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  dançarmos: raiz=dan�ar
+  dançarmos: raiz=dançar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  dançardes: raiz=dan�ar
+  dançardes: raiz=dançar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  dançarem: raiz=dan�ar
+  dançarem: raiz=dançar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  dançai: raiz=dan�ar
+  dançai: raiz=dançar
     m01: pes=2, num=p, tem=ia
   dar: inf=1
   dou: raiz=dar
@@ -40814,124 +40804,123 @@ verb
     m02: pes=3, num=p, tem=ip
   debatei: raiz=debater
     m01: pes=2, num=p, tem=ia
-  debru�ar: inf=1
-  debru�ar: inf=1
-  debruço: raiz=debru�ar
+  debruçar: inf=1
+  debruço: raiz=debruçar
     m01: pes=1, num=s, tem=p
-  debruças: raiz=debru�ar
+  debruças: raiz=debruçar
     m01: pes=2, num=s, tem=p
-  debruça: raiz=debru�ar
+  debruça: raiz=debruçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  debruçamos: raiz=debru�ar
+  debruçamos: raiz=debruçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  debruçais: raiz=debru�ar
+  debruçais: raiz=debruçar
     m01: pes=2, num=p, tem=p
-  debruçam: raiz=debru�ar
+  debruçam: raiz=debruçar
     m01: pes=3, num=p, tem=p
-  debruçava: raiz=debru�ar
+  debruçava: raiz=debruçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  debruçavas: raiz=debru�ar
+  debruçavas: raiz=debruçar
     m01: pes=2, num=s, tem=pi
-  debruçávamos: raiz=debru�ar
+  debruçávamos: raiz=debruçar
     m01: pes=1, num=p, tem=pi
-  debruçáveis: raiz=debru�ar
+  debruçáveis: raiz=debruçar
     m01: pes=2, num=p, tem=pi
-  debruçavam: raiz=debru�ar
+  debruçavam: raiz=debruçar
     m01: pes=3, num=p, tem=pi
-  debrucei: raiz=debru�ar
+  debrucei: raiz=debruçar
     m01: pes=1, num=s, tem=pp
-  debruçaste: raiz=debru�ar
+  debruçaste: raiz=debruçar
     m01: pes=2, num=s, tem=pp
-  debruçou: raiz=debru�ar
+  debruçou: raiz=debruçar
     m01: pes=3, num=s, tem=pp
-  debruçastes: raiz=debru�ar
+  debruçastes: raiz=debruçar
     m01: pes=2, num=p, tem=pp
-  debruçaram: raiz=debru�ar
+  debruçaram: raiz=debruçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  debruçara: raiz=debru�ar
+  debruçara: raiz=debruçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  debruçaras: raiz=debru�ar
+  debruçaras: raiz=debruçar
     m01: pes=2, num=s, tem=pmp
-  debruçáramos: raiz=debru�ar
+  debruçáramos: raiz=debruçar
     m01: pes=1, num=p, tem=pmp
-  debruçáreis: raiz=debru�ar
+  debruçáreis: raiz=debruçar
     m01: pes=2, num=p, tem=pmp
-  debruçarei: raiz=debru�ar
+  debruçarei: raiz=debruçar
     m01: pes=1, num=s, tem=fps
-  debruçarás: raiz=debru�ar
+  debruçarás: raiz=debruçar
     m01: pes=2, num=s, tem=fps
-  debruçará: raiz=debru�ar
+  debruçará: raiz=debruçar
     m01: pes=3, num=s, tem=fps
-  debruçaremos: raiz=debru�ar
+  debruçaremos: raiz=debruçar
     m01: pes=1, num=p, tem=fps
-  debruçareis: raiz=debru�ar
+  debruçareis: raiz=debruçar
     m01: pes=2, num=p, tem=fps
-  debruçarão: raiz=debru�ar
+  debruçarão: raiz=debruçar
     m01: pes=3, num=p, tem=fps
-  debruçaria: raiz=debru�ar
+  debruçaria: raiz=debruçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  debruçarias: raiz=debru�ar
+  debruçarias: raiz=debruçar
     m01: pes=2, num=s, tem=fpt
-  debruçaríamos: raiz=debru�ar
+  debruçaríamos: raiz=debruçar
     m01: pes=1, num=p, tem=fpt
-  debruçaríeis: raiz=debru�ar
+  debruçaríeis: raiz=debruçar
     m01: pes=2, num=p, tem=fpt
-  debruçariam: raiz=debru�ar
+  debruçariam: raiz=debruçar
     m01: pes=3, num=p, tem=fpt
-  debruce: raiz=debru�ar
+  debruce: raiz=debruçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  debruces: raiz=debru�ar
+  debruces: raiz=debruçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  debrucemos: raiz=debru�ar
+  debrucemos: raiz=debruçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  debruceis: raiz=debru�ar
+  debruceis: raiz=debruçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  debrucem: raiz=debru�ar
+  debrucem: raiz=debruçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  debruçasse: raiz=debru�ar
+  debruçasse: raiz=debruçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  debruçasses: raiz=debru�ar
+  debruçasses: raiz=debruçar
     m01: pes=2, num=s, tem=pis
-  debruçássemos: raiz=debru�ar
+  debruçássemos: raiz=debruçar
     m01: pes=1, num=p, tem=pis
-  debruçásseis: raiz=debru�ar
+  debruçásseis: raiz=debruçar
     m01: pes=2, num=p, tem=pis
-  debruçassem: raiz=debru�ar
+  debruçassem: raiz=debruçar
     m01: pes=3, num=p, tem=pis
-  debruçar: raiz=debru�ar
+  debruçar: raiz=debruçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  debruçares: raiz=debru�ar
+  debruçares: raiz=debruçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  debruçarmos: raiz=debru�ar
+  debruçarmos: raiz=debruçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  debruçardes: raiz=debru�ar
+  debruçardes: raiz=debruçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  debruçarem: raiz=debru�ar
+  debruçarem: raiz=debruçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  debruçai: raiz=debru�ar
+  debruçai: raiz=debruçar
     m01: pes=2, num=p, tem=ia
   decidir: inf=1
   decido: raiz=decidir
@@ -53269,125 +53258,124 @@ verb
   discutirem: raiz=discutir
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  disfar�ar: inf=1
-  disfarço: raiz=disfar�ar
+  disfarçar: inf=1
+  disfarço: raiz=disfarçar
     m01: pes=1, num=s, tem=p
-  disfarças: raiz=disfar�ar
+  disfarças: raiz=disfarçar
     m01: pes=2, num=s, tem=p
-  disfarça: raiz=disfar�ar
+  disfarça: raiz=disfarçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  disfarçamos: raiz=disfar�ar
+  disfarçamos: raiz=disfarçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  disfarçais: raiz=disfar�ar
+  disfarçais: raiz=disfarçar
     m01: pes=2, num=p, tem=p
-  disfarçam: raiz=disfar�ar
+  disfarçam: raiz=disfarçar
     m01: pes=3, num=p, tem=p
-  disfarçava: raiz=disfar�ar
+  disfarçava: raiz=disfarçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  disfarçavas: raiz=disfar�ar
+  disfarçavas: raiz=disfarçar
     m01: pes=2, num=s, tem=pi
-  disfarçávamos: raiz=disfar�ar
+  disfarçávamos: raiz=disfarçar
     m01: pes=1, num=p, tem=pi
-  disfarçáveis: raiz=disfar�ar
+  disfarçáveis: raiz=disfarçar
     m01: pes=2, num=p, tem=pi
-  disfarçavam: raiz=disfar�ar
+  disfarçavam: raiz=disfarçar
     m01: pes=3, num=p, tem=pi
-  disfarcei: raiz=disfar�ar
+  disfarcei: raiz=disfarçar
     m01: pes=1, num=s, tem=pp
-  disfarçaste: raiz=disfar�ar
+  disfarçaste: raiz=disfarçar
     m01: pes=2, num=s, tem=pp
-  disfarçou: raiz=disfar�ar
+  disfarçou: raiz=disfarçar
     m01: pes=3, num=s, tem=pp
-  disfarçastes: raiz=disfar�ar
+  disfarçastes: raiz=disfarçar
     m01: pes=2, num=p, tem=pp
-  disfarçaram: raiz=disfar�ar
+  disfarçaram: raiz=disfarçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  disfarçara: raiz=disfar�ar
+  disfarçara: raiz=disfarçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  disfarçaras: raiz=disfar�ar
+  disfarçaras: raiz=disfarçar
     m01: pes=2, num=s, tem=pmp
-  disfarçáramos: raiz=disfar�ar
+  disfarçáramos: raiz=disfarçar
     m01: pes=1, num=p, tem=pmp
-  disfarçáreis: raiz=disfar�ar
+  disfarçáreis: raiz=disfarçar
     m01: pes=2, num=p, tem=pmp
-  disfarçarei: raiz=disfar�ar
+  disfarçarei: raiz=disfarçar
     m01: pes=1, num=s, tem=fps
-  disfarçarás: raiz=disfar�ar
+  disfarçarás: raiz=disfarçar
     m01: pes=2, num=s, tem=fps
-  disfarçará: raiz=disfar�ar
+  disfarçará: raiz=disfarçar
     m01: pes=3, num=s, tem=fps
-  disfarçaremos: raiz=disfar�ar
+  disfarçaremos: raiz=disfarçar
     m01: pes=1, num=p, tem=fps
-  disfarçareis: raiz=disfar�ar
+  disfarçareis: raiz=disfarçar
     m01: pes=2, num=p, tem=fps
-  disfarçarão: raiz=disfar�ar
+  disfarçarão: raiz=disfarçar
     m01: pes=3, num=p, tem=fps
-  disfarçaria: raiz=disfar�ar
+  disfarçaria: raiz=disfarçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  disfarçarias: raiz=disfar�ar
+  disfarçarias: raiz=disfarçar
     m01: pes=2, num=s, tem=fpt
-  disfarçaríamos: raiz=disfar�ar
+  disfarçaríamos: raiz=disfarçar
     m01: pes=1, num=p, tem=fpt
-  disfarçaríeis: raiz=disfar�ar
+  disfarçaríeis: raiz=disfarçar
     m01: pes=2, num=p, tem=fpt
-  disfarçariam: raiz=disfar�ar
+  disfarçariam: raiz=disfarçar
     m01: pes=3, num=p, tem=fpt
-  disfarce: raiz=disfar�ar
+  disfarce: raiz=disfarçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  disfarces: raiz=disfar�ar
+  disfarces: raiz=disfarçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  disfarcemos: raiz=disfar�ar
+  disfarcemos: raiz=disfarçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  disfarceis: raiz=disfar�ar
+  disfarceis: raiz=disfarçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  disfarcem: raiz=disfar�ar
+  disfarcem: raiz=disfarçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  disfarçasse: raiz=disfar�ar
+  disfarçasse: raiz=disfarçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  disfarçasses: raiz=disfar�ar
+  disfarçasses: raiz=disfarçar
     m01: pes=2, num=s, tem=pis
-  disfarçássemos: raiz=disfar�ar
+  disfarçássemos: raiz=disfarçar
     m01: pes=1, num=p, tem=pis
-  disfarçásseis: raiz=disfar�ar
+  disfarçásseis: raiz=disfarçar
     m01: pes=2, num=p, tem=pis
-  disfarçassem: raiz=disfar�ar
+  disfarçassem: raiz=disfarçar
     m01: pes=3, num=p, tem=pis
-  disfarçar: raiz=disfar�ar
+  disfarçar: raiz=disfarçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  disfarçares: raiz=disfar�ar
+  disfarçares: raiz=disfarçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  disfarçarmos: raiz=disfar�ar
+  disfarçarmos: raiz=disfarçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  disfarçardes: raiz=disfar�ar
+  disfarçardes: raiz=disfarçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  disfarçarem: raiz=disfar�ar
+  disfarçarem: raiz=disfarçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  disfarçai: raiz=disfar�ar
+  disfarçai: raiz=disfarçar
     m01: pes=2, num=p, tem=ia
-  disfar�ar: inf=1
   disferir: inf=1
   disfiro: raiz=disferir
     m01: pes=1, num=s, tem=p
@@ -65169,124 +65157,123 @@ verb
     m01: pes=2, num=p, tem=ip
   esfazerem: raiz=esfazer
     m01: pes=3, num=p, tem=ip
-  esfor�ar: inf=1
-  esfor�ar: inf=1
-  esforço: raiz=esfor�ar
+  esforçar: inf=1
+  esforço: raiz=esforçar
     m01: pes=1, num=s, tem=p
-  esforças: raiz=esfor�ar
+  esforças: raiz=esforçar
     m01: pes=2, num=s, tem=p
-  esforça: raiz=esfor�ar
+  esforça: raiz=esforçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  esforçamos: raiz=esfor�ar
+  esforçamos: raiz=esforçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  esforçais: raiz=esfor�ar
+  esforçais: raiz=esforçar
     m01: pes=2, num=p, tem=p
-  esforçam: raiz=esfor�ar
+  esforçam: raiz=esforçar
     m01: pes=3, num=p, tem=p
-  esforçava: raiz=esfor�ar
+  esforçava: raiz=esforçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  esforçavas: raiz=esfor�ar
+  esforçavas: raiz=esforçar
     m01: pes=2, num=s, tem=pi
-  esforçávamos: raiz=esfor�ar
+  esforçávamos: raiz=esforçar
     m01: pes=1, num=p, tem=pi
-  esforçáveis: raiz=esfor�ar
+  esforçáveis: raiz=esforçar
     m01: pes=2, num=p, tem=pi
-  esforçavam: raiz=esfor�ar
+  esforçavam: raiz=esforçar
     m01: pes=3, num=p, tem=pi
-  esforcei: raiz=esfor�ar
+  esforcei: raiz=esforçar
     m01: pes=1, num=s, tem=pp
-  esforçaste: raiz=esfor�ar
+  esforçaste: raiz=esforçar
     m01: pes=2, num=s, tem=pp
-  esforçou: raiz=esfor�ar
+  esforçou: raiz=esforçar
     m01: pes=3, num=s, tem=pp
-  esforçastes: raiz=esfor�ar
+  esforçastes: raiz=esforçar
     m01: pes=2, num=p, tem=pp
-  esforçaram: raiz=esfor�ar
+  esforçaram: raiz=esforçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  esforçara: raiz=esfor�ar
+  esforçara: raiz=esforçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  esforçaras: raiz=esfor�ar
+  esforçaras: raiz=esforçar
     m01: pes=2, num=s, tem=pmp
-  esforçáramos: raiz=esfor�ar
+  esforçáramos: raiz=esforçar
     m01: pes=1, num=p, tem=pmp
-  esforçáreis: raiz=esfor�ar
+  esforçáreis: raiz=esforçar
     m01: pes=2, num=p, tem=pmp
-  esforçarei: raiz=esfor�ar
+  esforçarei: raiz=esforçar
     m01: pes=1, num=s, tem=fps
-  esforçarás: raiz=esfor�ar
+  esforçarás: raiz=esforçar
     m01: pes=2, num=s, tem=fps
-  esforçará: raiz=esfor�ar
+  esforçará: raiz=esforçar
     m01: pes=3, num=s, tem=fps
-  esforçaremos: raiz=esfor�ar
+  esforçaremos: raiz=esforçar
     m01: pes=1, num=p, tem=fps
-  esforçareis: raiz=esfor�ar
+  esforçareis: raiz=esforçar
     m01: pes=2, num=p, tem=fps
-  esforçarão: raiz=esfor�ar
+  esforçarão: raiz=esforçar
     m01: pes=3, num=p, tem=fps
-  esforçaria: raiz=esfor�ar
+  esforçaria: raiz=esforçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  esforçarias: raiz=esfor�ar
+  esforçarias: raiz=esforçar
     m01: pes=2, num=s, tem=fpt
-  esforçaríamos: raiz=esfor�ar
+  esforçaríamos: raiz=esforçar
     m01: pes=1, num=p, tem=fpt
-  esforçaríeis: raiz=esfor�ar
+  esforçaríeis: raiz=esforçar
     m01: pes=2, num=p, tem=fpt
-  esforçariam: raiz=esfor�ar
+  esforçariam: raiz=esforçar
     m01: pes=3, num=p, tem=fpt
-  esforce: raiz=esfor�ar
+  esforce: raiz=esforçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  esforces: raiz=esfor�ar
+  esforces: raiz=esforçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  esforcemos: raiz=esfor�ar
+  esforcemos: raiz=esforçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  esforceis: raiz=esfor�ar
+  esforceis: raiz=esforçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  esforcem: raiz=esfor�ar
+  esforcem: raiz=esforçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  esforçasse: raiz=esfor�ar
+  esforçasse: raiz=esforçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  esforçasses: raiz=esfor�ar
+  esforçasses: raiz=esforçar
     m01: pes=2, num=s, tem=pis
-  esforçássemos: raiz=esfor�ar
+  esforçássemos: raiz=esforçar
     m01: pes=1, num=p, tem=pis
-  esforçásseis: raiz=esfor�ar
+  esforçásseis: raiz=esforçar
     m01: pes=2, num=p, tem=pis
-  esforçassem: raiz=esfor�ar
+  esforçassem: raiz=esforçar
     m01: pes=3, num=p, tem=pis
-  esforçar: raiz=esfor�ar
+  esforçar: raiz=esforçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  esforçares: raiz=esfor�ar
+  esforçares: raiz=esforçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  esforçarmos: raiz=esfor�ar
+  esforçarmos: raiz=esforçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  esforçardes: raiz=esfor�ar
+  esforçardes: raiz=esforçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  esforçarem: raiz=esfor�ar
+  esforçarem: raiz=esforçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  esforçai: raiz=esfor�ar
+  esforçai: raiz=esforçar
     m01: pes=2, num=p, tem=ia
   esfregar: inf=1
   esfrego: raiz=esfregar
@@ -75291,125 +75278,124 @@ verb
     m02: pes=3, num=p, tem=ip
   fortalecei: raiz=fortalecer
     m01: pes=2, num=p, tem=ia
-  for�ar: inf=1
-  forco: raiz=for�ar
+  forçar: inf=1
+  forço: raiz=forçar
     m01: pes=1, num=s, tem=p
-  forcas: raiz=for�ar
+  forças: raiz=forçar
     m01: pes=2, num=s, tem=p
-  forca: raiz=for�ar
+  força: raiz=forçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  forcamos: raiz=for�ar
+  forçamos: raiz=forçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  forcais: raiz=for�ar
+  forçais: raiz=forçar
     m01: pes=2, num=p, tem=p
-  forcam: raiz=for�ar
+  forçam: raiz=forçar
     m01: pes=3, num=p, tem=p
-  forcava: raiz=for�ar
+  forçava: raiz=forçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  forcavas: raiz=for�ar
+  forçavas: raiz=forçar
     m01: pes=2, num=s, tem=pi
-  forcávamos: raiz=for�ar
+  forçávamos: raiz=forçar
     m01: pes=1, num=p, tem=pi
-  forcáveis: raiz=for�ar
+  forçáveis: raiz=forçar
     m01: pes=2, num=p, tem=pi
-  forcavam: raiz=for�ar
+  forçavam: raiz=forçar
     m01: pes=3, num=p, tem=pi
-  forquei: raiz=for�ar
+  forcei: raiz=forçar
     m01: pes=1, num=s, tem=pp
-  forcaste: raiz=for�ar
+  forçaste: raiz=forçar
     m01: pes=2, num=s, tem=pp
-  forcou: raiz=for�ar
+  forçou: raiz=forçar
     m01: pes=3, num=s, tem=pp
-  forcastes: raiz=for�ar
+  forçastes: raiz=forçar
     m01: pes=2, num=p, tem=pp
-  forcaram: raiz=for�ar
+  forçaram: raiz=forçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  forcara: raiz=for�ar
+  forçara: raiz=forçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  forcaras: raiz=for�ar
+  forçaras: raiz=forçar
     m01: pes=2, num=s, tem=pmp
-  forcáramos: raiz=for�ar
+  forçáramos: raiz=forçar
     m01: pes=1, num=p, tem=pmp
-  forcáreis: raiz=for�ar
+  forçáreis: raiz=forçar
     m01: pes=2, num=p, tem=pmp
-  forcarei: raiz=for�ar
+  forçarei: raiz=forçar
     m01: pes=1, num=s, tem=fps
-  forcarás: raiz=for�ar
+  forçarás: raiz=forçar
     m01: pes=2, num=s, tem=fps
-  forcará: raiz=for�ar
+  forçará: raiz=forçar
     m01: pes=3, num=s, tem=fps
-  forcaremos: raiz=for�ar
+  forçaremos: raiz=forçar
     m01: pes=1, num=p, tem=fps
-  forcareis: raiz=for�ar
+  forçareis: raiz=forçar
     m01: pes=2, num=p, tem=fps
-  forcarão: raiz=for�ar
+  forçarão: raiz=forçar
     m01: pes=3, num=p, tem=fps
-  forcaria: raiz=for�ar
+  forçaria: raiz=forçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  forcarias: raiz=for�ar
+  forçarias: raiz=forçar
     m01: pes=2, num=s, tem=fpt
-  forcaríamos: raiz=for�ar
+  forçaríamos: raiz=forçar
     m01: pes=1, num=p, tem=fpt
-  forcaríeis: raiz=for�ar
+  forçaríeis: raiz=forçar
     m01: pes=2, num=p, tem=fpt
-  forcariam: raiz=for�ar
+  forçariam: raiz=forçar
     m01: pes=3, num=p, tem=fpt
-  forque: raiz=for�ar
+  force: raiz=forçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  forques: raiz=for�ar
+  forces: raiz=forçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  forquemos: raiz=for�ar
+  forcemos: raiz=forçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  forqueis: raiz=for�ar
+  forceis: raiz=forçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  forquem: raiz=for�ar
+  forcem: raiz=forçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  forcasse: raiz=for�ar
+  forçasse: raiz=forçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  forcasses: raiz=for�ar
+  forçasses: raiz=forçar
     m01: pes=2, num=s, tem=pis
-  forcássemos: raiz=for�ar
+  forçássemos: raiz=forçar
     m01: pes=1, num=p, tem=pis
-  forcásseis: raiz=for�ar
+  forçásseis: raiz=forçar
     m01: pes=2, num=p, tem=pis
-  forcassem: raiz=for�ar
+  forçassem: raiz=forçar
     m01: pes=3, num=p, tem=pis
-  forcar: raiz=for�ar
+  forçar: raiz=forçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  forcares: raiz=for�ar
+  forçares: raiz=forçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  forcarmos: raiz=for�ar
+  forçarmos: raiz=forçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  forcardes: raiz=for�ar
+  forçardes: raiz=forçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  forcarem: raiz=for�ar
+  forçarem: raiz=forçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  forcai: raiz=for�ar
+  forçai: raiz=forçar
     m01: pes=2, num=p, tem=ia
-  for�ar: inf=1
   fotocompor: inf=1
   fotocomponho: raiz=fotocompor
     m01: pes=1, num=s, tem=p
@@ -88293,125 +88279,124 @@ verb
     m02: pes=3, num=p, tem=ip
   lamentai: raiz=lamentar
     m01: pes=2, num=p, tem=ia
-  lan�ar: inf=1
-  lanço: raiz=lan�ar
+  lançar: inf=1
+  lanço: raiz=lançar
     m01: pes=1, num=s, tem=p
-  lanças: raiz=lan�ar
+  lanças: raiz=lançar
     m01: pes=2, num=s, tem=p
-  lança: raiz=lan�ar
+  lança: raiz=lançar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  lançamos: raiz=lan�ar
+  lançamos: raiz=lançar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  lançais: raiz=lan�ar
+  lançais: raiz=lançar
     m01: pes=2, num=p, tem=p
-  lançam: raiz=lan�ar
+  lançam: raiz=lançar
     m01: pes=3, num=p, tem=p
-  lançava: raiz=lan�ar
+  lançava: raiz=lançar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  lançavas: raiz=lan�ar
+  lançavas: raiz=lançar
     m01: pes=2, num=s, tem=pi
-  lançávamos: raiz=lan�ar
+  lançávamos: raiz=lançar
     m01: pes=1, num=p, tem=pi
-  lançáveis: raiz=lan�ar
+  lançáveis: raiz=lançar
     m01: pes=2, num=p, tem=pi
-  lançavam: raiz=lan�ar
+  lançavam: raiz=lançar
     m01: pes=3, num=p, tem=pi
-  lancei: raiz=lan�ar
+  lancei: raiz=lançar
     m01: pes=1, num=s, tem=pp
-  lançaste: raiz=lan�ar
+  lançaste: raiz=lançar
     m01: pes=2, num=s, tem=pp
-  lançou: raiz=lan�ar
+  lançou: raiz=lançar
     m01: pes=3, num=s, tem=pp
-  lançastes: raiz=lan�ar
+  lançastes: raiz=lançar
     m01: pes=2, num=p, tem=pp
-  lançaram: raiz=lan�ar
+  lançaram: raiz=lançar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  lançara: raiz=lan�ar
+  lançara: raiz=lançar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  lançaras: raiz=lan�ar
+  lançaras: raiz=lançar
     m01: pes=2, num=s, tem=pmp
-  lançáramos: raiz=lan�ar
+  lançáramos: raiz=lançar
     m01: pes=1, num=p, tem=pmp
-  lançáreis: raiz=lan�ar
+  lançáreis: raiz=lançar
     m01: pes=2, num=p, tem=pmp
-  lançarei: raiz=lan�ar
+  lançarei: raiz=lançar
     m01: pes=1, num=s, tem=fps
-  lançarás: raiz=lan�ar
+  lançarás: raiz=lançar
     m01: pes=2, num=s, tem=fps
-  lançará: raiz=lan�ar
+  lançará: raiz=lançar
     m01: pes=3, num=s, tem=fps
-  lançaremos: raiz=lan�ar
+  lançaremos: raiz=lançar
     m01: pes=1, num=p, tem=fps
-  lançareis: raiz=lan�ar
+  lançareis: raiz=lançar
     m01: pes=2, num=p, tem=fps
-  lançarão: raiz=lan�ar
+  lançarão: raiz=lançar
     m01: pes=3, num=p, tem=fps
-  lançaria: raiz=lan�ar
+  lançaria: raiz=lançar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  lançarias: raiz=lan�ar
+  lançarias: raiz=lançar
     m01: pes=2, num=s, tem=fpt
-  lançaríamos: raiz=lan�ar
+  lançaríamos: raiz=lançar
     m01: pes=1, num=p, tem=fpt
-  lançaríeis: raiz=lan�ar
+  lançaríeis: raiz=lançar
     m01: pes=2, num=p, tem=fpt
-  lançariam: raiz=lan�ar
+  lançariam: raiz=lançar
     m01: pes=3, num=p, tem=fpt
-  lance: raiz=lan�ar
+  lance: raiz=lançar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  lances: raiz=lan�ar
+  lances: raiz=lançar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  lancemos: raiz=lan�ar
+  lancemos: raiz=lançar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  lanceis: raiz=lan�ar
+  lanceis: raiz=lançar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  lancem: raiz=lan�ar
+  lancem: raiz=lançar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  lançasse: raiz=lan�ar
+  lançasse: raiz=lançar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  lançasses: raiz=lan�ar
+  lançasses: raiz=lançar
     m01: pes=2, num=s, tem=pis
-  lançássemos: raiz=lan�ar
+  lançássemos: raiz=lançar
     m01: pes=1, num=p, tem=pis
-  lançásseis: raiz=lan�ar
+  lançásseis: raiz=lançar
     m01: pes=2, num=p, tem=pis
-  lançassem: raiz=lan�ar
+  lançassem: raiz=lançar
     m01: pes=3, num=p, tem=pis
-  lançar: raiz=lan�ar
+  lançar: raiz=lançar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  lançares: raiz=lan�ar
+  lançares: raiz=lançar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  lançarmos: raiz=lan�ar
+  lançarmos: raiz=lançar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  lançardes: raiz=lan�ar
+  lançardes: raiz=lançar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  lançarem: raiz=lan�ar
+  lançarem: raiz=lançar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  lançai: raiz=lan�ar
+  lançai: raiz=lançar
     m01: pes=2, num=p, tem=ia
-  lan�ar: inf=1
   largar: inf=1
   largo: raiz=largar
     m01: pes=1, num=s, tem=p
@@ -104972,12 +104957,19 @@ verb
     m01: pes=3, num=s, tem=pi
   praziam: raiz=prazer
     m01: pes=3, num=p, tem=pi
-  prouve/prazeu: raiz=prazer
+  prouve: raiz=prazer
     m01: pes=3, num=s, tem=pp
-  prouveram/prazeram: raiz=prazer
+  prazeu: raiz=prazer
+    m01: pes=3, num=s, tem=pp
+  prouveram: raiz=prazer
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  prouvera/prazera: raiz=prazer
+  prazeram: raiz=prazer
+    m01: pes=3, num=p, tem=pp
+    m02: pes=3, num=p, tem=pmp
+  prouvera: raiz=prazer
+    m01: pes=3, num=s, tem=pmp
+  prazera: raiz=prazer
     m01: pes=3, num=s, tem=pmp
   prazerá: raiz=prazer
     m01: pes=3, num=s, tem=fps
@@ -104997,13 +104989,21 @@ verb
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
     m04: pes=3, num=p, tem=in
-  prouvesse/prazesse: raiz=prazer
+  prouvesse: raiz=prazer
     m01: pes=3, num=s, tem=pis
-  prouvessem/prazessem: raiz=prazer
+  prazesse: raiz=prazer
+    m01: pes=3, num=s, tem=pis
+  prouvessem: raiz=prazer
     m01: pes=3, num=p, tem=pis
-  prouver/prazer: raiz=prazer
+  prazessem: raiz=prazer
+    m01: pes=3, num=p, tem=pis
+  prouver: raiz=prazer
     m01: pes=3, num=s, tem=fs
-  prouverem/prazerem: raiz=prazer
+  prazer: raiz=prazer
+    m01: pes=3, num=s, tem=fs
+  prouverem: raiz=prazer
+    m01: pes=3, num=p, tem=fs
+  prazerem: raiz=prazer
     m01: pes=3, num=p, tem=fs
   prazer: raiz=prazer
     m01: pes=3, num=s, tem=ip
@@ -111693,131 +111693,130 @@ verb
     m02: pes=3, num=p, tem=ip
   puxai: raiz=puxar
     m01: pes=2, num=p, tem=ia
-  p�r: inf=1
-  ponho: raiz=p�r
+  pôr: inf=1
+  ponho: raiz=pôr
     m01: pes=1, num=s, tem=p
-  pões: raiz=p�r
+  pões: raiz=pôr
     m01: pes=2, num=s, tem=p
-  põe: raiz=p�r
+  põe: raiz=pôr
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  pomos: raiz=p�r
+  pomos: raiz=pôr
     m01: pes=1, num=p, tem=p
-  pondes: raiz=p�r
+  pondes: raiz=pôr
     m01: pes=2, num=p, tem=p
-  põem: raiz=p�r
+  põem: raiz=pôr
     m01: pes=3, num=p, tem=p
-  punha: raiz=p�r
+  punha: raiz=pôr
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  punhas: raiz=p�r
+  punhas: raiz=pôr
     m01: pes=2, num=s, tem=pi
-  púnhamos: raiz=p�r
+  púnhamos: raiz=pôr
     m01: pes=1, num=p, tem=pi
-  púnheis: raiz=p�r
+  púnheis: raiz=pôr
     m01: pes=2, num=p, tem=pi
-  punham: raiz=p�r
+  punham: raiz=pôr
     m01: pes=3, num=p, tem=pi
-  pus: raiz=p�r
+  pus: raiz=pôr
     m01: pes=1, num=s, tem=pp
-  puseste: raiz=p�r
+  puseste: raiz=pôr
     m01: pes=2, num=s, tem=pp
-  pôs: raiz=p�r
+  pôs: raiz=pôr
     m01: pes=3, num=s, tem=pp
-  pusemos: raiz=p�r
+  pusemos: raiz=pôr
     m01: pes=1, num=p, tem=pp
-  pusestes: raiz=p�r
+  pusestes: raiz=pôr
     m01: pes=2, num=p, tem=pp
-  puseram: raiz=p�r
+  puseram: raiz=pôr
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  pusera: raiz=p�r
+  pusera: raiz=pôr
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  puseras: raiz=p�r
+  puseras: raiz=pôr
     m01: pes=2, num=s, tem=pmp
-  puséramos: raiz=p�r
+  puséramos: raiz=pôr
     m01: pes=1, num=p, tem=pmp
-  puséreis: raiz=p�r
+  puséreis: raiz=pôr
     m01: pes=2, num=p, tem=pmp
-  porei: raiz=p�r
+  porei: raiz=pôr
     m01: pes=1, num=s, tem=fps
-  porás: raiz=p�r
+  porás: raiz=pôr
     m01: pes=2, num=s, tem=fps
-  porá: raiz=p�r
+  porá: raiz=pôr
     m01: pes=3, num=s, tem=fps
-  poremos: raiz=p�r
+  poremos: raiz=pôr
     m01: pes=1, num=p, tem=fps
-  poreis: raiz=p�r
+  poreis: raiz=pôr
     m01: pes=2, num=p, tem=fps
-  porão: raiz=p�r
+  porão: raiz=pôr
     m01: pes=3, num=p, tem=fps
-  poria: raiz=p�r
+  poria: raiz=pôr
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  porias: raiz=p�r
+  porias: raiz=pôr
     m01: pes=2, num=s, tem=fpt
-  poríamos: raiz=p�r
+  poríamos: raiz=pôr
     m01: pes=1, num=p, tem=fpt
-  poríeis: raiz=p�r
+  poríeis: raiz=pôr
     m01: pes=2, num=p, tem=fpt
-  poriam: raiz=p�r
+  poriam: raiz=pôr
     m01: pes=3, num=p, tem=fpt
-  ponha: raiz=p�r
+  ponha: raiz=pôr
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  ponhas: raiz=p�r
+  ponhas: raiz=pôr
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  ponhamos: raiz=p�r
+  ponhamos: raiz=pôr
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  ponhais: raiz=p�r
+  ponhais: raiz=pôr
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  ponham: raiz=p�r
+  ponham: raiz=pôr
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  pusesse: raiz=p�r
+  pusesse: raiz=pôr
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  pusesses: raiz=p�r
+  pusesses: raiz=pôr
     m01: pes=2, num=s, tem=pis
-  puséssemos: raiz=p�r
+  puséssemos: raiz=pôr
     m01: pes=1, num=p, tem=pis
-  pusésseis: raiz=p�r
+  pusésseis: raiz=pôr
     m01: pes=2, num=p, tem=pis
-  pusessem: raiz=p�r
+  pusessem: raiz=pôr
     m01: pes=3, num=p, tem=pis
-  puser: raiz=p�r
+  puser: raiz=pôr
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
-  puseres: raiz=p�r
+  puseres: raiz=pôr
     m01: pes=2, num=s, tem=fs
-  pusermos: raiz=p�r
+  pusermos: raiz=pôr
     m01: pes=1, num=p, tem=fs
-  puserdes: raiz=p�r
+  puserdes: raiz=pôr
     m01: pes=2, num=p, tem=fs
-  puserem: raiz=p�r
+  puserem: raiz=pôr
     m01: pes=3, num=p, tem=fs
-  ponde: raiz=p�r
+  ponde: raiz=pôr
     m01: pes=2, num=p, tem=ia
-  pôr: raiz=p�r
+  pôr: raiz=pôr
     m01: pes=1, num=s, tem=ip
     m02: pes=3, num=s, tem=ip
-  pores: raiz=p�r
+  pores: raiz=pôr
     m01: pes=2, num=s, tem=ip
-  pormos: raiz=p�r
+  pormos: raiz=pôr
     m01: pes=1, num=p, tem=ip
-  pordes: raiz=p�r
+  pordes: raiz=pôr
     m01: pes=2, num=p, tem=ip
-  porem: raiz=p�r
+  porem: raiz=pôr
     m01: pes=3, num=p, tem=ip
-  p�r: inf=1
   quebrar: inf=1
   quebro: raiz=quebrar
     m01: pes=1, num=s, tem=p
@@ -113459,125 +113458,124 @@ verb
     m02: pes=3, num=p, tem=ip
   realizai: raiz=realizar
     m01: pes=2, num=p, tem=ia
-  real�ar: inf=1
-  realço: raiz=real�ar
+  realçar: inf=1
+  realço: raiz=realçar
     m01: pes=1, num=s, tem=p
-  realças: raiz=real�ar
+  realças: raiz=realçar
     m01: pes=2, num=s, tem=p
-  realça: raiz=real�ar
+  realça: raiz=realçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  realçamos: raiz=real�ar
+  realçamos: raiz=realçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  realçais: raiz=real�ar
+  realçais: raiz=realçar
     m01: pes=2, num=p, tem=p
-  realçam: raiz=real�ar
+  realçam: raiz=realçar
     m01: pes=3, num=p, tem=p
-  realçava: raiz=real�ar
+  realçava: raiz=realçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  realçavas: raiz=real�ar
+  realçavas: raiz=realçar
     m01: pes=2, num=s, tem=pi
-  realçávamos: raiz=real�ar
+  realçávamos: raiz=realçar
     m01: pes=1, num=p, tem=pi
-  realçáveis: raiz=real�ar
+  realçáveis: raiz=realçar
     m01: pes=2, num=p, tem=pi
-  realçavam: raiz=real�ar
+  realçavam: raiz=realçar
     m01: pes=3, num=p, tem=pi
-  realcei: raiz=real�ar
+  realcei: raiz=realçar
     m01: pes=1, num=s, tem=pp
-  realçaste: raiz=real�ar
+  realçaste: raiz=realçar
     m01: pes=2, num=s, tem=pp
-  realçou: raiz=real�ar
+  realçou: raiz=realçar
     m01: pes=3, num=s, tem=pp
-  realçastes: raiz=real�ar
+  realçastes: raiz=realçar
     m01: pes=2, num=p, tem=pp
-  realçaram: raiz=real�ar
+  realçaram: raiz=realçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  realçara: raiz=real�ar
+  realçara: raiz=realçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  realçaras: raiz=real�ar
+  realçaras: raiz=realçar
     m01: pes=2, num=s, tem=pmp
-  realçáramos: raiz=real�ar
+  realçáramos: raiz=realçar
     m01: pes=1, num=p, tem=pmp
-  realçáreis: raiz=real�ar
+  realçáreis: raiz=realçar
     m01: pes=2, num=p, tem=pmp
-  realçarei: raiz=real�ar
+  realçarei: raiz=realçar
     m01: pes=1, num=s, tem=fps
-  realçarás: raiz=real�ar
+  realçarás: raiz=realçar
     m01: pes=2, num=s, tem=fps
-  realçará: raiz=real�ar
+  realçará: raiz=realçar
     m01: pes=3, num=s, tem=fps
-  realçaremos: raiz=real�ar
+  realçaremos: raiz=realçar
     m01: pes=1, num=p, tem=fps
-  realçareis: raiz=real�ar
+  realçareis: raiz=realçar
     m01: pes=2, num=p, tem=fps
-  realçarão: raiz=real�ar
+  realçarão: raiz=realçar
     m01: pes=3, num=p, tem=fps
-  realçaria: raiz=real�ar
+  realçaria: raiz=realçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  realçarias: raiz=real�ar
+  realçarias: raiz=realçar
     m01: pes=2, num=s, tem=fpt
-  realçaríamos: raiz=real�ar
+  realçaríamos: raiz=realçar
     m01: pes=1, num=p, tem=fpt
-  realçaríeis: raiz=real�ar
+  realçaríeis: raiz=realçar
     m01: pes=2, num=p, tem=fpt
-  realçariam: raiz=real�ar
+  realçariam: raiz=realçar
     m01: pes=3, num=p, tem=fpt
-  realce: raiz=real�ar
+  realce: raiz=realçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  realces: raiz=real�ar
+  realces: raiz=realçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  realcemos: raiz=real�ar
+  realcemos: raiz=realçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  realceis: raiz=real�ar
+  realceis: raiz=realçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  realcem: raiz=real�ar
+  realcem: raiz=realçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  realçasse: raiz=real�ar
+  realçasse: raiz=realçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  realçasses: raiz=real�ar
+  realçasses: raiz=realçar
     m01: pes=2, num=s, tem=pis
-  realçássemos: raiz=real�ar
+  realçássemos: raiz=realçar
     m01: pes=1, num=p, tem=pis
-  realçásseis: raiz=real�ar
+  realçásseis: raiz=realçar
     m01: pes=2, num=p, tem=pis
-  realçassem: raiz=real�ar
+  realçassem: raiz=realçar
     m01: pes=3, num=p, tem=pis
-  realçar: raiz=real�ar
+  realçar: raiz=realçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  realçares: raiz=real�ar
+  realçares: raiz=realçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  realçarmos: raiz=real�ar
+  realçarmos: raiz=realçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  realçardes: raiz=real�ar
+  realçardes: raiz=realçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  realçarem: raiz=real�ar
+  realçarem: raiz=realçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  realçai: raiz=real�ar
+  realçai: raiz=realçar
     m01: pes=2, num=p, tem=ia
-  real�ar: inf=1
   reaparecer: inf=1
   reapareço: raiz=reaparecer
     m01: pes=1, num=s, tem=p
@@ -114858,124 +114856,123 @@ verb
     m02: pes=3, num=p, tem=ip
   recomendai: raiz=recomendar
     m01: pes=2, num=p, tem=ia
-  recome�ar: inf=1
-  recome�ar: inf=1
-  recomeço: raiz=recome�ar
+  recomeçar: inf=1
+  recomeço: raiz=recomeçar
     m01: pes=1, num=s, tem=p
-  recomeças: raiz=recome�ar
+  recomeças: raiz=recomeçar
     m01: pes=2, num=s, tem=p
-  recomeça: raiz=recome�ar
+  recomeça: raiz=recomeçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  recomeçamos: raiz=recome�ar
+  recomeçamos: raiz=recomeçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  recomeçais: raiz=recome�ar
+  recomeçais: raiz=recomeçar
     m01: pes=2, num=p, tem=p
-  recomeçam: raiz=recome�ar
+  recomeçam: raiz=recomeçar
     m01: pes=3, num=p, tem=p
-  recomeçava: raiz=recome�ar
+  recomeçava: raiz=recomeçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  recomeçavas: raiz=recome�ar
+  recomeçavas: raiz=recomeçar
     m01: pes=2, num=s, tem=pi
-  recomeçávamos: raiz=recome�ar
+  recomeçávamos: raiz=recomeçar
     m01: pes=1, num=p, tem=pi
-  recomeçáveis: raiz=recome�ar
+  recomeçáveis: raiz=recomeçar
     m01: pes=2, num=p, tem=pi
-  recomeçavam: raiz=recome�ar
+  recomeçavam: raiz=recomeçar
     m01: pes=3, num=p, tem=pi
-  recomecei: raiz=recome�ar
+  recomecei: raiz=recomeçar
     m01: pes=1, num=s, tem=pp
-  recomeçaste: raiz=recome�ar
+  recomeçaste: raiz=recomeçar
     m01: pes=2, num=s, tem=pp
-  recomeçou: raiz=recome�ar
+  recomeçou: raiz=recomeçar
     m01: pes=3, num=s, tem=pp
-  recomeçastes: raiz=recome�ar
+  recomeçastes: raiz=recomeçar
     m01: pes=2, num=p, tem=pp
-  recomeçaram: raiz=recome�ar
+  recomeçaram: raiz=recomeçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  recomeçara: raiz=recome�ar
+  recomeçara: raiz=recomeçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  recomeçaras: raiz=recome�ar
+  recomeçaras: raiz=recomeçar
     m01: pes=2, num=s, tem=pmp
-  recomeçáramos: raiz=recome�ar
+  recomeçáramos: raiz=recomeçar
     m01: pes=1, num=p, tem=pmp
-  recomeçáreis: raiz=recome�ar
+  recomeçáreis: raiz=recomeçar
     m01: pes=2, num=p, tem=pmp
-  recomeçarei: raiz=recome�ar
+  recomeçarei: raiz=recomeçar
     m01: pes=1, num=s, tem=fps
-  recomeçarás: raiz=recome�ar
+  recomeçarás: raiz=recomeçar
     m01: pes=2, num=s, tem=fps
-  recomeçará: raiz=recome�ar
+  recomeçará: raiz=recomeçar
     m01: pes=3, num=s, tem=fps
-  recomeçaremos: raiz=recome�ar
+  recomeçaremos: raiz=recomeçar
     m01: pes=1, num=p, tem=fps
-  recomeçareis: raiz=recome�ar
+  recomeçareis: raiz=recomeçar
     m01: pes=2, num=p, tem=fps
-  recomeçarão: raiz=recome�ar
+  recomeçarão: raiz=recomeçar
     m01: pes=3, num=p, tem=fps
-  recomeçaria: raiz=recome�ar
+  recomeçaria: raiz=recomeçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  recomeçarias: raiz=recome�ar
+  recomeçarias: raiz=recomeçar
     m01: pes=2, num=s, tem=fpt
-  recomeçaríamos: raiz=recome�ar
+  recomeçaríamos: raiz=recomeçar
     m01: pes=1, num=p, tem=fpt
-  recomeçaríeis: raiz=recome�ar
+  recomeçaríeis: raiz=recomeçar
     m01: pes=2, num=p, tem=fpt
-  recomeçariam: raiz=recome�ar
+  recomeçariam: raiz=recomeçar
     m01: pes=3, num=p, tem=fpt
-  recomece: raiz=recome�ar
+  recomece: raiz=recomeçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  recomeces: raiz=recome�ar
+  recomeces: raiz=recomeçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  recomecemos: raiz=recome�ar
+  recomecemos: raiz=recomeçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  recomeceis: raiz=recome�ar
+  recomeceis: raiz=recomeçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  recomecem: raiz=recome�ar
+  recomecem: raiz=recomeçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  recomeçasse: raiz=recome�ar
+  recomeçasse: raiz=recomeçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  recomeçasses: raiz=recome�ar
+  recomeçasses: raiz=recomeçar
     m01: pes=2, num=s, tem=pis
-  recomeçássemos: raiz=recome�ar
+  recomeçássemos: raiz=recomeçar
     m01: pes=1, num=p, tem=pis
-  recomeçásseis: raiz=recome�ar
+  recomeçásseis: raiz=recomeçar
     m01: pes=2, num=p, tem=pis
-  recomeçassem: raiz=recome�ar
+  recomeçassem: raiz=recomeçar
     m01: pes=3, num=p, tem=pis
-  recomeçar: raiz=recome�ar
+  recomeçar: raiz=recomeçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  recomeçares: raiz=recome�ar
+  recomeçares: raiz=recomeçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  recomeçarmos: raiz=recome�ar
+  recomeçarmos: raiz=recomeçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  recomeçardes: raiz=recome�ar
+  recomeçardes: raiz=recomeçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  recomeçarem: raiz=recome�ar
+  recomeçarem: raiz=recomeçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  recomeçai: raiz=recome�ar
+  recomeçai: raiz=recomeçar
     m01: pes=2, num=p, tem=ia
   recompor: inf=1
   recomponho: raiz=recompor
@@ -117250,125 +117247,124 @@ verb
     m02: pes=3, num=p, tem=ip
   reformai: raiz=reformar
     m01: pes=2, num=p, tem=ia
-  refor�ar: inf=1
-  reforço: raiz=refor�ar
+  reforçar: inf=1
+  reforço: raiz=reforçar
     m01: pes=1, num=s, tem=p
-  reforças: raiz=refor�ar
+  reforças: raiz=reforçar
     m01: pes=2, num=s, tem=p
-  reforça: raiz=refor�ar
+  reforça: raiz=reforçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  reforçamos: raiz=refor�ar
+  reforçamos: raiz=reforçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  reforçais: raiz=refor�ar
+  reforçais: raiz=reforçar
     m01: pes=2, num=p, tem=p
-  reforçam: raiz=refor�ar
+  reforçam: raiz=reforçar
     m01: pes=3, num=p, tem=p
-  reforçava: raiz=refor�ar
+  reforçava: raiz=reforçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  reforçavas: raiz=refor�ar
+  reforçavas: raiz=reforçar
     m01: pes=2, num=s, tem=pi
-  reforçávamos: raiz=refor�ar
+  reforçávamos: raiz=reforçar
     m01: pes=1, num=p, tem=pi
-  reforçáveis: raiz=refor�ar
+  reforçáveis: raiz=reforçar
     m01: pes=2, num=p, tem=pi
-  reforçavam: raiz=refor�ar
+  reforçavam: raiz=reforçar
     m01: pes=3, num=p, tem=pi
-  reforcei: raiz=refor�ar
+  reforcei: raiz=reforçar
     m01: pes=1, num=s, tem=pp
-  reforçaste: raiz=refor�ar
+  reforçaste: raiz=reforçar
     m01: pes=2, num=s, tem=pp
-  reforçou: raiz=refor�ar
+  reforçou: raiz=reforçar
     m01: pes=3, num=s, tem=pp
-  reforçastes: raiz=refor�ar
+  reforçastes: raiz=reforçar
     m01: pes=2, num=p, tem=pp
-  reforçaram: raiz=refor�ar
+  reforçaram: raiz=reforçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  reforçara: raiz=refor�ar
+  reforçara: raiz=reforçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  reforçaras: raiz=refor�ar
+  reforçaras: raiz=reforçar
     m01: pes=2, num=s, tem=pmp
-  reforçáramos: raiz=refor�ar
+  reforçáramos: raiz=reforçar
     m01: pes=1, num=p, tem=pmp
-  reforçáreis: raiz=refor�ar
+  reforçáreis: raiz=reforçar
     m01: pes=2, num=p, tem=pmp
-  reforçarei: raiz=refor�ar
+  reforçarei: raiz=reforçar
     m01: pes=1, num=s, tem=fps
-  reforçarás: raiz=refor�ar
+  reforçarás: raiz=reforçar
     m01: pes=2, num=s, tem=fps
-  reforçará: raiz=refor�ar
+  reforçará: raiz=reforçar
     m01: pes=3, num=s, tem=fps
-  reforçaremos: raiz=refor�ar
+  reforçaremos: raiz=reforçar
     m01: pes=1, num=p, tem=fps
-  reforçareis: raiz=refor�ar
+  reforçareis: raiz=reforçar
     m01: pes=2, num=p, tem=fps
-  reforçarão: raiz=refor�ar
+  reforçarão: raiz=reforçar
     m01: pes=3, num=p, tem=fps
-  reforçaria: raiz=refor�ar
+  reforçaria: raiz=reforçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  reforçarias: raiz=refor�ar
+  reforçarias: raiz=reforçar
     m01: pes=2, num=s, tem=fpt
-  reforçaríamos: raiz=refor�ar
+  reforçaríamos: raiz=reforçar
     m01: pes=1, num=p, tem=fpt
-  reforçaríeis: raiz=refor�ar
+  reforçaríeis: raiz=reforçar
     m01: pes=2, num=p, tem=fpt
-  reforçariam: raiz=refor�ar
+  reforçariam: raiz=reforçar
     m01: pes=3, num=p, tem=fpt
-  reforce: raiz=refor�ar
+  reforce: raiz=reforçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  reforces: raiz=refor�ar
+  reforces: raiz=reforçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  reforcemos: raiz=refor�ar
+  reforcemos: raiz=reforçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  reforceis: raiz=refor�ar
+  reforceis: raiz=reforçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  reforcem: raiz=refor�ar
+  reforcem: raiz=reforçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  reforçasse: raiz=refor�ar
+  reforçasse: raiz=reforçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  reforçasses: raiz=refor�ar
+  reforçasses: raiz=reforçar
     m01: pes=2, num=s, tem=pis
-  reforçássemos: raiz=refor�ar
+  reforçássemos: raiz=reforçar
     m01: pes=1, num=p, tem=pis
-  reforçásseis: raiz=refor�ar
+  reforçásseis: raiz=reforçar
     m01: pes=2, num=p, tem=pis
-  reforçassem: raiz=refor�ar
+  reforçassem: raiz=reforçar
     m01: pes=3, num=p, tem=pis
-  reforçar: raiz=refor�ar
+  reforçar: raiz=reforçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  reforçares: raiz=refor�ar
+  reforçares: raiz=reforçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  reforçarmos: raiz=refor�ar
+  reforçarmos: raiz=reforçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  reforçardes: raiz=refor�ar
+  reforçardes: raiz=reforçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  reforçarem: raiz=refor�ar
+  reforçarem: raiz=reforçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  reforçai: raiz=refor�ar
+  reforçai: raiz=reforçar
     m01: pes=2, num=p, tem=ia
-  refor�ar: inf=1
   refugiar: inf=1
   refugio: raiz=refugiar
     m01: pes=1, num=s, tem=p
@@ -126816,125 +126812,124 @@ verb
     m02: pes=3, num=p, tem=ip
   roubai: raiz=roubar
     m01: pes=2, num=p, tem=ia
-  ro�ar: inf=1
-  roco: raiz=ro�ar
+  roçar: inf=1
+  roço: raiz=roçar
     m01: pes=1, num=s, tem=p
-  rocas: raiz=ro�ar
+  roças: raiz=roçar
     m01: pes=2, num=s, tem=p
-  roca: raiz=ro�ar
+  roça: raiz=roçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  rocamos: raiz=ro�ar
+  roçamos: raiz=roçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  rocais: raiz=ro�ar
+  roçais: raiz=roçar
     m01: pes=2, num=p, tem=p
-  rocam: raiz=ro�ar
+  roçam: raiz=roçar
     m01: pes=3, num=p, tem=p
-  rocava: raiz=ro�ar
+  roçava: raiz=roçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  rocavas: raiz=ro�ar
+  roçavas: raiz=roçar
     m01: pes=2, num=s, tem=pi
-  rocávamos: raiz=ro�ar
+  roçávamos: raiz=roçar
     m01: pes=1, num=p, tem=pi
-  rocáveis: raiz=ro�ar
+  roçáveis: raiz=roçar
     m01: pes=2, num=p, tem=pi
-  rocavam: raiz=ro�ar
+  roçavam: raiz=roçar
     m01: pes=3, num=p, tem=pi
-  roquei: raiz=ro�ar
+  rocei: raiz=roçar
     m01: pes=1, num=s, tem=pp
-  rocaste: raiz=ro�ar
+  roçaste: raiz=roçar
     m01: pes=2, num=s, tem=pp
-  rocou: raiz=ro�ar
+  roçou: raiz=roçar
     m01: pes=3, num=s, tem=pp
-  rocastes: raiz=ro�ar
+  roçastes: raiz=roçar
     m01: pes=2, num=p, tem=pp
-  rocaram: raiz=ro�ar
+  roçaram: raiz=roçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  rocara: raiz=ro�ar
+  roçara: raiz=roçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  rocaras: raiz=ro�ar
+  roçaras: raiz=roçar
     m01: pes=2, num=s, tem=pmp
-  rocáramos: raiz=ro�ar
+  roçáramos: raiz=roçar
     m01: pes=1, num=p, tem=pmp
-  rocáreis: raiz=ro�ar
+  roçáreis: raiz=roçar
     m01: pes=2, num=p, tem=pmp
-  rocarei: raiz=ro�ar
+  roçarei: raiz=roçar
     m01: pes=1, num=s, tem=fps
-  rocarás: raiz=ro�ar
+  roçarás: raiz=roçar
     m01: pes=2, num=s, tem=fps
-  rocará: raiz=ro�ar
+  roçará: raiz=roçar
     m01: pes=3, num=s, tem=fps
-  rocaremos: raiz=ro�ar
+  roçaremos: raiz=roçar
     m01: pes=1, num=p, tem=fps
-  rocareis: raiz=ro�ar
+  roçareis: raiz=roçar
     m01: pes=2, num=p, tem=fps
-  rocarão: raiz=ro�ar
+  roçarão: raiz=roçar
     m01: pes=3, num=p, tem=fps
-  rocaria: raiz=ro�ar
+  roçaria: raiz=roçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  rocarias: raiz=ro�ar
+  roçarias: raiz=roçar
     m01: pes=2, num=s, tem=fpt
-  rocaríamos: raiz=ro�ar
+  roçaríamos: raiz=roçar
     m01: pes=1, num=p, tem=fpt
-  rocaríeis: raiz=ro�ar
+  roçaríeis: raiz=roçar
     m01: pes=2, num=p, tem=fpt
-  rocariam: raiz=ro�ar
+  roçariam: raiz=roçar
     m01: pes=3, num=p, tem=fpt
-  roque: raiz=ro�ar
+  roce: raiz=roçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  roques: raiz=ro�ar
+  roces: raiz=roçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  roquemos: raiz=ro�ar
+  rocemos: raiz=roçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  roqueis: raiz=ro�ar
+  roceis: raiz=roçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  roquem: raiz=ro�ar
+  rocem: raiz=roçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  rocasse: raiz=ro�ar
+  roçasse: raiz=roçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  rocasses: raiz=ro�ar
+  roçasses: raiz=roçar
     m01: pes=2, num=s, tem=pis
-  rocássemos: raiz=ro�ar
+  roçássemos: raiz=roçar
     m01: pes=1, num=p, tem=pis
-  rocásseis: raiz=ro�ar
+  roçásseis: raiz=roçar
     m01: pes=2, num=p, tem=pis
-  rocassem: raiz=ro�ar
+  roçassem: raiz=roçar
     m01: pes=3, num=p, tem=pis
-  rocar: raiz=ro�ar
+  roçar: raiz=roçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  rocares: raiz=ro�ar
+  roçares: raiz=roçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  rocarmos: raiz=ro�ar
+  roçarmos: raiz=roçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  rocardes: raiz=ro�ar
+  roçardes: raiz=roçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  rocarem: raiz=ro�ar
+  roçarem: raiz=roçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  rocai: raiz=ro�ar
+  roçai: raiz=roçar
     m01: pes=2, num=p, tem=ia
-  ro�ar: inf=1
   ruir: inf=1
   ruis: raiz=ruir
     m01: pes=2, num=s, tem=p
@@ -131092,124 +131087,123 @@ verb
     m02: pes=3, num=p, tem=ip
   soltai: raiz=soltar
     m01: pes=2, num=p, tem=ia
-  solu�ar: inf=1
-  solu�ar: inf=1
-  soluço: raiz=solu�ar
+  soluçar: inf=1
+  soluço: raiz=soluçar
     m01: pes=1, num=s, tem=p
-  soluças: raiz=solu�ar
+  soluças: raiz=soluçar
     m01: pes=2, num=s, tem=p
-  soluça: raiz=solu�ar
+  soluça: raiz=soluçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  soluçamos: raiz=solu�ar
+  soluçamos: raiz=soluçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  soluçais: raiz=solu�ar
+  soluçais: raiz=soluçar
     m01: pes=2, num=p, tem=p
-  soluçam: raiz=solu�ar
+  soluçam: raiz=soluçar
     m01: pes=3, num=p, tem=p
-  soluçava: raiz=solu�ar
+  soluçava: raiz=soluçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  soluçavas: raiz=solu�ar
+  soluçavas: raiz=soluçar
     m01: pes=2, num=s, tem=pi
-  soluçávamos: raiz=solu�ar
+  soluçávamos: raiz=soluçar
     m01: pes=1, num=p, tem=pi
-  soluçáveis: raiz=solu�ar
+  soluçáveis: raiz=soluçar
     m01: pes=2, num=p, tem=pi
-  soluçavam: raiz=solu�ar
+  soluçavam: raiz=soluçar
     m01: pes=3, num=p, tem=pi
-  solucei: raiz=solu�ar
+  solucei: raiz=soluçar
     m01: pes=1, num=s, tem=pp
-  soluçaste: raiz=solu�ar
+  soluçaste: raiz=soluçar
     m01: pes=2, num=s, tem=pp
-  soluçou: raiz=solu�ar
+  soluçou: raiz=soluçar
     m01: pes=3, num=s, tem=pp
-  soluçastes: raiz=solu�ar
+  soluçastes: raiz=soluçar
     m01: pes=2, num=p, tem=pp
-  soluçaram: raiz=solu�ar
+  soluçaram: raiz=soluçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  soluçara: raiz=solu�ar
+  soluçara: raiz=soluçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  soluçaras: raiz=solu�ar
+  soluçaras: raiz=soluçar
     m01: pes=2, num=s, tem=pmp
-  soluçáramos: raiz=solu�ar
+  soluçáramos: raiz=soluçar
     m01: pes=1, num=p, tem=pmp
-  soluçáreis: raiz=solu�ar
+  soluçáreis: raiz=soluçar
     m01: pes=2, num=p, tem=pmp
-  soluçarei: raiz=solu�ar
+  soluçarei: raiz=soluçar
     m01: pes=1, num=s, tem=fps
-  soluçarás: raiz=solu�ar
+  soluçarás: raiz=soluçar
     m01: pes=2, num=s, tem=fps
-  soluçará: raiz=solu�ar
+  soluçará: raiz=soluçar
     m01: pes=3, num=s, tem=fps
-  soluçaremos: raiz=solu�ar
+  soluçaremos: raiz=soluçar
     m01: pes=1, num=p, tem=fps
-  soluçareis: raiz=solu�ar
+  soluçareis: raiz=soluçar
     m01: pes=2, num=p, tem=fps
-  soluçarão: raiz=solu�ar
+  soluçarão: raiz=soluçar
     m01: pes=3, num=p, tem=fps
-  soluçaria: raiz=solu�ar
+  soluçaria: raiz=soluçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  soluçarias: raiz=solu�ar
+  soluçarias: raiz=soluçar
     m01: pes=2, num=s, tem=fpt
-  soluçaríamos: raiz=solu�ar
+  soluçaríamos: raiz=soluçar
     m01: pes=1, num=p, tem=fpt
-  soluçaríeis: raiz=solu�ar
+  soluçaríeis: raiz=soluçar
     m01: pes=2, num=p, tem=fpt
-  soluçariam: raiz=solu�ar
+  soluçariam: raiz=soluçar
     m01: pes=3, num=p, tem=fpt
-  soluce: raiz=solu�ar
+  soluce: raiz=soluçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  soluces: raiz=solu�ar
+  soluces: raiz=soluçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  solucemos: raiz=solu�ar
+  solucemos: raiz=soluçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  soluceis: raiz=solu�ar
+  soluceis: raiz=soluçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  solucem: raiz=solu�ar
+  solucem: raiz=soluçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  soluçasse: raiz=solu�ar
+  soluçasse: raiz=soluçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  soluçasses: raiz=solu�ar
+  soluçasses: raiz=soluçar
     m01: pes=2, num=s, tem=pis
-  soluçássemos: raiz=solu�ar
+  soluçássemos: raiz=soluçar
     m01: pes=1, num=p, tem=pis
-  soluçásseis: raiz=solu�ar
+  soluçásseis: raiz=soluçar
     m01: pes=2, num=p, tem=pis
-  soluçassem: raiz=solu�ar
+  soluçassem: raiz=soluçar
     m01: pes=3, num=p, tem=pis
-  soluçar: raiz=solu�ar
+  soluçar: raiz=soluçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  soluçares: raiz=solu�ar
+  soluçares: raiz=soluçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  soluçarmos: raiz=solu�ar
+  soluçarmos: raiz=soluçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  soluçardes: raiz=solu�ar
+  soluçardes: raiz=soluçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  soluçarem: raiz=solu�ar
+  soluçarem: raiz=soluçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  soluçai: raiz=solu�ar
+  soluçai: raiz=soluçar
     m01: pes=2, num=p, tem=ia
   somar: inf=1
   somo: raiz=somar
@@ -139868,125 +139862,124 @@ verb
     m01: pes=2, num=p, tem=ip
   trazerem: raiz=trazer
     m01: pes=3, num=p, tem=ip
-  tra�ar: inf=1
-  traço: raiz=tra�ar
+  traçar: inf=1
+  traço: raiz=traçar
     m01: pes=1, num=s, tem=p
-  traças: raiz=tra�ar
+  traças: raiz=traçar
     m01: pes=2, num=s, tem=p
-  traça: raiz=tra�ar
+  traça: raiz=traçar
     m01: pes=3, num=s, tem=p
     m02: pes=2, num=s, tem=ia
-  traçamos: raiz=tra�ar
+  traçamos: raiz=traçar
     m01: pes=1, num=p, tem=p
     m02: pes=1, num=p, tem=pp
-  traçais: raiz=tra�ar
+  traçais: raiz=traçar
     m01: pes=2, num=p, tem=p
-  traçam: raiz=tra�ar
+  traçam: raiz=traçar
     m01: pes=3, num=p, tem=p
-  traçava: raiz=tra�ar
+  traçava: raiz=traçar
     m01: pes=1, num=s, tem=pi
     m02: pes=3, num=s, tem=pi
-  traçavas: raiz=tra�ar
+  traçavas: raiz=traçar
     m01: pes=2, num=s, tem=pi
-  traçávamos: raiz=tra�ar
+  traçávamos: raiz=traçar
     m01: pes=1, num=p, tem=pi
-  traçáveis: raiz=tra�ar
+  traçáveis: raiz=traçar
     m01: pes=2, num=p, tem=pi
-  traçavam: raiz=tra�ar
+  traçavam: raiz=traçar
     m01: pes=3, num=p, tem=pi
-  tracei: raiz=tra�ar
+  tracei: raiz=traçar
     m01: pes=1, num=s, tem=pp
-  traçaste: raiz=tra�ar
+  traçaste: raiz=traçar
     m01: pes=2, num=s, tem=pp
-  traçou: raiz=tra�ar
+  traçou: raiz=traçar
     m01: pes=3, num=s, tem=pp
-  traçastes: raiz=tra�ar
+  traçastes: raiz=traçar
     m01: pes=2, num=p, tem=pp
-  traçaram: raiz=tra�ar
+  traçaram: raiz=traçar
     m01: pes=3, num=p, tem=pp
     m02: pes=3, num=p, tem=pmp
-  traçara: raiz=tra�ar
+  traçara: raiz=traçar
     m01: pes=1, num=s, tem=pmp
     m02: pes=3, num=s, tem=pmp
-  traçaras: raiz=tra�ar
+  traçaras: raiz=traçar
     m01: pes=2, num=s, tem=pmp
-  traçáramos: raiz=tra�ar
+  traçáramos: raiz=traçar
     m01: pes=1, num=p, tem=pmp
-  traçáreis: raiz=tra�ar
+  traçáreis: raiz=traçar
     m01: pes=2, num=p, tem=pmp
-  traçarei: raiz=tra�ar
+  traçarei: raiz=traçar
     m01: pes=1, num=s, tem=fps
-  traçarás: raiz=tra�ar
+  traçarás: raiz=traçar
     m01: pes=2, num=s, tem=fps
-  traçará: raiz=tra�ar
+  traçará: raiz=traçar
     m01: pes=3, num=s, tem=fps
-  traçaremos: raiz=tra�ar
+  traçaremos: raiz=traçar
     m01: pes=1, num=p, tem=fps
-  traçareis: raiz=tra�ar
+  traçareis: raiz=traçar
     m01: pes=2, num=p, tem=fps
-  traçarão: raiz=tra�ar
+  traçarão: raiz=traçar
     m01: pes=3, num=p, tem=fps
-  traçaria: raiz=tra�ar
+  traçaria: raiz=traçar
     m01: pes=1, num=s, tem=fpt
     m02: pes=3, num=s, tem=fpt
-  traçarias: raiz=tra�ar
+  traçarias: raiz=traçar
     m01: pes=2, num=s, tem=fpt
-  traçaríamos: raiz=tra�ar
+  traçaríamos: raiz=traçar
     m01: pes=1, num=p, tem=fpt
-  traçaríeis: raiz=tra�ar
+  traçaríeis: raiz=traçar
     m01: pes=2, num=p, tem=fpt
-  traçariam: raiz=tra�ar
+  traçariam: raiz=traçar
     m01: pes=3, num=p, tem=fpt
-  trace: raiz=tra�ar
+  trace: raiz=traçar
     m01: pes=1, num=s, tem=ps
     m02: pes=3, num=s, tem=ps
     m03: pes=3, num=s, tem=ia
     m04: pes=3, num=s, tem=in
-  traces: raiz=tra�ar
+  traces: raiz=traçar
     m01: pes=2, num=s, tem=ps
     m02: pes=2, num=s, tem=in
-  tracemos: raiz=tra�ar
+  tracemos: raiz=traçar
     m01: pes=1, num=p, tem=ps
     m02: pes=1, num=p, tem=ia
     m03: pes=1, num=p, tem=in
-  traceis: raiz=tra�ar
+  traceis: raiz=traçar
     m01: pes=2, num=p, tem=ps
     m02: pes=2, num=p, tem=in
-  tracem: raiz=tra�ar
+  tracem: raiz=traçar
     m01: pes=3, num=p, tem=ps
     m02: pes=3, num=p, tem=ia
     m03: pes=3, num=p, tem=in
-  traçasse: raiz=tra�ar
+  traçasse: raiz=traçar
     m01: pes=1, num=s, tem=pis
     m02: pes=3, num=s, tem=pis
-  traçasses: raiz=tra�ar
+  traçasses: raiz=traçar
     m01: pes=2, num=s, tem=pis
-  traçássemos: raiz=tra�ar
+  traçássemos: raiz=traçar
     m01: pes=1, num=p, tem=pis
-  traçásseis: raiz=tra�ar
+  traçásseis: raiz=traçar
     m01: pes=2, num=p, tem=pis
-  traçassem: raiz=tra�ar
+  traçassem: raiz=traçar
     m01: pes=3, num=p, tem=pis
-  traçar: raiz=tra�ar
+  traçar: raiz=traçar
     m01: pes=1, num=s, tem=fs
     m02: pes=3, num=s, tem=fs
     m03: pes=1, num=s, tem=ip
     m04: pes=3, num=s, tem=ip
-  traçares: raiz=tra�ar
+  traçares: raiz=traçar
     m01: pes=2, num=s, tem=fs
     m02: pes=2, num=s, tem=ip
-  traçarmos: raiz=tra�ar
+  traçarmos: raiz=traçar
     m01: pes=1, num=p, tem=fs
     m02: pes=1, num=p, tem=ip
-  traçardes: raiz=tra�ar
+  traçardes: raiz=traçar
     m01: pes=2, num=p, tem=fs
     m02: pes=2, num=p, tem=ip
-  traçarem: raiz=tra�ar
+  traçarem: raiz=traçar
     m01: pes=3, num=p, tem=fs
     m02: pes=3, num=p, tem=ip
-  traçai: raiz=tra�ar
+  traçai: raiz=traçar
     m01: pes=2, num=p, tem=ia
-  tra�ar: inf=1
   treinar: inf=1
   treino: raiz=treinar
     m01: pes=1, num=s, tem=p

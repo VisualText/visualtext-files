@@ -833,126 +833,125 @@ verbs
     abrangei
       m01: pes=2, num=p, tem=ia
     details: trans=[dir,intr,pro], ger=abrangendo, part=abrangido, inf=abranger, tipo=regular
-  abra�ar
-    abraco
+  abraçar
+    abraço
       m01: pes=1, num=s, tem=p
-    abracas
+    abraças
       m01: pes=2, num=s, tem=p
-    abraca
+    abraça
       m01: pes=3, num=s, tem=p
       m02: pes=2, num=s, tem=ia
-    abracamos
+    abraçamos
       m01: pes=1, num=p, tem=p
       m02: pes=1, num=p, tem=pp
-    abracais
+    abraçais
       m01: pes=2, num=p, tem=p
-    abracam
+    abraçam
       m01: pes=3, num=p, tem=p
-    abracava
+    abraçava
       m01: pes=1, num=s, tem=pi
       m02: pes=3, num=s, tem=pi
-    abracavas
+    abraçavas
       m01: pes=2, num=s, tem=pi
-    abracávamos
+    abraçávamos
       m01: pes=1, num=p, tem=pi
-    abracáveis
+    abraçáveis
       m01: pes=2, num=p, tem=pi
-    abracavam
+    abraçavam
       m01: pes=3, num=p, tem=pi
-    abraquei
+    abracei
       m01: pes=1, num=s, tem=pp
-    abracaste
+    abraçaste
       m01: pes=2, num=s, tem=pp
-    abracou
+    abraçou
       m01: pes=3, num=s, tem=pp
-    abracastes
+    abraçastes
       m01: pes=2, num=p, tem=pp
-    abracaram
+    abraçaram
       m01: pes=3, num=p, tem=pp
       m02: pes=3, num=p, tem=pmp
-    abracara
+    abraçara
       m01: pes=1, num=s, tem=pmp
       m02: pes=3, num=s, tem=pmp
-    abracaras
+    abraçaras
       m01: pes=2, num=s, tem=pmp
-    abracáramos
+    abraçáramos
       m01: pes=1, num=p, tem=pmp
-    abracáreis
+    abraçáreis
       m01: pes=2, num=p, tem=pmp
-    abracarei
+    abraçarei
       m01: pes=1, num=s, tem=fps
-    abracarás
+    abraçarás
       m01: pes=2, num=s, tem=fps
-    abracará
+    abraçará
       m01: pes=3, num=s, tem=fps
-    abracaremos
+    abraçaremos
       m01: pes=1, num=p, tem=fps
-    abracareis
+    abraçareis
       m01: pes=2, num=p, tem=fps
-    abracarão
+    abraçarão
       m01: pes=3, num=p, tem=fps
-    abracaria
+    abraçaria
       m01: pes=1, num=s, tem=fpt
       m02: pes=3, num=s, tem=fpt
-    abracarias
+    abraçarias
       m01: pes=2, num=s, tem=fpt
-    abracaríamos
+    abraçaríamos
       m01: pes=1, num=p, tem=fpt
-    abracaríeis
+    abraçaríeis
       m01: pes=2, num=p, tem=fpt
-    abracariam
+    abraçariam
       m01: pes=3, num=p, tem=fpt
-    abraque
+    abrace
       m01: pes=1, num=s, tem=ps
       m02: pes=3, num=s, tem=ps
       m03: pes=3, num=s, tem=ia
       m04: pes=3, num=s, tem=in
-    abraques
+    abraces
       m01: pes=2, num=s, tem=ps
       m02: pes=2, num=s, tem=in
-    abraquemos
+    abracemos
       m01: pes=1, num=p, tem=ps
       m02: pes=1, num=p, tem=ia
       m03: pes=1, num=p, tem=in
-    abraqueis
+    abraceis
       m01: pes=2, num=p, tem=ps
       m02: pes=2, num=p, tem=in
-    abraquem
+    abracem
       m01: pes=3, num=p, tem=ps
       m02: pes=3, num=p, tem=ia
       m03: pes=3, num=p, tem=in
-    abracasse
+    abraçasse
       m01: pes=1, num=s, tem=pis
       m02: pes=3, num=s, tem=pis
-    abracasses
+    abraçasses
       m01: pes=2, num=s, tem=pis
-    abracássemos
+    abraçássemos
       m01: pes=1, num=p, tem=pis
-    abracásseis
+    abraçásseis
       m01: pes=2, num=p, tem=pis
-    abracassem
+    abraçassem
       m01: pes=3, num=p, tem=pis
-    abracar
+    abraçar
       m01: pes=1, num=s, tem=fs
       m02: pes=3, num=s, tem=fs
       m03: pes=1, num=s, tem=ip
       m04: pes=3, num=s, tem=ip
-    abracares
+    abraçares
       m01: pes=2, num=s, tem=fs
       m02: pes=2, num=s, tem=ip
-    abracarmos
+    abraçarmos
       m01: pes=1, num=p, tem=fs
       m02: pes=1, num=p, tem=ip
-    abracardes
+    abraçardes
       m01: pes=2, num=p, tem=fs
       m02: pes=2, num=p, tem=ip
-    abracarem
+    abraçarem
       m01: pes=3, num=p, tem=fs
       m02: pes=3, num=p, tem=ip
-    abracai
+    abraçai
       m01: pes=2, num=p, tem=ia
-  abra�ar
-    details: trans=dir, ger=abracando, part=abracado, inf=abracar, tipo=regular
+    details: trans=dir, ger=abraçando, part=abraçado, inf=abraçar, tipo=regular
   abrigar
     abrigo
       m01: pes=1, num=s, tem=p
@@ -8584,9 +8583,7 @@ verbs
     alastrai
       m01: pes=2, num=p, tem=ia
     details: trans=[transitivo,intr,pro], ger=alastrando, part=alastrado, inf=alastrar, tipo=regular
-  alcan�ar
-    details: trans=[intr,pro,transitivo], ger=alcançando, part=alcançado, inf=alcançar, tipo=regular
-  alcan�ar
+  alcançar
     alcanço
       m01: pes=1, num=s, tem=p
     alcanças
@@ -8704,6 +8701,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     alcançai
       m01: pes=2, num=p, tem=ia
+    details: trans=[intr,pro,transitivo], ger=alcançando, part=alcançado, inf=alcançar, tipo=regular
   alegar
     alego
       m01: pes=1, num=s, tem=p
@@ -9180,9 +9178,7 @@ verbs
     aliviai
       m01: pes=2, num=p, tem=ia
     details: trans=[intr,transitivo,pro], ger=aliviando, part=aliviado, inf=aliviar, tipo=regular
-  almo�ar
-    details: trans=[dir,intr], ger=almoçando, part=almoçado, inf=almoçar, tipo=regular
-  almo�ar
+  almoçar
     almoço
       m01: pes=1, num=s, tem=p
     almoças
@@ -9300,6 +9296,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     almoçai
       m01: pes=2, num=p, tem=ia
+    details: trans=[dir,intr], ger=almoçando, part=almoçado, inf=almoçar, tipo=regular
   alongar
     alongo
       m01: pes=1, num=s, tem=p
@@ -9895,7 +9892,7 @@ verbs
     amai
       m01: pes=2, num=p, tem=ia
     details: trans=[dir,intr,pro], ger=amando, part=amado, inf=amar, tipo=regular
-  amea�ar
+  ameaçar
     ameaço
       m01: pes=1, num=s, tem=p
     ameaças
@@ -10013,7 +10010,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     ameaçai
       m01: pes=2, num=p, tem=ia
-  amea�ar
     details: trans=[intr,transitivo], ger=ameaçando, part=ameaçado, inf=ameaçar, tipo=regular
   ampliar
     amplio
@@ -19314,9 +19310,7 @@ verbs
     avaliai
       m01: pes=2, num=p, tem=ia
     details: trans=[pro,transitivo], ger=avaliando, part=avaliado, inf=avaliar, tipo=regular
-  avan�ar
-    details: trans=[pro,intr,transitivo], ger=avançando, part=avançado, inf=avançar, tipo=regular
-  avan�ar
+  avançar
     avanço
       m01: pes=1, num=s, tem=p
     avanças
@@ -19434,6 +19428,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     avançai
       m01: pes=2, num=p, tem=ia
+    details: trans=[pro,intr,transitivo], ger=avançando, part=avançado, inf=avançar, tipo=regular
   avir
     avenho
       m01: pes=1, num=s, tem=p
@@ -19916,7 +19911,7 @@ verbs
     baixai
       m01: pes=2, num=p, tem=ia
     details: trans=[intr,transitivo,pro], ger=baixando, part=baixado, inf=baixar, tipo=regular
-  balan�ar
+  balançar
     balanço
       m01: pes=1, num=s, tem=p
     balanças
@@ -20034,7 +20029,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     balançai
       m01: pes=2, num=p, tem=ia
-  balan�ar
     details: trans=[transitivo,pro,intr], ger=balançando, part=balançado, inf=balançar, tipo=regular
   balbuciar
     balbucio
@@ -24939,9 +24933,7 @@ verbs
     causai
       m01: pes=2, num=p, tem=ia
     details: trans=transitivo, ger=causando, part=causado, inf=causar, tipo=regular
-  ca�ar
-    details: trans=[intr,transitivo], ger=caçando, part=caçado, inf=caçar, tipo=regular
-  ca�ar
+  caçar
     caço
       m01: pes=1, num=s, tem=p
     caças
@@ -25059,6 +25051,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     caçai
       m01: pes=2, num=p, tem=ia
+    details: trans=[intr,transitivo], ger=caçando, part=caçado, inf=caçar, tipo=regular
   ceder
     cedo
       m01: pes=1, num=s, tem=p
@@ -29114,9 +29107,7 @@ verbs
     cometei
       m01: pes=2, num=p, tem=ia
     details: trans=[pro,transitivo], ger=cometendo, part=cometido, inf=cometer, tipo=regular
-  come�ar
-    details: trans=[dir,"transitivo indireto",intr], ger=começando, part=começado, inf=começar, tipo="regular, auxiliar, de ligação"
-  come�ar
+  começar
     começo
       m01: pes=1, num=s, tem=p
     começas
@@ -29234,6 +29225,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     começai
       m01: pes=2, num=p, tem=ia
+    details: trans=[dir,"transitivo indireto",intr], ger=começando, part=começado, inf=começar, tipo="regular, auxiliar, de ligação"
   comparar
     comparo
       m01: pes=1, num=s, tem=p
@@ -38891,126 +38883,125 @@ verbs
     costumai
       m01: pes=2, num=p, tem=ia
     details: trans=[intr,transitivo], ger=costumando, part=costumado, inf=costumar, tipo=regular
-  co�ar
-    details: trans=transitivo, ger=cocando, part=cocado, inf=cocar, tipo=regular
-  co�ar
-    coco
+  coçar
+    coço
       m01: pes=1, num=s, tem=p
-    cocas
+    coças
       m01: pes=2, num=s, tem=p
-    coca
+    coça
       m01: pes=3, num=s, tem=p
       m02: pes=2, num=s, tem=ia
-    cocamos
+    coçamos
       m01: pes=1, num=p, tem=p
       m02: pes=1, num=p, tem=pp
-    cocais
+    coçais
       m01: pes=2, num=p, tem=p
-    cocam
+    coçam
       m01: pes=3, num=p, tem=p
-    cocava
+    coçava
       m01: pes=1, num=s, tem=pi
       m02: pes=3, num=s, tem=pi
-    cocavas
+    coçavas
       m01: pes=2, num=s, tem=pi
-    cocávamos
+    coçávamos
       m01: pes=1, num=p, tem=pi
-    cocáveis
+    coçáveis
       m01: pes=2, num=p, tem=pi
-    cocavam
+    coçavam
       m01: pes=3, num=p, tem=pi
-    coquei
+    cocei
       m01: pes=1, num=s, tem=pp
-    cocaste
+    coçaste
       m01: pes=2, num=s, tem=pp
-    cocou
+    coçou
       m01: pes=3, num=s, tem=pp
-    cocastes
+    coçastes
       m01: pes=2, num=p, tem=pp
-    cocaram
+    coçaram
       m01: pes=3, num=p, tem=pp
       m02: pes=3, num=p, tem=pmp
-    cocara
+    coçara
       m01: pes=1, num=s, tem=pmp
       m02: pes=3, num=s, tem=pmp
-    cocaras
+    coçaras
       m01: pes=2, num=s, tem=pmp
-    cocáramos
+    coçáramos
       m01: pes=1, num=p, tem=pmp
-    cocáreis
+    coçáreis
       m01: pes=2, num=p, tem=pmp
-    cocarei
+    coçarei
       m01: pes=1, num=s, tem=fps
-    cocarás
+    coçarás
       m01: pes=2, num=s, tem=fps
-    cocará
+    coçará
       m01: pes=3, num=s, tem=fps
-    cocaremos
+    coçaremos
       m01: pes=1, num=p, tem=fps
-    cocareis
+    coçareis
       m01: pes=2, num=p, tem=fps
-    cocarão
+    coçarão
       m01: pes=3, num=p, tem=fps
-    cocaria
+    coçaria
       m01: pes=1, num=s, tem=fpt
       m02: pes=3, num=s, tem=fpt
-    cocarias
+    coçarias
       m01: pes=2, num=s, tem=fpt
-    cocaríamos
+    coçaríamos
       m01: pes=1, num=p, tem=fpt
-    cocaríeis
+    coçaríeis
       m01: pes=2, num=p, tem=fpt
-    cocariam
+    coçariam
       m01: pes=3, num=p, tem=fpt
-    coque
+    coce
       m01: pes=1, num=s, tem=ps
       m02: pes=3, num=s, tem=ps
       m03: pes=3, num=s, tem=ia
       m04: pes=3, num=s, tem=in
-    coques
+    coces
       m01: pes=2, num=s, tem=ps
       m02: pes=2, num=s, tem=in
-    coquemos
+    cocemos
       m01: pes=1, num=p, tem=ps
       m02: pes=1, num=p, tem=ia
       m03: pes=1, num=p, tem=in
-    coqueis
+    coceis
       m01: pes=2, num=p, tem=ps
       m02: pes=2, num=p, tem=in
-    coquem
+    cocem
       m01: pes=3, num=p, tem=ps
       m02: pes=3, num=p, tem=ia
       m03: pes=3, num=p, tem=in
-    cocasse
+    coçasse
       m01: pes=1, num=s, tem=pis
       m02: pes=3, num=s, tem=pis
-    cocasses
+    coçasses
       m01: pes=2, num=s, tem=pis
-    cocássemos
+    coçássemos
       m01: pes=1, num=p, tem=pis
-    cocásseis
+    coçásseis
       m01: pes=2, num=p, tem=pis
-    cocassem
+    coçassem
       m01: pes=3, num=p, tem=pis
-    cocar
+    coçar
       m01: pes=1, num=s, tem=fs
       m02: pes=3, num=s, tem=fs
       m03: pes=1, num=s, tem=ip
       m04: pes=3, num=s, tem=ip
-    cocares
+    coçares
       m01: pes=2, num=s, tem=fs
       m02: pes=2, num=s, tem=ip
-    cocarmos
+    coçarmos
       m01: pes=1, num=p, tem=fs
       m02: pes=1, num=p, tem=ip
-    cocardes
+    coçardes
       m01: pes=2, num=p, tem=fs
       m02: pes=2, num=p, tem=ip
-    cocarem
+    coçarem
       m01: pes=3, num=p, tem=fs
       m02: pes=3, num=p, tem=ip
-    cocai
+    coçai
       m01: pes=2, num=p, tem=ia
+    details: trans=transitivo, ger=coçando, part=coçado, inf=coçar, tipo=regular
   crer
     creio
       m01: pes=1, num=s, tem=p
@@ -40794,9 +40785,7 @@ verbs
     custai
       m01: pes=2, num=p, tem=ia
     details: trans=[transitivo,intr], ger=custando, part=custado, inf=custar, tipo=regular
-  dan�ar
-    details: trans=[intr,"transitivo indireto",dir], ger=dançando, part=dançado, inf=dançar, tipo=regular
-  dan�ar
+  dançar
     danço
       m01: pes=1, num=s, tem=p
     danças
@@ -40914,6 +40903,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     dançai
       m01: pes=2, num=p, tem=ia
+    details: trans=[intr,"transitivo indireto",dir], ger=dançando, part=dançado, inf=dançar, tipo=regular
   dar
     dou
       m01: pes=1, num=s, tem=p
@@ -41157,9 +41147,7 @@ verbs
     debatei
       m01: pes=2, num=p, tem=ia
     details: trans=[intr,pro,transitivo], ger=debatendo, part=debatido, inf=debater, tipo=regular
-  debru�ar
-    details: trans=[pro,transitivo], ger=debruçando, part=debruçado, inf=debruçar, tipo=regular
-  debru�ar
+  debruçar
     debruço
       m01: pes=1, num=s, tem=p
     debruças
@@ -41277,6 +41265,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     debruçai
       m01: pes=2, num=p, tem=ia
+    details: trans=[pro,transitivo], ger=debruçando, part=debruçado, inf=debruçar, tipo=regular
   decidir
     decido
       m01: pes=1, num=s, tem=p
@@ -53717,7 +53706,7 @@ verbs
       m01: pes=3, num=p, tem=fs
       m02: pes=3, num=p, tem=ip
     details: trans=[intr,transitivo], ger=discutindo, part=discutido, inf=discutir, tipo=regular
-  disfar�ar
+  disfarçar
     disfarço
       m01: pes=1, num=s, tem=p
     disfarças
@@ -53835,7 +53824,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     disfarçai
       m01: pes=2, num=p, tem=ia
-  disfar�ar
     details: trans=[transitivo,pro,intr], ger=disfarçando, part=disfarçado, inf=disfarçar, tipo=regular
   disferir
     disfiro
@@ -65716,9 +65704,7 @@ verbs
     esfazerem
       m01: pes=3, num=p, tem=ip
     details: ger=esfazendo, part=esfeito, inf=esfazer, tipo=irregular
-  esfor�ar
-    details: trans=[pro,transitivo], ger=esforçando, part=esforçado, inf=esforçar, tipo=regular
-  esfor�ar
+  esforçar
     esforço
       m01: pes=1, num=s, tem=p
     esforças
@@ -65836,6 +65822,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     esforçai
       m01: pes=2, num=p, tem=ia
+    details: trans=[pro,transitivo], ger=esforçando, part=esforçado, inf=esforçar, tipo=regular
   esfregar
     esfrego
       m01: pes=1, num=s, tem=p
@@ -75923,126 +75910,125 @@ verbs
     fortalecei
       m01: pes=2, num=p, tem=ia
     details: trans=[pro,transitivo], ger=fortalecendo, part=fortalecido, inf=fortalecer, tipo=regular
-  for�ar
-    forco
+  forçar
+    forço
       m01: pes=1, num=s, tem=p
-    forcas
+    forças
       m01: pes=2, num=s, tem=p
-    forca
+    força
       m01: pes=3, num=s, tem=p
       m02: pes=2, num=s, tem=ia
-    forcamos
+    forçamos
       m01: pes=1, num=p, tem=p
       m02: pes=1, num=p, tem=pp
-    forcais
+    forçais
       m01: pes=2, num=p, tem=p
-    forcam
+    forçam
       m01: pes=3, num=p, tem=p
-    forcava
+    forçava
       m01: pes=1, num=s, tem=pi
       m02: pes=3, num=s, tem=pi
-    forcavas
+    forçavas
       m01: pes=2, num=s, tem=pi
-    forcávamos
+    forçávamos
       m01: pes=1, num=p, tem=pi
-    forcáveis
+    forçáveis
       m01: pes=2, num=p, tem=pi
-    forcavam
+    forçavam
       m01: pes=3, num=p, tem=pi
-    forquei
+    forcei
       m01: pes=1, num=s, tem=pp
-    forcaste
+    forçaste
       m01: pes=2, num=s, tem=pp
-    forcou
+    forçou
       m01: pes=3, num=s, tem=pp
-    forcastes
+    forçastes
       m01: pes=2, num=p, tem=pp
-    forcaram
+    forçaram
       m01: pes=3, num=p, tem=pp
       m02: pes=3, num=p, tem=pmp
-    forcara
+    forçara
       m01: pes=1, num=s, tem=pmp
       m02: pes=3, num=s, tem=pmp
-    forcaras
+    forçaras
       m01: pes=2, num=s, tem=pmp
-    forcáramos
+    forçáramos
       m01: pes=1, num=p, tem=pmp
-    forcáreis
+    forçáreis
       m01: pes=2, num=p, tem=pmp
-    forcarei
+    forçarei
       m01: pes=1, num=s, tem=fps
-    forcarás
+    forçarás
       m01: pes=2, num=s, tem=fps
-    forcará
+    forçará
       m01: pes=3, num=s, tem=fps
-    forcaremos
+    forçaremos
       m01: pes=1, num=p, tem=fps
-    forcareis
+    forçareis
       m01: pes=2, num=p, tem=fps
-    forcarão
+    forçarão
       m01: pes=3, num=p, tem=fps
-    forcaria
+    forçaria
       m01: pes=1, num=s, tem=fpt
       m02: pes=3, num=s, tem=fpt
-    forcarias
+    forçarias
       m01: pes=2, num=s, tem=fpt
-    forcaríamos
+    forçaríamos
       m01: pes=1, num=p, tem=fpt
-    forcaríeis
+    forçaríeis
       m01: pes=2, num=p, tem=fpt
-    forcariam
+    forçariam
       m01: pes=3, num=p, tem=fpt
-    forque
+    force
       m01: pes=1, num=s, tem=ps
       m02: pes=3, num=s, tem=ps
       m03: pes=3, num=s, tem=ia
       m04: pes=3, num=s, tem=in
-    forques
+    forces
       m01: pes=2, num=s, tem=ps
       m02: pes=2, num=s, tem=in
-    forquemos
+    forcemos
       m01: pes=1, num=p, tem=ps
       m02: pes=1, num=p, tem=ia
       m03: pes=1, num=p, tem=in
-    forqueis
+    forceis
       m01: pes=2, num=p, tem=ps
       m02: pes=2, num=p, tem=in
-    forquem
+    forcem
       m01: pes=3, num=p, tem=ps
       m02: pes=3, num=p, tem=ia
       m03: pes=3, num=p, tem=in
-    forcasse
+    forçasse
       m01: pes=1, num=s, tem=pis
       m02: pes=3, num=s, tem=pis
-    forcasses
+    forçasses
       m01: pes=2, num=s, tem=pis
-    forcássemos
+    forçássemos
       m01: pes=1, num=p, tem=pis
-    forcásseis
+    forçásseis
       m01: pes=2, num=p, tem=pis
-    forcassem
+    forçassem
       m01: pes=3, num=p, tem=pis
-    forcar
+    forçar
       m01: pes=1, num=s, tem=fs
       m02: pes=3, num=s, tem=fs
       m03: pes=1, num=s, tem=ip
       m04: pes=3, num=s, tem=ip
-    forcares
+    forçares
       m01: pes=2, num=s, tem=fs
       m02: pes=2, num=s, tem=ip
-    forcarmos
+    forçarmos
       m01: pes=1, num=p, tem=fs
       m02: pes=1, num=p, tem=ip
-    forcardes
+    forçardes
       m01: pes=2, num=p, tem=fs
       m02: pes=2, num=p, tem=ip
-    forcarem
+    forçarem
       m01: pes=3, num=p, tem=fs
       m02: pes=3, num=p, tem=ip
-    forcai
+    forçai
       m01: pes=2, num=p, tem=ia
-  for�ar
-    details: trans=transitivo, ger=forcando, part=forcado, inf=forcar, tipo=regular
+    details: trans=transitivo, ger=forçando, part=forçado, inf=forçar, tipo=regular
   fotocompor
     fotocomponho
       m01: pes=1, num=s, tem=p
@@ -89035,7 +89021,7 @@ verbs
     lamentai
       m01: pes=2, num=p, tem=ia
     details: trans=[transitivo,pro], ger=lamentando, part=lamentado, inf=lamentar, tipo=regular
-  lan�ar
+  lançar
     lanço
       m01: pes=1, num=s, tem=p
     lanças
@@ -89153,7 +89139,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     lançai
       m01: pes=2, num=p, tem=ia
-  lan�ar
     details: trans=[pro,transitivo], ger=lançando, part=lançado, inf=lançar, tipo=regular
   largar
     largo
@@ -105854,12 +105839,19 @@ verbs
       m01: pes=3, num=s, tem=pi
     praziam
       m01: pes=3, num=p, tem=pi
-    prouve/prazeu
+    prouve
       m01: pes=3, num=s, tem=pp
-    prouveram/prazeram
+    prazeu
+      m01: pes=3, num=s, tem=pp
+    prouveram
       m01: pes=3, num=p, tem=pp
       m02: pes=3, num=p, tem=pmp
-    prouvera/prazera
+    prazeram
+      m01: pes=3, num=p, tem=pp
+      m02: pes=3, num=p, tem=pmp
+    prouvera
+      m01: pes=3, num=s, tem=pmp
+    prazera
       m01: pes=3, num=s, tem=pmp
     prazerá
       m01: pes=3, num=s, tem=fps
@@ -105879,13 +105871,21 @@ verbs
       m02: pes=3, num=p, tem=ia
       m03: pes=3, num=p, tem=in
       m04: pes=3, num=p, tem=in
-    prouvesse/prazesse
+    prouvesse
       m01: pes=3, num=s, tem=pis
-    prouvessem/prazessem
+    prazesse
+      m01: pes=3, num=s, tem=pis
+    prouvessem
       m01: pes=3, num=p, tem=pis
-    prouver/prazer
+    prazessem
+      m01: pes=3, num=p, tem=pis
+    prouver
       m01: pes=3, num=s, tem=fs
-    prouverem/prazerem
+    prazer
+      m01: pes=3, num=s, tem=fs
+    prouverem
+      m01: pes=3, num=p, tem=fs
+    prazerem
       m01: pes=3, num=p, tem=fs
     prazer
       m01: pes=3, num=s, tem=ip
@@ -112631,7 +112631,7 @@ verbs
     puxai
       m01: pes=2, num=p, tem=ia
     details: trans=[dir,"transitivo indireto",indireto,intr,pro], ger=puxando, part=puxado, inf=puxar, tipo=regular
-  p�r
+  pôr
     ponho
       m01: pes=1, num=s, tem=p
     pões
@@ -112755,7 +112755,6 @@ verbs
       m01: pes=2, num=p, tem=ip
     porem
       m01: pes=3, num=p, tem=ip
-  p�r
     details: trans=[dir,indireto,intr,pro], ger=pondo, part=posto, inf=pôr, tipo="irregular; de ligação"
   quebrar
     quebro
@@ -114411,7 +114410,7 @@ verbs
     realizai
       m01: pes=2, num=p, tem=ia
     details: trans=[dir,pro], ger=realizando, part=realizado, inf=realizar, tipo=regular
-  real�ar
+  realçar
     realço
       m01: pes=1, num=s, tem=p
     realças
@@ -114529,7 +114528,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     realçai
       m01: pes=2, num=p, tem=ia
-  real�ar
     details: trans=[transitivo,pro], ger=realçando, part=realçado, inf=realçar, tipo=regular
   reaparecer
     reapareço
@@ -115822,9 +115820,7 @@ verbs
     recomendai
       m01: pes=2, num=p, tem=ia
     details: trans=[pro,transitivo], ger=recomendando, part=recomendado, inf=recomendar, tipo=regular
-  recome�ar
-    details: trans=[transitivo,intr], ger=recomeçando, part=recomeçado, inf=recomeçar, tipo=regular
-  recome�ar
+  recomeçar
     recomeço
       m01: pes=1, num=s, tem=p
     recomeças
@@ -115942,6 +115938,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     recomeçai
       m01: pes=2, num=p, tem=ia
+    details: trans=[transitivo,intr], ger=recomeçando, part=recomeçado, inf=recomeçar, tipo=regular
   recompor
     recomponho
       m01: pes=1, num=s, tem=p
@@ -118234,7 +118231,7 @@ verbs
     reformai
       m01: pes=2, num=p, tem=ia
     details: trans=[pro,transitivo], ger=reformando, part=reformado, inf=reformar, tipo=regular
-  refor�ar
+  reforçar
     reforço
       m01: pes=1, num=s, tem=p
     reforças
@@ -118352,7 +118349,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     reforçai
       m01: pes=2, num=p, tem=ia
-  refor�ar
     details: trans=[pro,transitivo], ger=reforçando, part=reforçado, inf=reforçar, tipo=regular
   refugiar
     refugio
@@ -127881,126 +127877,125 @@ verbs
     roubai
       m01: pes=2, num=p, tem=ia
     details: trans=[intr,transitivo,pro], ger=roubando, part=roubado, inf=roubar, tipo=regular
-  ro�ar
-    roco
+  roçar
+    roço
       m01: pes=1, num=s, tem=p
-    rocas
+    roças
       m01: pes=2, num=s, tem=p
-    roca
+    roça
       m01: pes=3, num=s, tem=p
       m02: pes=2, num=s, tem=ia
-    rocamos
+    roçamos
       m01: pes=1, num=p, tem=p
       m02: pes=1, num=p, tem=pp
-    rocais
+    roçais
       m01: pes=2, num=p, tem=p
-    rocam
+    roçam
       m01: pes=3, num=p, tem=p
-    rocava
+    roçava
       m01: pes=1, num=s, tem=pi
       m02: pes=3, num=s, tem=pi
-    rocavas
+    roçavas
       m01: pes=2, num=s, tem=pi
-    rocávamos
+    roçávamos
       m01: pes=1, num=p, tem=pi
-    rocáveis
+    roçáveis
       m01: pes=2, num=p, tem=pi
-    rocavam
+    roçavam
       m01: pes=3, num=p, tem=pi
-    roquei
+    rocei
       m01: pes=1, num=s, tem=pp
-    rocaste
+    roçaste
       m01: pes=2, num=s, tem=pp
-    rocou
+    roçou
       m01: pes=3, num=s, tem=pp
-    rocastes
+    roçastes
       m01: pes=2, num=p, tem=pp
-    rocaram
+    roçaram
       m01: pes=3, num=p, tem=pp
       m02: pes=3, num=p, tem=pmp
-    rocara
+    roçara
       m01: pes=1, num=s, tem=pmp
       m02: pes=3, num=s, tem=pmp
-    rocaras
+    roçaras
       m01: pes=2, num=s, tem=pmp
-    rocáramos
+    roçáramos
       m01: pes=1, num=p, tem=pmp
-    rocáreis
+    roçáreis
       m01: pes=2, num=p, tem=pmp
-    rocarei
+    roçarei
       m01: pes=1, num=s, tem=fps
-    rocarás
+    roçarás
       m01: pes=2, num=s, tem=fps
-    rocará
+    roçará
       m01: pes=3, num=s, tem=fps
-    rocaremos
+    roçaremos
       m01: pes=1, num=p, tem=fps
-    rocareis
+    roçareis
       m01: pes=2, num=p, tem=fps
-    rocarão
+    roçarão
       m01: pes=3, num=p, tem=fps
-    rocaria
+    roçaria
       m01: pes=1, num=s, tem=fpt
       m02: pes=3, num=s, tem=fpt
-    rocarias
+    roçarias
       m01: pes=2, num=s, tem=fpt
-    rocaríamos
+    roçaríamos
       m01: pes=1, num=p, tem=fpt
-    rocaríeis
+    roçaríeis
       m01: pes=2, num=p, tem=fpt
-    rocariam
+    roçariam
       m01: pes=3, num=p, tem=fpt
-    roque
+    roce
       m01: pes=1, num=s, tem=ps
       m02: pes=3, num=s, tem=ps
       m03: pes=3, num=s, tem=ia
       m04: pes=3, num=s, tem=in
-    roques
+    roces
       m01: pes=2, num=s, tem=ps
       m02: pes=2, num=s, tem=in
-    roquemos
+    rocemos
       m01: pes=1, num=p, tem=ps
       m02: pes=1, num=p, tem=ia
       m03: pes=1, num=p, tem=in
-    roqueis
+    roceis
       m01: pes=2, num=p, tem=ps
       m02: pes=2, num=p, tem=in
-    roquem
+    rocem
       m01: pes=3, num=p, tem=ps
       m02: pes=3, num=p, tem=ia
       m03: pes=3, num=p, tem=in
-    rocasse
+    roçasse
       m01: pes=1, num=s, tem=pis
       m02: pes=3, num=s, tem=pis
-    rocasses
+    roçasses
       m01: pes=2, num=s, tem=pis
-    rocássemos
+    roçássemos
       m01: pes=1, num=p, tem=pis
-    rocásseis
+    roçásseis
       m01: pes=2, num=p, tem=pis
-    rocassem
+    roçassem
       m01: pes=3, num=p, tem=pis
-    rocar
+    roçar
       m01: pes=1, num=s, tem=fs
       m02: pes=3, num=s, tem=fs
       m03: pes=1, num=s, tem=ip
       m04: pes=3, num=s, tem=ip
-    rocares
+    roçares
       m01: pes=2, num=s, tem=fs
       m02: pes=2, num=s, tem=ip
-    rocarmos
+    roçarmos
       m01: pes=1, num=p, tem=fs
       m02: pes=1, num=p, tem=ip
-    rocardes
+    roçardes
       m01: pes=2, num=p, tem=fs
       m02: pes=2, num=p, tem=ip
-    rocarem
+    roçarem
       m01: pes=3, num=p, tem=fs
       m02: pes=3, num=p, tem=ip
-    rocai
+    roçai
       m01: pes=2, num=p, tem=ia
-  ro�ar
-    details: trans=intr, ger=rocando, part=rocado, inf=rocar, tipo=regular
+    details: trans=intr, ger=roçando, part=roçado, inf=roçar, tipo=regular
   ruir
     ruis
       m01: pes=2, num=s, tem=p
@@ -132193,9 +132188,7 @@ verbs
     soltai
       m01: pes=2, num=p, tem=ia
     details: trans=[pro,transitivo,intr], ger=soltando, part="soltado,solto", inf=soltar, tipo=regular
-  solu�ar
-    details: trans=[transitivo,intr], ger=soluçando, part=soluçado, inf=soluçar, tipo=regular
-  solu�ar
+  soluçar
     soluço
       m01: pes=1, num=s, tem=p
     soluças
@@ -132313,6 +132306,7 @@ verbs
       m02: pes=3, num=p, tem=ip
     soluçai
       m01: pes=2, num=p, tem=ia
+    details: trans=[transitivo,intr], ger=soluçando, part=soluçado, inf=soluçar, tipo=regular
   somar
     somo
       m01: pes=1, num=s, tem=p
@@ -141042,7 +141036,7 @@ verbs
     trazerem
       m01: pes=3, num=p, tem=ip
     details: trans=[dir,indireto], ger=trazendo, part=trazido, inf=trazer, tipo=irregular
-  tra�ar
+  traçar
     traço
       m01: pes=1, num=s, tem=p
     traças
@@ -141160,7 +141154,6 @@ verbs
       m02: pes=3, num=p, tem=ip
     traçai
       m01: pes=2, num=p, tem=ia
-  tra�ar
     details: trans=[transitivo,pro], ger=traçando, part=traçado, inf=traçar, tipo=regular
   treinar
     treino
