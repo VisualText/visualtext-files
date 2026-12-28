@@ -20,7 +20,7 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
-(5.0.0) **Finite-state transducers.** Put a [transducer](Transducers.md) (a `.att` file, in the text format foma and HFST write) in an analyzer's `kb/user`, and the tokenizer uses it to analyze every word that the dictionary gives no part of speech. The word gets [readings](readings.md), with its root, part of speech and features. A file named `…-guess.att` guesses at words nothing else knows. [morph](morph.md) analyzes any word from code. An analyzer without a `.att` file runs as before.
+(5.0.0) **Finite-state transducers.** Put a [transducer](Transducers.md) (a `.att` file, in the text format foma and HFST write) in an analyzer's `kb/user`, and the tokenizer uses it to analyze every word that the dictionary gives no part of speech. The word gets [readings](readings.md), with its root, part of speech and features. A file named `…-guess.att` guesses at words nothing else knows. [morph](morph.md) analyzes any word from code. A [Portuguese transducer](Transducers.md#a-ready-made-one-portuguese) of 905,570 words comes with the VisualText files. An analyzer without a `.att` file runs as before.
 
 (4.3.0) **Readings.** A word can have several complete analyses, each with its own part of speech, root and features: *leaves* is the plural of *leaf* and a form of the verb *leave*. Match on one with [reading](reading.md) in a rule element or a `@PRE` region, get them with [readings](readings.md) and [findreading](findreading.md), and rule them out from context with [keepreadings](keepreadings.md) and [dropreadings](dropreadings.md). **FIXED:** [stem](stem.md) handles irregular forms and doubled consonants.
 

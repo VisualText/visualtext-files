@@ -72,7 +72,7 @@ to a topic.
   - [Code Syntax](NLP_PP_Stuff/Code_Syntax.md)
     - [Code Syntax](NLP_PP_Stuff/Code_Syntax.md)
     - [Tokens](NLP_PP_Stuff/Tokens.md)
-    - [Transducers](Transducers.md)
+    - [Transducers (finite-state machines: FST, FSM)](Transducers.md)
     - [Variables](NLP_PP_Stuff/About_NLP++_Variables.md)
     - [Data Types](NLP_PP_Stuff/Variable_types.md)
     - [Special Variables](NLP_PP_Stuff/Special_Variables.md)
