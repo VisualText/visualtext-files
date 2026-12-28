@@ -28,6 +28,13 @@ languages. pt-full.kbb keeps its own:
         ip                  vform=persinf (infinitivo pessoal)
         ger part            vform=ger pastpart
 
+Some forms have the same attributes as another form of the word. These get one
+more, which the .kbb files don't have (see mark):
+
+    clitic=1             a verb before -lo, -la, -nos...: cantamo, cantá, fê
+    degree=diminutive    casinha, casita
+    degree=superlative   altíssimo, paupérrimo
+
 Licence. This script is MIT. pt-morph.att is made from pt-full.kbb and stays
 under its licence, the GNU GPL v3: see THIRD-PARTY-NOTICES.md. The guesser's
 rules are written by hand, below, and are MIT.
@@ -36,6 +43,7 @@ import collections
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -285,11 +293,65 @@ class Transducer:
         return out
 
 
+def plain(word):
+    """Without accents."""
+    return "".join(c for c in unicodedata.normalize("NFD", word) if not unicodedata.combining(c))
+
+
+DEGREES = [("diminutive", re.compile(r"(.+)(?:inh|it)[oa]s?$")),
+           ("superlative", re.compile(r"(.+)(?:íssim|érrim|ílim)[oa]s?$|(p)éssim[oa]s?$"))]
+NOT_DIMINUTIVE = {"minha", "minhas", "rainha", "rainhas"}      # Of meu and rei.
+
+
+def degree(form, root):
+    """bonitinho from bonito is a diminutive. bonita isn't, nor is traquito from
+    traquite: only their last vowel differs."""
+    if form not in NOT_DIMINUTIVE:
+        for name, ending in DEGREES:
+            m, of_root = ending.match(form), ending.match(root)
+            if m and plain(form.rstrip("s"))[:-1] != plain(root)[:-1] and not (
+                    of_root and len(of_root.group(1) or "") >= len(m.group(1) or "")):
+                return name
+    return None
+
+
+def mark(all_entries):
+    """Tell apart the forms of a word that have the same attributes."""
+    forms = collections.defaultdict(set)
+    for form, root, attrs in all_entries:
+        forms[root, attrs].add(form)
+    infinitives = {form for form, _, attrs in all_entries
+                   if attrs == ("pos=verb", "vform=inf") and form.endswith("r")}
+
+    out = set()
+    for form, root, attrs in all_entries:
+        if attrs[0] != "pos=verb":
+            name = degree(form, root)
+            if name:
+                attrs += ("degree=" + name,)
+        elif attrs == ("pos=verb", "vform=inf") and not form.endswith("r"):
+            # The .kbb has cantá, of cantá-lo, as an infinitive of its own.
+            for verb in form + "r", form[:-1] + plain(form[-1]) + "r":
+                if verb in infinitives:
+                    root, attrs = verb, attrs + ("clitic=1",)
+                    break
+        # Before -lo a verb loses its last -r, -s or -z, and may gain an accent:
+        # cantamos, cantamo-lo; fez, fê-lo.
+        elif any(f[-1] in "rsz" and plain(f[:-1]) == plain(form) for f in forms[root, attrs]):
+            attrs += ("clitic=1",)
+        # cantá alone is listed as the personal infinitive, without cantar.
+        elif ("vform=persinf" in attrs and "number=singular" in attrs
+              and "person=2" not in attrs and not form.endswith("r")):
+            attrs += ("clitic=1",)
+        out.add((form, root, attrs))
+    return out
+
+
 def entries():
     out = set()
     for name in SOURCES:
         out.update(read_kbb(os.path.join(DIR, name)))
-    return out
+    return mark(out)
 
 
 def check(all_entries, att, guess):
