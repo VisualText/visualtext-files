@@ -15,7 +15,8 @@ search, question answering or filling a database.
 
 > **RMR 0.1 is a draft.** Names may still change. It is a file format, not an engine
 > feature: ordinary NLP++ passes write and read it, and no particular engine version
-> is needed.
+> is needed. This page is an introduction; the full definition is the
+> [RMR specification](https://github.com/VisualText/rmr/blob/main/spec.md).
 
 ## Two layers
 
@@ -227,6 +228,7 @@ links between sentences and the order of events in time.
 
 ## See also
 
+[RMR specification](https://github.com/VisualText/rmr) &nbsp;|&nbsp;
 [Parse Trees](parsetrees.md) &nbsp;|&nbsp; [Lazy Loading](lazyload.md) &nbsp;|&nbsp;
 [jsonparse](../jsonparse.md) &nbsp;|&nbsp;
 [Knowledge Base Functions](../Table_of_Knowledge_Base_Functions.md)
