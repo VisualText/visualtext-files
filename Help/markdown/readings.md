@@ -42,6 +42,8 @@ S("readings") = readings(N(1));
 
 **NEW 4.3.0**
 
+A word analyzed by a [transducer](Transducers.md) has readings too (engine 5.0.0).
+
 ## Example
 
 ```
