@@ -39,6 +39,7 @@ the logic is human-written code you can read, [test](testing.md), and ship.
 - **[Lazy Loading](lazyload.md)** — keep startup fast and memory low by loading knowledge-base data only when it's needed.
 - **[Large Files](largefiles.md)** — analyze large inputs one zone at a time (forms, sections, paragraphs) with zone mode, and keep large dictionaries and KBs fast with lazy loading.
 - **[Command Line](commandline.md)** — every `nlp.exe` switch, the exit codes, and examples for running an analyzer from a terminal, a script or CI.
+- **[Meaning Representation (RMR)](rmr.md)** — an open format for what a text means, from which the text can be written again, in the same language or another.
 
 ## What's new — Version Notes
 
