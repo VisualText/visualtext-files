@@ -51,6 +51,8 @@ instagramou instagramar past 1
 
 *Casas* is here because it can be a form of *casar*, to marry. It also has a noun reading, with the root *casa*. Use [keepreadings](keepreadings.md) or [dropreadings](dropreadings.md) to choose between them from context.
 
+Three marks tell special forms from ordinary ones. **clitic=1** is a verb as written before *-lo* or *-la*, such as *cantamo*. **degree=diminutive** is a word like *casinha*, and **degree=superlative** one like *altíssimo*.
+
 If the analyzer also has a Portuguese dictionary that gives parts of speech, such as **pt-full.dict**, the words in it don't get readings from the transducer.
 
 **pt-morph.att** is made from the FreeLing dictionary and is under the GNU General Public License, version 3. Check that this suits you before you distribute an analyzer that includes it. The script that makes it, **python/gen_pt_fst.py**, is a starting point for other languages.
