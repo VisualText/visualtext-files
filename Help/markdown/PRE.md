@@ -68,6 +68,8 @@ Every PRE Action can be written this way: **var**, **varz**, **vareq**, **varne*
 
 ### Attribute Tests
 
+From 4.3.0, **reading** and **allreadings** match a word by one of its dictionary analyses: `_xALPHA [reading="pos=verb vform=past"]`. See [reading](reading.md).
+
 Any other key with one value tests the node's attribute of that name: `attr="value"` is the same as `vareq=("attr" "value")`.
 
 ```
