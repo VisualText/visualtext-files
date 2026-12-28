@@ -46,6 +46,7 @@ the logic is human-written code you can read, [test](testing.md), and ship.
 Significant releases get a short "what's new" page. The newest one you haven't seen
 opens automatically the first time you run that version.
 
+- **[Version 5 — NLP++ Knows How Words Work](announcements/2026-12-28-version-5-morphology.md)**
 - **[Version 4 — NLP++ Is Debuggable](versions/4.0.0.md)**
 - **[Version 3 — NLP++ Is Now a First-Class Language in VS Code](versions/3.9.0.md)**
 - **[3.2.0 — Help system, regression testing & Python passes](versions/3.2.0.md)**
