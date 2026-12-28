@@ -18,7 +18,7 @@ returnedArray - type: array of knowledge base concepts
 
 word - type: string
 
-transducer - type: string. The name of one transducer, without .att
+transducer - type: string. The name of one transducer, without .kbb or .att, such as "pt-morph"
 ```
 
 ## Returns
@@ -29,7 +29,9 @@ An array of the word's readings, as [readings](readings.md) gives for a node. Th
 
 The tokenizer already uses the transducers on words that the dictionary gives no part of speech. **morph** is for the other cases, as it doesn't look in the dictionary. For example, it gives the verb readings of a word that the dictionary has only as a noun.
 
-Transducers that guess (see [Transducers](Transducers.md)) are used only if no other knows the word, or if you name one.
+Transducers that guess (see [Transducers](Transducers.md)) are used only if no other knows the word, or if you name one. The endings that guess in a [morphology file](Morphology_Files.md#guessing) are a transducer of their own: those of **pt-morph.kbb** are "pt-morph-guess".
+
+To go the other way, from a root to a form, use [inflect](inflect.md).
 
 Naming a transducer that isn't there is an error.
 
@@ -55,4 +57,4 @@ _xNIL <- _xALPHA @@
 
 ## See Also
 
-[Transducers](Transducers.md), [readings](readings.md), [strval](strval.md)
+[Transducers](Transducers.md), [inflect](inflect.md), [readings](readings.md), [strval](strval.md)
