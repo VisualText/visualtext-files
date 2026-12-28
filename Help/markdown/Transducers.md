@@ -2,13 +2,20 @@
 
 # Transducers
 
-A finite-state transducer (FST) is a finite-state machine (FSM) that analyzes words by their form. From one small file it can give the root, tense, person and number of every form of thousands of verbs. It can also guess at words nobody listed. Use one when a dictionary with every form would be too big, or can't be complete.
+A finite-state transducer (FST) is a finite-state machine (FSM) that connects each form of a word with its root and features. One small file can cover every form of thousands of verbs. It works both ways: it analyzes *cantaram*, and it makes *cantaram* from *cantar*. It can also guess at words nobody listed. Use one when a dictionary with every form would be too big, or can't be complete.
 
-**NEW 5.0.0**
+An analyzer can use two kinds of file:
+
+| File | Written |
+|---|---|
+| **-morph.kbb** (engine 5.1.0) | By hand, in VS Code. See [Morphology Files](Morphology_Files.md). |
+| **.att** (engine 5.0.0) | By another program, foma or HFST. See [below](#att-files-from-other-programs). |
+
+They do the same once loaded. Unless you already have an **.att** file, use a **-morph.kbb**.
 
 ## Using one
 
-Put the transducer, a file ending in **.att**, in the analyzer's **kb/user** folder. That is all. The tokenizer (**dicttok** or **dicttokz**) tries it on every word that the dictionary gives no part of speech.
+Put the file in the analyzer's **kb/user** folder. That is all. The tokenizer (**dicttok** or **dicttokz**) tries it on every word that the dictionary gives no part of speech.
 
 A word it knows gets:
 
@@ -18,16 +25,35 @@ A word it knows gets:
 
 The dictionary comes first. If it gives the word a part of speech, the transducers are not used. If its entry says something else, such as `acre state=1`, the word keeps that and gets readings as well, but no guesses.
 
-To get what the transducers say about any word, call [morph](morph.md).
+From code, [morph](morph.md) analyzes any word, and [inflect](inflect.md) makes a form from a root.
 
-## A ready-made one: Portuguese
+## Ready-made files
 
-The VisualText files have a transducer for Portuguese, in **languages/Portuguese**:
+The VisualText files have one for each of three languages:
 
-- **pt-morph.att** knows 905,570 words, in 3 MB. For each it gives the root and part of speech, with gender, number, person, tense and mood where they apply.
-- **pt-morph-guess.att** guesses at other words by their ending. It is optional.
+| File | Words | Under |
+|---|---|---|
+| **languages/Portuguese/pt-morph.kbb** | 905,570 | GNU GPL, version 3 |
+| **languages/Spanish/es-morph.kbb** | 556,426 | LGPL for Linguistic Resources |
+| **languages/English/en-morph.kbb** | 173,716 | MIT License |
 
-Copy one or both to the analyzer's **kb/user**. This pass then lists the words that can be verbs, each with its root, its tense, and 1 if it is a guess:
+Copy one to the analyzer's **kb/user**. It adds about half a second to the start of the analyzer.
+
+The Portuguese and Spanish files are made from the FreeLing dictionaries. Check that their licenses suit you before you distribute an analyzer that includes one.
+
+All three use the same names, so one rule can serve several languages:
+
+| Attribute | Values |
+|---|---|
+| **pos** | noun, verb, adj, adv, pro, det, prep, conj, int and others |
+| **root** | The dictionary form |
+| **number**, **person** | singular, plural; 1, 2, 3 |
+| **gender** | masculine, feminine, common (Portuguese and Spanish) |
+| **tense** | present, past; also imperfect, future, conditional, and pluperfect in Portuguese |
+| **mood** | subjunctive, imperative. The indicative has none. |
+| **vform** | inf, ger, pastpart; in English also base, past, pres3sg; in Portuguese also persinf |
+
+This pass lists the words that can be verbs, each with its root, its tense, and 1 if it is a guess:
 
 ```
 @NODES _ROOT
@@ -41,7 +67,7 @@ L("r") = findreading(N(1),"pos=verb");
 _xNIL <- _xALPHA [reading="pos=verb"] @@
 ```
 
-For the text *As casas falam. Ela instagramou.* it writes:
+With **pt-morph.kbb** and the text *As casas falam. Ela instagramou.* it writes:
 
 ```
 casas casar present 0
@@ -51,15 +77,18 @@ instagramou instagramar past 1
 
 *Casas* is here because it can be a form of *casar*, to marry. It also has a noun reading, with the root *casa*. Use [keepreadings](keepreadings.md) or [dropreadings](dropreadings.md) to choose between them from context.
 
-Three marks tell special forms from ordinary ones. **clitic=1** is a verb as written before *-lo* or *-la*, such as *cantamo*. **degree=diminutive** is a word like *casinha*, and **degree=superlative** one like *altíssimo*.
+What differs between the languages:
 
-If the analyzer also has a Portuguese dictionary that gives parts of speech, such as **pt-full.dict**, the words in it don't get readings from the transducer.
+- **Portuguese** marks special forms. **clitic=1** is a verb as written before *-lo* or *-la*, such as *cantamo*. **degree=diminutive** is a word like *casinha*, and **degree=superlative** one like *altíssimo*. It is the only one of the three that guesses at unknown words.
+- **English** has no comparatives: *better* isn't linked to *good*.
 
-**pt-morph.att** is made from the FreeLing dictionary and is under the GNU General Public License, version 3. Check that this suits you before you distribute an analyzer that includes it. The script that makes it, **python/gen_pt_fst.py**, is a starting point for other languages.
+If the analyzer also has a dictionary that gives parts of speech, such as **pt-full.dict**, the words in it don't get readings from here.
 
-## Writing one
+To correct one of these files, edit your copy. The words are in alphabetical order after the classes.
 
-A transducer is written and compiled with a separate, free program: **foma** or **HFST**. The engine reads the AT&T text format, which both can write. This foma file covers two forms of three Portuguese verbs:
+## .att files from other programs
+
+**foma** and **HFST** are free programs for writing transducers. They have rules for how sounds change, which suits languages with long chains of suffixes, such as Turkish. The engine reads the AT&T text format, which both can write. This foma file covers two forms of three Portuguese verbs:
 
 ```
 define Verb {fal} | {cant} | {trabalh};
@@ -81,7 +110,7 @@ For *cantam* the analysis is `cantar+pos=verb+tense=present+person=3+number=plur
 pos=verb root=cantar tense=present person=3 number=plural
 ```
 
-## Tags in another style
+### Tags in another style
 
 Many existing transducers use tags such as **+V** or **\<vblex\>**. Translate them in a file with the same name ending in **.tags**, here **pt-verbs.tags**:
 
@@ -95,7 +124,7 @@ Many existing transducers use tags such as **+V** or **\<vblex\>**. Translate th
 
 A tag with nothing after it, like **+Cap**, is left out of the readings. If a tag isn't listed, the engine reports it and doesn't use the transducer.
 
-## Guessing
+### Guessing
 
 Name a transducer with **-guess** at the end, such as **pt-verbs-guess.att**, and it is tried only when the dictionary has nothing on the word and no other transducer knows it. Its readings have **guess=1**. This one takes any stem of two letters or more:
 
@@ -109,14 +138,18 @@ write att pt-verbs-guess.att
 
 A guess is often wrong: this one turns any unknown word that ends in *am* into a verb. In a rule, `_xALPHA [reading="pos=verb guess=1"]` finds the guesses.
 
+### Remarks on .att files
+
+- Weights put a word's readings in order, lowest first.
+- Flag diacritics are not supported. Remove them before exporting, with **eliminate flags** in foma or **hfst-eliminate-flags**.
+- A file with a mistake is reported when the analyzer starts, with the line that is wrong, and isn't used at all.
+- To edit one in VS Code, [convert it](Morphology_Files.md#converting-to-and-from-att) to a **-morph.kbb**.
+
 ## Remarks
 
 - If several transducers know a word, it gets the readings of all of them.
-- Weights put a word's readings in order, lowest first.
-- Flag diacritics are not supported. Remove them before exporting, with **eliminate flags** in foma or **hfst-eliminate-flags**.
-- A transducer that can't be used is reported when the analyzer starts, with the line that is wrong.
-- A compiled analyzer reads its **.att** and **.tags** files when it runs, so deploy them with it, in **kb/user**.
+- A compiled analyzer reads these files when it runs, so deploy them with it, in **kb/user**.
 
 ## See Also
 
-[morph](morph.md), [readings](readings.md), [reading](reading.md)
+[Morphology Files](Morphology_Files.md), [morph](morph.md), [inflect](inflect.md), [inflections](inflections.md), [readings](readings.md), [reading](reading.md)

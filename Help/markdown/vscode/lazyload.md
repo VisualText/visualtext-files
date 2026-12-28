@@ -85,6 +85,10 @@ Before 4.2.39, `findconcept` found only keys the tokenizer or a `dictfindword` c
 had already loaded, `down` listed only those, and every `…full.kbb` was searched for
 every word and spelling candidate in the input.
 
+A [morphology file](../Morphology_Files.md), `…-morph.kbb`, is never lazy, and doesn't need to
+be. The one for Portuguese has the same words as the 74 MB `pt-full.kbb` in 3.3 MB, and
+loads in about half a second.
+
 ## Loading a KB or dictionary on demand
 
 When only some inputs need a large domain knowledge base or dictionary, you can load it

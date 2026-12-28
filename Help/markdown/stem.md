@@ -48,4 +48,4 @@ G("stem") = stem("lounging");
 
 ## See Also
 
-[suffix](suffix.md), [strendswith](strendswith.md), [strstartswith](strstartswith.md), [String Functions](Table_of_String_Functions.md)
+[inflect](inflect.md), [suffix](suffix.md), [strendswith](strendswith.md), [strstartswith](strstartswith.md), [String Functions](Table_of_String_Functions.md)

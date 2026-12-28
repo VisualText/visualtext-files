@@ -18,6 +18,8 @@ The return types include:  **STR** (string), **INT** (integer), and **BOOL** (B
 | [**findreading(node,condition)**](findreading.md) | **CON** | The first reading that fits the condition, or 0. **(New in 4.3.0)** |
 | [**hitconf(hits_num, total_num, fudge_num)**](hitconf.md) | **INT (0 to 100)** | Calculate the keyword density. Fudge factor is typically 3 to 20. |
 | [**interactive()**](interactive.md) | **BOOL(1,0)** | True if analyzer is being run in an interactive environment, e.g., inside VisualText. |
+| [**inflect(root,condition,transducer)**](inflect.md) | **STR** | The form of a word that fits best, such as the past of *go*, or 0. **(New in 5.1.0)** |
+| [**inflections(root,condition,transducer)**](inflections.md) | **ARRAY** | All the forms of a word that fit. **(New in 5.1.0)** |
 | [**isarray(value)**](isarray.md) | **BOOL(1,0)** | True if the value is an array (more than one element). **(New in 4.2.34)** |
 | [**iscon(value)**](iscon.md) | **BOOL(1,0)** | True if the value is a knowledge base concept. **(New in 4.2.34)** |
 | [**isfloat(value)**](isfloat.md) | **BOOL(1,0)** | True if the value is a floating-point number. **(New in 4.2.34)** |
