@@ -37,6 +37,8 @@ Actions available in the PRE Region are provided in the table below.  For examp
 | [**varne(str,str_or_num)**](../varne.md) | Succeed if matched node has a variable called **str** whose value does not equal a string or numeric value in **str_or_num**. |
 | [**vargt(str,num)**](../vargt.md) | Succeed if matched node has a variable called **str** whose numeric value is greater than **num**. Defined only numerically; a string value never matches. |
 | [**varlt(str,num)**](../varlt.md) | Succeed if matched node has a variable called **str** whose numeric value is less than **num**. Defined only numerically; a string value never matches. |
+| [**reading(str)**](../reading.md) | Succeed if one reading of the word has every value in **str**, such as "pos=verb vform=past". |
+| [**allreadings(str)**](../reading.md) | Succeed if every reading of the word has every value in **str**. |
 | [**varz(str)**](../varz.md) | Succeed if matched node has a variable called **str** with zero value (or lacks the variable altogether). |
 | [**debug()**](../debug.md) | Succeed unconditionally. Used to place a C++ breakpoint at a particular rule. |
 
