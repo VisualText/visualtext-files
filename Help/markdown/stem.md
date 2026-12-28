@@ -24,7 +24,17 @@ Returns a lowercase string.  If no stem is computed, returns the given string.
 
 ## Remarks
 
-Uses dictionary, morphological, and heuristic methods to compute the stem for a word.  Stems only nouns and verbs.  Assumes that the given string is a valid English word or name, limited to about 35 characters.
+Stems English nouns and verbs only: plurals, and verb forms such as **-s**, **-ed** and **-ing**. The given string should be a valid English word, up to 30 characters. A word the engine doesn't know is returned unchanged.
+
+Since engine 4.2.69, **stem** also handles:
+
+- doubled letters and dropped e's: `running` gives `run`, `hoping` gives `hope`
+- irregular forms: `went` gives `go`, `children` gives `child`
+- words that only look inflected: `sing`, `seed` and `news` are returned unchanged
+
+**stem** isn't told the part of speech. A form that is just as often a word of its own, such as `ground` or `rose`, is returned unchanged. To get a stem by part of speech, look the word up in a dictionary or knowledge base that has roots, such as `en-lemmas.kbb`.
+
+The irregular forms are in the engine's `data/words/en-stems.txt`, one `word stem` pair per line, and can be edited there.
 
 ## Example
 
