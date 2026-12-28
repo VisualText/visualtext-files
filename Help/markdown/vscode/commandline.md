@@ -11,6 +11,7 @@ prints the same list.
 ```
 nlp -ANA <analyzer> [-WORK <engine folder>] [options] <input> [<outdir>]
 nlp -ANA <analyzer> [-WORK <engine folder>] [options] -STDIN
+nlp -MORPH <file.att> <file-morph.kbb>
 nlp --help | --version
 ```
 
@@ -69,6 +70,7 @@ See [Compiling Analyzers](compiling.md) for building the libraries.
 
 | Switch | What it does |
 |---|---|
+| `-MORPH from to` | Convert an `.att` transducer to a [morphology file](../Morphology_Files.md#converting-to-and-from-att), or the other way, and exit. Runs no analyzer (engine 5.1.0). |
 | `--help` | Print the switches and exit. |
 | `--version` | Print the engine version, such as `4.2.51`, and exit. |
 
