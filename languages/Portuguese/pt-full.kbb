@@ -293733,7 +293733,8 @@ dictionary
   açaizeiros:
     m01: pos=s, raiz=açaizeiro, gen=m, num=p
   açama:
-    m01: pos=v, raiz=açamar, pes=3, num=s, tem=p
+    m01: pos=v, raiz=açamar, pes=2, num=s, tem=ia
+    m02: pos=v, raiz=açamar, pes=3, num=s, tem=p
   açamada:
     m01: pos=v, raiz=açamar, num=s, gen=f, tem=part
   açamadas:
@@ -555169,8 +555170,7 @@ dictionary
   decocções:
     m01: pos=s, raiz=decocção, gen=f, num=p
   decoerência:
-    m01: pos=s, gen=f, num=p
-    m02: pos=s, gen=f, num=s
+    m01: pos=s, gen=f, num=s
   decolagem:
     m01: pos=s, gen=f, num=s
   decolagems:
@@ -622794,7 +622794,8 @@ dictionary
   desaçaimáveis:
     m01: pos=v, raiz=desaçaimar, pes=2, num=p, tem=pi
   desaçama:
-    m01: pos=v, raiz=desaçamar, pes=3, num=s, tem=p
+    m01: pos=v, raiz=desaçamar, pes=2, num=s, tem=ia
+    m02: pos=v, raiz=desaçamar, pes=3, num=s, tem=p
   desaçamada:
     m01: pos=adj, raiz=desaçamado, gen=f, num=s
     m02: pos=v, raiz=desaçamar, num=s, gen=f, tem=part
@@ -844975,15 +844976,13 @@ dictionary
   embaixadas:
     m01: pos=s, raiz=embaixada, gen=f, num=p
   embaixador:
-    m01: pos=s, gen=m, num=p
-    m02: pos=s, gen=m, num=s
+    m01: pos=s, gen=m, num=s
   embaixadora:
     m01: pos=s, raiz=embaixador, gen=f, num=s
   embaixadoras:
     m01: pos=s, raiz=embaixador, gen=f, num=p
   embaixadores:
     m01: pos=s, raiz=embaixador, gen=m, num=p
-    m02: pos=s, raiz=embaixador, gen=m, num=s
   embaixatriz:
     m01: pos=s, raiz=embaixador, gen=f, num=s
   embaixatrizes:
@@ -1116521,6 +1116520,7 @@ dictionary
     m01: pos=adj, raiz=estagnícola, gen=c, num=p
   estai:
     m01: pos=s, gen=m, num=s
+    m02: pos=v, raiz=estar, pes=2, num=p, tem=ia
   estais:
     m01: pos=s, raiz=estai, gen=m, num=p
     m02: pos=v, raiz=estar, pes=2, num=p, tem=p
@@ -1120302,8 +1120302,6 @@ dictionary
     m01: pos=v, raiz=estar, pes=1, num=s, tem=ps
     m02: pos=v, raiz=estar, pes=3, num=s, tem=ia
     m03: pos=v, raiz=estar, pes=3, num=s, tem=ps
-  estejai:
-    m01: pos=v, raiz=estar, pes=2, num=p, tem=ia
   estejais:
     m01: pos=v, raiz=estar, pes=2, num=p, tem=ia
     m02: pos=v, raiz=estar, pes=2, num=p, tem=ps
@@ -1127164,7 +1127162,7 @@ dictionary
   estolhosos:
     m01: pos=adj, raiz=estolhoso, gen=m, num=p
   estolidez:
-    m01: pos=s, gen=f, num=p
+    m01: pos=s, gen=f, num=s
   estolão:
     m01: pos=s, gen=m, num=s
   estolões:
@@ -1260542,7 +1260540,7 @@ dictionary
   geradoiros:
     m01: pos=s, raiz=geradoiro, gen=m, num=p
   gerador:
-    m01: pos=adj, gen=m, num=p
+    m01: pos=adj, gen=m, num=s
     m02: pos=s, gen=m, num=s
   geradora:
     m01: pos=s, gen=f, num=s
@@ -1260551,7 +1260549,7 @@ dictionary
     m01: pos=s, raiz=gerador, gen=f, num=p
     m02: pos=s, raiz=geradora, gen=f, num=p
   geradores:
-    m01: pos=adj, raiz=gerador, gen=m, num=s
+    m01: pos=adj, raiz=gerador, gen=m, num=p
     m02: pos=s, raiz=gerador, gen=m, num=p
   gerados:
     m01: pos=adj, raiz=gerado, gen=m, num=p
@@ -1319512,13 +1319510,11 @@ dictionary
   imperado:
     m01: pos=v, raiz=imperar, num=s, gen=m, tem=part
   imperador:
-    m01: pos=adj, gen=m, num=p
-    m02: pos=s, gen=m, num=p
-    m03: pos=s, gen=m, num=s
+    m01: pos=adj, gen=m, num=s
+    m02: pos=s, gen=m, num=s
   imperadores:
-    m01: pos=adj, raiz=imperador, gen=m, num=s
+    m01: pos=adj, raiz=imperador, gen=m, num=p
     m02: pos=s, raiz=imperador, gen=m, num=p
-    m03: pos=s, raiz=imperador, gen=m, num=s
   imperados:
     m01: pos=v, raiz=imperar, num=p, gen=m, tem=part
   imperai:
@@ -1454956,8 +1454952,9 @@ dictionary
     m01: pos=v, raiz=mançupir, pes=2, num=s, tem=p
   mançupi:
     m01: pos=v, inf=1
-    m02: pos=v, raiz=mançupir, pes=3, num=s, tem=ip
-    m03: pos=v, raiz=upir, pes=1, num=s, tem=ip
+    m02: pos=v, raiz=mançupir, pes=2, num=p, tem=ia
+    m03: pos=v, raiz=mançupir, pes=3, num=s, tem=ip
+    m04: pos=v, raiz=upir, pes=1, num=s, tem=ip
     m04: pos=v, raiz=upir, pes=1, num=s, tem=pp
     m05: pos=v, raiz=upir, pes=2, num=p, tem=ia
     m06: pos=v, raiz=upir, pes=2, num=p, tem=p
@@ -1528427,7 +1528424,7 @@ dictionary
   negrotes:
     m01: pos=s, raiz=negrote, gen=m, num=p
   negrotim:
-    m01: pos=s, gen=m, num=p
+    m01: pos=s, gen=m, num=s
   negrozinho:
     m01: pos=adj, raiz=negro, gen=m, num=s
   negrozinhos:
@@ -1625373,7 +1625370,7 @@ dictionary
     m02: pos=s, gen=c, num=s
   petistas:
     m01: pos=adj, raiz=petista, gen=c, num=p
-    m02: pos=s, raiz=petista, gen=c, num=s
+    m02: pos=s, raiz=petista, gen=c, num=p
   petita:
     m01: pos=v, raiz=petitar, pes=2, num=s, tem=ia
     m02: pos=v, raiz=petitar, pes=3, num=s, tem=p
