@@ -104,6 +104,8 @@ Add **guess=1** to an ending, and it is also tried on words that nothing else kn
 
 *Instagramei* then gets the root *instagramar*, and its reading has **guess=1**. There must be at least two letters before the ending. Mark only endings that say what a word is. Many other words end in *-o*, so it is a bad one to guess by.
 
+Write **guess=lower** instead, and the ending is not tried on a word that has a capital letter (engine 5.1.1; before that it is the same as **guess=1**). In many languages such an unknown word is nearly always a name: *Fernando* is not a form of a verb *fernar*. Use **guess=1** for an ending that says enough even at the start of a sentence, and in a language like German, which writes every noun with a capital. The reading has **guess=1** either way.
+
 A class can be there only for guessing, with no words that use it.
 
 ## Weights

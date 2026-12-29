@@ -79,7 +79,7 @@ instagramou instagramar past 1
 
 What differs between the languages:
 
-- **Portuguese** marks special forms. **clitic=1** is a verb as written before *-lo* or *-la*, such as *cantamo*. **negative=1** is the command after *não* for *tu* and *vós*, such as *cantes*: [inflect](inflect.md) gives *canta* unless you ask for it. **degree=diminutive** is a word like *casinha*, **degree=superlative** one like *altíssimo*, and **degree=augmentative** one like *golaço*. It is the only one of the three that guesses at unknown words.
+- **Portuguese** marks special forms. **clitic=1** is a verb as written before *-lo* or *-la*, such as *cantamo*. **negative=1** is the command after *não* for *tu* and *vós*, such as *cantes*: [inflect](inflect.md) gives *canta* unless you ask for it. **degree=diminutive** is a word like *casinha*, **degree=superlative** one like *altíssimo*, and **degree=augmentative** one like *golaço*. It is the only one of the three that guesses at unknown words. From engine 5.1.1 it doesn't guess at a word with a capital letter, unless it ends in *-mente*, as most of them are names. To allow it, change **guess=lower** to **guess=1** in your copy. Adverbs in *-mente* are listed for every adjective of the file, so a few of them are words nobody uses.
 - **English** has no comparatives: *better* isn't linked to *good*.
 
 If the analyzer also has a dictionary that gives parts of speech, such as **pt-full.dict**, the words in it don't get readings from here.
@@ -136,7 +136,7 @@ write att pt-verbs-guess.att
 
 **?** is any letter. The tags have to be taken out of it, as they are symbols too.
 
-A guess is often wrong: this one turns any unknown word that ends in *am* into a verb. In a rule, `_xALPHA [reading="pos=verb guess=1"]` finds the guesses.
+A guess is often wrong: this one turns any unknown word that ends in *am* into a verb. In a rule, `_xALPHA [reading="pos=verb guess=1"]` finds the guesses. A path with the tag **+guess=lower** is not tried on a word that has a capital letter (engine 5.1.1), which leaves out most names. Its reading has **guess=1** too.
 
 ### Remarks on .att files
 

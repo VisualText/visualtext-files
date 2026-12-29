@@ -30,6 +30,7 @@ same way in June 2026; that script is not in this repository yet.
 `pt-morph.kbb` and `es-morph.kbb` hold the readings of `pt-full.kbb` (with
 `pt-verbs-extra.kbb`) and `es-full.kbb` as roots and classes of endings, with
 English attribute names. [`python/gen_morph.py`](python/gen_morph.py) makes them.
+It also makes adverbs in `-mente` from the Portuguese adjectives.
 The `guess-...` classes of `pt-morph.kbb` are rules from that script and are MIT.
 
 `pt-full.kbb` and `pt-full.dict` also carry verb readings that are not from
