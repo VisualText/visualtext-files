@@ -44,26 +44,26 @@ morphology
       m01: end=-
     noun-um: like=noun-e root=-um
       m01: end=-a number=plural
-    noun-a: pos=noun root=-
-      m01: end=- number=singular
-      m02: end=-e number=plural
-      m03: end=-s number=plural weight=1
     verb-e-2: like=verb-e root=-e
       m01: end=none vform=pres3sg tense=present person=3 number=singular
-    noun-um-2: pos=noun root=-um
-      m01: end=-um number=singular
-      m02: end=-a number=plural
-      m03: end=-ums number=plural weight=1
     noun-us: like=noun-e root=-us
       m01: end=-i number=plural
     prep-t: pos=prep root=-
       m01: end=-
+    noun-a: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-s number=plural
+      m03: end=-e number=plural weight=1
     noun-is: like=noun-e root=-is
       m01: end=-es number=plural
     verb-e-3: like=verb-g root=-
       m01: end=-s vform=pres3sg tense=present person=3 number=singular
     pro-e: pos=pro root=-
       m01: end=-
+    noun-um-2: pos=noun root=-um
+      m01: end=-um number=singular
+      m02: end=-ums number=plural
+      m03: end=-a number=plural weight=1
     verb-p: like=verb-t root=-
       m01: end=-ped vform=past tense=past
       m02: end=-ping vform=ger
@@ -82,10 +82,6 @@ morphology
       m01: end=-ged vform=past tense=past
       m02: end=-ging vform=ger
       m03: end=-ged vform=pastpart
-    noun-us-2: pos=noun root=-us
-      m01: end=-us number=singular
-      m02: end=-i number=plural
-      m03: end=-uses number=plural weight=1
     conj-r: pos=conj root=-
       m01: end=-
     verb-l: pos=verb root=-
@@ -96,13 +92,6 @@ morphology
       m05: end=-ing vform=ger
       m06: end=-ling vform=ger weight=1
       m07: end=-ed vform=pastpart
-    verb-o: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=-es vform=pres3sg tense=present person=3 number=singular weight=1
-      m04: end=-ed vform=past tense=past
-      m05: end=-ing vform=ger
-      m06: end=-ed vform=pastpart
     noun-s-4: pos=noun root=-
       m01: end=-s number=plural
     verb-l-2: pos=verb root=-
@@ -114,10 +103,21 @@ morphology
       m06: end=-ling vform=ger weight=1
       m07: end=-ed vform=pastpart
       m08: end=-led vform=pastpart weight=1
+    verb-o: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-s vform=pres3sg tense=present person=3 number=singular
+      m03: end=-es vform=pres3sg tense=present person=3 number=singular weight=1
+      m04: end=-ed vform=past tense=past
+      m05: end=-ing vform=ger
+      m06: end=-ed vform=pastpart
     noun-a-3: pos=noun root=-
       m01: end=- number=singular
-      m02: end=-ta number=plural
-      m03: end=-s number=plural weight=1
+      m02: end=-s number=plural
+      m03: end=-ta number=plural weight=1
+    noun-us-2: pos=noun root=-us
+      m01: end=-us number=singular
+      m02: end=-uses number=plural
+      m03: end=-i number=plural weight=1
     verb-e-4: like=verb-t root=-
       m01: end=-d vform=past tense=past
       m02: end=-d vform=pastpart
@@ -132,6 +132,10 @@ morphology
       m04: end=-ed vform=past tense=past
       m05: end=-ing vform=ger
       m06: end=-ed vform=pastpart
+    noun-um-3: pos=noun root=-um
+      m01: end=-um number=singular
+      m02: end=-a number=plural
+      m03: end=-ums number=plural weight=1
     verb-n: like=verb-t root=-
       m01: end=-ned vform=past tense=past
       m02: end=-ning vform=ger
@@ -142,18 +146,26 @@ morphology
       m03: end=-red vform=pastpart
     noun-o-2: pos=noun root=-o
       m01: end=-o number=singular
-      m02: end=-i number=plural
-      m03: end=-os number=plural weight=1
+      m02: end=-os number=plural
+      m03: end=-i number=plural weight=1
     noun-on: like=noun-e root=-on
       m01: end=-a number=plural
     verb-m: like=verb-t root=-
       m01: end=-med vform=past tense=past
       m02: end=-ming vform=ger
       m03: end=-med vform=pastpart
-    noun-on-2: pos=noun root=-on
-      m01: end=-on number=singular
-      m02: end=-a number=plural
-      m03: end=-ons number=plural weight=1
+    noun-a-4: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-e number=plural
+      m03: end=-s number=plural weight=1
+    noun-o-3: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-es number=plural
+      m03: end=-s number=plural weight=1
+    noun-us-3: pos=noun root=-us
+      m01: end=-us number=singular
+      m02: end=-i number=plural
+      m03: end=-uses number=plural weight=1
     verb-d: like=verb-t root=-
       m01: end=-ded vform=past tense=past
       m02: end=-ding vform=ger
@@ -164,44 +176,44 @@ morphology
       m01: end=-led vform=past tense=past
       m02: end=-ling vform=ger
       m03: end=-led vform=pastpart
-    noun-u: pos=noun root=-
-      m01: end=- number=singular
-      m02: end=-x number=plural
-      m03: end=-s number=plural weight=1
-    noun-f: pos=noun root=-f
-      m01: end=-f number=singular
-      m02: end=-ves number=plural
-      m03: end=-fs number=plural weight=1
     noun-fe: like=noun-e root=-fe
       m01: end=-ves number=plural
-    noun-x: pos=noun root=-x
-      m01: end=-x number=singular
-      m02: end=-ces number=plural
-      m03: end=-xes number=plural weight=1
     verb-y-2: like=verb-g root=-y
       m01: end=-ies vform=pres3sg tense=present person=3 number=singular
-    noun-f-2: like=noun-e root=-f
+    noun-f: like=noun-e root=-f
       m01: end=-ves number=plural
     verb-y-3: like=verb-d-2 root=-y
       m01: end=-ies vform=pres3sg tense=present person=3 number=singular
     verb-y-4: like=verb-y root=-y
       m01: end=none vform=pres3sg tense=present person=3 number=singular
+    noun-on-2: pos=noun root=-on
+      m01: end=-on number=singular
+      m02: end=-a number=plural
+      m03: end=-ons number=plural weight=1
     verb-h-2: like=verb-d-2 root=-
       m01: end=-es vform=pres3sg tense=present person=3 number=singular
     verb-h-3: like=verb-g root=-
       m01: end=-es vform=pres3sg tense=present person=3 number=singular
-    noun-s-5: pos=noun root=-
+    noun-f-2: pos=noun root=-f
+      m01: end=-f number=singular
+      m02: end=-ves number=plural
+      m03: end=-fs number=plural weight=1
+    noun-u: pos=noun root=-
       m01: end=- number=singular
-      m02: end=-es number=plural
-      m03: end=-s number=plural weight=1
-    noun-o-3: like=noun-e root=-o
+      m02: end=-s number=plural
+      m03: end=-x number=plural weight=1
+    noun-o-4: like=noun-e root=-o
       m01: end=-i number=plural
+    noun-x: pos=noun root=-x
+      m01: end=-x number=singular
+      m02: end=-xes number=plural
+      m03: end=-ces number=plural weight=1
     verb-d-3: like=verb-t root=-
       m01: end=none vform=base tense=present
     noun-r: pos=noun root=-
       m01: end=- number=singular
-      m02: end=-i number=plural
-      m03: end=-s number=plural weight=1
+      m02: end=-s number=plural
+      m03: end=-i number=plural weight=1
     verb-t-3: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -214,21 +226,14 @@ morphology
     verb-d-4: like=verb-t root=-
       m01: end=- vform=past tense=past
       m02: end=- vform=pastpart
-    verb-e-6: pos=verb root=-e
-      m01: end=-e vform=base tense=present
-      m02: end=-es vform=pres3sg tense=present person=3 number=singular
-      m03: end=-ed vform=past tense=past
-      m04: end=-ing vform=ger
-      m05: end=-eing vform=ger weight=1
-      m06: end=-ed vform=pastpart
-    noun-n: pos=noun root=-
-      m01: end=- number=singular
-      m02: end=-im number=plural
-      m03: end=-s number=plural weight=1
-    noun-ex: pos=noun root=-ex
-      m01: end=-ex number=singular
-      m02: end=-ices number=plural
-      m03: end=-exes number=plural weight=1
+    noun-on-3: pos=noun root=-on
+      m01: end=-on number=singular
+      m02: end=-ons number=plural
+      m03: end=-a number=plural weight=1
+    noun-a-5: pos=noun root=-a
+      m01: end=-a number=singular
+      m02: end=-as number=plural
+      m03: end=-e number=plural weight=1
     verb-r-2: like=verb-t root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
     verb-w: pos=verb root=-
@@ -243,15 +248,7 @@ morphology
     verb-y-5: like=verb-t root=-y
       m01: end=-id vform=past tense=past
       m02: end=-id vform=pastpart
-    noun-an-2: pos=noun root=-an
-      m01: end=-an number=singular
-      m02: end=-en number=plural
-      m03: end=-ans number=plural weight=1
-    noun-is-2: pos=noun root=-is
-      m01: end=-is number=singular
-      m02: end=-es number=plural
-      m03: end=-ises number=plural weight=1
-    noun-s-6: like=noun-e root=-s
+    noun-s-5: like=noun-e root=-s
       m01: end=-des number=plural
     noun-x-2: like=noun-e root=-x
       m01: end=-ces number=plural
@@ -269,11 +266,15 @@ morphology
     verb-ake: like=verb-e root=-ake
       m01: end=-ook vform=past tense=past
       m02: end=-aken vform=pastpart
+    noun-n: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-s number=plural
+      m03: end=-im number=plural weight=1
     noun-en: pos=noun root=-en
       m01: end=-en number=singular
-      m02: end=-ina number=plural
-      m03: end=-ens number=plural weight=1
-    noun-ex-2: like=noun-e root=-ex
+      m02: end=-ens number=plural
+      m03: end=-ina number=plural weight=1
+    noun-ex: like=noun-e root=-ex
       m01: end=-ices number=plural
     noun-y-2: pos=noun root=-y
       m01: end=-y number=singular
@@ -283,16 +284,43 @@ morphology
       m01: end=-ked vform=past tense=past
       m02: end=-king vform=ger
       m03: end=-ked vform=pastpart
-    noun-a-4: like=noun-e root=-
+    verb-e-6: pos=verb root=-e
+      m01: end=-e vform=base tense=present
+      m02: end=-es vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ed vform=past tense=past
+      m04: end=-ing vform=ger
+      m05: end=-eing vform=ger weight=1
+      m06: end=-ed vform=pastpart
+    noun-a-6: like=noun-e root=-
       m01: end=-ta number=plural
-    noun-u-2: like=noun-e root=-
+    noun-u-2: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-x number=plural
+      m03: end=-s number=plural weight=1
+    noun-u-3: like=noun-e root=-
       m01: end=-x number=plural
+    noun-is-2: pos=noun root=-is
+      m01: end=-is number=singular
+      m02: end=-es number=plural
+      m03: end=-ises number=plural weight=1
     noun-n-2: pos=noun root=-n
       m01: end=-n number=singular
-      m02: end=- number=plural
-      m03: end=-ns number=plural weight=1
-    noun-s-7: like=noun-e root=-s
+      m02: end=-ns number=plural
+      m03: end=- number=plural weight=1
+    noun-s-6: like=noun-e root=-s
       m01: end=-i number=plural
+    noun-s-7: pos=noun root=-s
+      m01: end=-s number=singular
+      m02: end=-ses number=plural
+      m03: end=-des number=plural weight=1
+    noun-x-3: pos=noun root=-x
+      m01: end=-x number=singular
+      m02: end=-ces number=plural
+      m03: end=-xes number=plural weight=1
+    noun-x-4: pos=noun root=-x
+      m01: end=-x number=singular
+      m02: end=-xes number=plural
+      m03: end=-ges number=plural weight=1
     verb-p-2: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -304,43 +332,31 @@ morphology
       m01: end=none vform=ger
     verb-r-3: like=verb-t root=-
       m01: end=none vform=ger
-    verb-d-5: pos=verb root=-d
-      m01: end=-d vform=base tense=present
-      m02: end=-ds vform=pres3sg tense=present person=3 number=singular
-      m03: end=-ded vform=past tense=past
-      m04: end=-t vform=past tense=past weight=1
-      m05: end=-ding vform=ger
-      m06: end=-ded vform=pastpart
-      m07: end=-t vform=pastpart weight=1
     verb-ow: like=verb-t root=-ow
       m01: end=-ew vform=past tense=past
       m02: end=-own vform=pastpart
-    noun-a-5: pos=noun root=-a
-      m01: end=-a number=singular
-      m02: end=-e number=plural
-      m03: end=-as number=plural weight=1
     noun-en-2: like=noun-e root=-en
       m01: end=-ina number=plural
-    noun-fe-2: pos=noun root=-fe
-      m01: end=-fe number=singular
-      m02: end=-ves number=plural
-      m03: end=-fes number=plural weight=1
-    noun-um-3: pos=noun root=-um
-      m01: end=-um number=singular
-      m02: end=-ums number=plural
-      m03: end=-a number=plural weight=1
+    noun-ex-2: pos=noun root=-ex
+      m01: end=-ex number=singular
+      m02: end=-exes number=plural
+      m03: end=-ices number=plural weight=1
+    noun-f-3: pos=noun root=-f
+      m01: end=-f number=singular
+      m02: end=-fs number=plural
+      m03: end=-ves number=plural weight=1
     verb-g-3: like=verb-g-2 root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
     verb-y-6: like=verb-g root=-
       m01: end=-ing vform=ger
-    verb-t-6: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=- vform=past tense=past
-      m04: end=-ted vform=past tense=past weight=1
-      m05: end=-ting vform=ger
-      m06: end=- vform=pastpart
-      m07: end=-ted vform=pastpart weight=1
+    verb-d-5: pos=verb root=-d
+      m01: end=-d vform=base tense=present
+      m02: end=-ds vform=pres3sg tense=present person=3 number=singular
+      m03: end=-t vform=past tense=past
+      m04: end=-ded vform=past tense=past weight=1
+      m05: end=-ding vform=ger
+      m06: end=-t vform=pastpart
+      m07: end=-ded vform=pastpart weight=1
     verb-ep: like=verb-t root=-ep
       m01: end=-pt vform=past tense=past
       m02: end=-pt vform=pastpart
@@ -349,23 +365,19 @@ morphology
       m02: end=-itten vform=pastpart
     noun-z: like=noun-e root=-
       m01: end=-im number=plural
-    noun-a-6: like=noun-e root=-a
+    noun-a-7: like=noun-e root=-a
       m01: end=-e number=plural
+    noun-an-2: pos=noun root=-an
+      m01: end=-an number=singular
+      m02: end=-en number=plural
+      m03: end=-ans number=plural weight=1
     noun-e-2: pos=noun root=-e
       m01: end=-e number=singular
-      m02: end=-i number=plural
-      m03: end=-es number=plural weight=1
+      m02: end=-es number=plural
+      m03: end=-i number=plural weight=1
     noun-ouse: like=noun-e root=-ouse
       m01: end=-ice number=plural
-    noun-s-8: pos=noun root=-s
-      m01: end=-s number=singular
-      m02: end=-des number=plural
-      m03: end=-ses number=plural weight=1
-    noun-x-3: pos=noun root=-x
-      m01: end=-x number=singular
-      m02: end=-ges number=plural
-      m03: end=-xes number=plural weight=1
-    verb-t-7: pos=verb root=-
+    verb-t-6: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
       m03: end=-ed vform=past tense=past
@@ -373,12 +385,27 @@ morphology
       m05: end=-ing vform=ger
       m06: end=-ting vform=ger weight=1
       m07: end=-ed vform=pastpart
+    verb-o-2: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-es vform=pres3sg tense=present person=3 number=singular
+      m03: end=-s vform=pres3sg tense=present person=3 number=singular weight=1
+      m04: end=-ed vform=past tense=past
+      m05: end=-ing vform=ger
+      m06: end=-ed vform=pastpart
     verb-m-2: like=verb-m root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
     verb-n-2: like=verb-n root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
     verb-p-3: like=verb-p root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
+    verb-t-7: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-s vform=pres3sg tense=present person=3 number=singular
+      m03: end=- vform=past tense=past
+      m04: end=-ted vform=past tense=past weight=1
+      m05: end=-ting vform=ger
+      m06: end=- vform=pastpart
+      m07: end=-ted vform=pastpart weight=1
     verb-t-8: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -386,6 +413,14 @@ morphology
       m04: end=-ted vform=past tense=past
       m05: end=-ting vform=ger
       m06: end=-ted vform=pastpart
+    verb-d-6: pos=verb root=-d
+      m01: end=-d vform=base tense=present
+      m02: end=-ds vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ded vform=past tense=past
+      m04: end=-t vform=past tense=past weight=1
+      m05: end=-ding vform=ger
+      m06: end=-ded vform=pastpart
+      m07: end=-t vform=pastpart weight=1
     verb-go: like=verb-h root=-go
       m01: end=-went vform=past tense=past
       m02: end=-gone vform=pastpart
@@ -397,38 +432,45 @@ morphology
       m02: end=-ung vform=pastpart
     det-e: pos=det root=-
       m01: end=-
-    noun-u-3: pos=noun root=-
-      m01: end=- number=singular
-      m02: end=-a number=plural
-      m03: end=-s number=plural weight=1
     noun-d: like=noun-e root=-
       m01: end=-ren number=plural
-    noun-a-7: pos=noun root=-a
-      m01: end=-a number=singular
-      m02: end=-as number=plural
-      m03: end=-e number=plural weight=1
+    noun-u-4: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-s number=plural
+      m03: end=-a number=plural weight=1
+    noun-a-8: pos=noun root=-
+      m01: end=-s number=plural
+      m02: end=-e number=plural weight=1
+    noun-an-3: pos=noun root=-an
+      m01: end=-an number=singular
+      m02: end=-ans number=plural
+      m03: end=-en number=plural weight=1
+    noun-ex-3: pos=noun root=-ex
+      m01: end=-ex number=singular
+      m02: end=-ices number=plural
+      m03: end=-exes number=plural weight=1
+    noun-fe-2: pos=noun root=-fe
+      m01: end=-fe number=singular
+      m02: end=-ves number=plural
+      m03: end=-fes number=plural weight=1
+    noun-is-3: pos=noun root=-is
+      m01: end=-is number=singular
+      m02: end=-ises number=plural
+      m03: end=-es number=plural weight=1
     noun-ooth: like=noun-e root=-ooth
       m01: end=-eeth number=plural
     prefix-l: pos=prefix root=-
       m01: end=-
     verb-b-2: like=verb-b root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
-    verb-t-9: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=- vform=past tense=past
-      m04: end=-ed vform=past tense=past weight=1
-      m05: end=-ing vform=ger
-      m06: end=- vform=pastpart
-      m07: end=-ed vform=pastpart weight=1
     verb-n-3: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=-t vform=past tense=past
-      m04: end=-ed vform=past tense=past weight=1
+      m03: end=-ed vform=past tense=past
+      m04: end=-t vform=past tense=past weight=1
       m05: end=-ing vform=ger
-      m06: end=-t vform=pastpart
-      m07: end=-ed vform=pastpart weight=1
+      m06: end=-ed vform=pastpart
+      m07: end=-t vform=pastpart weight=1
     verb-m-3: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -452,11 +494,11 @@ morphology
       m04: end=-ned vform=past tense=past
       m05: end=-ning vform=ger
       m06: end=-ned vform=pastpart
-    verb-t-10: like=verb-e-3 root=-
+    verb-t-9: like=verb-e-3 root=-
       m01: end=-ting vform=ger
     verb-s-2: like=verb-d-3 root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
-    verb-t-11: pos=verb root=-
+    verb-t-10: pos=verb root=-
       m01: end=-s vform=pres3sg tense=present person=3 number=singular
     verb-and: like=verb-t root=-and
       m01: end=-ood vform=past tense=past
@@ -464,17 +506,16 @@ morphology
     verb-aw: like=verb-t root=-aw
       m01: end=-ew vform=past tense=past
       m02: end=-awn vform=pastpart
-    verb-d-6: pos=verb root=-d
-      m01: end=-d vform=base tense=present
-      m02: end=-ds vform=pres3sg tense=present person=3 number=singular
-      m03: end=-t vform=past tense=past
-      m04: end=-ded vform=past tense=past weight=1
-      m05: end=-ding vform=ger
-      m06: end=-t vform=pastpart
-      m07: end=-ded vform=pastpart weight=1
     verb-d-7: like=verb-t root=-d
       m01: end=-t vform=past tense=past
       m02: end=-t vform=pastpart
+    verb-e-8: pos=verb root=-e
+      m01: end=-e vform=base tense=present
+      m02: end=-es vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ed vform=past tense=past
+      m04: end=-eing vform=ger
+      m05: end=-ing vform=ger weight=1
+      m06: end=-ed vform=pastpart
     verb-ear: like=verb-t root=-ear
       m01: end=-ore vform=past tense=past
       m02: end=-orn vform=pastpart
@@ -489,30 +530,27 @@ morphology
       m02: end=-idden vform=pastpart
     verb-ie: like=verb-e root=-ie
       m01: end=-ying vform=ger
-    verb-o-2: like=verb-h root=-o
+    verb-o-3: like=verb-h root=-o
       m01: end=-id vform=past tense=past
       m02: end=-one vform=pastpart
-    noun-a-8: pos=noun root=-
-      m01: end=-e number=plural
-      m02: end=-s number=plural weight=1
     noun-d-2: like=noun-e root=-
       m01: end=-er number=plural
     noun-a-9: like=noun-e root=-
       m01: end=-i number=plural
     noun-e-3: pos=noun root=-
       m01: end=- number=singular
-      m02: end=-n number=plural
-      m03: end=-s number=plural weight=1
+      m02: end=-s number=plural
+      m03: end=-n number=plural weight=1
     noun-ah: pos=noun root=-ah
       m01: end=-ah number=singular
-      m02: end=-oth number=plural
-      m03: end=-ahs number=plural weight=1
+      m02: end=-ahs number=plural
+      m03: end=-oth number=plural weight=1
     noun-e-4: like=noun-e root=-e
       m01: end=-i number=plural
-    noun-o-4: pos=noun root=-o
+    noun-o-5: pos=noun root=-o
       m01: end=-o number=singular
-      m02: end=- number=plural
-      m03: end=-os number=plural weight=1
+      m02: end=-os number=plural
+      m03: end=- number=plural weight=1
     noun-oot: pos=noun root=-oot
       m01: end=-oot number=singular
       m02: end=-eet number=plural
@@ -549,23 +587,21 @@ morphology
       m05: end=-ling vform=ger weight=1
       m06: end=-ed vform=pastpart
       m07: end=-led vform=pastpart weight=1
-    verb-p-4: pos=verb root=-
+    verb-t-11: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-s vform=pres3sg tense=present person=3 number=singular
+      m03: end=- vform=past tense=past
+      m04: end=-ed vform=past tense=past weight=1
+      m05: end=-ing vform=ger
+      m06: end=- vform=pastpart
+      m07: end=-ed vform=pastpart weight=1
+    verb-n-5: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
       m03: end=-ed vform=past tense=past
-      m04: end=-ped vform=past tense=past weight=1
+      m04: end=-t vform=past tense=past weight=1
       m05: end=-ing vform=ger
-      m06: end=-ping vform=ger weight=1
-      m07: end=-ed vform=pastpart
-      m08: end=-ped vform=pastpart weight=1
-    verb-p-5: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=-ed vform=past tense=past
-      m04: end=-ped vform=past tense=past weight=1
-      m05: end=-ing vform=ger
-      m06: end=-ping vform=ger weight=1
-      m07: end=-ed vform=pastpart
+      m06: end=-ed vform=pastpart
     verb-t-12: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -580,13 +616,6 @@ morphology
       m04: end=-ing vform=ger
       m05: end=-ed vform=pastpart
       m06: end=-n vform=pastpart weight=1
-    verb-n-5: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=-t vform=past tense=past
-      m04: end=-ed vform=past tense=past weight=1
-      m05: end=-ing vform=ger
-      m06: end=-ed vform=pastpart
     verb-l-5: like=verb-t root=-
       m01: end=-t vform=past tense=past
       m02: end=-t vform=pastpart
@@ -596,26 +625,26 @@ morphology
       m01: end=none vform=ger
     verb-h-4: like=verb-h root=-
       m01: end=none vform=ger
-    verb-ad: pos=verb root=-ad
-      m01: end=-ad vform=base tense=present
-      m02: end=-ads vform=pres3sg tense=present person=3 number=singular
-      m03: end=-d vform=past tense=past
-      m04: end=-aded vform=past tense=past weight=1
-      m05: end=-ading vform=ger
-      m06: end=-d vform=pastpart
-      m07: end=-aded vform=pastpart weight=1
-    verb-e-8: pos=verb root=-e
+    verb-e-9: pos=verb root=-e
       m01: end=-e vform=base tense=present
       m02: end=-es vform=pres3sg tense=present person=3 number=singular
       m03: end=-ed vform=past tense=past
       m04: end=-ing vform=ger
       m05: end=-ed vform=pastpart
       m06: end=-en vform=pastpart weight=1
-    verb-e-9: like=verb-e-3 root=-e
+    verb-e-10: like=verb-e-3 root=-e
       m01: end=-ing vform=ger
     verb-eak: like=verb-t root=-eak
       m01: end=-oke vform=past tense=past
       m02: end=-oken vform=pastpart
+    verb-ind-2: pos=verb root=-ind
+      m01: end=-ind vform=base tense=present
+      m02: end=-inds vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ound vform=past tense=past
+      m04: end=-inded vform=past tense=past weight=1
+      m05: end=-inding vform=ger
+      m06: end=-ound vform=pastpart
+      m07: end=-inded vform=pastpart weight=1
     verb-ing-2: pos=verb root=-ing
       m01: end=-ing vform=base tense=present
       m02: end=-ings vform=pres3sg tense=present person=3 number=singular
@@ -639,11 +668,11 @@ morphology
     verb-l-7: pos=verb root=-l
       m01: end=-l vform=base tense=present
       m02: end=-ls vform=pres3sg tense=present person=3 number=singular
-      m03: end=-t vform=past tense=past
-      m04: end=-led vform=past tense=past weight=1
+      m03: end=-led vform=past tense=past
+      m04: end=-t vform=past tense=past weight=1
       m05: end=-ling vform=ger
-      m06: end=-t vform=pastpart
-      m07: end=-led vform=pastpart weight=1
+      m06: end=-led vform=pastpart
+      m07: end=-t vform=pastpart weight=1
     verb-old: like=verb-t root=-old
       m01: end=-eld vform=past tense=past
       m02: end=-eld vform=pastpart
@@ -663,22 +692,34 @@ morphology
       m02: end=-s number=plural weight=1
     noun-v: like=noun-e root=-
       m01: end=-a number=plural
-    noun-d-3: pos=noun root=-
-      m01: end=- number=singular
-      m02: end=-ae number=plural
-      m03: end=-s number=plural weight=1
-    noun-t: pos=noun root=-
-      m01: end=- number=singular
-      m02: end=-en number=plural
-      m03: end=-s number=plural weight=1
-    noun-s-9: pos=noun root=-
+    noun-s-8: pos=noun root=-
       m01: end=-es number=plural
       m02: end=-s number=plural weight=1
+    noun-s-9: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-es number=plural
+      m03: end=-ses number=plural weight=1
+    noun-y-3: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-im number=plural
+      m03: end=-s number=plural weight=1
     noun-e-6: like=noun-e root=-
       m01: end=-n number=plural
-    noun-o-5: pos=noun root=-
+    noun-d-3: pos=noun root=-
       m01: end=- number=singular
-      m02: end=-nes number=plural
+      m02: end=-s number=plural
+      m03: end=-ae number=plural weight=1
+    noun-t: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-s number=plural
+      m03: end=-en number=plural weight=1
+    noun-o-6: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-s number=plural
+      m03: end=-nes number=plural weight=1
+    noun-a-10: pos=noun root=-
+      m01: end=- number=singular
+      m02: end=-ta number=plural
       m03: end=-s number=plural weight=1
     noun-z-2: pos=noun root=-
       m01: end=- number=singular
@@ -688,65 +729,67 @@ morphology
       m01: end=-oth number=plural
     noun-ar: pos=noun root=-ar
       m01: end=-ar number=singular
-      m02: end=-roth number=plural
-      m03: end=-ars number=plural weight=1
-    noun-e-7: pos=noun root=-e
-      m01: end=-e number=singular
-      m02: end=-ae number=plural
-      m03: end=-es number=plural weight=1
-    noun-e-8: like=noun-e root=-e
+      m02: end=-ars number=plural
+      m03: end=-roth number=plural weight=1
+    noun-e-7: like=noun-e root=-e
       m01: end=-ia number=plural
     noun-eder: pos=noun root=-eder
       m01: end=-eder number=singular
-      m02: end=-adarim number=plural
-      m03: end=-eders number=plural weight=1
+      m02: end=-eders number=plural
+      m03: end=-adarim number=plural weight=1
     noun-en-3: pos=noun root=-en
-      m01: end=-ina number=plural
-      m02: end=-ens number=plural weight=1
-    noun-ff: pos=noun root=-ff
-      m01: end=-ff number=singular
-      m02: end=-ves number=plural
-      m03: end=-ffs number=plural weight=1
+      m01: end=-ens number=plural
+      m02: end=-ina number=plural weight=1
+    noun-en-4: pos=noun root=-en
+      m01: end=-en number=singular
+      m02: end=-ens number=plural
+      m03: end=-ines number=plural weight=1
+    noun-fe-3: pos=noun root=-fe
+      m01: end=-fe number=singular
+      m02: end=-fes number=plural
+      m03: end=-ves number=plural weight=1
     noun-i: like=noun-e root=-i
       m01: end=- number=plural
-    noun-is-3: pos=noun root=-is
-      m01: end=-is number=singular
-      m02: end=-ises number=plural
-      m03: end=-es number=plural weight=1
     noun-ny: pos=noun root=-ny
       m01: end=-ny number=singular
-      m02: end=-ce number=plural
-      m03: end=-nies number=plural weight=1
-    noun-o-6: pos=noun root=-o
+      m02: end=-nies number=plural
+      m03: end=-ce number=plural weight=1
+    noun-o-7: pos=noun root=-o
       m01: end=-o number=singular
-      m02: end=-ines number=plural
-      m03: end=-os number=plural weight=1
+      m02: end=-os number=plural
+      m03: end=-ines number=plural weight=1
+      m04: end=-oes number=plural weight=1
+    noun-o-8: pos=noun root=-o
+      m01: end=-o number=singular
+      m02: end=-os number=plural
+      m03: end=-ines number=plural weight=1
     noun-oot-2: like=noun-e root=-oot
       m01: end=-eet number=plural
     noun-ouse-2: pos=noun root=-ouse
       m01: end=-ouse number=singular
       m02: end=-ice number=plural
       m03: end=-ouses number=plural weight=1
-    noun-s-10: pos=noun root=-s
-      m01: end=-s number=singular
-      m02: end=-ses number=plural
-      m03: end=-des number=plural weight=1
-    noun-s-11: like=noun-e root=-s
+    noun-s-10: like=noun-e root=-s
       m01: end=-tes number=plural
-    noun-s-12: like=noun-e root=-s
+    noun-s-11: like=noun-e root=-s
       m01: end=-tia number=plural
     noun-ut: pos=noun root=-ut
       m01: end=-ut number=singular
-      m02: end=-ita number=plural
-      m03: end=-uts number=plural weight=1
-    noun-x-4: like=noun-e root=-x
+      m02: end=-uts number=plural
+      m03: end=-ita number=plural weight=1
+    noun-x-5: like=noun-e root=-x
       m01: end=-ges number=plural
-    noun-x-5: pos=noun root=-x
-      m01: end=-x number=singular
-      m02: end=-xes number=plural
-      m03: end=-ges number=plural weight=1
     verb-d-9: like=verb-d root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
+    verb-c-2: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-s vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ed vform=past tense=past
+      m04: end=-ked vform=past tense=past weight=1
+      m05: end=-ing vform=ger
+      m06: end=-king vform=ger weight=1
+      m07: end=-ed vform=pastpart
+      m08: end=-ked vform=pastpart weight=1
     verb-l-8: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-ing vform=ger
@@ -767,6 +810,15 @@ morphology
       m06: end=-ning vform=ger weight=1
       m07: end=-ed vform=pastpart
       m08: end=-ned vform=pastpart weight=1
+    verb-p-4: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-s vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ed vform=past tense=past
+      m04: end=-ped vform=past tense=past weight=1
+      m05: end=-ing vform=ger
+      m06: end=-ping vform=ger weight=1
+      m07: end=-ed vform=pastpart
+      m08: end=-ped vform=pastpart weight=1
     verb-t-13: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -776,15 +828,6 @@ morphology
       m06: end=-ed vform=pastpart
     verb-t-14: like=verb-d-4 root=-
       m01: end=-en vform=pastpart
-    verb-c-2: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-s vform=pres3sg tense=present person=3 number=singular
-      m03: end=-ked vform=past tense=past
-      m04: end=-ed vform=past tense=past weight=1
-      m05: end=-king vform=ger
-      m06: end=-ing vform=ger weight=1
-      m07: end=-ked vform=pastpart
-      m08: end=-ed vform=pastpart weight=1
     verb-c-3: like=verb-c root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
     verb-l-10: like=verb-l-3 root=-
@@ -808,6 +851,14 @@ morphology
       m06: end=-ning vform=ger
       m07: end=-ned vform=pastpart
       m08: end=-ed vform=pastpart weight=1
+    verb-p-5: pos=verb root=-
+      m01: end=- vform=base tense=present
+      m02: end=-s vform=pres3sg tense=present person=3 number=singular
+      m03: end=-ped vform=past tense=past
+      m04: end=-ed vform=past tense=past weight=1
+      m05: end=-ping vform=ger
+      m06: end=-ing vform=ger weight=1
+      m07: end=-ed vform=pastpart
     verb-p-6: pos=verb root=-
       m01: end=- vform=base tense=present
       m02: end=-s vform=pres3sg tense=present person=3 number=singular
@@ -818,19 +869,12 @@ morphology
       m07: end=-ing vform=ger weight=1
       m08: end=-ped vform=pastpart
       m09: end=-ed vform=pastpart weight=1
-    verb-s-3: pos=verb root=-
-      m01: end=- vform=base tense=present
-      m02: end=-ses vform=pres3sg tense=present person=3 number=singular
-      m03: end=-es vform=pres3sg tense=present person=3 number=singular weight=1
-      m04: end=-sed vform=past tense=past
-      m05: end=-sing vform=ger
-      m06: end=-sed vform=pastpart
     verb-z: like=verb-g root=-
       m01: end=-zes vform=pres3sg tense=present person=3 number=singular
       m02: end=-zed vform=past tense=past
       m03: end=-zing vform=ger
       m04: end=-zed vform=pastpart
-    verb-e-10: like=verb-e-7 root=-
+    verb-e-11: like=verb-e-7 root=-
       m01: end=none vform=pres3sg tense=present person=3 number=singular
     verb-d-10: like=verb-d root=-
       m01: end=none vform=ger
@@ -838,6 +882,14 @@ morphology
       m01: end=none vform=ger
     verb-t-15: like=verb-t-5 root=-
       m01: end=none vform=ger
+    verb-ad: pos=verb root=-ad
+      m01: end=-ad vform=base tense=present
+      m02: end=-ads vform=pres3sg tense=present person=3 number=singular
+      m03: end=-aded vform=past tense=past
+      m04: end=-d vform=past tense=past weight=1
+      m05: end=-ading vform=ger
+      m06: end=-aded vform=pastpart
+      m07: end=-d vform=pastpart weight=1
     verb-ake-2: pos=verb root=-ake
       m01: end=-ake vform=base tense=present
       m02: end=-akes vform=pres3sg tense=present person=3 number=singular
@@ -848,17 +900,17 @@ morphology
       m07: end=-aked vform=pastpart weight=1
     verb-all: like=verb-t-14 root=-all
       m01: end=-ell vform=past tense=past
-    verb-e-11: pos=verb root=-e
+    verb-e-12: pos=verb root=-e
       m01: end=-e vform=base tense=present
       m02: end=-es vform=pres3sg tense=present person=3 number=singular
       m03: end=- vform=past tense=past
       m04: end=-ing vform=ger
       m05: end=- vform=pastpart
       m06: end=-den vform=pastpart weight=1
-    verb-e-12: like=verb-e root=-e
+    verb-e-13: like=verb-e root=-e
       m01: end=- vform=past tense=past
       m02: end=-ten vform=pastpart
-    verb-e-13: pos=verb root=-e
+    verb-e-14: pos=verb root=-e
       m01: end=-e vform=base tense=present
       m02: end=-es vform=pres3sg tense=present person=3 number=singular
       m03: end=-ed vform=past tense=past
@@ -866,14 +918,14 @@ morphology
       m05: end=-ing vform=ger
       m06: end=-ed vform=pastpart
       m07: end=-eed vform=pastpart weight=1
-    verb-e-14: pos=verb root=-e
+    verb-e-15: pos=verb root=-e
       m01: end=-e vform=base tense=present
       m02: end=-es vform=pres3sg tense=present person=3 number=singular
       m03: end=-ed vform=past tense=past
       m04: end=-ing vform=ger
       m05: end=-en vform=pastpart
       m06: end=-ed vform=pastpart weight=1
-    verb-e-15: like=verb-e-2 root=-e
+    verb-e-16: like=verb-e-2 root=-e
       m01: end=none vform=base tense=present
     verb-each: like=verb-h root=-each
       m01: end=-aught vform=past tense=past
@@ -881,6 +933,14 @@ morphology
     verb-ear-2: like=verb-ear root=-ear
       m01: end=-orne vform=pastpart
     verb-eave: pos=verb root=-eave
+      m01: end=-eave vform=base tense=present
+      m02: end=-eaves vform=pres3sg tense=present person=3 number=singular
+      m03: end=-eaved vform=past tense=past
+      m04: end=-ove vform=past tense=past weight=1
+      m05: end=-eaving vform=ger
+      m06: end=-eaved vform=pastpart
+      m07: end=-ove vform=pastpart weight=1
+    verb-eave-2: pos=verb root=-eave
       m01: end=-eave vform=base tense=present
       m02: end=-eaves vform=pres3sg tense=present person=3 number=singular
       m03: end=-ove vform=past tense=past
@@ -926,14 +986,6 @@ morphology
     verb-ight: like=verb-t root=-ight
       m01: end=-ought vform=past tense=past
       m02: end=-ought vform=pastpart
-    verb-ind-2: pos=verb root=-ind
-      m01: end=-ind vform=base tense=present
-      m02: end=-inds vform=pres3sg tense=present person=3 number=singular
-      m03: end=-inded vform=past tense=past
-      m04: end=-ound vform=past tense=past weight=1
-      m05: end=-inding vform=ger
-      m06: end=-inded vform=pastpart
-      m07: end=-ound vform=pastpart weight=1
     verb-ine: pos=verb root=-ine
       m01: end=-ine vform=base tense=present
       m02: end=-ines vform=pres3sg tense=present person=3 number=singular
@@ -952,16 +1004,6 @@ morphology
     verb-ise: like=verb-e root=-ise
       m01: end=-ose vform=past tense=past
       m02: end=-isen vform=pastpart
-    verb-it: pos=verb root=-it
-      m01: end=-it vform=base tense=present
-      m02: end=-its vform=pres3sg tense=present person=3 number=singular
-      m03: end=-it vform=past tense=past
-      m04: end=-at vform=past tense=past weight=1
-      m05: end=-itted vform=past tense=past weight=1
-      m06: end=-itting vform=ger
-      m07: end=-it vform=pastpart
-      m08: end=-at vform=pastpart weight=1
-      m09: end=-itted vform=pastpart weight=1
     verb-ive-2: pos=verb root=-ive
       m01: end=-ive vform=base tense=present
       m02: end=-ives vform=pres3sg tense=present person=3 number=singular
@@ -970,6 +1012,13 @@ morphology
       m05: end=-iving vform=ger
       m06: end=-iven vform=pastpart
       m07: end=-ived vform=pastpart weight=1
+    verb-o-4: pos=verb root=-o
+      m01: end=-o vform=base tense=present
+      m02: end=-oes vform=pres3sg tense=present person=3 number=singular
+      m03: end=-os vform=pres3sg tense=present person=3 number=singular weight=1
+      m04: end=-id vform=past tense=past
+      m05: end=-oing vform=ger
+      m06: end=-one vform=pastpart
     verb-othe: pos=verb root=-othe
       m01: end=-othe vform=base tense=present
       m02: end=-othes vform=pres3sg tense=present person=3 number=singular
@@ -987,7 +1036,7 @@ morphology
     aal: class=noun-e
     aalii: class=noun-e
     aardvark: class=noun-e
-    aardwolf: class=noun-f-2
+    aardwolf: class=noun-f
     aargh: class=int-h
     aarrgh: class=int-h
     aarrghh: class=int-h
@@ -1147,7 +1196,7 @@ morphology
     abnormals: class=noun-s
     abo: class=noun-e
     aboard: class=adv-y class=prep-t
-    abode: class=noun-e class=verb-e-15
+    abode: class=noun-e class=verb-e-16
     abohm: class=noun-e
     aboideau: class=noun-u
     aboil: class=adj-d
@@ -1582,7 +1631,7 @@ morphology
     acescent: class=noun-e
     aceta: class=noun-s
     acetabular: class=adj-d
-    acetabulum: class=noun-um-2
+    acetabulum: class=noun-um-3
     acetal: class=noun-e
     acetaldehyde: class=noun-e
     acetamid: class=noun-e
@@ -3681,7 +3730,7 @@ morphology
     amnesty: class=noun-y class=verb-y
     amnic: class=adj-d
     amniocentesis: class=noun-is
-    amnion: class=noun-on-2
+    amnion: class=noun-on-3
     amnionic: class=adj-d
     amniote: class=noun-e
     amniotic: class=adj-d
@@ -3704,7 +3753,7 @@ morphology
     amorality: class=noun-y
     amorally: class=adv-y
     amoretto: class=noun-o-2
-    amorino: class=noun-o-3
+    amorino: class=noun-o-4
     amorist: class=noun-e
     amoristic: class=adj-d
     amoroso: class=noun-s class=adv-y
@@ -3764,7 +3813,7 @@ morphology
     amphitheatric: class=adj-d
     amphitheatrical: class=adj-d
     amphitheatrically: class=adv-y
-    amphora: class=noun-a
+    amphora: class=noun-a-4
     amphoral: class=adj-d
     amphoteric: class=adj-d
     ampicillin: class=noun-e
@@ -3848,7 +3897,7 @@ morphology
     anaclitic: class=adj-d
     anacoluthic: class=adj-d
     anacoluthically: class=adv-y
-    anacoluthon: class=noun-on-2
+    anacoluthon: class=noun-on-3
     anaconda: class=noun-e
     anacreontic: class=noun-e
     anacrusis: class=noun-is
@@ -4324,7 +4373,7 @@ morphology
     annulet: class=noun-e
     annulment: class=noun-e
     annulose: class=adj-d
-    annulus: class=noun-us-2
+    annulus: class=noun-us-3
     annunciate: class=verb-e
     annunciation: class=noun-e
     annunciator: class=noun-e
@@ -4414,8 +4463,8 @@ morphology
       m02: form=antes pos=verb vform=pres3sg tense=present person=3 number=singular
       m03: form=anteed pos=verb vform=past tense=past
       m04: form=anted pos=verb vform=past tense=past weight=1
-      m05: form=anting pos=verb vform=ger
-      m06: form=anteing pos=verb vform=ger weight=1
+      m05: form=anteing pos=verb vform=ger
+      m06: form=anting pos=verb vform=ger weight=1
       m07: form=anteed pos=verb vform=pastpart
       m08: form=anted pos=verb vform=pastpart weight=1
     anteater: class=noun-e
@@ -4432,8 +4481,8 @@ morphology
     antediluvian: class=noun-e class=adj-d
     antefix:
       m01: form=antefix pos=noun number=singular
-      m02: form=antefixa pos=noun number=plural
-      m03: form=antefixes pos=noun number=plural weight=1
+      m02: form=antefixes pos=noun number=plural
+      m03: form=antefixa pos=noun number=plural weight=1
     antelope: class=noun-e
     antemortem: class=adj-d
     antenatal: class=adj-d
@@ -4959,7 +5008,7 @@ morphology
     antisepsis: class=noun-s
     antiseptic: class=noun-e class=adj-d
     antiseptically: class=adv-y
-    antiserum: class=noun-um-2
+    antiserum: class=noun-um-3
     antisex: class=noun-s
     antisexist: class=noun-e
     antisexual: class=noun-s
@@ -5070,7 +5119,7 @@ morphology
     antral: class=adj-d
     antre: class=noun-e
     antrorse: class=adj-d
-    antrum: class=noun-um-2
+    antrum: class=noun-um-3
     antsier: class=adj-d
     antsiest: class=adj-d
     antsy: class=adj-d
@@ -5148,7 +5197,7 @@ morphology
     apery: class=noun-y
     apetalous: class=adj-d
     apetaly: class=noun-y
-    apex: class=noun-ex
+    apex: class=noun-ex-2
     aphaereses: class=noun-s
     aphaeresis: class=noun-s
     aphaeretic: class=adj-d
@@ -5168,7 +5217,7 @@ morphology
     aphetically: class=adv-y
     aphid: class=noun-e
     aphidian: class=noun-e
-    aphis: class=noun-s-6
+    aphis: class=noun-s-5
     apholate: class=noun-e
     aphonia: class=noun-e
     aphonic: class=adj-d
@@ -5372,7 +5421,7 @@ morphology
     appendicitides: class=noun-s
     appendicitis: class=noun-s-2
     appendicular: class=adj-d
-    appendix: class=noun-x
+    appendix: class=noun-x-3
     apperceive: class=verb-e
     apperception: class=noun-e
     apperceptive: class=adj-d
@@ -5512,7 +5561,7 @@ morphology
     aprotic: class=adj-d
     apse: class=noun-e
     apsidal: class=adj-d
-    apsis: class=noun-s-6
+    apsis: class=noun-s-5
     apt: class=adj-d
     apter: class=adj-d
     apteral: class=adj-d
@@ -5632,7 +5681,7 @@ morphology
     arcadian: class=noun-e class=adj-d
     arcading: class=noun-e
     arcane: class=adj-d
-    arcanum: class=noun-um-2
+    arcanum: class=noun-um-3
     arcature: class=noun-e
     arccosine: class=noun-e
     arced: class=adj-d
@@ -6076,7 +6125,7 @@ morphology
     arugola: class=noun-e
     arugula: class=noun-e
     arum: class=noun-e
-    aruspex: class=noun-ex-2
+    aruspex: class=noun-ex
     arval: class=adj-d
     arvo: class=noun-e
     aryl: class=noun-e
@@ -6501,7 +6550,7 @@ morphology
     asynchrony: class=noun-y
     asyndetic: class=adj-d
     asyndetically: class=adv-y
-    asyndeton: class=noun-on-2
+    asyndeton: class=noun-on-3
     at: class=prep-t
     atabal: class=noun-e
     atabrine: class=noun-s
@@ -6613,7 +6662,7 @@ morphology
     atrial: class=adj-d
     atrioventricular: class=adj-d
     atrip: class=adj-d
-    atrium: class=noun-um-2
+    atrium: class=noun-um-3
     atrocious: class=adj-d
     atrociously: class=adv-y
     atrociousness: class=noun-s-2
@@ -6836,7 +6885,7 @@ morphology
     auscultatory: class=adj-d
     ausform: class=verb-t
     auslander: class=noun-e
-    auspex: class=noun-ex-2
+    auspex: class=noun-ex
     auspice: class=noun-s
     auspicious: class=adj-d
     auspiciously: class=adv-y
@@ -7210,7 +7259,7 @@ morphology
     axially: class=adv-y
     axil: class=noun-e
     axile: class=adj-d
-    axilla: class=noun-a
+    axilla: class=noun-a-4
     axillar: class=noun-e
     axillaries: class=adj-d
     axillary: class=adj-d
@@ -7322,7 +7371,7 @@ morphology
     babyhood: class=noun-e
     babyish: class=adj-d
     babysat: class=verb-g
-    babysit: class=verb-t-10
+    babysit: class=verb-t-9
     babysitter: class=noun-e
     babysitting: class=noun-s
     bacalao: class=noun-e
@@ -7358,7 +7407,7 @@ morphology
     backbench: class=noun-s-2
     backbencher: class=noun-e
     backbend: class=noun-e
-    backbite: class=verb-e-12
+    backbite: class=verb-e-13
     backbiter: class=noun-e
     backbitings: class=noun-s
     backblock: class=noun-e
@@ -7427,7 +7476,7 @@ morphology
     backside: class=noun-e
     backslap: class=verb-p
     backslapper: class=noun-e
-    backslide: class=verb-e-11
+    backslide: class=verb-e-12
     backslider: class=noun-e
     backsliding: class=noun-s
     backspace: class=verb-e
@@ -7735,7 +7784,7 @@ morphology
     bandana: class=noun-e
     bandanna: class=noun-e
     bandbox: class=noun-s-2
-    bandeau: class=noun-u
+    bandeau: class=noun-u-2
     banded: class=adj-d
     bander: class=noun-e
     banderilla: class=noun-e
@@ -7748,8 +7797,8 @@ morphology
     banding: class=noun-s
     bandit:
       m01: form=bandit pos=noun number=singular
-      m02: form=banditti pos=noun number=plural
-      m03: form=bandits pos=noun number=plural weight=1
+      m02: form=bandits pos=noun number=plural
+      m03: form=banditti pos=noun number=plural weight=1
     banditry: class=noun-y
     bandleader: class=noun-e
     bandmaster: class=noun-e
@@ -8142,7 +8191,7 @@ morphology
     bastile: class=noun-e
     bastille: class=noun-e
     bastinade: class=noun-e
-    bastinado: class=noun-s-2 class=verb-o
+    bastinado: class=noun-s-2 class=verb-o-2
     basting: class=noun-e
     bastion: class=noun-e
     bastioned: class=adj-d
@@ -8151,7 +8200,7 @@ morphology
     batch: class=noun-s-2 class=verb-h
     batcher: class=noun-e
     bate: class=verb-e
-    bateau: class=noun-u-2
+    bateau: class=noun-u-3
     bated: class=adj-d
     batfish: class=noun-s-2
     batfowl: class=verb-t
@@ -8259,7 +8308,7 @@ morphology
     bayard: class=noun-e
     bayberry: class=noun-y
     bayman: class=noun-an
-    bayonet: class=noun-e class=verb-t-7
+    bayonet: class=noun-e class=verb-t-6
     bayou: class=noun-e
     baywood: class=noun-e
     bazaar: class=noun-e
@@ -8547,7 +8596,7 @@ morphology
     beechiest: class=adj-d
     beechnut: class=noun-e
     beechy: class=adj-d
-    beef: class=verb-t class=noun-f
+    beef: class=verb-t class=noun-f-3
     beefalo: class=noun-o
     beefcake: class=noun-e
     beefeater: class=noun-e
@@ -8636,7 +8685,7 @@ morphology
       m02: form=begun pos=verb vform=pastpart
     beginner: class=noun-e
     beginning: class=noun-e class=adj-d
-    begird: class=verb-d-5
+    begird: class=verb-d-6
     begirdle: class=verb-e
     beglad: class=noun-e
     begladded: class=verb-g
@@ -8668,7 +8717,7 @@ morphology
     beguine: class=noun-e
     begulf: class=verb-t
     begum: class=noun-e
-    behalf: class=noun-f-2
+    behalf: class=noun-f
     behave: class=verb-e
     behaved: class=adj-d
     behaver: class=noun-e
@@ -8878,7 +8927,7 @@ morphology
     beneficiary: class=adj-d class=noun-y
     beneficiate: class=verb-e
     beneficiation: class=noun-e
-    benefit: class=noun-e class=verb-t-7
+    benefit: class=noun-e class=verb-t-6
     benefiter: class=noun-e
     benempt: class=verb-s-2
       m01: form=none pos=verb vform=ger
@@ -9034,7 +9083,7 @@ morphology
     besnow: class=verb-t
     besom: class=noun-e
     besoothe: class=verb-e
-    besot: class=verb-t-10
+    besot: class=verb-t-9
     besotted: class=adj-d
     bespake: class=verb-g
     bespangled: class=adj-d
@@ -9066,8 +9115,8 @@ morphology
       m01: form=bestride pos=verb vform=base tense=present
       m02: form=bestrides pos=verb vform=pres3sg tense=present person=3 number=singular
       m03: form=bestriding pos=verb vform=ger
-      m04: form=bestrid pos=verb vform=pastpart
-      m05: form=bestridden pos=verb vform=pastpart weight=1
+      m04: form=bestridden pos=verb vform=pastpart
+      m05: form=bestrid pos=verb vform=pastpart weight=1
       m06: form=bestrode pos=verb vform=pastpart weight=1
     bestrow: class=verb-t
     bestrown: class=verb-g
@@ -9076,7 +9125,7 @@ morphology
     bestudded: class=verb-g
     bestudding: class=verb-g
     beswarm: class=verb-t
-    bet: class=noun-e class=verb-t-6
+    bet: class=noun-e class=verb-t-7
     beta: class=noun-e
     betaine: class=noun-e
     betake: class=verb-ake
@@ -9386,7 +9435,7 @@ morphology
     bihourly: class=adv-y
     bijection: class=noun-e
     bijective: class=adj-d
-    bijou: class=adj-d class=noun-u
+    bijou: class=adj-d class=noun-u-2
     bijouterie: class=noun-e
     bijugate: class=adj-d
     bijugous: class=adj-d
@@ -9510,7 +9559,7 @@ morphology
     bindle: class=noun-e
     bindweed: class=noun-e
     bine: class=noun-e
-    binge: class=noun-e class=verb-e-6
+    binge: class=noun-e class=verb-e-8
     binger: class=noun-e
     bingo: class=noun-e
     binit: class=noun-e
@@ -9822,7 +9871,7 @@ morphology
     bitchily: class=adv-y
     bitchiness: class=noun-s-2
     bitchy: class=adj-d
-    bite: class=noun-e class=verb-e-12
+    bite: class=noun-e class=verb-e-13
     biteable: class=adj-d
     biter: class=noun-e class=adj-d
     bitewing: class=noun-e
@@ -10093,8 +10142,8 @@ morphology
     bless:
       m01: form=bless pos=verb vform=base tense=present
       m02: form=blesses pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=blest pos=verb vform=past tense=past
-      m04: form=blessed pos=verb vform=past tense=past weight=1
+      m03: form=blessed pos=verb vform=past tense=past
+      m04: form=blest pos=verb vform=past tense=past weight=1
       m05: form=blessing pos=verb vform=ger
       m06: form=blessed pos=verb vform=pastpart
     blessed: class=adj-d
@@ -10727,7 +10776,7 @@ morphology
     bookrest: class=noun-e
     bookseller: class=noun-e
     bookselling: class=noun-e
-    bookshelf: class=noun-f-2
+    bookshelf: class=noun-f
     bookshop: class=noun-e
     bookstall: class=noun-e
     bookstore: class=noun-e
@@ -10801,7 +10850,7 @@ morphology
     bordel: class=noun-e
     bordello: class=noun-e
     border: class=noun-e class=verb-t
-    bordereau: class=noun-u-2
+    bordereau: class=noun-u-3
     bordered: class=adj-d
     borderer: class=noun-e
     bordering: class=adj-d
@@ -11103,7 +11152,7 @@ morphology
     bracelet: class=noun-e
     bracer: class=noun-e
     bracero: class=noun-e
-    brach: class=noun-s-5
+    brach: class=noun-o-3
     brachet: class=noun-e
     brachial: class=adj-d
     brachials: class=noun-s
@@ -11403,7 +11452,7 @@ morphology
     breezily: class=adv-y
     breeziness: class=noun-s-2
     breezy: class=adj-d
-    bregma: class=noun-a-4
+    bregma: class=noun-a-6
     bregmate: class=noun-s
     bremsstrahlung: class=noun-e
     bren: class=noun-e
@@ -11711,8 +11760,8 @@ morphology
     brothel: class=noun-e
     brother: class=verb-r-2
       m01: form=brother pos=noun number=singular
-      m02: form=brethren pos=noun number=plural
-      m03: form=brothers pos=noun number=plural weight=1
+      m02: form=brothers pos=noun number=plural
+      m03: form=brethren pos=noun number=plural weight=1
     brotherhood: class=noun-e
     brotherliness: class=noun-s-2
     brotherly: class=adj-d class=adv-y
@@ -11905,7 +11954,7 @@ morphology
     budworm: class=noun-e
     buff: class=noun-e class=adj-d class=verb-t
     buffable: class=adj-d
-    buffalo: class=noun-o class=verb-o
+    buffalo: class=noun-o-3 class=verb-o-2
     buffaloberry: class=noun-y
     buffer: class=noun-e class=adj-d class=verb-t
     buffet: class=noun-e class=verb-t
@@ -11943,7 +11992,7 @@ morphology
     buhlwork: class=noun-e
     buhr: class=noun-e
     buhrstone: class=noun-e
-    build: class=noun-e class=verb-d-6
+    build: class=noun-e class=verb-d-5
     buildable: class=adj-d
     builder: class=noun-e
     building: class=noun-e class=adj-d
@@ -12228,7 +12277,7 @@ morphology
     burrstone: class=noun-e
     burry: class=adj-d
     burs: class=noun-s-3
-    bursa: class=noun-a
+    bursa: class=noun-a-4
     bursal: class=adj-d
     bursar: class=noun-e
     bursary: class=noun-y
@@ -12237,7 +12286,7 @@ morphology
     burseed: class=noun-e
     bursera: class=noun-s
     bursitis: class=noun-s-2
-    burst: class=noun-e class=adj-d class=verb-t-9
+    burst: class=noun-e class=adj-d class=verb-t-11
     burster: class=noun-e class=adj-d
     bursting: class=adj-d
     burstone: class=noun-e
@@ -12246,10 +12295,7 @@ morphology
     burweed: class=noun-e
     bury: class=verb-y
     burying: class=noun-s
-    bus: class=verb-h
-      m01: form=bus pos=noun number=singular
-      m02: form=buses pos=noun number=plural
-      m03: form=busses pos=noun number=plural weight=1
+    bus: class=verb-h class=noun-s-9
     busbar: class=noun-e
     busboy: class=noun-e
     busby: class=noun-y
@@ -12300,7 +12346,14 @@ morphology
     busman: class=noun-an
     buss: class=noun-s class=verb-h
     bussings: class=noun-s
-    bust: class=noun-e class=adj-d class=verb-t-9
+    bust: class=noun-e class=adj-d
+      m01: form=bust pos=verb vform=base tense=present
+      m02: form=busts pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=busted pos=verb vform=past tense=past
+      m04: form=bust pos=verb vform=past tense=past weight=1
+      m05: form=busting pos=verb vform=ger
+      m06: form=busted pos=verb vform=pastpart
+      m07: form=bust pos=verb vform=pastpart weight=1
     bustard: class=noun-e
     busted: class=adj-d
     buster: class=noun-e class=adj-d
@@ -12536,7 +12589,7 @@ morphology
     cacophonously: class=adv-y
     cacophony: class=noun-y
     cactoid: class=noun-s
-    cactus: class=noun-us-2
+    cactus: class=noun-us-3
     cacuminal: class=adj-d
     cad: class=noun-o
     cadaster: class=noun-e
@@ -12710,7 +12763,7 @@ morphology
     calculational: class=adj-d
     calculator: class=noun-e
     calculous: class=adj-d
-    calculus: class=noun-us-2
+    calculus: class=noun-us-3
     caldaria: class=noun-s
     caldera: class=noun-e
     caldron: class=noun-e
@@ -12728,7 +12781,7 @@ morphology
     calendula: class=noun-e
     calenture: class=noun-e
     calesa: class=noun-e
-    calf: class=noun-f
+    calf: class=noun-f-2
     calflike: class=adj-d
     calfskin: class=noun-e
     caliber: class=noun-e
@@ -12857,7 +12910,7 @@ morphology
     camailed: class=adj-d
     camaraderie: class=noun-e
     camarilla: class=noun-e
-    camas: class=noun-s-5
+    camas: class=noun-o-3
     camass: class=noun-s-3
     camber: class=noun-e class=verb-t
     cambial: class=adj-d
@@ -12973,7 +13026,7 @@ morphology
     cancroid: class=noun-e class=adj-d
     candela: class=noun-e
     candelabra: class=noun-s-4
-    candelabrum: class=noun-um-2
+    candelabrum: class=noun-um-3
     candent: class=adj-d
     candescence: class=noun-e
     candescent: class=adj-d
@@ -13231,7 +13284,7 @@ morphology
     cappings: class=noun-s
     cappuccino: class=noun-e
     capric: class=adj-d
-    capriccio: class=noun-o-4
+    capriccio: class=noun-o-5
     caprice: class=noun-e
     capricious: class=adj-d
     capriciously: class=adv-y
@@ -13787,7 +13840,7 @@ morphology
     castrate: class=noun-e class=verb-e
     castrated: class=adj-d
     castration: class=noun-e
-    castrato: class=noun-o-3
+    castrato: class=noun-o-4
     castrator: class=noun-e
     castratory: class=adj-d
     casual: class=adj-d
@@ -14005,7 +14058,7 @@ morphology
     caudally: class=adv-y
     caudate: class=noun-e class=adj-d
     caudated: class=adj-d
-    caudex: class=noun-ex
+    caudex: class=noun-ex-3
     caudillismo: class=noun-e
     caudillo: class=noun-e
     caudle: class=noun-e
@@ -14331,7 +14384,7 @@ morphology
     ceratin: class=noun-e
     ceratoid: class=noun-s
     ceratopsian: class=noun-e
-    cercaria: class=noun-a
+    cercaria: class=noun-a-4
     cercarial: class=adj-d
     cerci: class=noun-s-4
     cercis: class=noun-s-3
@@ -14764,7 +14817,7 @@ morphology
     chatbot: class=noun-e
     chatchka: class=noun-e
     chatchke: class=noun-e
-    chateau: class=noun-u
+    chateau: class=noun-u-2
     chateaubriand: class=noun-e
     chatelain: class=noun-e
     chatelaine: class=noun-e
@@ -14900,7 +14953,7 @@ morphology
     cheffed: class=verb-g
     cheffing: class=verb-g
     chegoe: class=noun-e
-    chela: class=noun-a
+    chela: class=noun-a-4
     chelatable: class=adj-d
     chelate: class=noun-e class=adj-d class=verb-e
     chelated: class=adj-d
@@ -15058,12 +15111,12 @@ morphology
     chide:
       m01: form=chide pos=verb vform=base tense=present
       m02: form=chides pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=chid pos=verb vform=past tense=past
-      m04: form=chided pos=verb vform=past tense=past weight=1
+      m03: form=chided pos=verb vform=past tense=past
+      m04: form=chid pos=verb vform=past tense=past weight=1
       m05: form=chiding pos=verb vform=ger
-      m06: form=chid pos=verb vform=pastpart
-      m07: form=chidden pos=verb vform=pastpart weight=1
-      m08: form=chided pos=verb vform=pastpart weight=1
+      m06: form=chided pos=verb vform=pastpart
+      m07: form=chid pos=verb vform=pastpart weight=1
+      m08: form=chidden pos=verb vform=pastpart weight=1
     chider: class=noun-e
     chiding: class=noun-s
     chief: class=noun-e class=adj-d
@@ -15285,7 +15338,7 @@ morphology
     chlamydiae: class=noun-s
     chlamydial: class=adj-d
     chlamydospore: class=noun-e
-    chlamys: class=noun-s-8
+    chlamys: class=noun-s-7
     chloasma: class=noun-s
     chloasmata: class=noun-s
     chloracne: class=noun-e
@@ -15549,7 +15602,7 @@ morphology
     chromolithography: class=noun-y
     chromomere: class=noun-e
     chromomeric: class=adj-d
-    chromonema: class=noun-a-4
+    chromonema: class=noun-a-6
     chromonematic: class=adj-d
     chromophil: class=noun-s
     chromophobe: class=noun-s
@@ -15594,7 +15647,7 @@ morphology
     chronon: class=noun-e
     chronotherapy: class=noun-y
     chrysalid: class=noun-e
-    chrysalis: class=noun-s-10
+    chrysalis: class=noun-s-7
     chrysanthemum: class=noun-e
     chrysarobin: class=noun-e
     chrysoberyl: class=noun-e
@@ -15714,7 +15767,7 @@ morphology
     cicala: class=noun-a-5
     cicatrice: class=noun-s
     cicatricial: class=adj-d
-    cicatrix: class=noun-x
+    cicatrix: class=noun-x-3
     cicatrization: class=noun-e
     cicatrize: class=verb-e
     cicely: class=noun-y
@@ -15742,7 +15795,7 @@ morphology
     cilium: class=noun-um
     cimbalom: class=noun-e
     cimetidine: class=noun-e
-    cimex: class=noun-ex-2
+    cimex: class=noun-ex
     cinch: class=noun-s-2 class=verb-h
     cinchona: class=noun-e
     cinchonine: class=noun-e
@@ -16204,9 +16257,9 @@ morphology
       m04: form=cleft pos=verb vform=past tense=past weight=1
       m05: form=clove pos=verb vform=past tense=past weight=1
       m06: form=cleaving pos=verb vform=ger
-      m07: form=cloven pos=verb vform=pastpart
-      m08: form=cleaved pos=verb vform=pastpart weight=1
-      m09: form=cleft pos=verb vform=pastpart weight=1
+      m07: form=cleaved pos=verb vform=pastpart
+      m08: form=cleft pos=verb vform=pastpart weight=1
+      m09: form=cloven pos=verb vform=pastpart weight=1
     cleaver: class=noun-e
     cleek: class=verb-t
     clef: class=noun-e
@@ -16471,7 +16524,7 @@ morphology
     clove: class=noun-e
     cloven: class=adj-d
     clover: class=noun-e
-    cloverleaf: class=noun-f
+    cloverleaf: class=noun-f-2
     clowder: class=noun-e
     clown: class=noun-e class=verb-t
     clownery: class=noun-y
@@ -16707,7 +16760,7 @@ morphology
     coccous: class=adj-d
     coccus: class=noun-us
     coccygeal: class=adj-d
-    coccyx: class=noun-x-3
+    coccyx: class=noun-x-4
     cochair: class=verb-t
     cochairman: class=noun-an
     cochairperson: class=noun-e
@@ -16715,7 +16768,7 @@ morphology
     cochampion: class=noun-e
     cochin: class=noun-e
     cochineal: class=noun-e
-    cochlea: class=noun-a
+    cochlea: class=noun-a-4
     cochlear: class=adj-d
     cocinera: class=noun-e
     cock: class=noun-e class=verb-t
@@ -16823,7 +16876,7 @@ morphology
     codetermination: class=noun-e
     codevelop: class=verb-t
     codeveloper: class=noun-e
-    codex: class=noun-ex-2
+    codex: class=noun-ex
     codfish: class=noun-s-2
     codger: class=noun-e
     codicil: class=noun-e
@@ -17222,7 +17275,7 @@ morphology
     colloquially: class=adv-y
     colloquials: class=noun-s
     colloquist: class=noun-e
-    colloquium: class=noun-um-2
+    colloquium: class=noun-um-3
     colloquy: class=noun-y
     collotype: class=noun-e
     collude: class=verb-e
@@ -17247,9 +17300,9 @@ morphology
     cologned: class=adj-d
     colon:
       m01: form=colon pos=noun number=singular
-      m02: form=cola pos=noun number=plural
-      m03: form=colones pos=noun number=plural weight=1
-      m04: form=colons pos=noun number=plural weight=1
+      m02: form=colons pos=noun number=plural
+      m03: form=cola pos=noun number=plural weight=1
+      m04: form=colones pos=noun number=plural weight=1
     colone: class=noun-s
     colonel: class=noun-e
     colonelcy: class=noun-y
@@ -17312,7 +17365,7 @@ morphology
     colossal: class=adj-d
     colossally: class=adv-y
     colosseum: class=noun-e
-    colossus: class=noun-us-2
+    colossus: class=noun-us-3
     colostomy: class=noun-y
     colostral: class=adj-d
     colostrum: class=noun-e
@@ -17370,7 +17423,7 @@ morphology
     comatose: class=adj-d
     comatula: class=noun-a-2
     comb: class=noun-e class=verb-o
-    combat: class=noun-e class=verb-t-7
+    combat: class=noun-e class=verb-t-6
     combatant: class=noun-e class=adj-d
     combater: class=noun-e
     combative: class=adj-d
@@ -17407,7 +17460,7 @@ morphology
     comedic: class=adj-d
     comedically: class=adv-y
     comedienne: class=noun-e
-    comedo: class=noun-o-5
+    comedo: class=noun-o-6
     comedown: class=noun-e
     comedy: class=noun-y
     comelier: class=adj-d
@@ -17975,7 +18028,7 @@ morphology
     concessioner: class=noun-e
     concessive: class=adj-d
     concessively: class=adv-y
-    conch: class=noun-s-5
+    conch: class=noun-o-3
     concha: class=noun-a-2
     conchal: class=adj-d
     conchie: class=noun-s
@@ -18157,7 +18210,7 @@ morphology
     conferred: class=adj-d
     conferrence: class=noun-e
     conferrer: class=noun-e
-    conferva: class=noun-a
+    conferva: class=noun-a-4
     confess: class=verb-h
     confessable: class=adj-d
     confessed: class=adj-d
@@ -18555,7 +18608,7 @@ morphology
     consonantal: class=adj-d
     consonantly: class=adv-y
     consort: class=noun-e class=verb-t
-    consortium: class=noun-um-2
+    consortium: class=noun-um-3
     conspecific: class=adj-d
     conspecifics: class=adj-d
     conspectus: class=noun-s-2
@@ -18778,7 +18831,7 @@ morphology
     continuous: class=adj-d
     continuously: class=adv-y
     continuousness: class=noun-s-2
-    continuum: class=noun-um-2
+    continuum: class=noun-um-3
     conto: class=noun-e
     contort: class=verb-t
     contorted: class=adj-d
@@ -19263,7 +19316,7 @@ morphology
     coresident: class=noun-e
     coresidential: class=adj-d
     corespondent: class=noun-e
-    corf: class=noun-f-2
+    corf: class=noun-f
     corgi: class=noun-e
     coriaceous: class=adj-d
     coriander: class=noun-e
@@ -19330,10 +19383,7 @@ morphology
     cornrow: class=verb-t
     cornstalk: class=noun-e
     cornstarch: class=noun-s-2
-    cornu:
-      m01: form=cornu pos=noun number=singular
-      m02: form=cornus pos=noun number=plural
-      m03: form=cornua pos=noun number=plural weight=1
+    cornu: class=noun-u-4
     cornual: class=adj-d
     cornucopia: class=noun-e
     cornucopian: class=adj-d class=noun-s
@@ -19477,7 +19527,7 @@ morphology
     corsetry: class=noun-y
     corslet: class=noun-e
     cortege: class=noun-e
-    cortex: class=noun-ex
+    cortex: class=noun-ex-3
     cortical: class=adj-d
     cortically: class=adv-y
     corticoid: class=noun-e
@@ -19514,7 +19564,7 @@ morphology
     coryphee: class=noun-e
     coryza: class=noun-e
     coryzal: class=adj-d
-    cos: class=conj-r class=noun-s-5
+    cos: class=conj-r class=noun-o-3
     coscript: class=verb-t
     cosec: class=noun-e
     cosecant: class=noun-e
@@ -19574,7 +19624,7 @@ morphology
     cosponsorship: class=noun-e
     cossack: class=noun-e
     cosset: class=verb-t
-    cost: class=noun-e class=verb-t-9
+    cost: class=noun-e class=verb-t-11
     costa: class=noun-a-2
     costal: class=adj-d
     costar: class=noun-e
@@ -19959,7 +20009,7 @@ morphology
     cousinly: class=adj-d
     cousinry: class=noun-y
     cousinship: class=noun-e
-    couteau: class=noun-u-2
+    couteau: class=noun-u-3
     couter: class=noun-e
     couth: class=adj-d
     couther: class=adj-d
@@ -20636,7 +20686,7 @@ morphology
     crosscountry: class=adj-d class=adv-y
     crosscourt: class=adj-d class=adv-y
     crosscurrent: class=noun-e
-    crosscut: class=noun-e class=adj-d class=verb-t-10
+    crosscut: class=noun-e class=adj-d class=verb-t-9
     crosscuttings: class=noun-s
     crosse: class=noun-s
     crossed: class=adj-d
@@ -20801,8 +20851,8 @@ morphology
     crural: class=adj-d
     crus:
       m01: form=crus pos=noun number=singular
-      m02: form=crura pos=noun number=plural
-      m03: form=cruses pos=noun number=plural weight=1
+      m02: form=cruses pos=noun number=plural
+      m03: form=crura pos=noun number=plural weight=1
     crusade: class=noun-e class=verb-e
     crusader: class=noun-e
     crusado: class=noun-o
@@ -20977,7 +21027,7 @@ morphology
     cudgel: class=noun-e class=verb-l
     cudgeler: class=noun-e
     cudweed: class=noun-e
-    cue: class=noun-e class=verb-e-6
+    cue: class=noun-e class=verb-e-8
     cuesta: class=noun-e
     cuff: class=noun-e class=verb-t
     cuffed: class=adj-d
@@ -20995,7 +21045,7 @@ morphology
     cuke: class=noun-e
     culch: class=noun-s-2
     culet: class=noun-e
-    culex: class=noun-ex-2
+    culex: class=noun-ex
     culicid: class=noun-e
     culicine: class=noun-e
     culinarian: class=noun-e
@@ -21077,7 +21127,7 @@ morphology
     cumulatively: class=adv-y
     cumulativeness: class=noun-s-2
     cumuliform: class=adj-d
-    cumulonimbus: class=noun-us-2
+    cumulonimbus: class=noun-us-3
     cumulous: class=adj-d
     cumulus: class=noun-us
     cunctation: class=noun-e
@@ -21230,7 +21280,7 @@ morphology
     currentness: class=noun-s-2
     curricle: class=noun-e
     curricular: class=adj-d
-    curriculum: class=noun-um-2
+    curriculum: class=noun-um-3
     currie: class=verb-g
     currier: class=noun-e
     curriery: class=noun-y
@@ -21346,7 +21396,7 @@ morphology
     customize: class=verb-e
     customizer: class=noun-e
     customshouse: class=noun-e
-    custos: class=noun-s-6
+    custos: class=noun-s-5
     custumal: class=noun-e
     cut: class=noun-e class=adj-d
       m01: form=cut pos=verb vform=base tense=present
@@ -21383,7 +21433,7 @@ morphology
     cutinise: class=verb-e
     cutinize: class=verb-e
     cutis: class=noun-is-3
-    cutlas: class=noun-s-5
+    cutlas: class=noun-o-3
     cutlass: class=noun-s-3
     cutler: class=noun-e
     cutlery: class=noun-y
@@ -21556,7 +21606,7 @@ morphology
     cynicism: class=noun-e
     cynosure: class=noun-e
     cypher: class=noun-e class=verb-t
-    cypres: class=noun-s-5
+    cypres: class=noun-o-3
     cypress: class=noun-s-3
     cyprian: class=noun-e class=adj-d
     cyprinid: class=noun-e class=adj-d
@@ -22657,7 +22707,7 @@ morphology
     definement: class=noun-e
     definer: class=noun-e
     definiendum: class=noun-um
-    definiens: class=noun-s-12
+    definiens: class=noun-s-11
     defining: class=noun-s
     definite: class=adj-d
     definitely: class=adv-y
@@ -22738,7 +22788,13 @@ morphology
     degage: class=adj-d
     degame: class=noun-e
     degami: class=noun-e
-    degas: class=verb-s-3
+    degas:
+      m01: form=degas pos=verb vform=base tense=present
+      m02: form=degasses pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=degases pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
+      m04: form=degassed pos=verb vform=past tense=past
+      m05: form=degassing pos=verb vform=ger
+      m06: form=degassed pos=verb vform=pastpart
     degasser: class=noun-e
     degauss: class=verb-h
     degausser: class=noun-e
@@ -23626,7 +23682,7 @@ morphology
     despairing: class=adj-d
     despairingly: class=adv-y
     despatch: class=noun-s-2 class=verb-h
-    desperado: class=noun-o
+    desperado: class=noun-o-3
     desperate: class=adj-d class=noun-s
     desperately: class=adv-y
     desperateness: class=noun-s-2
@@ -24049,10 +24105,10 @@ morphology
     diagram: class=noun-e
       m01: form=diagram pos=verb vform=base tense=present
       m02: form=diagrams pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=diagramed pos=verb vform=past tense=past
-      m04: form=diagrammed pos=verb vform=past tense=past weight=1
-      m05: form=diagraming pos=verb vform=ger
-      m06: form=diagramming pos=verb vform=ger weight=1
+      m03: form=diagrammed pos=verb vform=past tense=past
+      m04: form=diagramed pos=verb vform=past tense=past weight=1
+      m05: form=diagramming pos=verb vform=ger
+      m06: form=diagraming pos=verb vform=ger weight=1
       m07: form=diagramed pos=verb vform=pastpart
     diagrammable: class=adj-d
     diagrammatic: class=adj-d
@@ -24164,7 +24220,7 @@ morphology
     diastasis: class=noun-is
     diastatic: class=adj-d
     diastem: class=noun-e
-    diastema: class=noun-a-4
+    diastema: class=noun-a-6
     diaster: class=noun-e
     diastereoisomer: class=noun-e
     diastereoisomeric: class=adj-d
@@ -24282,7 +24338,7 @@ morphology
     dictional: class=adj-d
     dictionally: class=adv-y
     dictionary: class=noun-y
-    dictum: class=noun-um-2
+    dictum: class=noun-um-3
     dicty: class=noun-s
     dictyosome: class=noun-e
     dictyostele: class=noun-e
@@ -25731,7 +25787,7 @@ morphology
     diurnally: class=adv-y
     diurnals: class=adj-d
     diuron: class=noun-e
-    diva: class=noun-a-7
+    diva: class=noun-a-5
     divagate: class=verb-e
     divagation: class=noun-e
     divalent: class=adj-d
@@ -25841,13 +25897,7 @@ morphology
     djinn: class=noun-s-4
     djinni: class=noun-i
     djinny: class=noun-s
-    do: class=noun-s-5
-      m01: form=do pos=verb vform=base tense=present
-      m02: form=does pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=dos pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
-      m04: form=did pos=verb vform=past tense=past
-      m05: form=doing pos=verb vform=ger
-      m06: form=done pos=verb vform=pastpart
+    do: class=noun-o-3 class=verb-o-4
     doable: class=adj-d
     doat: class=verb-t
     dobber: class=noun-e
@@ -25985,7 +26035,15 @@ morphology
     dogmatization: class=noun-e
     dogmatize: class=verb-e
     dogmatizer: class=noun-e
-    dognap: class=verb-p-4
+    dognap:
+      m01: form=dognap pos=verb vform=base tense=present
+      m02: form=dognaps pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=dognapped pos=verb vform=past tense=past
+      m04: form=dognaped pos=verb vform=past tense=past weight=1
+      m05: form=dognapping pos=verb vform=ger
+      m06: form=dognaping pos=verb vform=ger weight=1
+      m07: form=dognapped pos=verb vform=pastpart
+      m08: form=dognaped pos=verb vform=pastpart weight=1
     dognaper: class=noun-e
     dognapper: class=noun-e
     dogsbody: class=noun-y
@@ -26035,7 +26093,7 @@ morphology
     dolly: class=noun-y class=verb-y-4
     dolma: class=noun-e
     dolmades: class=noun-s
-    dolman: class=noun-an-2
+    dolman: class=noun-an-3
     dolmen: class=noun-s-4
     dolomite: class=noun-e
     dolomitic: class=adj-d
@@ -26097,7 +26155,7 @@ morphology
     dominion: class=noun-e
     dominique: class=noun-e
     dominium: class=noun-e
-    domino: class=noun-o
+    domino: class=noun-o-3
     don: class=noun-e class=verb-n
     dona: class=noun-e
     donate: class=verb-e
@@ -26512,7 +26570,7 @@ morphology
     draggy: class=adj-d
     dragline: class=noun-e
     dragnet: class=noun-e
-    dragoman: class=noun-an-2
+    dragoman: class=noun-an-3
     dragon: class=noun-e
     dragonet: class=noun-e
     dragonfly: class=noun-y
@@ -26803,7 +26861,7 @@ morphology
     drouthier: class=adj-d
     drouthiest: class=adj-d
     drouthy: class=adj-d
-    drove: class=noun-e class=verb-e-15
+    drove: class=noun-e class=verb-e-16
     drover: class=noun-e
     drown: class=verb-t
     drownd: class=verb-t
@@ -27191,7 +27249,7 @@ morphology
     duvetyn: class=noun-e
     duvetyne: class=noun-e
     duxelles: class=noun-s
-    dwarf: class=adj-d class=verb-t class=noun-f
+    dwarf: class=adj-d class=verb-t class=noun-f-2
     dwarfer: class=adj-d
     dwarfest: class=adj-d
     dwarfish: class=adj-d
@@ -27201,7 +27259,14 @@ morphology
     dwarflike: class=adj-d
     dwarfness: class=noun-s-2
     dweeb: class=noun-e
-    dwell: class=verb-l-7
+    dwell:
+      m01: form=dwell pos=verb vform=base tense=present
+      m02: form=dwells pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=dwelt pos=verb vform=past tense=past
+      m04: form=dwelled pos=verb vform=past tense=past weight=1
+      m05: form=dwelling pos=verb vform=ger
+      m06: form=dwelt pos=verb vform=pastpart
+      m07: form=dwelled pos=verb vform=pastpart weight=1
     dweller: class=noun-e
     dwelling: class=noun-e
     dwindle: class=verb-e
@@ -27488,7 +27553,7 @@ morphology
     echinoid: class=noun-e
     echinus: class=noun-us
     echiuroid: class=noun-e
-    echo: class=noun-o class=verb-o
+    echo: class=noun-o-3 class=verb-o-2
     echocardiogram: class=noun-e
     echocardiographer: class=noun-e
     echocardiographic: class=adj-d
@@ -27607,8 +27672,8 @@ morphology
     edelweiss: class=noun-s-2
     edema:
       m01: form=edema pos=noun number=singular
-      m02: form=edemata pos=noun number=plural
-      m03: form=edemas pos=noun number=plural weight=1
+      m02: form=edemas pos=noun number=plural
+      m03: form=edemata pos=noun number=plural weight=1
       m04: form=oedemata pos=noun number=plural weight=1
     edematous: class=adj-d
     edenic: class=adj-d
@@ -27738,7 +27803,7 @@ morphology
     efflorescent: class=adj-d
     effluence: class=noun-e
     effluent: class=noun-e class=adj-d
-    effluvium: class=noun-um-2
+    effluvium: class=noun-um-3
     efflux: class=noun-s-2
     effluxion: class=noun-e
     effort: class=noun-e
@@ -27827,7 +27892,7 @@ morphology
     eidetic: class=adj-d
     eidetically: class=adv-y
     eidolic: class=adj-d
-    eidolon: class=noun-on-2
+    eidolon: class=noun-on-3
     eidos: class=noun-s
     eigenmode: class=noun-e
     eigenvalue: class=noun-e
@@ -27852,8 +27917,8 @@ morphology
     eisegesis: class=noun-is
     eisteddfod:
       m01: form=eisteddfod pos=noun number=singular
-      m02: form=eisteddfodau pos=noun number=plural
-      m03: form=eisteddfods pos=noun number=plural weight=1
+      m02: form=eisteddfods pos=noun number=plural
+      m03: form=eisteddfodau pos=noun number=plural weight=1
     eisteddfodic: class=adj-d
     eiswein: class=noun-e
     either: class=adj-d class=adv-y class=pro-e class=conj-r
@@ -28112,7 +28177,7 @@ morphology
     elevens: class=noun-s-3
     eleventh: class=noun-e class=adj-d
     elevon: class=noun-e
-    elf: class=noun-f-2
+    elf: class=noun-f
     elfin: class=adj-d
     elfins: class=noun-s
     elfish: class=adj-d
@@ -28237,7 +28302,7 @@ morphology
     embankment: class=noun-e
     embar: class=noun-e
     embarcadero: class=noun-e
-    embargo: class=noun-s-2 class=verb-o
+    embargo: class=noun-s-2 class=verb-o-2
     embark: class=verb-t
     embarkation: class=noun-e
     embarkment: class=noun-e
@@ -28570,7 +28635,7 @@ morphology
     enceinte: class=adj-d
     enceintes: class=noun-s
     encephalitic: class=adj-d
-    encephalitis: class=noun-s-6
+    encephalitis: class=noun-s-5
     encephalitogen: class=noun-e
     encephalitogenic: class=adj-d
     encephalogram: class=noun-e
@@ -28693,7 +28758,7 @@ morphology
     endite: class=verb-e-2
     endites: class=noun-s
     endive: class=noun-e
-    endleaf: class=noun-f-2
+    endleaf: class=noun-f
     endless: class=adj-d
     endlessly: class=adv-y
     endlessness: class=noun-s-2
@@ -29015,7 +29080,15 @@ morphology
     enrichment: class=noun-e
     enrobe: class=verb-e
     enrober: class=noun-e
-    enrol: class=verb-l-2
+    enrol:
+      m01: form=enrol pos=verb vform=base tense=present
+      m02: form=enrols pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=enrolled pos=verb vform=past tense=past
+      m04: form=enroled pos=verb vform=past tense=past weight=1
+      m05: form=enrolling pos=verb vform=ger
+      m06: form=enroling pos=verb vform=ger weight=1
+      m07: form=enrolled pos=verb vform=pastpart
+      m08: form=enroled pos=verb vform=pastpart weight=1
     enroll: class=verb-e-3
     enrolled: class=adj-d
     enrollee: class=noun-e
@@ -29023,7 +29096,7 @@ morphology
     enrollment: class=noun-e
     enrolment: class=noun-e
     enroot: class=verb-t
-    ens: class=noun-s-12
+    ens: class=noun-s-11
     ensample: class=noun-e
     ensanguine: class=verb-e
     ensconce: class=verb-e
@@ -29109,7 +29182,7 @@ morphology
     enterocolitis: class=noun-s-2
     enterogastrone: class=noun-e
     enterokinase: class=noun-e
-    enteron: class=noun-on-2
+    enteron: class=noun-on-3
     enteropathogenic: class=adj-d
     enteropathy: class=noun-y
     enterostomal: class=adj-d
@@ -29334,7 +29407,7 @@ morphology
     ephemerally: class=adv-y
     ephemerals: class=adj-d
     ephemerid: class=noun-e
-    ephemeris: class=noun-s-6
+    ephemeris: class=noun-s-5
     ephemeron: class=noun-on
     ephod: class=noun-e
     ephor: class=noun-r
@@ -29390,7 +29463,7 @@ morphology
     epidermoid: class=noun-s
     epidiascope: class=noun-e
     epididymal: class=adj-d
-    epididymis: class=noun-s-6
+    epididymis: class=noun-s-5
     epididymites: class=noun-s
     epididymitides: class=noun-s
     epididymitis: class=noun-s-2
@@ -29414,7 +29487,7 @@ morphology
     epigeous: class=adj-d
     epiglottal: class=adj-d
     epiglottic: class=adj-d
-    epiglottis: class=noun-s-8
+    epiglottis: class=noun-s-7
     epigon: class=noun-e
     epigone: class=noun-e
     epigoni: class=noun-s
@@ -29615,7 +29688,7 @@ morphology
     equilibratory: class=adj-d
     equilibrist: class=noun-e
     equilibristic: class=adj-d
-    equilibrium: class=noun-um-2
+    equilibrium: class=noun-um-3
     equimolar: class=adj-d
     equine: class=noun-e class=adj-d
     equinely: class=adv-y
@@ -30634,7 +30707,7 @@ morphology
     executor: class=noun-e
     executorial: class=adj-d
     executory: class=adj-d
-    executrix: class=noun-x
+    executrix: class=noun-x-3
     exedra: class=noun-s
     exedrae: class=noun-s
     exegesis: class=noun-is
@@ -31277,7 +31350,7 @@ morphology
     exuviation: class=noun-e
     exuvium: class=noun-s
     eyases: class=noun-s
-    eye: class=noun-e class=verb-e-6
+    eye: class=noun-e class=verb-e-8
     eyeable: class=adj-d
     eyeball: class=noun-e class=verb-t
     eyebar: class=noun-e
@@ -31338,7 +31411,7 @@ morphology
     fable: class=noun-e
     fabled: class=adj-d
     fabler: class=noun-e
-    fabliau: class=noun-u-2
+    fabliau: class=noun-u-3
     fabling: class=verb-g
     fabric: class=noun-e
     fabricant: class=noun-e
@@ -32106,9 +32179,9 @@ morphology
     fellable: class=adj-d
     fellah:
       m01: form=fellah pos=noun number=singular
-      m02: form=fellaheen pos=noun number=plural
-      m03: form=fellahin pos=noun number=plural weight=1
-      m04: form=fellahs pos=noun number=plural weight=1
+      m02: form=fellahs pos=noun number=plural
+      m03: form=fellaheen pos=noun number=plural weight=1
+      m04: form=fellahin pos=noun number=plural weight=1
     fellate: class=verb-e
     fellatio: class=noun-e
     fellation: class=noun-e
@@ -32174,8 +32247,8 @@ morphology
     femtosecond: class=noun-e
     femur:
       m01: form=femur pos=noun number=singular
-      m02: form=femora pos=noun number=plural
-      m03: form=femurs pos=noun number=plural weight=1
+      m02: form=femurs pos=noun number=plural
+      m03: form=femora pos=noun number=plural weight=1
     fen: class=noun-e
     fenagle: class=verb-e
     fence: class=noun-e class=verb-e
@@ -32468,7 +32541,7 @@ morphology
     fibrotic: class=adj-d
     fibrous: class=adj-d
     fibrovascular: class=adj-d
-    fibula: class=noun-a
+    fibula: class=noun-a-4
     fibular: class=adj-d
     fice: class=noun-e
     fiche: class=noun-e
@@ -33015,7 +33088,7 @@ morphology
     flagellated: class=adj-d
     flagellation: class=noun-e
     flagellin: class=noun-e
-    flagellum: class=noun-um-2
+    flagellum: class=noun-um-3
     flageolet: class=noun-e
     flagger: class=noun-e
     flaggier: class=adj-d
@@ -33036,7 +33109,10 @@ morphology
     flagrant: class=adj-d
     flagrantly: class=adv-y
     flagship: class=noun-e
-    flagstaff: class=noun-ff
+    flagstaff:
+      m01: form=flagstaff pos=noun number=singular
+      m02: form=flagstaffs pos=noun number=plural
+      m03: form=flagstaves pos=noun number=plural weight=1
     flagstick: class=noun-e
     flagstone: class=noun-e
     flail: class=noun-e class=verb-t
@@ -33053,17 +33129,14 @@ morphology
     flaky: class=adj-d
     flam: class=noun-e
     flambe: class=noun-e
-    flambeau: class=noun-u
+    flambeau: class=noun-u-2
     flambee: class=verb-e
     flamboyance: class=noun-e
     flamboyancy: class=noun-y
     flamboyant: class=noun-e class=adj-d
     flamboyantly: class=adv-y
     flame: class=noun-e class=verb-e
-    flamen:
-      m01: form=flamen pos=noun number=singular
-      m02: form=flamines pos=noun number=plural
-      m03: form=flamens pos=noun number=plural weight=1
+    flamen: class=noun-en-4
     flamenco: class=noun-e
     flameout: class=noun-e
     flameproof: class=adj-d
@@ -33693,7 +33766,7 @@ morphology
     flycatcher: class=noun-e
     flyer: class=noun-e class=adj-d
     flying: class=noun-e class=adj-d
-    flyleaf: class=noun-f-2
+    flyleaf: class=noun-f
     flyless: class=adj-d
     flyman: class=noun-an
     flyoff: class=noun-e
@@ -33973,7 +34046,10 @@ morphology
     forager: class=noun-e
     foraging: class=noun-s
     foram: class=noun-e
-    foramen: class=noun-en
+    foramen:
+      m01: form=foramen pos=noun number=singular
+      m02: form=foramina pos=noun number=plural
+      m03: form=foramens pos=noun number=plural weight=1
     foraminal: class=adj-d
     foraminifer: class=noun-e
     foraminifera: class=noun-s
@@ -33990,11 +34066,11 @@ morphology
     forbid:
       m01: form=forbid pos=verb vform=base tense=present
       m02: form=forbids pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=forbad pos=verb vform=past tense=past
-      m04: form=forbade pos=verb vform=past tense=past weight=1
+      m03: form=forbade pos=verb vform=past tense=past
+      m04: form=forbad pos=verb vform=past tense=past weight=1
       m05: form=forbidding pos=verb vform=ger
-      m06: form=forbid pos=verb vform=pastpart
-      m07: form=forbidden pos=verb vform=pastpart weight=1
+      m06: form=forbidden pos=verb vform=pastpart
+      m07: form=forbid pos=verb vform=pastpart weight=1
     forbidal: class=noun-e
     forbiddance: class=noun-e
     forbidden: class=adj-d
@@ -34053,7 +34129,7 @@ morphology
     forecourt: class=noun-e
     foredate: class=verb-e
     foredeck: class=noun-e
-    foredo: class=verb-o-2
+    foredo: class=verb-o-3
     foredoom: class=verb-t
     foreface: class=noun-e
     forefather: class=noun-e
@@ -34077,7 +34153,7 @@ morphology
     forehandedly: class=adv-y
     forehandedness: class=noun-s-2
     forehead: class=noun-e
-    forehoof: class=noun-f
+    forehoof: class=noun-f-2
     foreign: class=adj-d
     foreigner: class=noun-e class=adj-d
     foreignism: class=noun-e
@@ -34379,7 +34455,7 @@ morphology
     forworn: class=adj-d
     forzando: class=noun-e
     foss: class=noun-s
-    fossa: class=noun-a
+    fossa: class=noun-a-4
     fossate: class=adj-d
     fosse: class=noun-e
     fossette: class=noun-e
@@ -34448,7 +34524,7 @@ morphology
     fourteenth: class=noun-e class=adj-d
     fourth: class=noun-e class=adj-d class=adv-y
     fourthly: class=adv-y
-    fovea: class=noun-a
+    fovea: class=noun-a-4
     foveal: class=adj-d
     foveate: class=adj-d
     foveated: class=adj-d
@@ -35174,7 +35250,7 @@ morphology
     fungoid: class=adj-d
     fungoids: class=noun-s
     fungous: class=adj-d
-    fungus: class=noun-us-2
+    fungus: class=noun-us-3
     funicle: class=noun-e
     funicular: class=noun-e class=adj-d
     funiculus: class=noun-us
@@ -35780,10 +35856,13 @@ morphology
     garter: class=noun-e class=verb-t
     garth: class=noun-e
     garvey: class=noun-e
-    gas: class=verb-s-3
-      m01: form=gas pos=noun number=singular
-      m02: form=gasses pos=noun number=plural
-      m03: form=gases pos=noun number=plural weight=1
+    gas: class=noun-s-9
+      m01: form=gas pos=verb vform=base tense=present
+      m02: form=gases pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=gasses pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
+      m04: form=gassed pos=verb vform=past tense=past
+      m05: form=gassing pos=verb vform=ger
+      m06: form=gassed pos=verb vform=pastpart
     gasalier: class=noun-e
     gasbag: class=noun-e
     gascon: class=noun-e
@@ -35874,7 +35953,7 @@ morphology
     gasworks: class=noun-s
     gat: class=noun-e
     gate: class=noun-e class=verb-e
-    gateau: class=noun-u-2
+    gateau: class=noun-u-3
     gatecrash: class=verb-h
     gatecrasher: class=noun-e
     gatefold: class=noun-e
@@ -36022,7 +36101,7 @@ morphology
     gelatinousness: class=noun-s-2
     gelation: class=noun-e
     gelato: class=noun-e
-    geld: class=verb-d-5
+    geld: class=verb-d-6
     gelded: class=adj-d
     gelder: class=noun-e
     gelding: class=noun-e
@@ -36187,7 +36266,10 @@ morphology
     gentrify: class=noun-y
     gentrifying: class=verb-g
     gentry: class=noun-y
-    genu: class=noun-u-3
+    genu:
+      m01: form=genu pos=noun number=singular
+      m02: form=genua pos=noun number=plural
+      m03: form=genus pos=noun number=plural weight=1
     genuflect: class=verb-t
     genuflection: class=noun-e
     genuflexion: class=noun-e
@@ -36312,7 +36394,7 @@ morphology
     geriatrician: class=noun-e
     geriatrics: class=noun-s
     germ: class=noun-e
-    german: class=adj-d class=noun-an-2
+    german: class=adj-d class=noun-an-3
     germander: class=noun-e
     germane: class=adj-d
     germanely: class=adv-y
@@ -36496,7 +36578,7 @@ morphology
     gigot: class=noun-e
     gigue: class=noun-e
     gilbert: class=noun-e
-    gild: class=noun-e class=verb-d-5
+    gild: class=noun-e class=verb-d-6
     gilded: class=adj-d
     gilder: class=noun-e
     gildhall: class=noun-e
@@ -36595,7 +36677,7 @@ morphology
     girandole: class=noun-e
     girasol: class=noun-o
     girasole: class=noun-s
-    gird: class=verb-d-5
+    gird: class=verb-d-6
     girder: class=noun-e
     girdle: class=noun-e class=verb-e
     girdler: class=noun-e
@@ -36664,7 +36746,7 @@ morphology
     gladier: class=adj-d
     gladiest: class=adj-d
     gladiola: class=noun-e
-    gladiolus: class=noun-us-2
+    gladiolus: class=noun-us-3
     gladlier: class=adj-d
     gladliest: class=adj-d
     gladly: class=adv-y
@@ -36708,7 +36790,7 @@ morphology
     glandular: class=adj-d
     glandularly: class=adv-y
     glandule: class=noun-e
-    glans: class=noun-s-6
+    glans: class=noun-s-5
     glare: class=noun-e class=verb-e
     glarier: class=adj-d
     glariest: class=adj-d
@@ -36931,7 +37013,7 @@ morphology
     glost: class=noun-e
     glottal: class=adj-d
     glottic: class=adj-d
-    glottis: class=noun-s-8
+    glottis: class=noun-s-7
     glottochronological: class=adj-d
     glottochronology: class=noun-y
     glout: class=verb-t
@@ -37393,7 +37475,14 @@ morphology
     gossamer: class=noun-e class=adj-d
     gossamery: class=adj-d class=noun-s
     gossan: class=noun-e
-    gossip: class=noun-e class=verb-p-5
+    gossip: class=noun-e
+      m01: form=gossip pos=verb vform=base tense=present
+      m02: form=gossips pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=gossiped pos=verb vform=past tense=past
+      m04: form=gossipped pos=verb vform=past tense=past weight=1
+      m05: form=gossiping pos=verb vform=ger
+      m06: form=gossipping pos=verb vform=ger weight=1
+      m07: form=gossiped pos=verb vform=pastpart
     gossiper: class=noun-e
     gossiping: class=noun-s
     gossipmonger: class=noun-e
@@ -37450,7 +37539,7 @@ morphology
     gowned: class=adj-d
     gownsman: class=noun-an
     gox: class=noun-s-2
-    goy: class=noun-n
+    goy: class=noun-y-3
     goyish: class=adj-d
     graals: class=noun-s
     grab: class=noun-e class=adj-d class=verb-b
@@ -37508,7 +37597,7 @@ morphology
     gradus: class=noun-s-2
     graecize: class=verb-e
     graffitist: class=noun-e
-    graffito: class=noun-o-3
+    graffito: class=noun-o-4
     graft: class=noun-e class=verb-t
     graftage: class=noun-e
     grafter: class=noun-e
@@ -37727,7 +37816,7 @@ morphology
     gratulatory: class=adj-d
     graupel: class=noun-e
     gravamen: class=noun-en
-    grave: class=noun-e class=adj-d class=verb-e-8
+    grave: class=noun-e class=adj-d class=verb-e-9
     gravel: class=noun-e class=adj-d class=verb-l
     graveled: class=adj-d
     graveless: class=adj-d
@@ -38742,8 +38831,8 @@ morphology
     hagfish: class=noun-s-2
     haggada:
       m01: form=haggada pos=noun number=singular
-      m02: form=haggadoth pos=noun number=plural
-      m03: form=haggadas pos=noun number=plural weight=1
+      m02: form=haggadas pos=noun number=plural
+      m03: form=haggadoth pos=noun number=plural weight=1
     haggadah: class=noun-e
     haggadic: class=adj-d
     haggadist: class=noun-e
@@ -38849,11 +38938,11 @@ morphology
     haleness: class=noun-s-2
     haler: class=adj-d
       m01: form=haler pos=noun number=singular
-      m02: form=haleru pos=noun number=plural
-      m03: form=halers pos=noun number=plural weight=1
+      m02: form=halers pos=noun number=plural
+      m03: form=haleru pos=noun number=plural weight=1
     hales: class=verb-g
     halest: class=adj-d
-    half: class=adj-d class=adv-y class=noun-f-2
+    half: class=adj-d class=adv-y class=noun-f
     halfback: class=noun-e
     halfbeak: class=noun-e
     halfhearted: class=adj-d
@@ -38881,8 +38970,8 @@ morphology
     hall: class=noun-e
     hallah:
       m01: form=hallah pos=noun number=singular
-      m02: form=challoth pos=noun number=plural
-      m03: form=hallahs pos=noun number=plural weight=1
+      m02: form=hallahs pos=noun number=plural
+      m03: form=challoth pos=noun number=plural weight=1
       m04: form=hallot pos=noun number=plural weight=1
       m05: form=halloth pos=noun number=plural weight=1
     hallel: class=noun-e
@@ -39036,7 +39125,7 @@ morphology
     handily: class=adv-y
     handiness: class=noun-s-2
     handiwork: class=noun-e
-    handkerchief: class=noun-f
+    handkerchief: class=noun-f-3
     handle: class=noun-e class=verb-e
     handleable: class=adj-d
     handlebar: class=noun-e
@@ -39080,7 +39169,7 @@ morphology
     handwoven: class=adj-d
     handwringer: class=noun-e
     handwrit: class=verb-g
-    handwrite: class=verb-e-9
+    handwrite: class=verb-e-10
     handwriting: class=noun-e
     handwritten: class=adj-d
     handwrote: class=verb-g
@@ -39321,7 +39410,7 @@ morphology
     hartebeest: class=noun-e
     hartshorn: class=noun-e
     harumph: class=verb-t
-    haruspex: class=noun-ex-2
+    haruspex: class=noun-ex
     haruspication: class=noun-e
     harvest: class=noun-e class=verb-t
     harvestable: class=adj-d
@@ -39672,14 +39761,7 @@ morphology
     heatstroke: class=noun-e
     heatwave: class=noun-e
     heaume: class=noun-e
-    heave: class=noun-e
-      m01: form=heave pos=verb vform=base tense=present
-      m02: form=heaves pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=hove pos=verb vform=past tense=past
-      m04: form=heaved pos=verb vform=past tense=past weight=1
-      m05: form=heaving pos=verb vform=ger
-      m06: form=hove pos=verb vform=pastpart
-      m07: form=heaved pos=verb vform=pastpart weight=1
+    heave: class=noun-e class=verb-eave
     heaven: class=noun-e
     heavenlier: class=adj-d
     heavenliest: class=adj-d
@@ -39848,7 +39930,7 @@ morphology
     heliport: class=noun-e
     helistop: class=noun-e
     helium: class=noun-e
-    helix: class=noun-x
+    helix: class=noun-x-3
     hell: class=noun-e
     hellacious: class=adj-d
     hellaciously: class=adv-y
@@ -40192,7 +40274,7 @@ morphology
     hernial: class=adj-d
     herniate: class=verb-e
     herniation: class=noun-e
-    hero: class=noun-o
+    hero: class=noun-o-3
     heroic: class=adj-d
     heroical: class=adj-d
     heroically: class=adv-y
@@ -40510,7 +40592,7 @@ morphology
     hilum: class=noun-um
     hilus: class=noun-us
     him: class=pro-e
-    himation: class=noun-on-2
+    himation: class=noun-on-3
     himself: class=pro-e
     hin: class=noun-e
     hind: class=noun-e class=adj-d
@@ -41063,7 +41145,7 @@ morphology
     honorand: class=noun-e
     honoraries: class=noun-s
     honorarily: class=adv-y
-    honorarium: class=noun-um-2
+    honorarium: class=noun-um-3
     honorary: class=adj-d
     honored: class=adj-d
     honoree: class=noun-e
@@ -41093,7 +41175,7 @@ morphology
     hoodwinker: class=noun-e
     hoody: class=noun-y
     hooey: class=noun-e
-    hoof: class=verb-t class=noun-f
+    hoof: class=verb-t class=noun-f-2
     hoofbeat: class=noun-e
     hoofed: class=adj-d
     hoofer: class=noun-e
@@ -41567,7 +41649,7 @@ morphology
     humdrums: class=adj-d
     humectant: class=noun-e
     humeral: class=noun-e
-    humerus: class=noun-us-2
+    humerus: class=noun-us-3
     humic: class=adj-d
     humid: class=adj-d
     humidification: class=noun-e
@@ -41718,7 +41800,7 @@ morphology
     hustings: class=noun-s
     hustle: class=noun-e class=verb-e
     hustler: class=noun-e
-    huswife: class=noun-fe-2
+    huswife: class=noun-fe-3
     hut: class=noun-e
     hutch: class=noun-s-2
     hutched: class=verb-g
@@ -42357,7 +42439,7 @@ morphology
     iatrical: class=adj-d
     iatrogenic: class=adj-d
     iatrogenically: class=adv-y
-    ibex: class=noun-ex
+    ibex: class=noun-ex-2
     ibid: class=abbr-d
     ibidem: class=adv-y
     ibis: class=noun-s-2
@@ -42725,11 +42807,7 @@ morphology
     imagist: class=noun-e
     imagistic: class=adj-d
     imagistically: class=adv-y
-    imago:
-      m01: form=imago pos=noun number=singular
-      m02: form=imagos pos=noun number=plural
-      m03: form=imagines pos=noun number=plural weight=1
-      m04: form=imagoes pos=noun number=plural weight=1
+    imago: class=noun-o-7
     imam: class=noun-e
     imamate: class=noun-e
     imaret: class=noun-e
@@ -43768,7 +43846,7 @@ morphology
     incubative: class=adj-d
     incubator: class=noun-e
     incubatory: class=adj-d
-    incubus: class=noun-us-2
+    incubus: class=noun-us-3
     incudal: class=adj-d
     incudate: class=adj-d
     inculcate: class=verb-e
@@ -43805,7 +43883,7 @@ morphology
     incurve: class=noun-e
     incurved: class=adj-d
     incurving: class=verb-g
-    incus: class=noun-s-8
+    incus: class=noun-s-7
     incuse: class=verb-e-2
     indaba: class=noun-e
     indagate: class=verb-e
@@ -43900,7 +43978,7 @@ morphology
     indeterminist: class=noun-e
     indeterministic: class=adj-d
     indevout: class=adj-d
-    index: class=verb-h class=noun-ex
+    index: class=verb-h class=noun-ex-2
     indexation: class=noun-e
     indexer: class=noun-e
     indexical: class=adj-d
@@ -44704,7 +44782,7 @@ morphology
     inoculation: class=noun-e
     inoculative: class=adj-d
     inoculator: class=noun-e
-    inoculum: class=noun-um-2
+    inoculum: class=noun-um-3
     inoffensive: class=adj-d
     inoffensively: class=adv-y
     inoffensiveness: class=noun-s-2
@@ -44826,7 +44904,7 @@ morphology
     inserter: class=noun-e
     insertion: class=noun-e
     insertional: class=adj-d
-    inset: class=noun-e class=verb-t-6
+    inset: class=noun-e class=verb-t-7
     insetter: class=noun-e
     insheath: class=verb-t
     inshore: class=adj-d class=adv-y
@@ -45054,7 +45132,7 @@ morphology
     inswept: class=adj-d
     intact: class=adj-d
     intactness: class=noun-s-2
-    intaglio: class=noun-o-4
+    intaglio: class=noun-o-5
     intaglioed: class=verb-g
     intaglioing: class=verb-g
     intake: class=noun-e
@@ -45563,7 +45641,7 @@ morphology
     interrelationship: class=noun-e
     interreligious: class=adj-d
     interrenal: class=adj-d
-    interrex: class=noun-x-4
+    interrex: class=noun-x-5
     interrobang: class=noun-e
     interrogate: class=verb-e-5
     interrogatee: class=noun-s
@@ -45679,8 +45757,8 @@ morphology
     interwar: class=noun-s class=verb-g
     interweave:
       m01: form=interweave pos=verb vform=base tense=present
-      m02: form=interweave pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=interweaves pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
+      m02: form=interweaves pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=interweave pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
       m04: form=interwove pos=verb vform=past tense=past
       m05: form=interweaved pos=verb vform=past tense=past weight=1
       m06: form=interweaving pos=verb vform=ger
@@ -46081,7 +46159,7 @@ morphology
     inwardly: class=adv-y
     inwardness: class=noun-s-2
     inwards: class=adv-y
-    inweave: class=verb-eave
+    inweave: class=verb-eave-2
     inwind: class=noun-e
     inwinding: class=verb-g
     inwound: class=verb-g
@@ -46170,7 +46248,7 @@ morphology
     iridology: class=noun-y
     iridosmine: class=noun-e
     iring: class=verb-g
-    iris: class=noun-s-10
+    iris: class=noun-s-7
     irised: class=adj-d
     irising: class=verb-g
     iritic: class=adj-d
@@ -46686,7 +46764,7 @@ morphology
     jamb: class=noun-o
     jambalaya: class=noun-e
     jambe: class=verb-e-2
-    jambeau: class=noun-u-2
+    jambeau: class=noun-u-3
     jamboree: class=noun-e
     jamjar: class=noun-e
     jammed: class=adj-d
@@ -47156,7 +47234,7 @@ morphology
     joypopper: class=noun-e
     joypopping: class=verb-g
     joyridden: class=verb-g
-    joyride: class=noun-e class=verb-e-9
+    joyride: class=noun-e class=verb-e-10
       m01: form=joyriding pos=verb vform=past tense=past
     joyrider: class=noun-e
     joyridings: class=noun-s
@@ -47628,7 +47706,7 @@ morphology
     kerbed: class=verb-g
     kerbing: class=verb-g
     kerbstone: class=noun-e
-    kerchief: class=noun-f
+    kerchief: class=noun-f-3
     kerchiefed: class=adj-d
     kerchoo: class=int-h
     kerf: class=verb-t
@@ -48083,7 +48161,14 @@ morphology
     knightliness: class=noun-s-2
     knightly: class=adj-d
     knish: class=noun-s-2
-    knit: class=noun-e class=verb-t-6
+    knit: class=noun-e
+      m01: form=knit pos=verb vform=base tense=present
+      m02: form=knits pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=knitted pos=verb vform=past tense=past
+      m04: form=knit pos=verb vform=past tense=past weight=1
+      m05: form=knitting pos=verb vform=ger
+      m06: form=knitted pos=verb vform=pastpart
+      m07: form=knit pos=verb vform=pastpart weight=1
     knitted: class=adj-d
     knitter: class=noun-e
     knitting: class=noun-e
@@ -48145,7 +48230,7 @@ morphology
     knowledgeable: class=adj-d
     knowledgeableness: class=noun-s-2
     knowledgeably: class=adv-y
-    known: class=adj-d class=verb-t-11
+    known: class=adj-d class=verb-t-10
     knubbier: class=adj-d
     knubbiest: class=adj-d
     knubby: class=adj-d
@@ -48227,9 +48312,9 @@ morphology
     koto: class=noun-e
     kotow: class=noun-e class=verb-t
     kotower: class=noun-e
-    koumis: class=noun-s-5
+    koumis: class=noun-o-3
     koumiss: class=noun-s-3
-    koumys: class=noun-s-5
+    koumys: class=noun-o-3
     koumyss: class=noun-s-3
     kouprey: class=noun-e
     kouroi: class=noun-s
@@ -48298,7 +48383,7 @@ morphology
     kusso: class=noun-e
     kuvasz: class=noun-s
     kuvaszok: class=noun-s
-    kvas: class=noun-s-5
+    kvas: class=noun-o-3
     kvass: class=noun-s-3
     kvetch: class=verb-h
     kvetchier: class=adj-d
@@ -48377,7 +48462,7 @@ morphology
     labradorite: class=noun-e
     labret: class=noun-e
     labroid: class=noun-e
-    labrum: class=noun-um-2
+    labrum: class=noun-um-3
     labrusca: class=noun-s
     laburnum: class=noun-e
     labyrinth: class=noun-e
@@ -48458,7 +48543,7 @@ morphology
     lactone: class=noun-e
     lactonic: class=adj-d
     lactose: class=noun-e
-    lacuna: class=noun-a
+    lacuna: class=noun-a-4
     lacunal: class=adj-d
     lacunar:
       m01: form=lacunar pos=noun number=singular
@@ -48475,7 +48560,7 @@ morphology
     ladder: class=noun-e class=verb-t
     ladderlike: class=adj-d
     laddie: class=noun-e
-    lade: class=verb-e-14
+    lade: class=verb-e-15
     laden: class=adj-d class=verb-d-3
     ladened: class=adj-d
     lader: class=noun-e
@@ -48585,7 +48670,7 @@ morphology
     lamebrained: class=adj-d
     lamedh: class=noun-e
     lameds: class=noun-s
-    lamella: class=noun-a
+    lamella: class=noun-a-4
     lamellar: class=adj-d
     lamellate: class=adj-d
     lamellately: class=adv-y
@@ -48606,7 +48691,7 @@ morphology
     lamer: class=adj-d
     lamest: class=adj-d
     lamia: class=noun-a
-    lamina: class=noun-a
+    lamina: class=noun-a-4
     laminal: class=adj-d
     laminar: class=noun-s
     laminaria: class=noun-e
@@ -48846,7 +48931,7 @@ morphology
     larrup: class=verb-t
     larruper: class=noun-e
     larum: class=noun-e
-    larva: class=noun-a
+    larva: class=noun-a-4
     larval: class=adj-d
     larvicidal: class=adj-d
     larvicide: class=noun-e
@@ -48863,7 +48948,7 @@ morphology
     laryngology: class=noun-y
     laryngoscope: class=noun-e
     laryngoscopy: class=noun-y
-    larynx: class=noun-x-3
+    larynx: class=noun-x-4
     las: class=noun-s-4
     lasagna: class=noun-e
     lasagne: class=noun-e
@@ -48927,7 +49012,7 @@ morphology
     latest: class=adj-d
     latests: class=adj-d
     latewood: class=noun-e
-    latex: class=noun-ex
+    latex: class=noun-ex-2
     lath: class=noun-e
     lathe: class=noun-e
     lathed: class=noun-s
@@ -49130,7 +49215,14 @@ morphology
     leachiest: class=adj-d
     leaching: class=noun-s
     leachy: class=adj-d
-    lead: class=noun-e class=verb-ad
+    lead: class=noun-e
+      m01: form=lead pos=verb vform=base tense=present
+      m02: form=leads pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=led pos=verb vform=past tense=past
+      m04: form=leaded pos=verb vform=past tense=past weight=1
+      m05: form=leading pos=verb vform=ger
+      m06: form=led pos=verb vform=pastpart
+      m07: form=leaded pos=verb vform=pastpart weight=1
     leaded: class=adj-d
     leaden: class=adj-d
     leadenly: class=adv-y
@@ -49150,7 +49242,7 @@ morphology
     leadwork: class=noun-e
     leadwort: class=noun-e
     leady: class=adj-d
-    leaf: class=verb-t class=noun-f
+    leaf: class=verb-t class=noun-f-2
     leafage: class=noun-e
     leafed: class=adj-d
     leafhopper: class=noun-e
@@ -49223,7 +49315,7 @@ morphology
     leathered: class=adj-d
     leatherette: class=noun-e
     leathering: class=verb-g
-    leatherleaf: class=noun-f
+    leatherleaf: class=noun-f-2
     leatherlike: class=adj-d
     leathern: class=adj-d
     leatherneck: class=noun-e
@@ -49501,7 +49593,7 @@ morphology
     leprously: class=adv-y
     lept: class=verb-g
     leptocephalus: class=noun-us
-    lepton: class=noun-on-2
+    lepton: class=noun-on-3
     leptonic: class=adj-d
     leptosome: class=noun-e
     leptospiral: class=adj-d
@@ -49525,7 +49617,7 @@ morphology
     lessoning: class=verb-g
     lessor: class=noun-e
     lest: class=adj-d class=adv-y class=conj-r
-    let: class=noun-e class=verb-t-6
+    let: class=noun-e class=verb-t-7
     letch: class=noun-s-2 class=verb-h
     letdown: class=noun-e
     lethal: class=adj-d
@@ -49642,7 +49734,7 @@ morphology
     lewis: class=noun-s-2
     lewisite: class=noun-e
     lewisson: class=noun-e
-    lex: class=noun-x-5
+    lex: class=noun-x-4
     lexeme: class=noun-e
     lexemic: class=adj-d
     lexica: class=noun-s
@@ -49788,11 +49880,11 @@ morphology
     lie: class=noun-e
       m01: form=lie pos=verb vform=base tense=present
       m02: form=lies pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=lied pos=verb vform=past tense=past
-      m04: form=lay pos=verb vform=past tense=past weight=1
+      m03: form=lay pos=verb vform=past tense=past
+      m04: form=lied pos=verb vform=past tense=past weight=1
       m05: form=lying pos=verb vform=ger
-      m06: form=lied pos=verb vform=pastpart
-      m07: form=lain pos=verb vform=pastpart weight=1
+      m06: form=lain pos=verb vform=pastpart
+      m07: form=lied pos=verb vform=pastpart weight=1
     liebfraumilch: class=noun-e
     lied: class=noun-d-2
     lief: class=adj-d class=adv-y
@@ -49859,8 +49951,8 @@ morphology
     light: class=noun-e class=adj-d class=adv-y
       m01: form=light pos=verb vform=base tense=present
       m02: form=lights pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=lighted pos=verb vform=past tense=past
-      m04: form=lit pos=verb vform=past tense=past weight=1
+      m03: form=lit pos=verb vform=past tense=past
+      m04: form=lighted pos=verb vform=past tense=past weight=1
       m05: form=lighting pos=verb vform=ger
       m06: form=lighted pos=verb vform=pastpart
     lightbulb: class=noun-e
@@ -49949,7 +50041,7 @@ morphology
     lima: class=noun-e
     limacine: class=adj-d
     limacon: class=noun-e
-    liman: class=noun-an-2
+    liman: class=noun-an-3
     limb: class=noun-e
     limba: class=noun-e
     limbate: class=adj-d
@@ -50219,7 +50311,7 @@ morphology
     liquored: class=verb-g
     liquorice: class=noun-e
     liquoring: class=verb-g
-    lira: class=noun-a-7
+    lira: class=noun-a-5
     liri: class=noun-s
     liripipe: class=noun-e
     lirot: class=noun-s
@@ -50418,7 +50510,7 @@ morphology
     loadmaster: class=noun-e
     loadstar: class=noun-e
     loadstone: class=noun-e
-    loaf: class=verb-t class=noun-f
+    loaf: class=verb-t class=noun-f-2
     loafer: class=noun-e
     loafing: class=noun-s
     loam: class=noun-e
@@ -50621,7 +50713,7 @@ morphology
     logily: class=adv-y
     login: class=noun-e
     loginess: class=noun-s-2
-    logion: class=noun-on-2
+    logion: class=noun-on-3
     logistic: class=adj-d
     logistical: class=adj-d
     logistically: class=adv-y
@@ -50710,7 +50802,7 @@ morphology
     longitude: class=noun-e
     longitudinal: class=adj-d
     longitudinally: class=adv-y
-    longleaf: class=noun-f-2
+    longleaf: class=noun-f
     longline: class=noun-e
     longly: class=adv-y
     longness: class=noun-s-2
@@ -50957,7 +51049,7 @@ morphology
     lowlander: class=noun-e class=adj-d
     lowlier: class=adj-d
     lowliest: class=adj-d
-    lowlife: class=noun-fe-2
+    lowlife: class=noun-fe-3
     lowlifer: class=noun-e
     lowlight: class=noun-e
     lowlihead: class=noun-e
@@ -51383,7 +51475,7 @@ morphology
     macerate: class=verb-e
     maceration: class=noun-e
     macerator: class=noun-e
-    mach: class=noun-s-5
+    mach: class=noun-o-3
     mache: class=noun-s
     machete: class=noun-e
     machiavellian: class=adj-d
@@ -51445,7 +51537,7 @@ morphology
     macromolecule: class=noun-e
     macron: class=noun-e
     macronuclear: class=adj-d
-    macronucleus: class=noun-us-2
+    macronucleus: class=noun-us-3
     macronutrient: class=noun-e
     macrophage: class=noun-e
     macrophagic: class=adj-d
@@ -51461,7 +51553,7 @@ morphology
     macrostructure: class=noun-e
     macrural: class=adj-d
     macruran: class=noun-e
-    macula: class=noun-a
+    macula: class=noun-a-4
     macular: class=adj-d
     maculate: class=adj-d class=verb-e
     maculation: class=noun-e
@@ -51488,8 +51580,8 @@ morphology
     madeleine: class=noun-e
     mademoiselle:
       m01: form=mademoiselle pos=noun number=singular
-      m02: form=mesdemoiselles pos=noun number=plural
-      m03: form=mademoiselles pos=noun number=plural weight=1
+      m02: form=mademoiselles pos=noun number=plural
+      m03: form=mesdemoiselles pos=noun number=plural weight=1
     madhouse: class=noun-e
     madly: class=adv-y
     madman: class=noun-an
@@ -51523,7 +51615,7 @@ morphology
     maffick: class=verb-t
     mafia: class=noun-e
     mafic: class=adj-d
-    mafioso: class=noun-o-3
+    mafioso: class=noun-o-4
     maftir: class=noun-e
     mag: class=noun-o
     magazine: class=noun-e
@@ -51981,7 +52073,7 @@ morphology
     mangle: class=noun-e class=verb-e
     mangled: class=adj-d
     mangler: class=noun-e
-    mango: class=noun-o
+    mango: class=noun-o-3
     mangold: class=noun-e
     mangonel: class=noun-e
     mangosteen: class=noun-e
@@ -52097,12 +52189,12 @@ morphology
     mantel: class=noun-e
     mantelet: class=noun-e
     mantelpiece: class=noun-e
-    mantelshelf: class=noun-f-2
+    mantelshelf: class=noun-f
     mantic: class=adj-d
     manticore: class=noun-e
     mantid: class=noun-e
     mantilla: class=noun-e
-    mantis: class=noun-is-2
+    mantis: class=noun-is-3
     mantissa: class=noun-e
     mantle: class=noun-e class=verb-e
     mantled: class=adj-d
@@ -52184,7 +52276,7 @@ morphology
     march: class=noun-s-2 class=verb-h
     marchen: class=noun-s
     marcher: class=noun-e
-    marchesa: class=noun-a-6
+    marchesa: class=noun-a-7
     marchese:
       m01: form=marchesi pos=noun number=plural
     marching: class=adj-d class=noun-s
@@ -52192,7 +52284,7 @@ morphology
     marchlike: class=adj-d
     marchpane: class=noun-e
     mare: class=noun-e
-    maremma: class=noun-a-6
+    maremma: class=noun-a-7
     marengo: class=noun-s
     margaric: class=adj-d
     margarin: class=noun-e
@@ -52259,7 +52351,7 @@ morphology
     markhoor: class=noun-e
     markhor: class=noun-e
     marking: class=noun-e
-    markka: class=noun-u-3
+    markka: class=noun-u-4
     marksman: class=noun-an
     marksmanship: class=noun-e
     markswoman: class=noun-an
@@ -52565,7 +52657,7 @@ morphology
     matrimonial: class=adj-d
     matrimonially: class=adv-y
     matrimony: class=noun-y
-    matrix: class=noun-x
+    matrix: class=noun-x-3
     matron: class=noun-e
     matronal: class=adj-d
     matronly: class=adj-d
@@ -52599,8 +52691,8 @@ morphology
     matzah: class=noun-e
     matzo:
       m01: form=matzo pos=noun number=singular
-      m02: form=matzoth pos=noun number=plural
-      m03: form=matzos pos=noun number=plural weight=1
+      m02: form=matzos pos=noun number=plural
+      m03: form=matzoth pos=noun number=plural weight=1
     matzoh: class=noun-e
     matzoon: class=noun-e
     matzot: class=noun-s
@@ -52636,7 +52728,7 @@ morphology
     maxes: class=noun-s
     maxi: class=adj-d
     maxicoat: class=noun-e
-    maxilla: class=noun-a
+    maxilla: class=noun-a-4
     maxillaries: class=adj-d
     maxillary: class=adj-d
     maxilliped: class=noun-e
@@ -52660,8 +52752,8 @@ morphology
     may: class=noun-e
       m01: form=may pos=verb vform=base tense=present
       m02: form=mays pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=mayed pos=verb vform=past tense=past
-      m04: form=might pos=verb vform=past tense=past weight=1
+      m03: form=might pos=verb vform=past tense=past
+      m04: form=mayed pos=verb vform=past tense=past weight=1
       m05: form=maying pos=verb vform=ger
       m06: form=mayed pos=verb vform=pastpart
     maya: class=noun-e
@@ -52780,7 +52872,7 @@ morphology
     meatily: class=adv-y
     meatiness: class=noun-s-2
     meatless: class=adj-d
-    meatloaf: class=noun-f-2
+    meatloaf: class=noun-f
     meatman: class=noun-an
     meatpacking: class=noun-e
     meatus: class=noun-s-2
@@ -52825,9 +52917,7 @@ morphology
     medevacked: class=verb-g
     medevacking: class=verb-g
     medfly: class=noun-y
-    media:
-      m01: form=medias pos=noun number=plural
-      m02: form=mediae pos=noun number=plural weight=1
+    media: class=noun-a-8
     mediacy: class=noun-y
     mediad: class=adv-y
     mediaeval: class=adj-d
@@ -53105,7 +53195,7 @@ morphology
     memorable: class=adj-d
     memorableness: class=noun-s-2
     memorably: class=adv-y
-    memorandum: class=noun-um-2
+    memorandum: class=noun-um-3
     memorial: class=noun-e
     memorialise: class=verb-e
     memorialist: class=noun-e
@@ -53164,7 +53254,7 @@ morphology
     meningoencephalitis: class=noun-s
     meninx: class=noun-s
     meniscal: class=adj-d
-    meniscus: class=noun-us-2
+    meniscus: class=noun-us-3
     meno: class=noun-s
     menology: class=noun-y
     menopausal: class=adj-d
@@ -53505,7 +53595,7 @@ morphology
     metanalyses: class=noun-s
     metanalysis: class=noun-s
     metanephric: class=adj-d
-    metanephros: class=noun-s-7
+    metanephros: class=noun-s-6
     metaphase: class=noun-e
     metaphor: class=noun-e
     metaphoric: class=adj-d
@@ -53869,7 +53959,7 @@ morphology
     micromorphology: class=noun-y
     micron: class=noun-e
     micronize: class=verb-e
-    micronucleus: class=noun-us-2
+    micronucleus: class=noun-us-3
     micronutrient: class=noun-e
     microorganism: class=noun-e
     micropaleontologic: class=adj-d
@@ -54059,7 +54149,7 @@ morphology
     mig: class=noun-e
     migg: class=noun-e
     miggle: class=noun-e
-    might: class=noun-e class=verb-t-11
+    might: class=noun-e class=verb-t-10
     mightier: class=adj-d
     mightiest: class=adj-d
     mightily: class=adv-y
@@ -54168,7 +54258,7 @@ morphology
     millennial: class=adj-d
     millennialism: class=noun-e
     millennialist: class=noun-e
-    millennium: class=noun-um-2
+    millennium: class=noun-um-3
     milleped: class=noun-e
     millepede: class=noun-e
     miller: class=noun-e
@@ -54442,7 +54532,7 @@ morphology
     mirthlessly: class=adv-y
     miry: class=adj-d
     mirza: class=noun-e
-    mis: class=adj-d class=noun-s-9
+    mis: class=adj-d class=noun-s-8
     misact: class=verb-t
     misadapt: class=verb-t
     misadd: class=verb-t
@@ -55279,7 +55369,7 @@ morphology
     momentous: class=adj-d
     momentously: class=adv-y
     momentousness: class=noun-s-2
-    momentum: class=noun-um-2
+    momentum: class=noun-um-3
     momism: class=noun-e
     momma: class=noun-e
     mommy: class=noun-y
@@ -55639,7 +55729,7 @@ morphology
     moon: class=noun-e class=verb-t
     moonbeam: class=noun-e
     moonbow: class=noun-e
-    mooncalf: class=noun-f-2
+    mooncalf: class=noun-f
     moondust: class=noun-e
     mooneye: class=noun-e
     moonfaced: class=adj-d
@@ -55737,7 +55827,7 @@ morphology
     morbidness: class=noun-s-2
     morbific: class=adj-d
     morbilli: class=noun-s
-    morceau: class=noun-u-2
+    morceau: class=noun-u-3
     mordancy: class=noun-y
     mordant: class=noun-e class=adj-d
     mordanted: class=verb-g
@@ -55853,7 +55943,7 @@ morphology
     moshav: class=noun-z
     mosk: class=noun-e
     mosque: class=noun-e
-    mosquito: class=noun-o
+    mosquito: class=noun-o-3
     mosquitoey: class=adj-d
     moss: class=noun-s-3
     mossback: class=noun-e
@@ -56082,8 +56172,8 @@ morphology
       m03: form=mowed pos=verb vform=past tense=past
       m04: form=mown pos=verb vform=past tense=past weight=1
       m05: form=mowing pos=verb vform=ger
-      m06: form=mown pos=verb vform=pastpart
-      m07: form=mowed pos=verb vform=pastpart weight=1
+      m06: form=mowed pos=verb vform=pastpart
+      m07: form=mown pos=verb vform=pastpart weight=1
     mower: class=noun-e
     mowings: class=noun-s
     mown: class=adj-d
@@ -56214,7 +56304,7 @@ morphology
     mujik: class=noun-e
     mukluk: class=noun-e
     muktuk: class=noun-e
-    mulatto: class=noun-o
+    mulatto: class=noun-o-3
     mulberry: class=noun-y
     mulch: class=noun-s-2 class=verb-h
     mulct: class=noun-e class=verb-t
@@ -56544,7 +56634,7 @@ morphology
     mure: class=verb-e-2
     murein: class=noun-e
     mures: class=noun-s
-    murex: class=noun-ex
+    murex: class=noun-ex-2
     muriate: class=noun-e
     muriated: class=adj-d
     muricate: class=adj-d
@@ -56774,7 +56864,7 @@ morphology
     mycoplasma: class=noun-e
     mycoplasmal: class=adj-d
     mycoplasmata: class=noun-s
-    mycorrhiza: class=noun-a
+    mycorrhiza: class=noun-a-4
     mycorrhizal: class=adj-d
     mycoses: class=noun-s
     mycosis: class=noun-s
@@ -56913,7 +57003,7 @@ morphology
     mythopoeic: class=adj-d
     mythopoetic: class=adj-d
     mythopoetical: class=adj-d
-    mythos: class=noun-s-7
+    mythos: class=noun-s-6
     mythy: class=adj-d
     myxedema: class=noun-e
     myxedematous: class=adj-d
@@ -57022,7 +57112,7 @@ morphology
     nanotechnology: class=noun-y
     nanotesla: class=noun-e
     nanowatt: class=noun-e
-    naos: class=noun-s-7
+    naos: class=noun-s-6
     nap: class=noun-e class=verb-p-2
     napalm: class=noun-e
     napalmed: class=verb-g
@@ -57119,7 +57209,7 @@ morphology
     nasion: class=noun-e
     nasogastric: class=adj-d
     nasopharyngeal: class=adj-d
-    nasopharynx: class=noun-x-3
+    nasopharynx: class=noun-x-4
     nastic: class=adj-d
     nastier: class=adj-d
     nasties: class=adj-d
@@ -57270,7 +57360,7 @@ morphology
     nebbishes: class=noun-s
     nebbishy: class=adj-d class=noun-s
     nebenkern: class=noun-e
-    nebula: class=noun-a
+    nebula: class=noun-a-4
     nebular: class=adj-d
     nebule: class=noun-s
     nebulise: class=verb-e
@@ -57298,7 +57388,7 @@ morphology
     neckcloth: class=noun-e
     necked: class=adj-d
     necker: class=noun-e
-    neckerchief: class=noun-f
+    neckerchief: class=noun-f-3
     necking: class=noun-e
     necklace: class=noun-e
     neckless: class=adj-d
@@ -57322,8 +57412,8 @@ morphology
     necropoles: class=noun-s
     necropoli: class=noun-e
     necropolis:
-      m01: form=necropoleis pos=noun number=plural
-      m02: form=necropolises pos=noun number=plural weight=1
+      m01: form=necropolises pos=noun number=plural
+      m02: form=necropoleis pos=noun number=plural weight=1
     necropsied: class=verb-g
     necropsy: class=noun-y
     necropsying: class=verb-g
@@ -58067,7 +58157,7 @@ morphology
     nixy: class=noun-y
     nizam: class=noun-e
     nizamate: class=noun-e
-    no: class=adj-d class=adv-y class=noun-o class=int-h class=abbr-d
+    no: class=adj-d class=adv-y class=int-h class=abbr-d class=noun-o-3
     nob: class=noun-e
     nobbier: class=adj-d
     nobbiest: class=adj-d
@@ -59056,12 +59146,12 @@ morphology
       m01: form=nonplus pos=verb vform=base tense=present
       m02: form=nonplusses pos=verb vform=pres3sg tense=present person=3 number=singular
       m03: form=nonpluses pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
-      m04: form=nonplused pos=verb vform=past tense=past
-      m05: form=nonplussed pos=verb vform=past tense=past weight=1
-      m06: form=nonplusing pos=verb vform=ger
-      m07: form=nonplussing pos=verb vform=ger weight=1
-      m08: form=nonplused pos=verb vform=pastpart
-      m09: form=nonplussed pos=verb vform=pastpart weight=1
+      m04: form=nonplussed pos=verb vform=past tense=past
+      m05: form=nonplused pos=verb vform=past tense=past weight=1
+      m06: form=nonplussing pos=verb vform=ger
+      m07: form=nonplusing pos=verb vform=ger weight=1
+      m08: form=nonplussed pos=verb vform=pastpart
+      m09: form=nonplused pos=verb vform=pastpart weight=1
     nonplused: class=adj-d
     nonplussed: class=adj-d
     nonpoetic: class=adj-d
@@ -59211,7 +59301,7 @@ morphology
     nonsegregation: class=noun-e
     nonselected: class=adj-d class=verb-g
     nonselective: class=adj-d
-    nonself: class=noun-f-2
+    nonself: class=noun-f
     nonsensational: class=adj-d
     nonsense: class=noun-e class=adj-d
     nonsensical: class=adj-d
@@ -59578,7 +59668,7 @@ morphology
     nous: class=noun-s-2
     nouveau: class=adj-d
     nouvelle: class=adj-d
-    nova: class=noun-a
+    nova: class=noun-a-4
     novaculite: class=noun-e
     novalike: class=adj-d
     novation: class=noun-e
@@ -59667,7 +59757,7 @@ morphology
     nucleosynthetic: class=adj-d
     nucleotidase: class=noun-e
     nucleotide: class=noun-e
-    nucleus: class=noun-us-2
+    nucleus: class=noun-us-3
     nuclide: class=noun-e
     nuclidic: class=adj-d
     nude: class=noun-e class=adj-d
@@ -59850,7 +59940,7 @@ morphology
     nystagmus: class=noun-s-2
     nystatin: class=noun-e
     o: class=noun-o
-    oaf: class=noun-f
+    oaf: class=noun-f-3
     oafish: class=adj-d
     oafishly: class=adv-y
     oafishness: class=noun-s-2
@@ -60587,8 +60677,8 @@ morphology
     on: class=adv-y class=prep-t
     onager:
       m01: form=onager pos=noun number=singular
-      m02: form=onagri pos=noun number=plural
-      m03: form=onagers pos=noun number=plural weight=1
+      m02: form=onagers pos=noun number=plural
+      m03: form=onagri pos=noun number=plural weight=1
     onanism: class=noun-e
     onanist: class=noun-e
     onanistic: class=adj-d
@@ -60794,7 +60884,7 @@ morphology
     operculate: class=adj-d
     operculated: class=adj-d
     opercule: class=noun-e
-    operculum: class=noun-um-2
+    operculum: class=noun-um-3
     operetta: class=noun-e
     operettist: class=noun-e
     operon: class=noun-e
@@ -60900,7 +60990,7 @@ morphology
     optimization: class=noun-e
     optimize: class=verb-e
     optimizer: class=noun-e
-    optimum: class=adj-d class=noun-um-2
+    optimum: class=adj-d class=noun-um-3
     option: class=noun-e
     optional: class=adj-d
     optionality: class=noun-y
@@ -61066,7 +61156,7 @@ morphology
     organology: class=noun-y
     organomercurial: class=noun-e
     organometallic: class=noun-e
-    organon: class=noun-on-2
+    organon: class=noun-on-3
     organophosphate: class=noun-e
     organophosphorous: class=adj-d
     organophosphorus: class=noun-s-2
@@ -61568,7 +61658,7 @@ morphology
     outdeliver: class=verb-t
     outdesign: class=verb-t
     outdistance: class=verb-e
-    outdo: class=verb-o-2
+    outdo: class=verb-o-3
     outdodge: class=verb-e
     outdodges: class=noun-s
     outdoer: class=noun-e
@@ -61806,7 +61896,7 @@ morphology
     outpunch: class=noun-s-2 class=verb-h
     outpush: class=noun-s-2 class=verb-h
     outpushing: class=adj-d class=noun-s
-    output: class=noun-e class=verb-t-6
+    output: class=noun-e class=verb-t-7
     outquote: class=verb-e
     outquotes: class=noun-s
     outrace: class=verb-e
@@ -62267,7 +62357,7 @@ morphology
     overdirect: class=verb-t
     overdiscount: class=verb-t
     overdiversity: class=noun-y
-    overdo: class=verb-o-2
+    overdo: class=verb-o-3
     overdocument: class=verb-t
     overdoer: class=noun-e
     overdog: class=noun-e
@@ -62689,7 +62779,7 @@ morphology
     oversauces: class=noun-s
     oversave: class=verb-e
     oversaves: class=noun-s
-    overscale: class=noun-s class=verb-e-10
+    overscale: class=noun-s class=verb-e-11
     overscaled: class=adj-d
     overscrupulous: class=adj-d
     oversea: class=adj-d class=adv-y
@@ -62718,7 +62808,7 @@ morphology
     overshirt: class=noun-e
     overshoe: class=noun-e
     overshoot: class=noun-e class=verb-ot
-    overshot: class=adj-d class=verb-t-11
+    overshot: class=adj-d class=verb-t-10
     oversick: class=adj-d class=noun-s class=verb-g
     overside: class=adv-y
     oversides: class=noun-s class=verb-g
@@ -63231,7 +63321,7 @@ morphology
     pair: class=noun-e class=verb-t
     paired: class=adj-d
     pairing: class=noun-e
-    paisa: class=noun-a-7
+    paisa: class=noun-a-5
     paisan: class=noun-e
     paisana: class=noun-e
     paisano: class=noun-e
@@ -63600,7 +63690,7 @@ morphology
     papain: class=noun-e
     papal: class=adj-d
     papally: class=adv-y
-    paparazzo: class=noun-o-3
+    paparazzo: class=noun-o-4
     papaverine: class=noun-e
     papaw: class=noun-e
     papaya: class=noun-e
@@ -63661,7 +63751,7 @@ morphology
     papyrine: class=noun-s
     papyrologist: class=noun-e
     papyrology: class=noun-y
-    papyrus: class=noun-us-2
+    papyrus: class=noun-us-3
     par: class=noun-e class=verb-r
     para: class=noun-e class=abbr-d
     parabioses: class=noun-s
@@ -63752,10 +63842,10 @@ morphology
     paramagnetic: class=adj-d
     paramagnetically: class=adv-y
     paramagnetism: class=noun-e
-    paramecium: class=noun-um-2
+    paramecium: class=noun-um-3
     paramedic: class=noun-e
     paramedical: class=noun-e
-    parament: class=noun-u-3
+    parament: class=noun-u-4
     parameter: class=noun-e
     parameterization: class=noun-e
     parameterize: class=verb-e
@@ -63927,7 +64017,7 @@ morphology
     parhelion: class=noun-on
     pariah: class=noun-e
     parian: class=noun-e
-    paries: class=noun-s-11
+    paries: class=noun-s-10
     parietal: class=adj-d
     parietals: class=adj-d
     paring: class=noun-e
@@ -64107,7 +64197,7 @@ morphology
     parvo: class=noun-e
     parvolin: class=noun-e
     parvovirus: class=noun-s-2
-    pas: class=noun-s-9
+    pas: class=noun-s-8
     pascal: class=noun-e
     paschal: class=adj-d
     paschals: class=noun-s
@@ -64253,7 +64343,7 @@ morphology
     patchwork: class=noun-e
     patchy: class=adj-d
     pate: class=noun-e
-    patella: class=noun-a
+    patella: class=noun-a-4
     patellar: class=adj-d
     patelliform: class=adj-d
     paten: class=noun-e
@@ -64398,7 +64488,7 @@ morphology
     pauser: class=noun-e
     pavan: class=noun-e
     pavane: class=noun-e
-    pave: class=verb-e-13
+    pave: class=verb-e-14
     paved: class=adj-d
     pavement: class=noun-e
     paver: class=noun-e
@@ -64561,7 +64651,7 @@ morphology
     pec: class=noun-e
     pecan: class=noun-e
     peccable: class=adj-d
-    peccadillo: class=noun-o
+    peccadillo: class=noun-o-3
     peccancy: class=noun-y
     peccant: class=adj-d
     peccantly: class=adv-y
@@ -64580,10 +64670,7 @@ morphology
     pecorino: class=noun-e
     pectase: class=noun-e
     pectate: class=noun-e
-    pecten:
-      m01: form=pecten pos=noun number=singular
-      m02: form=pectens pos=noun number=plural
-      m03: form=pectines pos=noun number=plural weight=1
+    pecten: class=noun-en-4
     pectic: class=adj-d
     pectin: class=noun-e
     pectinaceous: class=adj-d
@@ -64777,7 +64864,7 @@ morphology
     peltry: class=noun-y
     pelvic: class=adj-d
     pelvics: class=noun-s
-    pelvis: class=noun-is-2
+    pelvis: class=noun-is-3
     pelycosaur: class=noun-e
     pembina: class=noun-e
     pemican: class=noun-e
@@ -64873,7 +64960,7 @@ morphology
     penne: class=noun-s
     penned: class=adj-d
     penner: class=noun-e
-    penni: class=noun-u-3
+    penni: class=noun-u-4
     penniless: class=adj-d
     pennine: class=noun-e
     penning: class=noun-s
@@ -65682,7 +65769,7 @@ morphology
     pharyngeal: class=adj-d
     pharyngitides: class=noun-s
     pharyngitis: class=noun-s
-    pharynx: class=noun-x-3
+    pharynx: class=noun-x-4
     phase: class=noun-e class=verb-e
     phaseal: class=adj-d
     phasedown: class=noun-e
@@ -65790,7 +65877,7 @@ morphology
     philistine: class=noun-e class=adj-d
     philistinism: class=noun-e
     phillumenist: class=noun-e
-    philodendron: class=noun-on-2
+    philodendron: class=noun-on-3
     philological: class=adj-d
     philologically: class=adv-y
     philologist: class=noun-e
@@ -66217,7 +66304,7 @@ morphology
     phylogenetically: class=adv-y
     phylogeny: class=noun-y
     phylon: class=noun-s
-    phylum: class=noun-um-2
+    phylum: class=noun-um-3
     physed: class=noun-e
     physes: class=noun-s
     physiatrist: class=noun-e
@@ -66525,7 +66612,7 @@ morphology
     pilaw: class=noun-e
     pilchard: class=noun-e
     pile: class=noun-e class=verb-e
-    pileate: class=verb-e-10
+    pileate: class=verb-e-11
     piled: class=adj-d
     pileless: class=adj-d
     pileous: class=adj-d
@@ -67092,7 +67179,7 @@ morphology
     plasmin: class=noun-e
     plasminogen: class=noun-e
     plasmodesm: class=noun-s
-    plasmodesma: class=noun-a-3
+    plasmodesma: class=noun-a-10
     plasmodium: class=noun-um
     plasmogamy: class=noun-y
     plasmoid: class=noun-e
@@ -67229,12 +67316,12 @@ morphology
     plead:
       m01: form=plead pos=verb vform=base tense=present
       m02: form=pleads pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=plead pos=verb vform=past tense=past
-      m04: form=pleaded pos=verb vform=past tense=past weight=1
+      m03: form=pleaded pos=verb vform=past tense=past
+      m04: form=plead pos=verb vform=past tense=past weight=1
       m05: form=pled pos=verb vform=past tense=past weight=1
       m06: form=pleading pos=verb vform=ger
-      m07: form=plead pos=verb vform=pastpart
-      m08: form=pleaded pos=verb vform=pastpart weight=1
+      m07: form=pleaded pos=verb vform=pastpart
+      m08: form=plead pos=verb vform=pastpart weight=1
       m09: form=pled pos=verb vform=pastpart weight=1
     pleadable: class=adj-d
     pleader: class=noun-e
@@ -67274,7 +67361,7 @@ morphology
     plebiscitary: class=adj-d
     plebiscite: class=noun-e
     plecopteran: class=noun-e
-    plectron: class=noun-on-2
+    plectron: class=noun-on-3
     plectrum: class=noun-e
     pledge: class=noun-e class=verb-e-5
     pledged: class=adj-d
@@ -67765,7 +67852,7 @@ morphology
     pollenoses: class=noun-s
     pollenosis: class=noun-s-2
     poller: class=noun-e
-    pollex: class=noun-ex-2
+    pollex: class=noun-ex
     pollical: class=adj-d
     pollinate: class=verb-e
     pollination: class=noun-e
@@ -67939,7 +68026,7 @@ morphology
     polypous: class=adj-d
     polypropylene: class=noun-e
     polyptych: class=noun-e
-    polypus: class=noun-us-2
+    polypus: class=noun-us-3
     polyrhythm: class=noun-e
     polyrhythmic: class=adj-d
     polyrhythmically: class=adv-y
@@ -68033,8 +68120,8 @@ morphology
     pongid: class=noun-e
     poniard: class=noun-e class=verb-t
     ponied: class=verb-g
-    pons: class=noun-s-11
-    pontifex: class=noun-ex-2
+    pons: class=noun-s-10
+    pontifex: class=noun-ex
     pontiff: class=noun-e
     pontific: class=adj-d
     pontifical: class=adj-d
@@ -68182,7 +68269,7 @@ morphology
     portaging: class=verb-g
     portal: class=noun-e
     portaled: class=adj-d
-    portamento: class=noun-o-3
+    portamento: class=noun-o-4
     portance: class=noun-e
     portapack: class=noun-e
     portapak: class=noun-e
@@ -69412,7 +69499,7 @@ morphology
     prerogative: class=noun-e
     prerogatived: class=adj-d class=noun-s
     preromantic: class=adj-d
-    presa: class=noun-a-6
+    presa: class=noun-a-7
     presage: class=noun-e class=verb-e
     presageful: class=adj-d
     presager: class=noun-e
@@ -69958,7 +70045,7 @@ morphology
     problematics: class=noun-s
     proboscidean: class=noun-e
     proboscidian: class=noun-e
-    proboscis: class=noun-s-8
+    proboscis: class=noun-s-7
     procaine: class=noun-e
     procambia: class=noun-s
     procambial: class=adj-d
@@ -70233,8 +70320,8 @@ morphology
       m01: form=prologue pos=verb vform=base tense=present
       m02: form=prologed pos=verb vform=past tense=past
       m03: form=prologued pos=verb vform=past tense=past weight=1
-      m04: form=prologing pos=verb vform=ger
-      m05: form=prologuing pos=verb vform=ger weight=1
+      m04: form=prologuing pos=verb vform=ger
+      m05: form=prologing pos=verb vform=ger weight=1
       m06: form=prologed pos=verb vform=pastpart
       m07: form=prologued pos=verb vform=pastpart weight=1
     prologuize: class=verb-e
@@ -70314,7 +70401,7 @@ morphology
     pronouncer: class=noun-e
     pronto: class=adv-y
     pronuclear: class=adj-d
-    pronucleus: class=noun-us-2
+    pronucleus: class=noun-us-3
     pronunciamento: class=noun-o
     pronunciation: class=noun-e
     pronunciational: class=adj-d
@@ -70622,7 +70709,7 @@ morphology
     proton: class=noun-e
     protonate: class=verb-e
     protonation: class=noun-e
-    protonema: class=noun-a-4
+    protonema: class=noun-a-6
     protonemal: class=adj-d
     protonematal: class=adj-d
     protonic: class=adj-d
@@ -70686,7 +70773,7 @@ morphology
     provableness: class=noun-s-2
     provably: class=adv-y
     provascular: class=adj-d
-    prove: class=verb-e-8
+    prove: class=verb-e-9
     proved: class=adj-d
     proven: class=adj-d
     provenance: class=noun-e
@@ -71309,7 +71396,7 @@ morphology
     punty: class=noun-y
     puny: class=adj-d
     pup: class=noun-e class=verb-p
-    pupa: class=noun-a
+    pupa: class=noun-a-4
     pupal: class=adj-d
     puparial: class=adj-d
     puparium: class=noun-um
@@ -71438,7 +71525,7 @@ morphology
     purveyance: class=noun-e
     purveyor: class=noun-e
     purview: class=noun-e
-    pus: class=noun-s-5
+    pus: class=noun-o-3
     push: class=noun-s-2 class=verb-h
     pushball: class=noun-e
     pushcart: class=noun-e
@@ -71506,7 +71593,7 @@ morphology
     putterer: class=noun-e
     puttier: class=noun-e
     putting: class=noun-s
-    putto: class=noun-o-3
+    putto: class=noun-o-4
     putty: class=noun-y class=verb-y
     puttyless: class=adj-d
     puttylike: class=adj-d
@@ -71667,7 +71754,7 @@ morphology
     pyx: class=noun-s-2
     pyxidium: class=noun-um
     pyxie: class=noun-e
-    pyxis: class=noun-s-6
+    pyxis: class=noun-s-5
     q: class=noun-s
     qanat: class=noun-e
     qat: class=noun-e
@@ -71751,7 +71838,7 @@ morphology
     quahaug: class=noun-e
     quahog: class=noun-e
     quai: class=noun-e
-    quaich: class=noun-s-5
+    quaich: class=noun-o-3
     quaigh: class=noun-e
     quail: class=noun-e class=verb-t
     quaint: class=adj-d
@@ -71766,7 +71853,7 @@ morphology
     quakily: class=adv-y
     quaking: class=adj-d
     quaky: class=adj-d
-    quale: class=noun-e-8
+    quale: class=noun-e-7
     qualifiable: class=adj-d
     qualification: class=noun-e
     qualified: class=adj-d
@@ -71840,7 +71927,10 @@ morphology
     quartern: class=noun-e
     quartersawed: class=verb-g
     quartersawn: class=verb-g
-    quarterstaff: class=noun-ff
+    quarterstaff:
+      m01: form=quarterstaff pos=noun number=singular
+      m02: form=quarterstaves pos=noun number=plural
+      m03: form=quarterstaffs pos=noun number=plural weight=1
     quartet: class=noun-e
     quartette: class=noun-e
     quartic: class=noun-e
@@ -72344,8 +72434,8 @@ morphology
     radiotracer: class=noun-e
     radish: class=noun-s-2
     radium: class=noun-e
-    radius: class=noun-us-2
-    radix: class=noun-x
+    radius: class=noun-us-3
+    radix: class=noun-x-3
     radome: class=noun-e
     radon: class=noun-e
     radula: class=noun-a
@@ -72606,7 +72696,10 @@ morphology
     raped: class=adj-d
     raper: class=noun-e
     rapeseed: class=noun-e
-    raphe: class=noun-e-7
+    raphe:
+      m01: form=raphe pos=noun number=singular
+      m02: form=raphes pos=noun number=plural
+      m03: form=raphae pos=noun number=plural weight=1
     raphia: class=noun-e
     raphide: class=noun-e
     raphis: class=noun-s
@@ -72849,7 +72942,7 @@ morphology
     raylessness: class=noun-s-2
     raylike: class=adj-d
     rayon: class=noun-e
-    raze: class=verb-e-13
+    raze: class=verb-e-14
     razed: class=adj-d
     razee: class=noun-e
     razeeing: class=verb-g
@@ -73142,7 +73235,7 @@ morphology
     rebreeding: class=adj-d class=noun-s class=verb-g
     rebroadcast: class=verb-d-4
     rebuff: class=noun-e class=verb-t
-    rebuild: class=verb-d-6
+    rebuild: class=verb-d-5
     rebuilding: class=noun-s
     rebuilt: class=adj-d
     rebuke: class=noun-e class=verb-e
@@ -73504,7 +73597,7 @@ morphology
     rectorship: class=noun-e
     rectory: class=noun-y
     rectrix: class=noun-x-2
-    rectum: class=noun-um-3
+    rectum: class=noun-um-2
     rectus: class=noun-us
     recultivate: class=verb-e
     recumbency: class=noun-y
@@ -73658,13 +73751,7 @@ morphology
     redneck: class=noun-e
     rednecked: class=adj-d
     redness: class=noun-s-2
-    redo:
-      m01: form=redo pos=verb vform=base tense=present
-      m02: form=redos pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=redoes pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
-      m04: form=redid pos=verb vform=past tense=past
-      m05: form=redoing pos=verb vform=ger
-      m06: form=redone pos=verb vform=pastpart
+    redo: class=verb-o-4
     redock: class=verb-t
     redolence: class=noun-e
     redolent: class=adj-d
@@ -74736,8 +74823,8 @@ morphology
     rendezvouing: class=verb-g
     rendezvous: class=noun-s-2
       m01: form=rendezvous pos=verb vform=base tense=present
-      m02: form=rendezvous pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=rendezvouses pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
+      m02: form=rendezvouses pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=rendezvous pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
       m04: form=rendezvoused pos=verb vform=past tense=past
       m05: form=rendezvousing pos=verb vform=ger
       m06: form=rendezvoused pos=verb vform=pastpart
@@ -75348,7 +75435,7 @@ morphology
     residually: class=adv-y
     residuary: class=adj-d
     residue: class=noun-e
-    residuum: class=noun-um-2
+    residuum: class=noun-um-3
     resift: class=verb-t
     resight: class=verb-t
     resign: class=verb-t
@@ -75680,7 +75767,7 @@ morphology
     retaxing: class=adj-d
     retch: class=verb-h
     retd: class=abbr-d
-    rete: class=noun-e-8
+    rete: class=noun-e-7
     reteach: class=noun-s-2 class=verb-h-2
     reteaching: class=noun-s
     reteam: class=verb-t
@@ -75718,7 +75805,7 @@ morphology
     reticule: class=noun-e
     reticulocyte: class=noun-e
     reticuloendothelial: class=adj-d
-    reticulum: class=noun-um-2
+    reticulum: class=noun-um-3
     retie: class=verb-e-7
     retiform: class=adj-d
     retighten: class=verb-t
@@ -76073,14 +76160,7 @@ morphology
     rewetting: class=verb-g
     rewiden: class=verb-t
     rewin: class=noun-e
-    rewind:
-      m01: form=rewind pos=verb vform=base tense=present
-      m02: form=rewinds pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=rewound pos=verb vform=past tense=past
-      m04: form=rewinded pos=verb vform=past tense=past weight=1
-      m05: form=rewinding pos=verb vform=ger
-      m06: form=rewound pos=verb vform=pastpart
-      m07: form=rewinded pos=verb vform=pastpart weight=1
+    rewind: class=verb-ind-2
     rewinder: class=noun-e
     rewinning: class=verb-g
     rewire: class=verb-e
@@ -76301,14 +76381,14 @@ morphology
     ricketier: class=adj-d
     ricketiest: class=adj-d
     rickets: class=noun-s
-    rickettsia: class=noun-a
+    rickettsia: class=noun-a-4
     rickettsial: class=adj-d
     rickety: class=adj-d
     rickey: class=noun-e
     rickrack: class=noun-e
     ricksha: class=noun-e
     rickshaw: class=noun-e
-    ricochet: class=noun-e class=verb-t-7
+    ricochet: class=noun-e class=verb-t-6
     ricotta: class=noun-e
     ricrac: class=noun-e
     rictal: class=adj-d
@@ -76420,7 +76500,7 @@ morphology
     rile: class=verb-e
     riled: class=adj-d
     riley: class=adj-d
-    rilievo: class=noun-o-3
+    rilievo: class=noun-o-4
     rill: class=noun-o
     rille: class=verb-e-2
     rillet: class=noun-e
@@ -76581,7 +76661,7 @@ morphology
     rival: class=noun-e class=adj-d class=verb-l
     rivalrous: class=adj-d
     rivalry: class=noun-y
-    rive: class=verb-e-14
+    rive: class=verb-e-15
     river: class=noun-e
     riverbank: class=noun-e
     riverbed: class=noun-e
@@ -76785,7 +76865,7 @@ morphology
     romp: class=noun-e class=verb-t
     romper: class=noun-e
     rompish: class=adj-d
-    rondeau: class=noun-u
+    rondeau: class=noun-u-2
     rondel: class=noun-e
     rondelet: class=noun-e
     rondelle: class=noun-e
@@ -77513,7 +77593,7 @@ morphology
     sacroiliac: class=noun-e
     sacrosanct: class=adj-d
     sacrosanctity: class=noun-y
-    sacrum: class=noun-um-3
+    sacrum: class=noun-um-2
     sad: class=adj-d class=verb-h-3
     sadden: class=verb-t
     saddening: class=adj-d
@@ -77737,7 +77817,7 @@ morphology
     salpingites: class=noun-s
     salpingitides: class=noun-s
     salpingitis: class=noun-s-2
-    salpinx: class=noun-x-4
+    salpinx: class=noun-x-5
     salsa: class=noun-e
     salsify: class=noun-y
     salsilla: class=noun-e
@@ -77978,7 +78058,7 @@ morphology
     sansevieria: class=noun-e
     santalic: class=adj-d
     santalol: class=noun-e
-    santims: class=noun-s-7
+    santims: class=noun-s-6
     santir: class=noun-e
     santo: class=noun-e
     santol: class=noun-e
@@ -78067,7 +78147,7 @@ morphology
     sarcomatosis: class=noun-s
     sarcomatous: class=adj-d
     sarcomere: class=noun-e
-    sarcophagus: class=noun-us-2
+    sarcophagus: class=noun-us-3
     sarcoplasm: class=noun-e
     sarcoplasmic: class=adj-d
     sarcosomal: class=adj-d
@@ -78283,8 +78363,8 @@ morphology
       m01: form=saws pos=verb vform=pres3sg tense=present person=3 number=singular
       m02: form=sawed pos=verb vform=past tense=past
       m03: form=sawing pos=verb vform=ger
-      m04: form=sawn pos=verb vform=pastpart
-      m05: form=sawed pos=verb vform=pastpart weight=1
+      m04: form=sawed pos=verb vform=pastpart
+      m05: form=sawn pos=verb vform=pastpart weight=1
     sawbill: class=noun-e
     sawbones: class=noun-s-2
     sawbuck: class=noun-e
@@ -78440,7 +78520,7 @@ morphology
     scaping: class=verb-g
     scapolite: class=noun-e
     scapose: class=adj-d
-    scapula: class=noun-a
+    scapula: class=noun-a-4
     scapular: class=noun-e class=adj-d
     scar: class=noun-e class=verb-r
     scarab: class=noun-e
@@ -78460,7 +78540,7 @@ morphology
     scaremonger: class=noun-e
     scarer: class=noun-e
     scarey: class=adj-d
-    scarf: class=verb-t class=noun-f
+    scarf: class=verb-t class=noun-f-2
     scarfpin: class=noun-e
     scarfskin: class=noun-e
     scarier: class=adj-d
@@ -78649,7 +78729,7 @@ morphology
     scholasticism: class=noun-e
     scholiast: class=noun-e
     scholiastic: class=adj-d
-    scholium: class=noun-um-2
+    scholium: class=noun-um-3
     school: class=noun-e class=verb-t
     schoolbag: class=noun-e
     schoolbook: class=noun-e
@@ -78746,7 +78826,7 @@ morphology
     scleroderma: class=noun-e
     sclerodermata: class=noun-s
     scleroid: class=noun-s
-    scleroma: class=noun-a-4
+    scleroma: class=noun-a-6
     sclerometer: class=noun-e
     scleroprotein: class=noun-e
     sclerose: class=noun-s
@@ -79039,7 +79119,7 @@ morphology
     scuba: class=noun-e
     scud: class=noun-e class=verb-d
     scudding: class=noun-s
-    scudo: class=noun-o-3
+    scudo: class=noun-o-4
     scuff: class=noun-e class=verb-t
     scuffing: class=noun-s
     scuffle: class=noun-e class=verb-e
@@ -79264,7 +79344,7 @@ morphology
     secondhand: class=adj-d class=adv-y
     secondly: class=adv-y
     secondment: class=noun-e
-    secondo: class=noun-o-3
+    secondo: class=noun-o-4
     secpar: class=noun-e
     secrecy: class=noun-y
     secret: class=noun-e class=adj-d
@@ -79536,7 +79616,7 @@ morphology
     selenologist: class=noun-e
     selenology: class=noun-y
     selenous: class=adj-d
-    self: class=adj-d class=noun-f
+    self: class=adj-d class=noun-f-2
     selfconsciously: class=adv-y
     selfdom: class=noun-e
     selfed: class=verb-g
@@ -79792,7 +79872,7 @@ morphology
     senatorial: class=adj-d
     senatorian: class=adj-d
     senatorship: class=noun-e
-    send: class=verb-d-6
+    send: class=verb-d-5
     sendable: class=adj-d
     sendal: class=noun-e
     sender: class=noun-e
@@ -79975,7 +80055,7 @@ morphology
     septillion: class=noun-e
     septime: class=noun-e
     septuagenarian: class=noun-e
-    septum: class=noun-um-2
+    septum: class=noun-um-3
     septuple: class=adj-d
     septupled: class=adj-d
     septuples: class=adj-d
@@ -80018,7 +80098,7 @@ morphology
     serail: class=noun-e
     seral: class=adj-d
     serape: class=noun-e
-    seraph: class=noun-n
+    seraph: class=noun-y-3
     seraphic: class=adj-d
     seraphically: class=adv-y
     seraphim: class=noun-s-4
@@ -80139,7 +80219,7 @@ morphology
     serriedness: class=noun-s-2
     serry: class=noun-y
     serrying: class=verb-g
-    serum: class=noun-um-3
+    serum: class=noun-um-2
     serumal: class=adj-d
     servable: class=adj-d
     serval: class=noun-e
@@ -80300,7 +80380,7 @@ morphology
     sforzato: class=noun-e
     sfumato: class=noun-e
     sgd: class=abbr-d
-    sgraffito: class=noun-o-3
+    sgraffito: class=noun-o-4
     sha: class=noun-s
     shabbier: class=adj-d
     shabbiest: class=adj-d
@@ -80523,7 +80603,7 @@ morphology
     shaugh: class=noun-e
     shaul: class=verb-t
     shavable: class=adj-d
-    shave: class=noun-e class=verb-e-8
+    shave: class=noun-e class=verb-e-9
     shaved: class=adj-d
     shaveling: class=noun-e
     shaven: class=adj-d
@@ -80541,7 +80621,7 @@ morphology
     shay: class=noun-e
     she: class=pro-e
     shea: class=noun-e
-    sheaf: class=noun-f
+    sheaf: class=noun-f-2
     sheafed: class=verb-g
     sheafing: class=verb-g
     sheaflike: class=adj-d
@@ -80617,7 +80697,7 @@ morphology
     shekel: class=noun-e
     sheldrake: class=noun-e
     shelduck: class=noun-e
-    shelf: class=noun-f-2
+    shelf: class=noun-f
     shelfful: class=noun-e
     shelflike: class=adj-d
     shell: class=noun-e class=adj-d class=verb-t
@@ -80755,7 +80835,7 @@ morphology
     shinily: class=adv-y
     shininess: class=noun-s-2
     shining: class=adj-d class=noun-s
-    shinleaf: class=noun-f
+    shinleaf: class=noun-f-2
     shinnery: class=noun-y
     shinney: class=verb-t
     shinnied: class=verb-g
@@ -80812,13 +80892,22 @@ morphology
     shirtwaister: class=noun-e
     shirty: class=adj-d
     shist: class=noun-e
-    shit: class=noun-e class=int-h class=verb-it
+    shit: class=noun-e class=int-h
+      m01: form=shit pos=verb vform=base tense=present
+      m02: form=shits pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=shit pos=verb vform=past tense=past
+      m04: form=shat pos=verb vform=past tense=past weight=1
+      m05: form=shitted pos=verb vform=past tense=past weight=1
+      m06: form=shitting pos=verb vform=ger
+      m07: form=shit pos=verb vform=pastpart
+      m08: form=shat pos=verb vform=pastpart weight=1
+      m09: form=shitted pos=verb vform=pastpart weight=1
     shitake: class=noun-e
     shithead: class=noun-e
     shittah:
       m01: form=shittah pos=noun number=singular
-      m02: form=shittim pos=noun number=plural
-      m03: form=shittahs pos=noun number=plural weight=1
+      m02: form=shittahs pos=noun number=plural
+      m03: form=shittim pos=noun number=plural weight=1
     shittier: class=adj-d
     shittiest: class=adj-d
     shittim: class=noun-s-4
@@ -81184,8 +81273,8 @@ morphology
       m03: form=sices pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
       m04: form=sicked pos=verb vform=past tense=past
       m05: form=sicced pos=verb vform=past tense=past weight=1
-      m06: form=sicking pos=verb vform=ger
-      m07: form=siccing pos=verb vform=ger weight=1
+      m06: form=siccing pos=verb vform=ger
+      m07: form=sicking pos=verb vform=ger weight=1
       m08: form=sicked pos=verb vform=pastpart
       m09: form=sicced pos=verb vform=pastpart weight=1
     siccan: class=adj-d
@@ -81308,7 +81397,7 @@ morphology
     sightseeing: class=noun-s
     sightseer: class=noun-e
     sigil: class=noun-e
-    siglos: class=noun-s-7
+    siglos: class=noun-s-6
     sigma: class=noun-e
     sigmate: class=adj-d
     sigmoid: class=adj-d
@@ -81351,12 +81440,12 @@ morphology
     signing: class=noun-s
     signior:
       m01: form=signior pos=noun number=singular
-      m02: form=signori pos=noun number=plural
-      m03: form=signiors pos=noun number=plural weight=1
+      m02: form=signiors pos=noun number=plural
+      m03: form=signori pos=noun number=plural weight=1
     signiori: class=noun-s
     signiory: class=noun-y
     signor: class=noun-e
-    signora: class=noun-a-7
+    signora: class=noun-a-5
     signorina: class=noun-a-5
     signory: class=noun-y
     signpost: class=noun-e class=verb-t
@@ -81522,7 +81611,7 @@ morphology
     simplistically: class=adv-y
     simply: class=adv-y
     simulacre: class=noun-e
-    simulacrum: class=noun-um-2
+    simulacrum: class=noun-um-3
     simulant: class=noun-e
     simular: class=noun-e
     simulate: class=verb-e
@@ -81554,7 +81643,7 @@ morphology
     sinewed: class=adj-d
     sinewing: class=verb-g
     sinewy: class=adj-d
-    sinfonia: class=noun-a-6
+    sinfonia: class=noun-a-7
     sinfonietta: class=noun-e
     sinful: class=adj-d
     sinfully: class=adv-y
@@ -82029,8 +82118,8 @@ morphology
     slay:
       m01: form=slay pos=verb vform=base tense=present
       m02: form=slays pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=slayed pos=verb vform=past tense=past
-      m04: form=slew pos=verb vform=past tense=past weight=1
+      m03: form=slew pos=verb vform=past tense=past
+      m04: form=slayed pos=verb vform=past tense=past weight=1
       m05: form=slaying pos=verb vform=ger
       m06: form=slain pos=verb vform=pastpart
       m07: form=slayed pos=verb vform=pastpart weight=1
@@ -82116,7 +82205,7 @@ morphology
     slickness: class=noun-s-2
     slickrock: class=noun-e
     slidable: class=adj-d
-    slide: class=noun-e class=verb-e-11
+    slide: class=noun-e class=verb-e-12
     slider: class=noun-e
     slideway: class=noun-e
     sliding: class=adj-d
@@ -82423,14 +82512,7 @@ morphology
     smeddum: class=noun-e
     smeek: class=verb-t
     smegma: class=noun-e
-    smell: class=noun-e
-      m01: form=smell pos=verb vform=base tense=present
-      m02: form=smells pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=smelled pos=verb vform=past tense=past
-      m04: form=smelt pos=verb vform=past tense=past weight=1
-      m05: form=smelling pos=verb vform=ger
-      m06: form=smelled pos=verb vform=pastpart
-      m07: form=smelt pos=verb vform=pastpart weight=1
+    smell: class=noun-e class=verb-l-7
     smeller: class=noun-e
     smellier: class=adj-d
     smelliest: class=adj-d
@@ -82815,7 +82897,7 @@ morphology
     snowmaking: class=noun-s
     snowman: class=noun-an
     snowmelt: class=noun-e
-    snowmobile: class=noun-e class=verb-e-9
+    snowmobile: class=noun-e class=verb-e-10
     snowmobiler: class=noun-e
     snowmobilings: class=noun-s
     snowmobilist: class=noun-e
@@ -83087,7 +83169,7 @@ morphology
     soldierly: class=adj-d
     soldiership: class=noun-e
     soldiery: class=noun-y
-    soldo: class=noun-o-3
+    soldo: class=noun-o-4
     sole: class=adj-d class=noun-s class=verb-e
     solecise: class=verb-e
     solecism: class=noun-e
@@ -83117,7 +83199,7 @@ morphology
     soleus: class=noun-s
     solfatara: class=noun-e
     solfege: class=noun-e
-    solfeggio: class=noun-o-4
+    solfeggio: class=noun-o-5
     solgel: class=adj-d
     solicit: class=verb-t
     solicitant: class=noun-e
@@ -83184,7 +83266,7 @@ morphology
     soluble: class=adj-d
     solubles: class=noun-s
     solubly: class=adv-y
-    solum: class=noun-um-3
+    solum: class=noun-um-2
     solus: class=adj-d class=adv-y
     solute: class=noun-e
     solution: class=noun-e
@@ -83393,7 +83475,7 @@ morphology
     sordidly: class=adv-y
     sordidness: class=noun-s-2
     sordine: class=noun-e
-    sordino: class=noun-o-3
+    sordino: class=noun-o-4
     sordor: class=noun-e
     sore: class=noun-e class=adj-d
     sorehead: class=noun-e
@@ -83571,8 +83653,8 @@ morphology
     sovietize: class=verb-e
     sovkhoz:
       m01: form=sovkhoz pos=noun number=singular
-      m02: form=sovkhozy pos=noun number=plural
-      m03: form=sovkhozes pos=noun number=plural weight=1
+      m02: form=sovkhozes pos=noun number=plural
+      m03: form=sovkhozy pos=noun number=plural weight=1
     sovran: class=noun-e
     sovranly: class=adv-y
     sovranty: class=noun-y
@@ -83628,7 +83710,7 @@ morphology
     spader: class=noun-e
     spadework: class=noun-e
     spadille: class=noun-e
-    spadix: class=noun-x
+    spadix: class=noun-x-3
     spado: class=noun-s
     spadones: class=noun-s
     spae: class=noun-s
@@ -83864,7 +83946,7 @@ morphology
     spectroscopically: class=adv-y
     spectroscopist: class=noun-e
     spectroscopy: class=noun-y
-    spectrum: class=noun-um-2
+    spectrum: class=noun-um-3
     specular: class=adj-d
     specularity: class=noun-y
     specularly: class=adv-y
@@ -84013,7 +84095,7 @@ morphology
     sphincteric: class=adj-d
     sphingid: class=noun-e
     sphingosine: class=noun-e
-    sphinx: class=noun-x-3
+    sphinx: class=noun-x-4
     sphinxlike: class=adj-d
     sphygmic: class=adj-d
     sphygmograph: class=noun-e
@@ -84083,8 +84165,8 @@ morphology
     spill: class=noun-e
       m01: form=spill pos=verb vform=base tense=present
       m02: form=spills pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=spilt pos=verb vform=past tense=past
-      m04: form=spilled pos=verb vform=past tense=past weight=1
+      m03: form=spilled pos=verb vform=past tense=past
+      m04: form=spilt pos=verb vform=past tense=past weight=1
       m05: form=spilling pos=verb vform=ger
       m06: form=spilled pos=verb vform=pastpart
     spillable: class=adj-d
@@ -84211,7 +84293,16 @@ morphology
     spirula: class=noun-e
     spirulae: class=noun-s
     spiry: class=adj-d
-    spit: class=noun-e class=verb-it
+    spit: class=noun-e
+      m01: form=spit pos=verb vform=base tense=present
+      m02: form=spits pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=spat pos=verb vform=past tense=past
+      m04: form=spit pos=verb vform=past tense=past weight=1
+      m05: form=spitted pos=verb vform=past tense=past weight=1
+      m06: form=spitting pos=verb vform=ger
+      m07: form=spat pos=verb vform=pastpart
+      m08: form=spit pos=verb vform=pastpart weight=1
+      m09: form=spitted pos=verb vform=pastpart weight=1
     spital: class=noun-e
     spitball: class=noun-e
     spite: class=noun-e class=verb-e
@@ -84325,7 +84416,7 @@ morphology
     spoilsman: class=noun-an
     spoilsport: class=noun-e
     spoilt: class=adj-d
-    spoke: class=noun-e class=verb-e-10
+    spoke: class=noun-e class=verb-e-11
       m01: form=none pos=verb vform=base tense=present
     spoken: class=adj-d
     spokeshave: class=noun-e
@@ -84942,10 +85033,7 @@ morphology
     stalwartly: class=adv-y
     stalwartness: class=noun-s-2
     stalworth: class=noun-e
-    stamen:
-      m01: form=stamen pos=noun number=singular
-      m02: form=stamens pos=noun number=plural
-      m03: form=stamina pos=noun number=plural weight=1
+    stamen: class=noun-en
     stamina: class=noun-s-4
     staminal: class=adj-d
     staminate: class=adj-d
@@ -85014,7 +85102,7 @@ morphology
     stapedectomy: class=noun-y
     stapedial: class=adj-d
     stapelia: class=noun-e
-    stapes: class=noun-s-6
+    stapes: class=noun-s-5
     staph: class=noun-e
     staphylinid: class=noun-e
     staphylococcal: class=adj-d
@@ -85274,7 +85362,10 @@ morphology
     stela: class=noun-s
     stelai: class=noun-s
     stelar: class=adj-d
-    stele: class=noun-e-7
+    stele:
+      m01: form=stele pos=noun number=singular
+      m02: form=stelae pos=noun number=plural
+      m03: form=steles pos=noun number=plural weight=1
     stelene: class=adj-d
     stelic: class=adj-d
     stella: class=noun-e
@@ -85566,8 +85657,8 @@ morphology
       m01: form=sting pos=verb vform=base tense=present
       m02: form=stings pos=verb vform=pres3sg tense=present person=3 number=singular
       m03: form=stung pos=verb vform=past tense=past
-      m04: form=sting pos=verb vform=ger
-      m05: form=stinging pos=verb vform=ger weight=1
+      m04: form=stinging pos=verb vform=ger
+      m05: form=sting pos=verb vform=ger weight=1
       m06: form=stung pos=verb vform=pastpart
     stingaree: class=noun-e
     stinger: class=noun-e
@@ -85718,7 +85809,7 @@ morphology
     stolonic: class=adj-d
     stoloniferous: class=adj-d
     stolport: class=noun-e
-    stoma: class=noun-a-3
+    stoma: class=noun-a-10
     stomach: class=noun-e class=verb-t
     stomachache: class=noun-e
     stomacher: class=noun-e
@@ -85970,8 +86061,8 @@ morphology
     stratosphere: class=noun-e
     stratospheric: class=adj-d
     stratous: class=adj-d
-    stratovolcano: class=noun-o
-    stratum: class=noun-um-2
+    stratovolcano: class=noun-o-3
+    stratum: class=noun-um-3
     stratus: class=noun-us
     stravage: class=verb-e
     stravaig: class=verb-t
@@ -86160,7 +86251,7 @@ morphology
     stroking: class=noun-s
     stroll: class=noun-e class=verb-t
     stroller: class=noun-e
-    stroma: class=noun-a-4
+    stroma: class=noun-a-6
     stromal: class=adj-d
     stromatolite: class=noun-e
     stromatolitic: class=adj-d
@@ -86610,7 +86701,7 @@ morphology
     subhumans: class=noun-s
     subhumid: class=adj-d
     subidea: class=noun-e
-    subindex: class=verb-h-3 class=noun-ex
+    subindex: class=verb-h-3 class=noun-ex-2
     subindustry: class=noun-y
     subinfeudate: class=verb-e
     subinfeudation: class=noun-e
@@ -86650,7 +86741,7 @@ morphology
     sublate: class=verb-e
     sublation: class=noun-e
     sublease: class=noun-e class=verb-e
-    sublet: class=noun-e class=verb-t-10
+    sublet: class=noun-e class=verb-t-9
     sublethal: class=adj-d
     sublethally: class=adv-y
     sublevel: class=noun-e
@@ -87048,7 +87139,7 @@ morphology
     succour: class=noun-e class=verb-t
     succuba: class=noun-s
     succubae: class=noun-s
-    succubus: class=noun-us-2
+    succubus: class=noun-us-3
     succulence: class=noun-e
     succulent: class=noun-e class=adj-d
     succulently: class=adv-y
@@ -87143,7 +87234,7 @@ morphology
     sugarier: class=adj-d
     sugariest: class=adj-d
     sugarless: class=adj-d
-    sugarloaf: class=noun-f-2
+    sugarloaf: class=noun-f
     sugarlump: class=noun-e
     sugarplum: class=noun-e
     sugary: class=adj-d
@@ -87629,7 +87720,7 @@ morphology
     supernormal: class=adj-d
     supernormality: class=noun-y
     supernormally: class=adv-y
-    supernova: class=noun-a
+    supernova: class=noun-a-4
     supernumerary: class=adj-d class=noun-y
     supernutrition: class=noun-e
     superorder: class=noun-e
@@ -88432,7 +88523,7 @@ morphology
     syllabled: class=adj-d
     syllabling: class=verb-g
     syllabub: class=noun-e
-    syllabus: class=noun-us-2
+    syllabus: class=noun-us-3
     syllepsis: class=noun-is
     sylleptic: class=adj-d
     syllogism: class=noun-e
@@ -88465,12 +88556,12 @@ morphology
     symbiotically: class=adv-y
     symbol: class=noun-e
       m01: form=symbol pos=verb vform=base tense=present
-      m02: form=symbolled pos=verb vform=past tense=past
-      m03: form=symboled pos=verb vform=past tense=past weight=1
+      m02: form=symboled pos=verb vform=past tense=past
+      m03: form=symbolled pos=verb vform=past tense=past weight=1
       m04: form=symbolling pos=verb vform=ger
       m05: form=symboling pos=verb vform=ger weight=1
-      m06: form=symbolled pos=verb vform=pastpart
-      m07: form=symboled pos=verb vform=pastpart weight=1
+      m06: form=symboled pos=verb vform=pastpart
+      m07: form=symbolled pos=verb vform=pastpart weight=1
     symbolic: class=adj-d
     symbolical: class=adj-d
     symbolically: class=adv-y
@@ -88522,7 +88613,7 @@ morphology
     sympodial: class=adj-d
     symposiarch: class=noun-e
     symposiast: class=noun-e
-    symposium: class=noun-um-2
+    symposium: class=noun-um-3
     symptom: class=noun-e
     symptomatic: class=adj-d
     symptomatically: class=adv-y
@@ -88710,7 +88801,7 @@ morphology
     syringe: class=noun-s class=verb-e
     syringomyelia: class=noun-e
     syringomyelic: class=adj-d
-    syrinx: class=noun-x-5
+    syrinx: class=noun-x-4
     syrphian: class=noun-e
     syrphid: class=noun-e
     syrup: class=noun-e
@@ -88762,7 +88853,7 @@ morphology
     tabla: class=noun-e
     tablature: class=noun-e
     table: class=noun-e class=verb-e
-    tableau: class=noun-u
+    tableau: class=noun-u-2
     tablecloth: class=noun-e
     tableful: class=noun-e
     tableland: class=noun-e
@@ -88807,7 +88898,7 @@ morphology
     tacamahac: class=noun-e
     tace: class=noun-e
     tacet: class=verb-g
-    tach: class=noun-s-5
+    tach: class=noun-o-3
     tache: class=noun-s
     tachinid: class=noun-e
     tachism: class=noun-e
@@ -89025,7 +89116,7 @@ morphology
     talooka: class=noun-e
     taluk: class=noun-e
     taluka: class=noun-e
-    talus: class=noun-us-2
+    talus: class=noun-us-3
     tam: class=noun-e
     tamable: class=adj-d
     tamal: class=noun-e
@@ -89397,8 +89488,8 @@ morphology
       m02: form=taxis pos=verb vform=pres3sg tense=present person=3 number=singular
       m03: form=taxies pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
       m04: form=taxied pos=verb vform=past tense=past
-      m05: form=taxying pos=verb vform=ger
-      m06: form=taxiing pos=verb vform=ger weight=1
+      m05: form=taxiing pos=verb vform=ger
+      m06: form=taxying pos=verb vform=ger weight=1
       m07: form=taxied pos=verb vform=pastpart
     taxicab: class=noun-e
     taxidermic: class=adj-d
@@ -89634,8 +89725,8 @@ morphology
     telamon: class=noun-s-2
     telangiectasia:
       m01: form=telangiectasia pos=noun number=singular
-      m02: form=telangiectases pos=noun number=plural
-      m03: form=telangiectasias pos=noun number=plural weight=1
+      m02: form=telangiectasias pos=noun number=plural
+      m03: form=telangiectases pos=noun number=plural weight=1
     telangiectasis: class=noun-s
     telangiectatic: class=adj-d
     tele: class=noun-e
@@ -90019,7 +90110,7 @@ morphology
     terebene: class=noun-e
     terebic: class=adj-d
     terebinth: class=noun-e
-    teredo: class=noun-o-6
+    teredo: class=noun-o-8
     terefah: class=adj-d
     terephthalate: class=noun-e
     terete: class=adj-d
@@ -90048,7 +90139,7 @@ morphology
     terminological: class=adj-d
     terminologically: class=adv-y
     terminology: class=noun-y
-    terminus: class=noun-us-2
+    terminus: class=noun-us-3
     termitaria: class=noun-s
     termitarium: class=noun-s
     termitary: class=noun-y
@@ -90174,7 +90265,7 @@ morphology
     teston: class=noun-e
     testoon: class=noun-e
     testosterone: class=noun-e
-    testudo: class=noun-o-6
+    testudo: class=noun-o-8
     testy: class=adj-d
     tet: class=noun-e
     tetanal: class=adj-d
@@ -90285,7 +90376,7 @@ morphology
     thallophyte: class=noun-e
     thallophytic: class=adj-d
     thallous: class=adj-d
-    thallus: class=noun-us-2
+    thallus: class=noun-us-3
     than: class=conj-r
     thanage: class=noun-e
     thanatological: class=adj-d
@@ -90530,7 +90621,7 @@ morphology
     thermospheric: class=adj-d
     thermostability: class=noun-y
     thermostable: class=adj-d
-    thermostat: class=noun-e class=verb-t-7
+    thermostat: class=noun-e class=verb-t-6
     thermostated: class=adj-d
     thermostatic: class=adj-d
     thermostatically: class=adv-y
@@ -90586,7 +90677,7 @@ morphology
     thickness: class=noun-s-2
     thickset: class=adj-d
     thicksets: class=noun-s
-    thief: class=noun-f-2
+    thief: class=noun-f
     thieve: class=verb-e
     thievery: class=noun-y
     thieving: class=adj-d class=noun-s
@@ -90691,7 +90782,7 @@ morphology
     tholeiitic: class=adj-d
     tholepin: class=noun-e
     tholing: class=verb-g
-    tholos: class=noun-s-7
+    tholos: class=noun-s-6
     thong: class=noun-e
     thonged: class=adj-d
     thoracal: class=adj-d
@@ -90821,8 +90912,8 @@ morphology
     thrive:
       m01: form=thrive pos=verb vform=base tense=present
       m02: form=thrives pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=throve pos=verb vform=past tense=past
-      m04: form=thrived pos=verb vform=past tense=past weight=1
+      m03: form=thrived pos=verb vform=past tense=past
+      m04: form=throve pos=verb vform=past tense=past weight=1
       m05: form=thriving pos=verb vform=ger
       m06: form=thrived pos=verb vform=pastpart
       m07: form=thriven pos=verb vform=pastpart weight=1
@@ -90892,7 +90983,7 @@ morphology
     thrummy: class=adj-d
     thruput: class=noun-e
     thrush: class=noun-s-2
-    thrust: class=noun-e class=verb-t-9
+    thrust: class=noun-e class=verb-t-11
     thruster: class=noun-e
     thrustful: class=noun-s
     thrusting: class=noun-s
@@ -91005,7 +91096,7 @@ morphology
     ti: class=noun-e
     tiara: class=noun-e
     tiaraed: class=adj-d
-    tibia: class=noun-a
+    tibia: class=noun-a-4
     tibial: class=adj-d
     tibiofibula: class=noun-e
     tibiofibulae: class=noun-s
@@ -91214,7 +91305,7 @@ morphology
     tinfoil: class=noun-e
     tinful: class=noun-e
     ting: class=noun-e class=verb-e-3
-    tinge: class=noun-e class=verb-e-6
+    tinge: class=noun-e class=verb-e-8
     tinged: class=adj-d
     tingle: class=noun-e class=verb-e
     tingler: class=noun-e
@@ -91734,7 +91825,7 @@ morphology
     toponymical: class=adj-d
     toponymist: class=noun-e
     toponymy: class=noun-y
-    topos: class=noun-s-7
+    topos: class=noun-s-6
     topotype: class=noun-e
     topped: class=adj-d
     topper: class=noun-e
@@ -91781,7 +91872,7 @@ morphology
     tormentor: class=noun-e
     torn: class=adj-d
     tornadic: class=adj-d
-    tornado: class=noun-o
+    tornado: class=noun-o-3
     tornillo: class=noun-e
     toro: class=noun-e
     toroid: class=noun-e
@@ -91792,10 +91883,10 @@ morphology
     torot: class=noun-s
     toroth: class=noun-s
     torous: class=adj-d
-    torpedo: class=noun-o
+    torpedo: class=noun-o-3
       m01: form=torpedo pos=verb vform=base tense=present
-      m02: form=torpedo pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=torpedoes pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
+      m02: form=torpedoes pos=verb vform=pres3sg tense=present person=3 number=singular
+      m03: form=torpedo pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
       m04: form=torpedos pos=verb vform=pres3sg tense=present person=3 number=singular weight=1
       m05: form=torpedoed pos=verb vform=past tense=past
       m06: form=torpedoing pos=verb vform=ger
@@ -92052,7 +92143,7 @@ morphology
     toyshop: class=noun-e
     trabeated: class=adj-d
     trabeation: class=noun-e
-    trabecula: class=noun-a
+    trabecula: class=noun-a-4
     trabecular: class=adj-d
     trabeculate: class=adj-d
     trace: class=noun-e class=verb-e
@@ -93188,7 +93279,7 @@ morphology
     troupial: class=noun-e
     trouping: class=verb-g
     trouser: class=noun-e
-    trousseau: class=noun-u
+    trousseau: class=noun-u-2
     trout: class=noun-e
     troutier: class=adj-d
     troutiest: class=adj-d
@@ -93311,7 +93402,7 @@ morphology
     try: class=noun-y class=verb-y
     trying: class=adj-d
     tryingly: class=adv-y
-    tryma: class=noun-a-4
+    tryma: class=noun-a-6
     tryout: class=noun-e
     trypanosome: class=noun-e
     trypanosomiases: class=noun-s
@@ -93563,7 +93654,7 @@ morphology
     turd: class=noun-e
     turdine: class=noun-s
     tureen: class=noun-e
-    turf: class=verb-t class=noun-f
+    turf: class=verb-t class=noun-f-3
     turfier: class=adj-d
     turfiest: class=adj-d
     turfless: class=adj-d
@@ -93841,8 +93932,8 @@ morphology
       m01: form=typeset pos=verb vform=base tense=present
       m02: form=typesets pos=verb vform=pres3sg tense=present person=3 number=singular
       m03: form=typeset pos=verb vform=past tense=past
-      m04: form=typeset pos=verb vform=ger
-      m05: form=typesetting pos=verb vform=ger weight=1
+      m04: form=typesetting pos=verb vform=ger
+      m05: form=typeset pos=verb vform=ger weight=1
       m06: form=typeset pos=verb vform=pastpart
     typesetter: class=noun-e
     typesettings: class=noun-s
@@ -93979,7 +94070,7 @@ morphology
     ulexite: class=noun-e
     ullage: class=noun-e
     ullaged: class=adj-d class=noun-s
-    ulna: class=noun-a
+    ulna: class=noun-a-4
     ulnad: class=adv-y
     ulnar: class=adj-d
     ulpan: class=adj-d
@@ -94171,7 +94262,7 @@ morphology
     umbilication: class=noun-e
     umbilicus: class=noun-us-2
     umbles: class=noun-s
-    umbo: class=noun-o-5
+    umbo: class=noun-o-6
     umbonal: class=adj-d
     umbonate: class=adj-d
     umbonic: class=adj-d
@@ -94456,7 +94547,7 @@ morphology
     unbelt: class=verb-t
     unbelted: class=adj-d
     unbemused: class=adj-d class=verb-g
-    unbend: class=verb-d-6
+    unbend: class=verb-d-5
     unbendable: class=adj-d
     unbending: class=adj-d
     unbenign: class=adj-d
@@ -95062,7 +95153,7 @@ morphology
     underfund: class=verb-t
     underfur: class=noun-e
     undergarment: class=noun-e
-    undergird: class=verb-d-5
+    undergird: class=verb-d-6
     underglaze: class=noun-e
     undergo: class=verb-go
     undergod: class=noun-e
@@ -95271,7 +95362,7 @@ morphology
     undistributed: class=adj-d
     undisturbed: class=adj-d
     undivided: class=adj-d
-    undo: class=verb-o-2
+    undo: class=verb-o-3
     undoable: class=adj-d
     undocile: class=adj-d
     undock: class=verb-t
@@ -97104,7 +97195,7 @@ morphology
     unweariedly: class=adv-y
     unweary: class=adj-d
     unweathered: class=adj-d
-    unweave: class=verb-e-9
+    unweave: class=verb-e-10
     unwed: class=adj-d
     unwedded: class=adj-d
     unweeded: class=adj-d class=verb-g
@@ -97255,14 +97346,7 @@ morphology
     upgrowth: class=noun-e
     upheap: class=verb-t
     upheaval: class=noun-e
-    upheave:
-      m01: form=upheave pos=verb vform=base tense=present
-      m02: form=upheaves pos=verb vform=pres3sg tense=present person=3 number=singular
-      m03: form=upheaved pos=verb vform=past tense=past
-      m04: form=uphove pos=verb vform=past tense=past weight=1
-      m05: form=upheaving pos=verb vform=ger
-      m06: form=upheaved pos=verb vform=pastpart
-      m07: form=uphove pos=verb vform=pastpart weight=1
+    upheave: class=verb-eave
     upheaver: class=noun-e
     uphill: class=noun-e class=adj-d class=adv-y
     uphoard: class=verb-t
@@ -98411,10 +98495,10 @@ morphology
     verste: class=noun-s
     versus: class=prep-t
     vert: class=noun-e
-    vertebra: class=noun-a
+    vertebra: class=noun-a-4
     vertebral: class=adj-d
     vertebrate: class=noun-e class=adj-d
-    vertex: class=noun-ex
+    vertex: class=noun-ex-3
     vertical: class=noun-e class=adj-d
     verticality: class=noun-y
     vertically: class=adv-y
@@ -98423,11 +98507,7 @@ morphology
     verticillate: class=adj-d
     vertiginous: class=adj-d
     vertiginously: class=adv-y
-    vertigo:
-      m01: form=vertigo pos=noun number=singular
-      m02: form=vertigines pos=noun number=plural
-      m03: form=vertigoes pos=noun number=plural weight=1
-      m04: form=vertigos pos=noun number=plural weight=1
+    vertigo: class=noun-o-7
     vertu: class=noun-e
     vervain: class=noun-e
     verve: class=noun-e
@@ -98489,7 +98569,7 @@ morphology
     veterinary: class=adj-d class=noun-s
     vetiver: class=noun-e
     vetivert: class=noun-e
-    veto: class=noun-s-2 class=verb-o
+    veto: class=noun-s-2 class=verb-o-2
     vetoer: class=noun-e
     vex: class=verb-h
     vexation: class=noun-e
@@ -99111,7 +99191,7 @@ morphology
     volcanicity: class=noun-y
     volcanics: class=noun-s
     volcanism: class=noun-e
-    volcano: class=noun-o
+    volcano: class=noun-o-3
     volcanologic: class=adj-d
     volcanological: class=adj-d
     volcanologist: class=noun-e
@@ -99132,7 +99212,7 @@ morphology
     volplane: class=verb-e
     vols: class=abbr-d
     volt: class=noun-o
-    volta: class=noun-a-6
+    volta: class=noun-a-7
     voltage: class=noun-e
     voltaic: class=adj-d class=noun-s
     voltaism: class=noun-e
@@ -99198,7 +99278,7 @@ morphology
     voraciousness: class=noun-s-2
     voracity: class=noun-y
     vorlage: class=noun-e
-    vortex: class=noun-ex
+    vortex: class=noun-ex-3
     vortical: class=adj-d
     vortically: class=adv-y
     vorticella: class=noun-a
@@ -99954,7 +100034,7 @@ morphology
     weatherproof: class=adj-d class=verb-t
     weatherproofness: class=noun-s-2
     weatherworn: class=adj-d
-    weave: class=noun-e class=verb-eave
+    weave: class=noun-e class=verb-eave-2
     weaver: class=noun-e
     weaverbird: class=noun-e
     weaving: class=adj-d class=noun-s
@@ -100128,12 +100208,12 @@ morphology
     wenny: class=adj-d
     wentletrap: class=noun-e
     weregild: class=noun-e
-    werewolf: class=noun-f-2
+    werewolf: class=noun-f
     wergeld: class=noun-e
     wergelt: class=noun-e
     wergild: class=noun-e
     wert: class=verb-g
-    werwolf: class=noun-f-2
+    werwolf: class=noun-f
     weskit: class=noun-e
     wessand: class=noun-e
     west: class=noun-e class=adj-d class=adv-y
@@ -100153,7 +100233,7 @@ morphology
     westmost: class=adj-d
     westward: class=adj-d class=adv-y
     westwards: class=adv-y
-    wet: class=noun-e class=adj-d class=verb-t-6
+    wet: class=noun-e class=adj-d class=verb-t-7
     wetback: class=noun-e
     wether: class=noun-e
     wetland: class=noun-e
@@ -100191,7 +100271,7 @@ morphology
     whangee: class=noun-e
     whap: class=verb-p
     whapper: class=noun-e
-    wharf: class=noun-f
+    wharf: class=noun-f-2
     wharfage: class=noun-e
     wharfed: class=verb-g
     wharfing: class=noun-s
@@ -101011,7 +101091,7 @@ morphology
     wog: class=noun-e
     wok: class=noun-e
     wold: class=noun-e
-    wolf: class=verb-t class=noun-f
+    wolf: class=verb-t class=noun-f-2
     wolfberry: class=noun-y
     wolfer: class=noun-e
     wolffish: class=noun-s-2
@@ -101330,7 +101410,7 @@ morphology
     wounded: class=adj-d class=noun-s
     wounding: class=adj-d class=noun-s
     woundless: class=adj-d
-    woven: class=adj-d class=verb-t-11
+    woven: class=adj-d class=verb-t-10
     wow: class=noun-e class=verb-t class=int-h
     wowser: class=noun-e
     wpb: class=abbr-d
@@ -101709,9 +101789,9 @@ morphology
     yes: class=int-h class=noun-s-3
     yeshiva:
       m01: form=yeshiva pos=noun number=singular
-      m02: form=yeshivoth pos=noun number=plural
+      m02: form=yeshivas pos=noun number=plural
       m03: form=yeshivahs pos=noun number=plural weight=1
-      m04: form=yeshivas pos=noun number=plural weight=1
+      m04: form=yeshivoth pos=noun number=plural weight=1
     yeshivah: class=noun-s
     yeshivot: class=noun-s
     yessed: class=verb-g
