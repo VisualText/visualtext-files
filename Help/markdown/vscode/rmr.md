@@ -13,10 +13,11 @@ An analyzer that writes RMR gives every program after it the same thing to read,
 whatever language the text was in. That is useful for translation, and also for
 search, question answering or filling a database.
 
-> **RMR 0.1 is a draft.** Names may still change. It is a file format, not an engine
+> **RMR 0.2 is a draft.** Names may still change. It is a file format, not an engine
 > feature: ordinary NLP++ passes write and read it, and no particular engine version
 > is needed. This page is an introduction; the full definition is the
-> [RMR specification](https://github.com/VisualText/rmr/blob/main/spec.md).
+> [RMR specification](https://github.com/VisualText/rmr/blob/main/spec.md), which also lists
+> [what changed since 0.1](https://github.com/VisualText/rmr/blob/main/spec.md#changes-since-01).
 
 ## Two layers
 
@@ -38,7 +39,7 @@ that was read, such as its words. A generator for another language ignores it.
 "I like music" as a `.kbb` file, which is the easiest form to read:
 
 ```
-rmr: rmr="0.1"
+rmr: rmr="0.2"
   sentences
     sentence1: text="I like music.", language=en
       entities
@@ -58,7 +59,7 @@ The same as JSON, for other programs:
 
 ```json
 {
-  "rmr": "0.1",
+  "rmr": "0.2",
   "sentences": [
     {
       "text": "I like music.",
@@ -146,6 +147,33 @@ the same role, `undergoer`.
 3. **`text` is for people.** A generator must not read it.
 4. **Keep the layers apart.** How something was said goes in `expression`.
 
+## One way to write it
+
+Two analyzers that understood the same thing should write the same thing. Where there
+are several ways, RMR 0.2 chooses one. The ones you will meet first:
+
+| For | Write | Not |
+|---|---|---|
+| "my knee" | `possessor` = the id of an entity `I` | `determiner=my` |
+| a question | `mood=interrogative` on the event | `question` on the sentence, unless it has no event |
+| "could find" | `modal=can`, with `tense=past` or `tense=conditional` | `modal=could` |
+| "would go" | `tense=conditional` | `modal=would` |
+| "says that he knows" | `complement` = the id of "know" | a relation `that` |
+| "the decision to leave" | `complement` on the entity "decision" | `complement_governor` |
+| "those books" | `determiner=that`, `number=plural` | `determiner=those` |
+| *o Tom*, "the United States" | the article in `source.determiner` | `definite=1` |
+| the subjunctive | `source.subjunctive=1` | `mood=subjunctive` |
+| a label of several words | `point of view` | `point_of_view` |
+
+- `modal` is one of `can`, `may`, `must`, `should`.
+- `person` is only for the personal pronouns. `number` is on every noun, `singular` too.
+- **Write only what the language says.** English "knew" does not say whether the knowing
+  went on; Portuguese *sabia* does. The English document has no `aspect` there, and
+  that does not contradict the Portuguese one.
+
+The [specification](https://github.com/VisualText/rmr/blob/main/spec.md#one-way-to-write-it)
+has the full rules.
+
 ## Writing it from an analyzer
 
 Build the tree in the knowledge base with [makeconcept](../makeconcept.md),
@@ -223,7 +251,7 @@ like subject=I object=music
 RMR belongs to the same family as **AMR** (Abstract Meaning Representation) and
 **UMR** (Uniform Meaning Representation), and takes the names of its roles from UMR.
 Those leave out how a sentence was worded on purpose. RMR keeps it, in a layer of its
-own, because a generator needs it. UMR in turn covers things RMR 0.1 does not, such as
+own, because a generator needs it. UMR in turn covers things RMR 0.2 does not, such as
 links between sentences and the order of events in time.
 
 ## See also
