@@ -26210,7 +26210,7 @@ cattiness pos=noun number=singular
 cattinesses pos=noun root=cattiness number=plural
 catting pos=verb root=cat vform=ger
 cattish pos=adj
-cattle pos=noun number=singular freq_noun=25
+cattle pos=noun number=plural freq_noun=25
 cattleman pos=noun number=singular freq_noun=2
 cattlemen pos=noun root=cattleman number=plural freq_noun=2
 cattleya pos=noun number=singular
@@ -127641,7 +127641,7 @@ peonism pos=noun number=singular
 peonisms pos=noun root=peonism number=plural
 peons pos=noun root=peon number=plural
 peony pos=noun number=singular freq_noun=2
-people pos=noun number=singular freq_noun=289
+people pos=noun number=plural freq_noun=289
 people pos=verb vform=base tense=present freq_verb=1
 peopled pos=adj freq_adj=1
 peopled pos=verb root=people vform=past tense=past freq_verb=1
@@ -132937,7 +132937,7 @@ poleward pos=adj
 poleward pos=adv
 poleyn pos=noun number=singular
 poleyns pos=noun root=poleyn number=plural
-police pos=noun number=singular freq_noun=34
+police pos=noun number=plural freq_noun=34
 police pos=verb vform=base tense=present freq_verb=4
 policed pos=verb root=police vform=past tense=past freq_verb=4
 policed pos=verb root=police vform=pastpart freq_verb=4
