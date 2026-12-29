@@ -112,6 +112,19 @@ A class can be there only for guessing, with no words that use it.
 
 **weight=1** on a line puts that form or reading after those with less weight, which is 0 if you don't give one. The ready-made English file has *childes* that way, so that *children* comes first.
 
+Since engine 5.1.2, the reading of such a form has the attribute **weight**. A weight of 0 is not written on a reading, but a condition can ask for it:
+
+```
+L("all") = inflections("child","number=plural");             # children, childes
+L("best") = inflections("child","number=plural weight=0");   # children
+```
+
+It works wherever a condition does, as in `_xALPHA [reading="pos=verb weight=0"]`. In engine 5.1.1 and earlier, **weight=0** fits nothing.
+
+**weight=1** says that another form with the same meaning is preferred. It doesn't say that a form is rare or wrong. *Childes* is a mistake, but *burnt* is good English, and the Spanish file has all the *-se* subjunctives that way: *cantase* after *cantara*. So use **weight=0** to choose words to write. Don't use it to search a text, or ordinary words will be missed.
+
+The weight is not put on the word's node, as other attributes are when all the readings agree. Get it from the reading, with `numval(findreading(N(1),"pos=verb"),"weight")`.
+
 ## Mistakes
 
 A line with a mistake is reported when the analyzer starts, with its number. It is left out, and the rest of the file is used:
