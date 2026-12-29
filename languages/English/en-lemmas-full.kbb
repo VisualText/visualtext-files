@@ -304,7 +304,6 @@ lemmas
   abutting: root=abut
   abvolts: root=abvolt
   abwatts: root=abwatt
-  abye: root=aby
   abyes: root=abye
   abying: root=aby
   abys: root=aby
@@ -8996,7 +8995,6 @@ lemmas
   busks: root=busk
   busloads: root=busload
   busmen: root=busman
-  buss: root=bus
   bussed: root=buss
   busses: root=bus
     m01: pos=noun root=bus
@@ -9737,7 +9735,6 @@ lemmas
   canvasers: root=canvaser
   canvases: root=canvas
   canvasing: root=canvas
-  canvass: root=canvas
   canvassed: root=canvass
   canvassers: root=canvasser
   canvasses: root=canvass
@@ -10026,7 +10023,6 @@ lemmas
   carelessnesses: root=carelessness
   carers: root=carer
   cares: root=care
-  caress: root=cares
   caressed: root=caress
   caressers: root=caresser
   caresses: root=caress
@@ -21037,7 +21033,6 @@ lemmas
   dosimeters: root=dosimeter
   dosimetries: root=dosimetry
   dosing: root=dose
-  doss: root=dos
   dossals: root=dossal
   dossed: root=doss
   dossels: root=dossel
@@ -48459,7 +48454,7 @@ lemmas
   overflights: root=overflight
   overflowed: root=overflow
   overflowing: root=overflow
-  overflown: root=overflow
+  overflown: root=overfly
   overflows: root=overflow
   overflying: root=overfly
   overfocused: root=overfocus
@@ -67144,7 +67139,6 @@ lemmas
   squidding: root=squid
   squids: root=squid
   squiggles: root=squiggle
-  squilgee: root=squeegee
   squilgeed: root=squilgee
   squilgeeing: root=squilgee
   squilgees: root=squilgee
@@ -72854,7 +72848,6 @@ lemmas
   transgressing: root=transgress
   transgressions: root=transgression
   transgressors: root=transgressor
-  tranship: root=transship
   transhipped: root=tranship
   transhipping: root=tranship
   tranships: root=tranship
@@ -78126,7 +78119,6 @@ lemmas
   wising: root=wis
   wispinesses: root=wispiness
   wisps: root=wisp
-  wiss: root=wis
   wissed: root=wiss
   wisses: root=wiss
   wissing: root=wiss
