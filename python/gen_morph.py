@@ -37,9 +37,14 @@ These get one more, which the lexicon doesn't have (see mark):
     negative=1           the command after "não", of tu and vós: cantes, canteis
     degree=diminutive    casinha, casita
     degree=superlative   altíssimo, paupérrimo
+    degree=augmentative  golaço, sapatão, mansarrão
 
-In Spanish and English, the best of such forms is the one inflect() gives, and
-the others have weight=1: cantase after cantara, childes after children.
+Of the forms that still have the same attributes, the best is the one inflect()
+gives, and the others have weight=1: constri after constrói, cantase after
+cantara, childes after children.
+
+The Spanish ordinals have a number for a root, raiz=100. Here it is the word:
+root=centésimo.
 
 Licence. This script is MIT, and so are the guess-... classes, which are written
 by hand below. The rest of each file stays under the licence of its lexicon:
@@ -328,14 +333,16 @@ def plain(word):
 
 
 DEGREES = [("diminutive", re.compile(r"(.+)(?:inh|it)[oa]s?$")),
-           ("superlative", re.compile(r"(.+)(?:íssim|érrim|ílim)[oa]s?$|(p)éssim[oa]s?$"))]
-NOT_DIMINUTIVE = {"minha", "minhas", "rainha", "rainhas"}      # Of meu and rei.
+           ("superlative", re.compile(r"(.+)(?:íssim|érrim|ílim)[oa]s?$|(p)éssim[oa]s?$")),
+           ("augmentative", re.compile(r"(.{3,}?)(?:ão|ões|onas?|aç[oa]s?)$"))]
+# Of meu, rei and perdiz.
+NO_DEGREE = {"minha", "minhas", "rainha", "rainhas", "perdigão", "perdigões"}
 
 
 def degree(form, root):
     """bonitinho from bonito is a diminutive. bonita isn't, nor is traquito from
-    traquite: only their last vowel differs."""
-    if form not in NOT_DIMINUTIVE:
+    traquite: only their last vowel differs. So with monótona, of monótono."""
+    if form not in NO_DEGREE:
         for name, ending in DEGREES:
             m, of_root = ending.match(form), ending.match(root)
             if m and plain(form.rstrip("s"))[:-1] != plain(root)[:-1] and not (
@@ -383,14 +390,6 @@ def mark(all_entries):
     return out
 
 
-def portuguese():
-    folder = os.path.join(LANGUAGES, "Portuguese")
-    out = set()
-    for name in "pt-full.kbb", "pt-verbs-extra.kbb":
-        out.update(read_kbb(os.path.join(folder, name)))
-    return {(form, root, in_order(attrs)): 0 for form, root, attrs in mark(out)}
-
-
 # ---------------------------------------------------- the best of several forms
 
 def choose(all_entries, cost):
@@ -404,6 +403,50 @@ def choose(all_entries, cost):
         for form in some:
             out[form, root, attrs] = int(form != best)
     return out
+
+
+# Portuguese words with two sets of forms: how the usual one starts or ends. The
+# first pattern that fits the root counts.
+PT_USUAL = [(re.compile(root + "$"), re.compile(form)) for root, form in (
+    # constrói, constroem, but instrui, instruem
+    ("(?:auto|des)?(?:con|de)struir", ".*str[óo]"), ("(?:in|ob)struir", "(?:in|ob)stru"),
+    ("(?:des)?negociar", ".*negoci"), ("agenciar", "agenci"), ("comerciar", "comerci"),
+    ("(?:entre)?ouvir", ".*ouç"), ("redescobrir", "redescub|redescobert"),
+    ("(?:des)?entupir", ".*entop"), ("escupir", "escop"), ("cerzir", "cirz"),
+    ("doer", "doa"), ("(?:des|en)?cobrir", ".*cobert"), (".*escrever", ".*escrit"),
+    ("gastar", "gast[oa]s?$"),
+    ("mau", "p"), ("nobre", "nobil"), ("ancião", "anciãos"), ("cão", "cães"),
+    ("aldeão|guardião|serrão|sultão|.*cirurgião", ".*ões"), ("(?:bre|bei)[tr]ão", ".*ãs?$"),
+)]
+
+
+def portuguese():
+    folder = os.path.join(LANGUAGES, "Portuguese")
+    out = set()
+    for name in "pt-full.kbb", "pt-verbs-extra.kbb":
+        out.update(read_kbb(os.path.join(folder, name)))
+
+    def cost(form, root, attrs):
+        start = next((f for r, f in PT_USUAL if r.match(root)), None)
+        verb = "pos=verb" in attrs
+        return (int(bool(start and not start.match(form))),
+                # The lexicon has a few plurals as singulars: imperadores.
+                int("number=singular" in attrs and "person=2" not in attrs and form.endswith("s")),
+                # conduz, faz, before conduze, faze; delinque before delinqúe.
+                int(bool(verb and re.search(r"[aeu][zr]e$|qú", form))),
+                # trabalhadora, before trabalhadeira, and so in its diminutives.
+                int(bool(not verb and root.endswith("or") and
+                         re.search(r"(eir|triz|tric|driz|dric|our)[a-z]*$", form))),
+                # monitores, avais, before monitors, avales.
+                int(bool(not verb and "number=plural" in attrs and
+                         re.search(r"[rxz]s$|les$", form) and re.search("[rxzl]$", root))),
+                # casinha before casita, altíssimo before altérrimo.
+                int(bool(re.search(r"it[oa]s?$|érrim[oa]s?$", form)) and "degree=" in " ".join(attrs)),
+                # fritado before frito: "tinha fritado".
+                int("vform=pastpart" in attrs and not start and not re.search(r"d[oa]s?$", form)),
+                -len(os.path.commonprefix([plain(form), plain(root)])), len(form),
+                -len(os.path.commonprefix([form, root])))
+    return choose({(form, root, in_order(attrs)) for form, root, attrs in mark(out)}, cost)
 
 
 # Spanish words with two sets of forms: how the usual one starts.
@@ -445,7 +488,14 @@ def spanish():
                 int(bool(subj and re.search(r"[aeiéá]se(s|n|is|mos)?$", form))),
                 int(accent_is_wrong(form)), plural, -len(os.path.commonprefix([form, root])),
                 len(form))
-    return choose(set(read_kbb(os.path.join(LANGUAGES, "Spanish", "es-full.kbb"))), cost)
+
+    def word(form, root):
+        """centésimo for 100, the root of centésimas; primero for that of primer."""
+        if not root.isdigit():
+            return root
+        return re.sub("er$", "ero", re.sub("[oa]s?$", "o", form))
+    return choose({(form, word(form, root), attrs) for form, root, attrs
+                   in read_kbb(os.path.join(LANGUAGES, "Spanish", "es-full.kbb"))}, cost)
 
 
 # English forms that are old, rare or mostly adjectives now, where the verb has a
