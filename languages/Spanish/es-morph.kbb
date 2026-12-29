@@ -6348,6 +6348,14 @@ morphology
       m65: end=-üidas vform=pastpart gender=feminine number=plural
     adj-í-4: like=adj-e root=-
       m01: end=-ses gender=common number=plural
+    adj-o-5: pos=adj root=-o
+      m01: end=-o gender=masculine number=singular
+      m02: end=- gender=masculine number=singular weight=1
+      m03: end=-os gender=masculine number=plural
+      m04: end=-a gender=feminine number=singular
+      m05: end=-as gender=feminine number=plural
+    adj-o-6: like=adj-o root=-o
+      m01: end=none gender=feminine number=singular
     adj-os: pos=adj root=-os
       m01: end=-os gender=masculine number=plural
       m02: end=-as gender=feminine number=plural
@@ -8573,1089 +8581,6 @@ morphology
       m64: end=-ullada vform=pastpart gender=feminine number=singular
       m65: end=-ulladas vform=pastpart gender=feminine number=plural
   words
-    1:
-      m01: form=primer pos=adj gender=masculine number=singular
-      m02: form=primero pos=adj gender=masculine number=singular weight=1
-      m03: form=primeros pos=adj gender=masculine number=plural
-      m04: form=primera pos=adj gender=feminine number=singular
-      m05: form=primeras pos=adj gender=feminine number=plural
-    10:
-      m01: form=décimo pos=adj gender=masculine number=singular
-      m02: form=décimos pos=adj gender=masculine number=plural
-      m03: form=décima pos=adj gender=feminine number=singular
-      m04: form=décimas pos=adj gender=feminine number=plural
-    100:
-      m01: form=milésimo pos=adj gender=masculine number=singular
-      m02: form=centésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=milésimos pos=adj gender=masculine number=plural
-      m04: form=centésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=milésima pos=adj gender=feminine number=singular
-      m06: form=centésima pos=adj gender=feminine number=singular weight=1
-      m07: form=milésimas pos=adj gender=feminine number=plural
-      m08: form=centésimas pos=adj gender=feminine number=plural weight=1
-    1000:
-      m01: form=diezmilésimo pos=adj gender=masculine number=singular
-      m02: form=diezmilésimos pos=adj gender=masculine number=plural
-      m03: form=diezmilésima pos=adj gender=feminine number=singular
-      m04: form=diezmilésimas pos=adj gender=feminine number=plural
-    10000:
-      m01: form=millonésimo pos=adj gender=masculine number=singular
-      m02: form=cienmilésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=millonésimos pos=adj gender=masculine number=plural
-      m04: form=cienmilésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=millonésima pos=adj gender=feminine number=singular
-      m06: form=cienmilésima pos=adj gender=feminine number=singular weight=1
-      m07: form=millonésimas pos=adj gender=feminine number=plural
-      m08: form=cienmilésimas pos=adj gender=feminine number=plural weight=1
-    100000:
-      m01: form=diezmillonésimo pos=adj gender=masculine number=singular
-      m02: form=diezmillonésimos pos=adj gender=masculine number=plural
-      m03: form=diezmillonésima pos=adj gender=feminine number=singular
-      m04: form=diezmillonésimas pos=adj gender=feminine number=plural
-    1000000:
-      m01: form=milmillonésimo pos=adj gender=masculine number=singular
-      m02: form=cienmillonésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=milmillonésimos pos=adj gender=masculine number=plural
-      m04: form=cienmillonésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=milmillonésima pos=adj gender=feminine number=singular
-      m06: form=cienmillonésima pos=adj gender=feminine number=singular weight=1
-      m07: form=milmillonésimas pos=adj gender=feminine number=plural
-      m08: form=cienmillonésimas pos=adj gender=feminine number=plural weight=1
-    10000000:
-      m01: form=diezmilmillonésimo pos=adj gender=masculine number=singular
-      m02: form=diezmilmillonésimos pos=adj gender=masculine number=plural
-      m03: form=diezmilmillonésima pos=adj gender=feminine number=singular
-      m04: form=diezmilmillonésimas pos=adj gender=feminine number=plural
-    100000000:
-      m01: form=billonésimo pos=adj gender=masculine number=singular
-      m02: form=cienmilmillonésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=billonésimos pos=adj gender=masculine number=plural
-      m04: form=cienmilmillonésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=billonésima pos=adj gender=feminine number=singular
-      m06: form=cienmilmillonésima pos=adj gender=feminine number=singular weight=1
-      m07: form=billonésimas pos=adj gender=feminine number=plural
-      m08: form=cienmilmillonésimas pos=adj gender=feminine number=plural weight=1
-    11:
-      m01: form=onceavo pos=adj gender=masculine number=singular
-      m02: form=undécimo pos=adj gender=masculine number=singular weight=1
-      m03: form=onceavos pos=adj gender=masculine number=plural
-      m04: form=undécimos pos=adj gender=masculine number=plural weight=1
-      m05: form=onceava pos=adj gender=feminine number=singular
-      m06: form=undécima pos=adj gender=feminine number=singular weight=1
-      m07: form=onceavas pos=adj gender=feminine number=plural
-      m08: form=undécimas pos=adj gender=feminine number=plural weight=1
-    12:
-      m01: form=doceavo pos=adj gender=masculine number=singular
-      m02: form=duodécimo pos=adj gender=masculine number=singular weight=1
-      m03: form=doceavos pos=adj gender=masculine number=plural
-      m04: form=duodécimos pos=adj gender=masculine number=plural weight=1
-      m05: form=doceava pos=adj gender=feminine number=singular
-      m06: form=duodécima pos=adj gender=feminine number=singular weight=1
-      m07: form=doceavas pos=adj gender=feminine number=plural
-      m08: form=duodécimas pos=adj gender=feminine number=plural weight=1
-    13:
-      m01: form=treceavo pos=adj gender=masculine number=singular
-      m02: form=decimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=trecésimo pos=adj gender=masculine number=singular weight=1
-      m04: form=treceavos pos=adj gender=masculine number=plural
-      m05: form=decimoterceros pos=adj gender=masculine number=plural weight=1
-      m06: form=trecésimos pos=adj gender=masculine number=plural weight=1
-      m07: form=treceava pos=adj gender=feminine number=singular
-      m08: form=decimotercera pos=adj gender=feminine number=singular weight=1
-      m09: form=trecésima pos=adj gender=feminine number=singular weight=1
-      m10: form=treceavas pos=adj gender=feminine number=plural
-      m11: form=decimoterceras pos=adj gender=feminine number=plural weight=1
-      m12: form=trecésimas pos=adj gender=feminine number=plural weight=1
-    14:
-      m01: form=catorceavo pos=adj gender=masculine number=singular
-      m02: form=decimocuarto pos=adj gender=masculine number=singular weight=1
-      m03: form=catorceavos pos=adj gender=masculine number=plural
-      m04: form=decimocuartos pos=adj gender=masculine number=plural weight=1
-      m05: form=catorceava pos=adj gender=feminine number=singular
-      m06: form=decimocuarta pos=adj gender=feminine number=singular weight=1
-      m07: form=catorceavas pos=adj gender=feminine number=plural
-      m08: form=decimocuartas pos=adj gender=feminine number=plural weight=1
-    15:
-      m01: form=quinceavo pos=adj gender=masculine number=singular
-      m02: form=decimoquinto pos=adj gender=masculine number=singular weight=1
-      m03: form=quinceavos pos=adj gender=masculine number=plural
-      m04: form=decimoquintos pos=adj gender=masculine number=plural weight=1
-      m05: form=quinceava pos=adj gender=feminine number=singular
-      m06: form=decimoquinta pos=adj gender=feminine number=singular weight=1
-      m07: form=quinceavas pos=adj gender=feminine number=plural
-      m08: form=decimoquintas pos=adj gender=feminine number=plural weight=1
-    16:
-      m01: form=decimosexto pos=adj gender=masculine number=singular
-      m02: form=dieciseisavo pos=adj gender=masculine number=singular weight=1
-      m03: form=decimosextos pos=adj gender=masculine number=plural
-      m04: form=dieciseisavos pos=adj gender=masculine number=plural weight=1
-      m05: form=decimosexta pos=adj gender=feminine number=singular
-      m06: form=dieciseisava pos=adj gender=feminine number=singular weight=1
-      m07: form=decimosextas pos=adj gender=feminine number=plural
-      m08: form=dieciseisavas pos=adj gender=feminine number=plural weight=1
-    17:
-      m01: form=decimoséptimo pos=adj gender=masculine number=singular
-      m02: form=diecisieteavo pos=adj gender=masculine number=singular weight=1
-      m03: form=decimoséptimos pos=adj gender=masculine number=plural
-      m04: form=diecisieteavos pos=adj gender=masculine number=plural weight=1
-      m05: form=decimoséptima pos=adj gender=feminine number=singular
-      m06: form=diecisieteava pos=adj gender=feminine number=singular weight=1
-      m07: form=decimoséptimas pos=adj gender=feminine number=plural
-      m08: form=diecisieteavas pos=adj gender=feminine number=plural weight=1
-    18:
-      m01: form=decimoctavo pos=adj gender=masculine number=singular
-      m02: form=dieciochavo pos=adj gender=masculine number=singular weight=1
-      m03: form=dieciochoavo pos=adj gender=masculine number=singular weight=1
-      m04: form=decimoctavos pos=adj gender=masculine number=plural
-      m05: form=dieciochavos pos=adj gender=masculine number=plural weight=1
-      m06: form=dieciochoavos pos=adj gender=masculine number=plural weight=1
-      m07: form=decimoctava pos=adj gender=feminine number=singular
-      m08: form=dieciochava pos=adj gender=feminine number=singular weight=1
-      m09: form=dieciochoava pos=adj gender=feminine number=singular weight=1
-      m10: form=decimoctavas pos=adj gender=feminine number=plural
-      m11: form=dieciochavas pos=adj gender=feminine number=plural weight=1
-      m12: form=dieciochoavas pos=adj gender=feminine number=plural weight=1
-    19:
-      m01: form=decimonono pos=adj gender=masculine number=singular
-      m02: form=decimonoveno pos=adj gender=masculine number=singular weight=1
-      m03: form=diecinueveavo pos=adj gender=masculine number=singular weight=1
-      m04: form=decimononos pos=adj gender=masculine number=plural
-      m05: form=decimonovenos pos=adj gender=masculine number=plural weight=1
-      m06: form=diecinueveavos pos=adj gender=masculine number=plural weight=1
-      m07: form=decimonona pos=adj gender=feminine number=singular
-      m08: form=decimonovena pos=adj gender=feminine number=singular weight=1
-      m09: form=diecinueveava pos=adj gender=feminine number=singular weight=1
-      m10: form=decimononas pos=adj gender=feminine number=plural
-      m11: form=decimonovenas pos=adj gender=feminine number=plural weight=1
-      m12: form=diecinueveavas pos=adj gender=feminine number=plural weight=1
-    2:
-      m01: form=segundo pos=adj gender=masculine number=singular
-      m02: form=segundos pos=adj gender=masculine number=plural
-      m03: form=segunda pos=adj gender=feminine number=singular
-      m04: form=segundas pos=adj gender=feminine number=plural
-    20:
-      m01: form=veintavo pos=adj gender=masculine number=singular
-      m02: form=veinteavo pos=adj gender=masculine number=singular weight=1
-      m03: form=veintésimo pos=adj gender=masculine number=singular weight=1
-      m04: form=vicésimo pos=adj gender=masculine number=singular weight=1
-      m05: form=vigésimo pos=adj gender=masculine number=singular weight=1
-      m06: form=veintavos pos=adj gender=masculine number=plural
-      m07: form=veinteavos pos=adj gender=masculine number=plural weight=1
-      m08: form=veintésimos pos=adj gender=masculine number=plural weight=1
-      m09: form=vicésimos pos=adj gender=masculine number=plural weight=1
-      m10: form=vigésimos pos=adj gender=masculine number=plural weight=1
-      m11: form=veintava pos=adj gender=feminine number=singular
-      m12: form=veinteava pos=adj gender=feminine number=singular weight=1
-      m13: form=veintésima pos=adj gender=feminine number=singular weight=1
-      m14: form=vicésima pos=adj gender=feminine number=singular weight=1
-      m15: form=vigésima pos=adj gender=feminine number=singular weight=1
-      m16: form=veintavas pos=adj gender=feminine number=plural
-      m17: form=veinteavas pos=adj gender=feminine number=plural weight=1
-      m18: form=veintésimas pos=adj gender=feminine number=plural weight=1
-      m19: form=vicésimas pos=adj gender=feminine number=plural weight=1
-      m20: form=vigésimas pos=adj gender=feminine number=plural weight=1
-    200:
-      m01: form=ducentésimo pos=adj gender=masculine number=singular
-      m02: form=doscientosavo pos=adj gender=masculine number=singular weight=1
-      m03: form=ducentésimos pos=adj gender=masculine number=plural
-      m04: form=doscientosavos pos=adj gender=masculine number=plural weight=1
-      m05: form=ducentésima pos=adj gender=feminine number=singular
-      m06: form=doscientosava pos=adj gender=feminine number=singular weight=1
-      m07: form=ducentésimas pos=adj gender=feminine number=plural
-      m08: form=doscientosavas pos=adj gender=feminine number=plural weight=1
-    21:
-      m01: form=veintiunavo pos=adj gender=masculine number=singular
-      m02: form=vigesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=veintiunavos pos=adj gender=masculine number=plural
-      m04: form=vigesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=veintiunava pos=adj gender=feminine number=singular
-      m06: form=vigesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=veintiunavas pos=adj gender=feminine number=plural
-      m08: form=vigesimoprimeras pos=adj gender=feminine number=plural weight=1
-    22:
-      m01: form=veintidosavo pos=adj gender=masculine number=singular
-      m02: form=vigesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=veintidosavos pos=adj gender=masculine number=plural
-      m04: form=vigesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=veintidosava pos=adj gender=feminine number=singular
-      m06: form=vigesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=veintidosavas pos=adj gender=feminine number=plural
-      m08: form=vigesimosegundas pos=adj gender=feminine number=plural weight=1
-    23:
-      m01: form=veintitresavo pos=adj gender=masculine number=singular
-      m02: form=vigesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=veintitresavos pos=adj gender=masculine number=plural
-      m04: form=vigesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=veintitresava pos=adj gender=feminine number=singular
-      m06: form=vigesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=veintitresavas pos=adj gender=feminine number=plural
-      m08: form=vigesimoterceras pos=adj gender=feminine number=plural weight=1
-    24:
-      m01: form=vigesimocuarto pos=adj gender=masculine number=singular
-      m02: form=veinticuatroavo pos=adj gender=masculine number=singular weight=1
-      m03: form=vigesimocuartos pos=adj gender=masculine number=plural
-      m04: form=veinticuatroavos pos=adj gender=masculine number=plural weight=1
-      m05: form=vigesimocuarta pos=adj gender=feminine number=singular
-      m06: form=veinticuatroava pos=adj gender=feminine number=singular weight=1
-      m07: form=vigesimocuartas pos=adj gender=feminine number=plural
-      m08: form=veinticuatroavas pos=adj gender=feminine number=plural weight=1
-    25:
-      m01: form=veinticincoavo pos=adj gender=masculine number=singular
-      m02: form=vigesimoquinto pos=adj gender=masculine number=singular weight=1
-      m03: form=veinticincoavos pos=adj gender=masculine number=plural
-      m04: form=vigesimoquintos pos=adj gender=masculine number=plural weight=1
-      m05: form=veinticincoava pos=adj gender=feminine number=singular
-      m06: form=vigesimoquinta pos=adj gender=feminine number=singular weight=1
-      m07: form=veinticincoavas pos=adj gender=feminine number=plural
-      m08: form=vigesimoquintas pos=adj gender=feminine number=plural weight=1
-    26:
-      m01: form=veintiseisavo pos=adj gender=masculine number=singular
-      m02: form=vigesimosexto pos=adj gender=masculine number=singular weight=1
-      m03: form=veintiseisavos pos=adj gender=masculine number=plural
-      m04: form=vigesimosextos pos=adj gender=masculine number=plural weight=1
-      m05: form=veintiseisava pos=adj gender=feminine number=singular
-      m06: form=vigesimosexta pos=adj gender=feminine number=singular weight=1
-      m07: form=veintiseisavas pos=adj gender=feminine number=plural
-      m08: form=vigesimosextas pos=adj gender=feminine number=plural weight=1
-    27:
-      m01: form=veintisieteavo pos=adj gender=masculine number=singular
-      m02: form=vigesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=veintisieteavos pos=adj gender=masculine number=plural
-      m04: form=vigesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=veintisieteava pos=adj gender=feminine number=singular
-      m06: form=vigesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=veintisieteavas pos=adj gender=feminine number=plural
-      m08: form=vigesimoséptimas pos=adj gender=feminine number=plural weight=1
-    28:
-      m01: form=veintiochavo pos=adj gender=masculine number=singular
-      m02: form=veintiochoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=vigesimoctavo pos=adj gender=masculine number=singular weight=1
-      m04: form=veintiochavos pos=adj gender=masculine number=plural
-      m05: form=veintiochoavos pos=adj gender=masculine number=plural weight=1
-      m06: form=vigesimoctavos pos=adj gender=masculine number=plural weight=1
-      m07: form=veintiochava pos=adj gender=feminine number=singular
-      m08: form=veintiochoava pos=adj gender=feminine number=singular weight=1
-      m09: form=vigesimoctava pos=adj gender=feminine number=singular weight=1
-      m10: form=veintiochavas pos=adj gender=feminine number=plural
-      m11: form=veintiochoavas pos=adj gender=feminine number=plural weight=1
-      m12: form=vigesimoctavas pos=adj gender=feminine number=plural weight=1
-    29:
-      m01: form=vigesimonono pos=adj gender=masculine number=singular
-      m02: form=veintinueveavo pos=adj gender=masculine number=singular weight=1
-      m03: form=vigesimonoveno pos=adj gender=masculine number=singular weight=1
-      m04: form=vigesimononos pos=adj gender=masculine number=plural
-      m05: form=veintinueveavos pos=adj gender=masculine number=plural weight=1
-      m06: form=vigesimonovenos pos=adj gender=masculine number=plural weight=1
-      m07: form=vigesimonona pos=adj gender=feminine number=singular
-      m08: form=veintinueveava pos=adj gender=feminine number=singular weight=1
-      m09: form=vigesimonovena pos=adj gender=feminine number=singular weight=1
-      m10: form=vigesimononas pos=adj gender=feminine number=plural
-      m11: form=veintinueveavas pos=adj gender=feminine number=plural weight=1
-      m12: form=vigesimonovenas pos=adj gender=feminine number=plural weight=1
-    3:
-      m01: form=tercer pos=adj gender=masculine number=singular
-      m02: form=tercero pos=adj gender=masculine number=singular weight=1
-      m03: form=terceros pos=adj gender=masculine number=plural
-      m04: form=tercera pos=adj gender=feminine number=singular
-      m05: form=terceras pos=adj gender=feminine number=plural
-    30:
-      m01: form=treintavo pos=adj gender=masculine number=singular
-      m02: form=tricésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=trigésimo pos=adj gender=masculine number=singular weight=1
-      m04: form=treintavos pos=adj gender=masculine number=plural
-      m05: form=tricésimos pos=adj gender=masculine number=plural weight=1
-      m06: form=trigésimos pos=adj gender=masculine number=plural weight=1
-      m07: form=treintava pos=adj gender=feminine number=singular
-      m08: form=tricésima pos=adj gender=feminine number=singular weight=1
-      m09: form=trigésima pos=adj gender=feminine number=singular weight=1
-      m10: form=treintavas pos=adj gender=feminine number=plural
-      m11: form=tricésimas pos=adj gender=feminine number=plural weight=1
-      m12: form=trigésimas pos=adj gender=feminine number=plural weight=1
-    300:
-      m01: form=tricentésimo pos=adj gender=masculine number=singular
-      m02: form=trescientosavo pos=adj gender=masculine number=singular weight=1
-      m03: form=tricentésimos pos=adj gender=masculine number=plural
-      m04: form=trescientosavos pos=adj gender=masculine number=plural weight=1
-      m05: form=tricentésima pos=adj gender=feminine number=singular
-      m06: form=trescientosava pos=adj gender=feminine number=singular weight=1
-      m07: form=tricentésimas pos=adj gender=feminine number=plural
-      m08: form=trescientosavas pos=adj gender=feminine number=plural weight=1
-    31:
-      m01: form=treintaiunavo pos=adj gender=masculine number=singular
-      m02: form=trigesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=treintaiunavos pos=adj gender=masculine number=plural
-      m04: form=trigesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=treintaiunava pos=adj gender=feminine number=singular
-      m06: form=trigesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=treintaiunavas pos=adj gender=feminine number=plural
-      m08: form=trigesimoprimeras pos=adj gender=feminine number=plural weight=1
-    32:
-      m01: form=treintaidosavo pos=adj gender=masculine number=singular
-      m02: form=trigesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=treintaidosavos pos=adj gender=masculine number=plural
-      m04: form=trigesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=treintaidosava pos=adj gender=feminine number=singular
-      m06: form=trigesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=treintaidosavas pos=adj gender=feminine number=plural
-      m08: form=trigesimosegundas pos=adj gender=feminine number=plural weight=1
-    33:
-      m01: form=treintaitresavo pos=adj gender=masculine number=singular
-      m02: form=treintaitresavos pos=adj gender=masculine number=plural
-      m03: form=treintaitresava pos=adj gender=feminine number=singular
-      m04: form=treintaitresavas pos=adj gender=feminine number=plural
-    34:
-      m01: form=trigesimocuarto pos=adj gender=masculine number=singular
-      m02: form=treintaicuatroavo pos=adj gender=masculine number=singular weight=1
-      m03: form=trigesimocuartos pos=adj gender=masculine number=plural
-      m04: form=treintaicuatroavos pos=adj gender=masculine number=plural weight=1
-      m05: form=trigesimocuarta pos=adj gender=feminine number=singular
-      m06: form=treintaicuatroava pos=adj gender=feminine number=singular weight=1
-      m07: form=trigesimocuartas pos=adj gender=feminine number=plural
-      m08: form=treintaicuatroavas pos=adj gender=feminine number=plural weight=1
-    35:
-      m01: form=trigesimoquinto pos=adj gender=masculine number=singular
-      m02: form=treintaicincoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=trigesimoquintos pos=adj gender=masculine number=plural
-      m04: form=treintaicincoavos pos=adj gender=masculine number=plural weight=1
-      m05: form=trigesimoquinta pos=adj gender=feminine number=singular
-      m06: form=treintaicincoava pos=adj gender=feminine number=singular weight=1
-      m07: form=trigesimoquintas pos=adj gender=feminine number=plural
-      m08: form=treintaicincoavas pos=adj gender=feminine number=plural weight=1
-    36:
-      m01: form=trigesimosexto pos=adj gender=masculine number=singular
-      m02: form=treintaiseisavo pos=adj gender=masculine number=singular weight=1
-      m03: form=trigesimosextos pos=adj gender=masculine number=plural
-      m04: form=treintaiseisavos pos=adj gender=masculine number=plural weight=1
-      m05: form=trigesimosexta pos=adj gender=feminine number=singular
-      m06: form=treintaiseisava pos=adj gender=feminine number=singular weight=1
-      m07: form=trigesimosextas pos=adj gender=feminine number=plural
-      m08: form=treintaiseisavas pos=adj gender=feminine number=plural weight=1
-    37:
-      m01: form=treintaisieteavo pos=adj gender=masculine number=singular
-      m02: form=trigesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=treintaisieteavos pos=adj gender=masculine number=plural
-      m04: form=trigesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=treintaisieteava pos=adj gender=feminine number=singular
-      m06: form=trigesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=treintaisieteavas pos=adj gender=feminine number=plural
-      m08: form=trigesimoséptimas pos=adj gender=feminine number=plural weight=1
-    38:
-      m01: form=treintaiochavo pos=adj gender=masculine number=singular
-      m02: form=treintaiochoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=trigesimoctavo pos=adj gender=masculine number=singular weight=1
-      m04: form=treintaiochavos pos=adj gender=masculine number=plural
-      m05: form=treintaiochoavos pos=adj gender=masculine number=plural weight=1
-      m06: form=trigesimoctavos pos=adj gender=masculine number=plural weight=1
-      m07: form=treintaiochava pos=adj gender=feminine number=singular
-      m08: form=trigesimoctava pos=adj gender=feminine number=singular weight=1
-      m09: form=treintaiochavas pos=adj gender=feminine number=plural
-      m10: form=treintaiochoavas pos=adj gender=feminine number=plural weight=1
-      m11: form=trigesimoctavas pos=adj gender=feminine number=plural weight=1
-    39:
-      m01: form=trigesimonono pos=adj gender=masculine number=singular
-      m02: form=treintainueveavo pos=adj gender=masculine number=singular weight=1
-      m03: form=trigesimonoveno pos=adj gender=masculine number=singular weight=1
-      m04: form=trigesimononos pos=adj gender=masculine number=plural
-      m05: form=treintainueveavos pos=adj gender=masculine number=plural weight=1
-      m06: form=trigesimonovenos pos=adj gender=masculine number=plural weight=1
-      m07: form=trigesimonona pos=adj gender=feminine number=singular
-      m08: form=treintainueveava pos=adj gender=feminine number=singular weight=1
-      m09: form=trigesimonovena pos=adj gender=feminine number=singular weight=1
-      m10: form=trigesimononas pos=adj gender=feminine number=plural
-      m11: form=treintainueveavas pos=adj gender=feminine number=plural weight=1
-      m12: form=trigesimonovenas pos=adj gender=feminine number=plural weight=1
-    4:
-      m01: form=cuarto pos=adj gender=masculine number=singular
-      m02: form=cuartos pos=adj gender=masculine number=plural
-      m03: form=cuarta pos=adj gender=feminine number=singular
-      m04: form=cuartas pos=adj gender=feminine number=plural
-    40:
-      m01: form=cuarentavo pos=adj gender=masculine number=singular
-      m02: form=cuadragésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentavos pos=adj gender=masculine number=plural
-      m04: form=cuadragésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentava pos=adj gender=feminine number=singular
-      m06: form=cuadragésima pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentavas pos=adj gender=feminine number=plural
-      m08: form=cuadragésimas pos=adj gender=feminine number=plural weight=1
-    400:
-      m01: form=cuadringentésimo pos=adj gender=masculine number=singular
-      m02: form=cuatrocientosavo pos=adj gender=masculine number=singular weight=1
-      m03: form=cuadringentésimos pos=adj gender=masculine number=plural
-      m04: form=cuatrocientosavos pos=adj gender=masculine number=plural weight=1
-      m05: form=cuadringentésima pos=adj gender=feminine number=singular
-      m06: form=cuatrocientosava pos=adj gender=feminine number=singular weight=1
-      m07: form=cuadringentésimas pos=adj gender=feminine number=plural
-      m08: form=cuatrocientosavas pos=adj gender=feminine number=plural weight=1
-    41:
-      m01: form=cuarentaiunavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaiunavos pos=adj gender=masculine number=plural
-      m04: form=cuadragesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentaiunava pos=adj gender=feminine number=singular
-      m06: form=cuadragesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentaiunavas pos=adj gender=feminine number=plural
-      m08: form=cuadragesimoprimeras pos=adj gender=feminine number=plural weight=1
-    42:
-      m01: form=cuarentaidosavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaidosavos pos=adj gender=masculine number=plural
-      m04: form=cuadragesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentaidosava pos=adj gender=feminine number=singular
-      m06: form=cuadragesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentaidosavas pos=adj gender=feminine number=plural
-      m08: form=cuadragesimosegundas pos=adj gender=feminine number=plural weight=1
-    43:
-      m01: form=cuarentaitresavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaitresavos pos=adj gender=masculine number=plural
-      m04: form=cuadragesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentaitresava pos=adj gender=feminine number=singular
-      m06: form=cuadragesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentaitresavas pos=adj gender=feminine number=plural
-      m08: form=cuadragesimoterceras pos=adj gender=feminine number=plural weight=1
-    44:
-      m01: form=cuarentaicuatroavo pos=adj gender=masculine number=singular
-      m02: form=cuarentaicuatroavos pos=adj gender=masculine number=plural
-      m03: form=cuarentaicuatroava pos=adj gender=feminine number=singular
-      m04: form=cuarentaicuatroavas pos=adj gender=feminine number=plural
-    45:
-      m01: form=cuarentaicincoavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimoquinto pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaicincoavos pos=adj gender=masculine number=plural
-      m04: form=cuadragesimoquintos pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentaicincoava pos=adj gender=feminine number=singular
-      m06: form=cuadragesimoquinta pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentaicincoavas pos=adj gender=feminine number=plural
-      m08: form=cuadragesimoquintas pos=adj gender=feminine number=plural weight=1
-    46:
-      m01: form=cuarentaiseisavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimosexto pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaiseisavos pos=adj gender=masculine number=plural
-      m04: form=cuadragesimosextos pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentaiseisava pos=adj gender=feminine number=singular
-      m06: form=cuadragesimosexta pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentaiseisavas pos=adj gender=feminine number=plural
-      m08: form=cuadragesimosextas pos=adj gender=feminine number=plural weight=1
-    47:
-      m01: form=cuarentaisieteavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaisieteavos pos=adj gender=masculine number=plural
-      m04: form=cuadragesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=cuarentaisieteava pos=adj gender=feminine number=singular
-      m06: form=cuadragesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=cuarentaisieteavas pos=adj gender=feminine number=plural
-      m08: form=cuadragesimoséptimas pos=adj gender=feminine number=plural weight=1
-    48:
-      m01: form=cuarentaiochavo pos=adj gender=masculine number=singular
-      m02: form=cuadragesimoctavo pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentaiochoavo pos=adj gender=masculine number=singular weight=1
-      m04: form=cuarentaiochavos pos=adj gender=masculine number=plural
-      m05: form=cuadragesimoctavos pos=adj gender=masculine number=plural weight=1
-      m06: form=cuarentaiochoavos pos=adj gender=masculine number=plural weight=1
-      m07: form=cuarentaiochava pos=adj gender=feminine number=singular
-      m08: form=cuadragesimoctava pos=adj gender=feminine number=singular weight=1
-      m09: form=cuarentaiochoava pos=adj gender=feminine number=singular weight=1
-      m10: form=cuarentaiochavas pos=adj gender=feminine number=plural
-      m11: form=cuadragesimoctavas pos=adj gender=feminine number=plural weight=1
-      m12: form=cuarentaiochoavas pos=adj gender=feminine number=plural weight=1
-    49:
-      m01: form=cuadragesimonono pos=adj gender=masculine number=singular
-      m02: form=cuadragesimonoveno pos=adj gender=masculine number=singular weight=1
-      m03: form=cuarentainueveavo pos=adj gender=masculine number=singular weight=1
-      m04: form=cuadragesimononos pos=adj gender=masculine number=plural
-      m05: form=cuadragesimonovenos pos=adj gender=masculine number=plural weight=1
-      m06: form=cuarentainueveavos pos=adj gender=masculine number=plural weight=1
-      m07: form=cuadragesimonona pos=adj gender=feminine number=singular
-      m08: form=cuadragesimonovena pos=adj gender=feminine number=singular weight=1
-      m09: form=cuarentainueveava pos=adj gender=feminine number=singular weight=1
-      m10: form=cuadragesimononas pos=adj gender=feminine number=plural
-      m11: form=cuadragesimonovenas pos=adj gender=feminine number=plural weight=1
-      m12: form=cuarentainueveavas pos=adj gender=feminine number=plural weight=1
-    5:
-      m01: form=quinto pos=adj gender=masculine number=singular
-      m02: form=quintos pos=adj gender=masculine number=plural
-      m03: form=quinta pos=adj gender=feminine number=singular
-      m04: form=quintas pos=adj gender=feminine number=plural
-    50:
-      m01: form=cincuentavo pos=adj gender=masculine number=singular
-      m02: form=cincuentésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=quincuagésimo pos=adj gender=masculine number=singular weight=1
-      m04: form=cincuentavos pos=adj gender=masculine number=plural
-      m05: form=cincuentésimos pos=adj gender=masculine number=plural weight=1
-      m06: form=quincuagésimos pos=adj gender=masculine number=plural weight=1
-      m07: form=cincuentava pos=adj gender=feminine number=singular
-      m08: form=cincuentésima pos=adj gender=feminine number=singular weight=1
-      m09: form=quincuagésima pos=adj gender=feminine number=singular weight=1
-      m10: form=cincuentavas pos=adj gender=feminine number=plural
-      m11: form=cincuentésimas pos=adj gender=feminine number=plural weight=1
-      m12: form=quincuagésimas pos=adj gender=feminine number=plural weight=1
-    500:
-      m01: form=quingentésimo pos=adj gender=masculine number=singular
-      m02: form=quinientosavo pos=adj gender=masculine number=singular weight=1
-      m03: form=quingentésimos pos=adj gender=masculine number=plural
-      m04: form=quinientosavos pos=adj gender=masculine number=plural weight=1
-      m05: form=quingentésima pos=adj gender=feminine number=singular
-      m06: form=quinientosava pos=adj gender=feminine number=singular weight=1
-      m07: form=quingentésimas pos=adj gender=feminine number=plural
-      m08: form=quinientosavas pos=adj gender=feminine number=plural weight=1
-    51:
-      m01: form=cincuentaiunavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaiunavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaiunava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaiunavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimoprimeras pos=adj gender=feminine number=plural weight=1
-    52:
-      m01: form=cincuentaidosavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaidosavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaidosava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaidosavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimosegundas pos=adj gender=feminine number=plural weight=1
-    53:
-      m01: form=cincuentaitresavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaitresavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaitresava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaitresavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimoterceras pos=adj gender=feminine number=plural weight=1
-    54:
-      m01: form=cincuentaicuatroavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimocuarto pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaicuatroavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimocuartos pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaicuatroava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimocuarta pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaicuatroavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimocuartas pos=adj gender=feminine number=plural weight=1
-    55:
-      m01: form=cincuentaicincoavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimoquinto pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaicincoavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimoquintos pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaicincoava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimoquinta pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaicincoavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimoquintas pos=adj gender=feminine number=plural weight=1
-    56:
-      m01: form=cincuentaiseisavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimosexto pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaiseisavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimosextos pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaiseisava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimosexta pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaiseisavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimosextas pos=adj gender=feminine number=plural weight=1
-    57:
-      m01: form=cincuentaisieteavo pos=adj gender=masculine number=singular
-      m02: form=quincuagesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=cincuentaisieteavos pos=adj gender=masculine number=plural
-      m04: form=quincuagesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=cincuentaisieteava pos=adj gender=feminine number=singular
-      m06: form=quincuagesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=cincuentaisieteavas pos=adj gender=feminine number=plural
-      m08: form=quincuagesimoséptimas pos=adj gender=feminine number=plural weight=1
-    58:
-      m01: form=cincuentaiochavo pos=adj gender=masculine number=singular
-      m02: form=cincuentaiochoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=quincuagesimoctavo pos=adj gender=masculine number=singular weight=1
-      m04: form=cincuentaiochavos pos=adj gender=masculine number=plural
-      m05: form=cincuentaiochoavos pos=adj gender=masculine number=plural weight=1
-      m06: form=quincuagesimoctavos pos=adj gender=masculine number=plural weight=1
-      m07: form=cincuentaiochava pos=adj gender=feminine number=singular
-      m08: form=cincuentaiochoava pos=adj gender=feminine number=singular weight=1
-      m09: form=quincuagesimoctava pos=adj gender=feminine number=singular weight=1
-      m10: form=cincuentaiochavas pos=adj gender=feminine number=plural
-      m11: form=cincuentaiochoavas pos=adj gender=feminine number=plural weight=1
-      m12: form=quincuagesimoctavas pos=adj gender=feminine number=plural weight=1
-    59:
-      m01: form=quincuagesimonono pos=adj gender=masculine number=singular
-      m02: form=cincuentainueveavo pos=adj gender=masculine number=singular weight=1
-      m03: form=quincuagesimonoveno pos=adj gender=masculine number=singular weight=1
-      m04: form=quincuagesimononos pos=adj gender=masculine number=plural
-      m05: form=cincuentainueveavos pos=adj gender=masculine number=plural weight=1
-      m06: form=quincuagesimonovenos pos=adj gender=masculine number=plural weight=1
-      m07: form=quincuagesimonona pos=adj gender=feminine number=singular
-      m08: form=cincuentainueveava pos=adj gender=feminine number=singular weight=1
-      m09: form=quincuagesimonovena pos=adj gender=feminine number=singular weight=1
-      m10: form=quincuagesimononas pos=adj gender=feminine number=plural
-      m11: form=cincuentainueveavas pos=adj gender=feminine number=plural weight=1
-      m12: form=quincuagesimonovenas pos=adj gender=feminine number=plural weight=1
-    6:
-      m01: form=sexto pos=adj gender=masculine number=singular
-      m02: form=seisavo pos=adj gender=masculine number=singular weight=1
-      m03: form=sextos pos=adj gender=masculine number=plural
-      m04: form=seisavos pos=adj gender=masculine number=plural weight=1
-      m05: form=sexta pos=adj gender=feminine number=singular
-      m06: form=seisava pos=adj gender=feminine number=singular weight=1
-      m07: form=sextas pos=adj gender=feminine number=plural
-      m08: form=seisavas pos=adj gender=feminine number=plural weight=1
-    60:
-      m01: form=sesentavo pos=adj gender=masculine number=singular
-      m02: form=sexagésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentavos pos=adj gender=masculine number=plural
-      m04: form=sexagésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentava pos=adj gender=feminine number=singular
-      m06: form=sexagésima pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentavas pos=adj gender=feminine number=plural
-      m08: form=sexagésimas pos=adj gender=feminine number=plural weight=1
-    600:
-      m01: form=sexcentésimo pos=adj gender=masculine number=singular
-      m02: form=seiscientosavo pos=adj gender=masculine number=singular weight=1
-      m03: form=sexcentésimos pos=adj gender=masculine number=plural
-      m04: form=seiscientosavos pos=adj gender=masculine number=plural weight=1
-      m05: form=sexcentésima pos=adj gender=feminine number=singular
-      m06: form=seiscientosava pos=adj gender=feminine number=singular weight=1
-      m07: form=sexcentésimas pos=adj gender=feminine number=plural
-      m08: form=seiscientosavas pos=adj gender=feminine number=plural weight=1
-    61:
-      m01: form=sesentaiunavo pos=adj gender=masculine number=singular
-      m02: form=sexagesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentaiunavos pos=adj gender=masculine number=plural
-      m04: form=sexagesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentaiunava pos=adj gender=feminine number=singular
-      m06: form=sexagesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentaiunavas pos=adj gender=feminine number=plural
-      m08: form=sexagesimoprimeras pos=adj gender=feminine number=plural weight=1
-    62:
-      m01: form=sesentaidosavo pos=adj gender=masculine number=singular
-      m02: form=sexagesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentaidosavos pos=adj gender=masculine number=plural
-      m04: form=sexagesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentaidosava pos=adj gender=feminine number=singular
-      m06: form=sexagesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentaidosavas pos=adj gender=feminine number=plural
-      m08: form=sexagesimosegundas pos=adj gender=feminine number=plural weight=1
-    63:
-      m01: form=sesentaitresavo pos=adj gender=masculine number=singular
-      m02: form=sexagesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentaitresavos pos=adj gender=masculine number=plural
-      m04: form=sexagesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentaitresava pos=adj gender=feminine number=singular
-      m06: form=sexagesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentaitresavas pos=adj gender=feminine number=plural
-      m08: form=sexagesimoterceras pos=adj gender=feminine number=plural weight=1
-    64:
-      m01: form=sexagesimocuarto pos=adj gender=masculine number=singular
-      m02: form=sesentaicuatroavo pos=adj gender=masculine number=singular weight=1
-      m03: form=sexagesimocuartos pos=adj gender=masculine number=plural
-      m04: form=sesentaicuatroavos pos=adj gender=masculine number=plural weight=1
-      m05: form=sexagesimocuarta pos=adj gender=feminine number=singular
-      m06: form=sesentaicuatroava pos=adj gender=feminine number=singular weight=1
-      m07: form=sexagesimocuartas pos=adj gender=feminine number=plural
-      m08: form=sesentaicuatroavas pos=adj gender=feminine number=plural weight=1
-    65:
-      m01: form=sesentaicincoavo pos=adj gender=masculine number=singular
-      m02: form=sexagesimoquinto pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentaicincoavos pos=adj gender=masculine number=plural
-      m04: form=sexagesimoquintos pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentaicincoava pos=adj gender=feminine number=singular
-      m06: form=sexagesimoquinta pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentaicincoavas pos=adj gender=feminine number=plural
-      m08: form=sexagesimoquintas pos=adj gender=feminine number=plural weight=1
-    66:
-      m01: form=sesentaiseisavo pos=adj gender=masculine number=singular
-      m02: form=sexagesimosexto pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentaiseisavos pos=adj gender=masculine number=plural
-      m04: form=sexagesimosextos pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentaiseisava pos=adj gender=feminine number=singular
-      m06: form=sexagesimosexta pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentaiseisavas pos=adj gender=feminine number=plural
-      m08: form=sexagesimosextas pos=adj gender=feminine number=plural weight=1
-    67:
-      m01: form=sesentaisieteavo pos=adj gender=masculine number=singular
-      m02: form=sexagesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=sesentaisieteavos pos=adj gender=masculine number=plural
-      m04: form=sexagesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=sesentaisieteava pos=adj gender=feminine number=singular
-      m06: form=sexagesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=sesentaisieteavas pos=adj gender=feminine number=plural
-      m08: form=sexagesimoséptimas pos=adj gender=feminine number=plural weight=1
-    68:
-      m01: form=sesentaiochavo pos=adj gender=masculine number=singular
-      m02: form=sesentaiochoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=sexagesimoctavo pos=adj gender=masculine number=singular weight=1
-      m04: form=sesentaiochavos pos=adj gender=masculine number=plural
-      m05: form=sesentaiochoavos pos=adj gender=masculine number=plural weight=1
-      m06: form=sexagesimoctavos pos=adj gender=masculine number=plural weight=1
-      m07: form=sesentaiochava pos=adj gender=feminine number=singular
-      m08: form=sesentaiochoava pos=adj gender=feminine number=singular weight=1
-      m09: form=sexagesimoctava pos=adj gender=feminine number=singular weight=1
-      m10: form=sesentaiochavas pos=adj gender=feminine number=plural
-      m11: form=sesentaiochoavas pos=adj gender=feminine number=plural weight=1
-      m12: form=sexagesimoctavas pos=adj gender=feminine number=plural weight=1
-    69:
-      m01: form=sexagesimonono pos=adj gender=masculine number=singular
-      m02: form=sesentainueveavo pos=adj gender=masculine number=singular weight=1
-      m03: form=sexagesimonoveno pos=adj gender=masculine number=singular weight=1
-      m04: form=sexagesimononos pos=adj gender=masculine number=plural
-      m05: form=sesentainueveavos pos=adj gender=masculine number=plural weight=1
-      m06: form=sexagesimonovenos pos=adj gender=masculine number=plural weight=1
-      m07: form=sexagesimonona pos=adj gender=feminine number=singular
-      m08: form=sesentainueveava pos=adj gender=feminine number=singular weight=1
-      m09: form=sexagesimonovena pos=adj gender=feminine number=singular weight=1
-      m10: form=sexagesimononas pos=adj gender=feminine number=plural
-      m11: form=sesentainueveavas pos=adj gender=feminine number=plural weight=1
-      m12: form=sexagesimonovenas pos=adj gender=feminine number=plural weight=1
-    7:
-      m01: form=sétimo pos=adj gender=masculine number=singular
-      m02: form=séptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=sétimos pos=adj gender=masculine number=plural
-      m04: form=séptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=sétima pos=adj gender=feminine number=singular
-      m06: form=séptima pos=adj gender=feminine number=singular weight=1
-      m07: form=sétimas pos=adj gender=feminine number=plural
-      m08: form=séptimas pos=adj gender=feminine number=plural weight=1
-    70:
-      m01: form=setentavo pos=adj gender=masculine number=singular
-      m02: form=septuagésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=setentavos pos=adj gender=masculine number=plural
-      m04: form=septuagésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=setentava pos=adj gender=feminine number=singular
-      m06: form=septuagésima pos=adj gender=feminine number=singular weight=1
-      m07: form=setentavas pos=adj gender=feminine number=plural
-      m08: form=septuagésimas pos=adj gender=feminine number=plural weight=1
-    700:
-      m01: form=setecientosavo pos=adj gender=masculine number=singular
-      m02: form=septingentésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=setecientosavos pos=adj gender=masculine number=plural
-      m04: form=septingentésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=setecientosava pos=adj gender=feminine number=singular
-      m06: form=septingentésima pos=adj gender=feminine number=singular weight=1
-      m07: form=setecientosavas pos=adj gender=feminine number=plural
-      m08: form=septingentésimas pos=adj gender=feminine number=plural weight=1
-    71:
-      m01: form=setentaiunavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaiunavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaiunava pos=adj gender=feminine number=singular
-      m06: form=septuagesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaiunavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimoprimeras pos=adj gender=feminine number=plural weight=1
-    72:
-      m01: form=setentaidosavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaidosavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaidosava pos=adj gender=feminine number=singular
-      m06: form=septuagesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaidosavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimosegundas pos=adj gender=feminine number=plural weight=1
-    73:
-      m01: form=setentaitresavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaitresavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaitresava pos=adj gender=feminine number=singular
-      m06: form=septuagesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaitresavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimoterceras pos=adj gender=feminine number=plural weight=1
-    74:
-      m01: form=setentaicuatroavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimocuarto pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaicuatroavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimocuartos pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaicuatroava pos=adj gender=feminine number=singular
-      m06: form=septuagesimocuarta pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaicuatroavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimocuartas pos=adj gender=feminine number=plural weight=1
-    75:
-      m01: form=setentaicincoavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimoquinto pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaicincoavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimoquintos pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaicincoava pos=adj gender=feminine number=singular
-      m06: form=septuagesimoquinta pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaicincoavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimoquintas pos=adj gender=feminine number=plural weight=1
-    76:
-      m01: form=setentaiseisavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimosexto pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaiseisavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimosextos pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaiseisava pos=adj gender=feminine number=singular
-      m06: form=septuagesimosexta pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaiseisavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimosextas pos=adj gender=feminine number=plural weight=1
-    77:
-      m01: form=setentaisieteavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaisieteavos pos=adj gender=masculine number=plural
-      m04: form=septuagesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=setentaisieteava pos=adj gender=feminine number=singular
-      m06: form=septuagesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=setentaisieteavas pos=adj gender=feminine number=plural
-      m08: form=septuagesimoséptimas pos=adj gender=feminine number=plural weight=1
-    78:
-      m01: form=setentaiochavo pos=adj gender=masculine number=singular
-      m02: form=septuagesimoctavo pos=adj gender=masculine number=singular weight=1
-      m03: form=setentaiochoavo pos=adj gender=masculine number=singular weight=1
-      m04: form=setentaiochavos pos=adj gender=masculine number=plural
-      m05: form=septuagesimoctavos pos=adj gender=masculine number=plural weight=1
-      m06: form=setentaiochoavos pos=adj gender=masculine number=plural weight=1
-      m07: form=setentaiochava pos=adj gender=feminine number=singular
-      m08: form=septuagesimoctava pos=adj gender=feminine number=singular weight=1
-      m09: form=setentaiochoava pos=adj gender=feminine number=singular weight=1
-      m10: form=setentaiochavas pos=adj gender=feminine number=plural
-      m11: form=septuagesimoctavas pos=adj gender=feminine number=plural weight=1
-      m12: form=setentaiochoavas pos=adj gender=feminine number=plural weight=1
-    79:
-      m01: form=septuagesimonono pos=adj gender=masculine number=singular
-      m02: form=septuagesimonoveno pos=adj gender=masculine number=singular weight=1
-      m03: form=setentainueveavo pos=adj gender=masculine number=singular weight=1
-      m04: form=septuagesimononos pos=adj gender=masculine number=plural
-      m05: form=septuagesimonovenos pos=adj gender=masculine number=plural weight=1
-      m06: form=setentainueveavos pos=adj gender=masculine number=plural weight=1
-      m07: form=septuagesimonona pos=adj gender=feminine number=singular
-      m08: form=septuagesimonovena pos=adj gender=feminine number=singular weight=1
-      m09: form=setentainueveava pos=adj gender=feminine number=singular weight=1
-      m10: form=septuagesimononas pos=adj gender=feminine number=plural
-      m11: form=septuagesimonovenas pos=adj gender=feminine number=plural weight=1
-      m12: form=setentainueveavas pos=adj gender=feminine number=plural weight=1
-    8:
-      m01: form=ochavo pos=adj gender=masculine number=singular
-      m02: form=octavo pos=adj gender=masculine number=singular weight=1
-      m03: form=ochavos pos=adj gender=masculine number=plural
-      m04: form=octavos pos=adj gender=masculine number=plural weight=1
-      m05: form=ochava pos=adj gender=feminine number=singular
-      m06: form=octava pos=adj gender=feminine number=singular weight=1
-      m07: form=ochavas pos=adj gender=feminine number=plural
-      m08: form=octavas pos=adj gender=feminine number=plural weight=1
-    80:
-      m01: form=ochentavo pos=adj gender=masculine number=singular
-      m02: form=octagésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=octogésimo pos=adj gender=masculine number=singular weight=1
-      m04: form=ochentavos pos=adj gender=masculine number=plural
-      m05: form=octagésimos pos=adj gender=masculine number=plural weight=1
-      m06: form=octogésimos pos=adj gender=masculine number=plural weight=1
-      m07: form=ochentava pos=adj gender=feminine number=singular
-      m08: form=octagésima pos=adj gender=feminine number=singular weight=1
-      m09: form=octogésima pos=adj gender=feminine number=singular weight=1
-      m10: form=ochentavas pos=adj gender=feminine number=plural
-      m11: form=octagésimas pos=adj gender=feminine number=plural weight=1
-      m12: form=octogésimas pos=adj gender=feminine number=plural weight=1
-    800:
-      m01: form=ochocientosavo pos=adj gender=masculine number=singular
-      m02: form=octingentésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=ochocientosavos pos=adj gender=masculine number=plural
-      m04: form=octingentésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=ochocientosava pos=adj gender=feminine number=singular
-      m06: form=octingentésima pos=adj gender=feminine number=singular weight=1
-      m07: form=ochocientosavas pos=adj gender=feminine number=plural
-      m08: form=octingentésimas pos=adj gender=feminine number=plural weight=1
-    81:
-      m01: form=ochentaiunavo pos=adj gender=masculine number=singular
-      m02: form=octogesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=ochentaiunavos pos=adj gender=masculine number=plural
-      m04: form=octogesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=ochentaiunava pos=adj gender=feminine number=singular
-      m06: form=octogesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=ochentaiunavas pos=adj gender=feminine number=plural
-      m08: form=octogesimoprimeras pos=adj gender=feminine number=plural weight=1
-    82:
-      m01: form=ochentaidosavo pos=adj gender=masculine number=singular
-      m02: form=octogesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=ochentaidosavos pos=adj gender=masculine number=plural
-      m04: form=octogesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=ochentaidosava pos=adj gender=feminine number=singular
-      m06: form=octogesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=ochentaidosavas pos=adj gender=feminine number=plural
-      m08: form=octogesimosegundas pos=adj gender=feminine number=plural weight=1
-    83:
-      m01: form=ochentaitresavo pos=adj gender=masculine number=singular
-      m02: form=octogesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=ochentaitresavos pos=adj gender=masculine number=plural
-      m04: form=octogesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=ochentaitresava pos=adj gender=feminine number=singular
-      m06: form=octogesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=ochentaitresavas pos=adj gender=feminine number=plural
-      m08: form=octogesimoterceras pos=adj gender=feminine number=plural weight=1
-    84:
-      m01: form=octogesimocuarto pos=adj gender=masculine number=singular
-      m02: form=ochentaicuatroavo pos=adj gender=masculine number=singular weight=1
-      m03: form=octogesimocuartos pos=adj gender=masculine number=plural
-      m04: form=ochentaicuatroavos pos=adj gender=masculine number=plural weight=1
-      m05: form=octogesimocuarta pos=adj gender=feminine number=singular
-      m06: form=ochentaicuatroava pos=adj gender=feminine number=singular weight=1
-      m07: form=octogesimocuartas pos=adj gender=feminine number=plural
-      m08: form=ochentaicuatroavas pos=adj gender=feminine number=plural weight=1
-    85:
-      m01: form=octogesimoquinto pos=adj gender=masculine number=singular
-      m02: form=octogesimoquintos pos=adj gender=masculine number=plural
-      m03: form=octogesimoquinta pos=adj gender=feminine number=singular
-      m04: form=octogesimoquintas pos=adj gender=feminine number=plural
-    86:
-      m01: form=ochentaiseisavo pos=adj gender=masculine number=singular
-      m02: form=octogesimosexto pos=adj gender=masculine number=singular weight=1
-      m03: form=ochentaiseisavos pos=adj gender=masculine number=plural
-      m04: form=octogesimosextos pos=adj gender=masculine number=plural weight=1
-      m05: form=ochentaiseisava pos=adj gender=feminine number=singular
-      m06: form=octogesimosexta pos=adj gender=feminine number=singular weight=1
-      m07: form=ochentaiseisavas pos=adj gender=feminine number=plural
-      m08: form=octogesimosextas pos=adj gender=feminine number=plural weight=1
-    87:
-      m01: form=ochentaisieteavo pos=adj gender=masculine number=singular
-      m02: form=octogesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=ochentaisieteavos pos=adj gender=masculine number=plural
-      m04: form=octogesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=ochentaisieteava pos=adj gender=feminine number=singular
-      m06: form=octogesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=ochentaisieteavas pos=adj gender=feminine number=plural
-      m08: form=octogesimoséptimas pos=adj gender=feminine number=plural weight=1
-    88:
-      m01: form=ochentaiochavo pos=adj gender=masculine number=singular
-      m02: form=ochentaiochoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=octogesimoctavo pos=adj gender=masculine number=singular weight=1
-      m04: form=ochentaiochavos pos=adj gender=masculine number=plural
-      m05: form=ochentaiochoavos pos=adj gender=masculine number=plural weight=1
-      m06: form=octogesimoctavos pos=adj gender=masculine number=plural weight=1
-      m07: form=ochentaiochava pos=adj gender=feminine number=singular
-      m08: form=ochentaiochoava pos=adj gender=feminine number=singular weight=1
-      m09: form=octogesimoctava pos=adj gender=feminine number=singular weight=1
-      m10: form=ochentaiochavas pos=adj gender=feminine number=plural
-      m11: form=ochentaiochoavas pos=adj gender=feminine number=plural weight=1
-      m12: form=octogesimoctavas pos=adj gender=feminine number=plural weight=1
-    89:
-      m01: form=octogesimonono pos=adj gender=masculine number=singular
-      m02: form=ochentainueveavo pos=adj gender=masculine number=singular weight=1
-      m03: form=octogesimonoveno pos=adj gender=masculine number=singular weight=1
-      m04: form=octogesimononos pos=adj gender=masculine number=plural
-      m05: form=ochentainueveavos pos=adj gender=masculine number=plural weight=1
-      m06: form=octogesimonovenos pos=adj gender=masculine number=plural weight=1
-      m07: form=octogesimonona pos=adj gender=feminine number=singular
-      m08: form=ochentainueveava pos=adj gender=feminine number=singular weight=1
-      m09: form=octogesimonovena pos=adj gender=feminine number=singular weight=1
-      m10: form=octogesimononas pos=adj gender=feminine number=plural
-      m11: form=ochentainueveavas pos=adj gender=feminine number=plural weight=1
-      m12: form=octogesimonovenas pos=adj gender=feminine number=plural weight=1
-    9:
-      m01: form=noveno pos=adj gender=masculine number=singular
-      m02: form=novenos pos=adj gender=masculine number=plural
-      m03: form=novena pos=adj gender=feminine number=singular
-      m04: form=novenas pos=adj gender=feminine number=plural
-    90:
-      m01: form=noventavo pos=adj gender=masculine number=singular
-      m02: form=nonagésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=noventavos pos=adj gender=masculine number=plural
-      m04: form=nonagésimos pos=adj gender=masculine number=plural weight=1
-      m05: form=noventava pos=adj gender=feminine number=singular
-      m06: form=nonagésima pos=adj gender=feminine number=singular weight=1
-      m07: form=noventavas pos=adj gender=feminine number=plural
-      m08: form=nonagésimas pos=adj gender=feminine number=plural weight=1
-    900:
-      m01: form=nonigentésimo pos=adj gender=masculine number=singular
-      m02: form=noningentésimo pos=adj gender=masculine number=singular weight=1
-      m03: form=novecientosavo pos=adj gender=masculine number=singular weight=1
-      m04: form=nonigentésimos pos=adj gender=masculine number=plural
-      m05: form=noningentésimos pos=adj gender=masculine number=plural weight=1
-      m06: form=novecientosavos pos=adj gender=masculine number=plural weight=1
-      m07: form=nonigentésima pos=adj gender=feminine number=singular
-      m08: form=noningentésima pos=adj gender=feminine number=singular weight=1
-      m09: form=novecientosava pos=adj gender=feminine number=singular weight=1
-      m10: form=nonigentésimas pos=adj gender=feminine number=plural
-      m11: form=noningentésimas pos=adj gender=feminine number=plural weight=1
-      m12: form=novecientosavas pos=adj gender=feminine number=plural weight=1
-    91:
-      m01: form=noventaiunavo pos=adj gender=masculine number=singular
-      m02: form=nonagesimoprimero pos=adj gender=masculine number=singular weight=1
-      m03: form=noventaiunavos pos=adj gender=masculine number=plural
-      m04: form=nonagesimoprimeros pos=adj gender=masculine number=plural weight=1
-      m05: form=noventaiunava pos=adj gender=feminine number=singular
-      m06: form=nonagesimoprimera pos=adj gender=feminine number=singular weight=1
-      m07: form=noventaiunavas pos=adj gender=feminine number=plural
-      m08: form=nonagesimoprimeras pos=adj gender=feminine number=plural weight=1
-    92:
-      m01: form=noventaidosavo pos=adj gender=masculine number=singular
-      m02: form=nonagesimosegundo pos=adj gender=masculine number=singular weight=1
-      m03: form=noventaidosavos pos=adj gender=masculine number=plural
-      m04: form=nonagesimosegundos pos=adj gender=masculine number=plural weight=1
-      m05: form=noventaidosava pos=adj gender=feminine number=singular
-      m06: form=nonagesimosegunda pos=adj gender=feminine number=singular weight=1
-      m07: form=noventaidosavas pos=adj gender=feminine number=plural
-      m08: form=nonagesimosegundas pos=adj gender=feminine number=plural weight=1
-    93:
-      m01: form=noventaitresavo pos=adj gender=masculine number=singular
-      m02: form=nonagesimotercero pos=adj gender=masculine number=singular weight=1
-      m03: form=noventaitresavos pos=adj gender=masculine number=plural
-      m04: form=nonagesimoterceros pos=adj gender=masculine number=plural weight=1
-      m05: form=noventaitresava pos=adj gender=feminine number=singular
-      m06: form=nonagesimotercera pos=adj gender=feminine number=singular weight=1
-      m07: form=noventaitresavas pos=adj gender=feminine number=plural
-      m08: form=nonagesimoterceras pos=adj gender=feminine number=plural weight=1
-    94:
-      m01: form=nonagesimocuarto pos=adj gender=masculine number=singular
-      m02: form=noventaicuatroavo pos=adj gender=masculine number=singular weight=1
-      m03: form=nonagesimocuartos pos=adj gender=masculine number=plural
-      m04: form=noventaicuatroavos pos=adj gender=masculine number=plural weight=1
-      m05: form=nonagesimocuarta pos=adj gender=feminine number=singular
-      m06: form=noventaicuatroava pos=adj gender=feminine number=singular weight=1
-      m07: form=nonagesimocuartas pos=adj gender=feminine number=plural
-      m08: form=noventaicuatroavas pos=adj gender=feminine number=plural weight=1
-    95:
-      m01: form=nonagesimoquinto pos=adj gender=masculine number=singular
-      m02: form=noventaicincoavo pos=adj gender=masculine number=singular weight=1
-      m03: form=ochentaicincoavo pos=adj gender=masculine number=singular weight=1
-      m04: form=nonagesimoquintos pos=adj gender=masculine number=plural
-      m05: form=noventaicincoavos pos=adj gender=masculine number=plural weight=1
-      m06: form=ochentaicincoavos pos=adj gender=masculine number=plural weight=1
-      m07: form=nonagesimoquinta pos=adj gender=feminine number=singular
-      m08: form=noventaicincoava pos=adj gender=feminine number=singular weight=1
-      m09: form=ochentaicincoava pos=adj gender=feminine number=singular weight=1
-      m10: form=nonagesimoquintas pos=adj gender=feminine number=plural
-      m11: form=noventaicincoavas pos=adj gender=feminine number=plural weight=1
-      m12: form=ochentaicincoavas pos=adj gender=feminine number=plural weight=1
-    96:
-      m01: form=nonagesimosexto pos=adj gender=masculine number=singular
-      m02: form=noventaiseisavo pos=adj gender=masculine number=singular weight=1
-      m03: form=nonagesimosextos pos=adj gender=masculine number=plural
-      m04: form=noventaiseisavos pos=adj gender=masculine number=plural weight=1
-      m05: form=nonagesimosexta pos=adj gender=feminine number=singular
-      m06: form=noventaiseisava pos=adj gender=feminine number=singular weight=1
-      m07: form=nonagesimosextas pos=adj gender=feminine number=plural
-      m08: form=noventaiseisavas pos=adj gender=feminine number=plural weight=1
-    97:
-      m01: form=noventaisieteavo pos=adj gender=masculine number=singular
-      m02: form=nonagesimoséptimo pos=adj gender=masculine number=singular weight=1
-      m03: form=noventaisieteavos pos=adj gender=masculine number=plural
-      m04: form=nonagesimoséptimos pos=adj gender=masculine number=plural weight=1
-      m05: form=noventaisieteava pos=adj gender=feminine number=singular
-      m06: form=nonagesimoséptima pos=adj gender=feminine number=singular weight=1
-      m07: form=noventaisieteavas pos=adj gender=feminine number=plural
-      m08: form=nonagesimoséptimas pos=adj gender=feminine number=plural weight=1
-    98:
-      m01: form=noventaiochavo pos=adj gender=masculine number=singular
-      m02: form=nonagesimoctavo pos=adj gender=masculine number=singular weight=1
-      m03: form=noventaiochoavo pos=adj gender=masculine number=singular weight=1
-      m04: form=noventaiochavos pos=adj gender=masculine number=plural
-      m05: form=nonagesimoctavos pos=adj gender=masculine number=plural weight=1
-      m06: form=noventaiochoavos pos=adj gender=masculine number=plural weight=1
-      m07: form=noventaiochava pos=adj gender=feminine number=singular
-      m08: form=nonagesimoctava pos=adj gender=feminine number=singular weight=1
-      m09: form=noventaiochoava pos=adj gender=feminine number=singular weight=1
-      m10: form=noventaiochavas pos=adj gender=feminine number=plural
-      m11: form=nonagesimoctavas pos=adj gender=feminine number=plural weight=1
-      m12: form=noventaiochoavas pos=adj gender=feminine number=plural weight=1
-    99:
-      m01: form=nonagesimonono pos=adj gender=masculine number=singular
-      m02: form=nonagesimonoveno pos=adj gender=masculine number=singular weight=1
-      m03: form=noventainueveavo pos=adj gender=masculine number=singular weight=1
-      m04: form=nonagesimononos pos=adj gender=masculine number=plural
-      m05: form=nonagesimonovenos pos=adj gender=masculine number=plural weight=1
-      m06: form=noventainueveavos pos=adj gender=masculine number=plural weight=1
-      m07: form=nonagesimonona pos=adj gender=feminine number=singular
-      m08: form=nonagesimonovena pos=adj gender=feminine number=singular weight=1
-      m09: form=noventainueveava pos=adj gender=feminine number=singular weight=1
-      m10: form=nonagesimononas pos=adj gender=feminine number=plural
-      m11: form=nonagesimonovenas pos=adj gender=feminine number=plural weight=1
-      m12: form=noventainueveavas pos=adj gender=feminine number=plural weight=1
     a: class=noun-d class=prep-e
     ababa: class=noun-a
     ababol: class=noun-r
@@ -19526,7 +18451,7 @@ morphology
     billete: class=noun-o
     billetero: class=noun-o-2
     billonario: class=noun-o-2
-    billonésimo: class=noun-o-2
+    billonésimo: class=adj-o class=noun-o-2
     billón: class=noun-ón-2
     bilobulado: class=adj-o
     bilocal: class=adj-l
@@ -23233,7 +22158,7 @@ morphology
     catonizar: class=verb-zar
     catoptromancia: class=noun-a
     catoptromancía: class=noun-a
-    catorceavo: class=noun-o-2
+    catorceavo: class=adj-o class=noun-o-2
     catre: class=noun-o
     catrecillo: class=noun-o
     catáfora: class=noun-a
@@ -23759,7 +22684,7 @@ morphology
     centuria: class=noun-a
     centurión: class=noun-ón-3
     centésima: class=noun-a
-    centésimo: class=noun-o
+    centésimo: class=noun-o class=adj-o
     centígrado: class=noun-o class=adj-o
     centígramo: class=noun-o
     centímano: class=noun-a-2 class=adj-ímano
@@ -24948,9 +23873,9 @@ morphology
     ciencia: class=noun-a
     ciencia-arte: class=noun-a-3
     ciencia-ficción: class=noun-a-3
-    cienmillonésimo: class=noun-o-2
-    cienmilmillonésimo: class=noun-o-2
-    cienmilésimo: class=noun-o-2
+    cienmillonésimo: class=adj-o class=noun-o-2
+    cienmilmillonésimo: class=adj-o class=noun-o-2
+    cienmilésimo: class=adj-o class=noun-o-2
     cienmilímetro: class=noun-o
     cieno: class=noun-o
     ciensayos: class=noun-s-2
@@ -25094,18 +24019,20 @@ morphology
     cincografía: class=noun-a
     cincomesino: class=adj-o
     cinconidina: class=noun-a
-    cincuentaicincoavo: class=noun-o-2
-    cincuentaicuatroavo: class=noun-o-2
-    cincuentaidosavo: class=noun-o-2
-    cincuentainueveavo: class=noun-o-2
-    cincuentaiochoavo: class=noun-oavo
-    cincuentaiseisavo: class=noun-o-2
-    cincuentaisieteavo: class=noun-o-2
-    cincuentaitresavo: class=noun-o-2
-    cincuentaiunavo: class=noun-o-2
-    cincuentavo: class=noun-o-2
+    cincuentaicincoavo: class=adj-o class=noun-o-2
+    cincuentaicuatroavo: class=adj-o class=noun-o-2
+    cincuentaidosavo: class=adj-o class=noun-o-2
+    cincuentainueveavo: class=adj-o class=noun-o-2
+    cincuentaiochavo: class=adj-o
+    cincuentaiochoavo: class=adj-o class=noun-oavo
+    cincuentaiseisavo: class=adj-o class=noun-o-2
+    cincuentaisieteavo: class=adj-o class=noun-o-2
+    cincuentaitresavo: class=adj-o class=noun-o-2
+    cincuentaiunavo: class=adj-o class=noun-o-2
+    cincuentavo: class=adj-o class=noun-o-2
     cincuentena: class=noun-a
     cincuentenario: class=noun-o
+    cincuentésimo: class=adj-o
     cincuentón: class=adj-ón class=noun-ón-3
     cincófeno: class=noun-o
     cincógrafo: class=noun-o-2
@@ -29153,8 +28080,17 @@ morphology
     cuadrador: class=noun-r
     cuadragenario: class=adj-o class=noun-o-2
     cuadragesimal: class=adj-l
+    cuadragesimoctavo: class=adj-o
+    cuadragesimonono: class=adj-o
+    cuadragesimonoveno: class=adj-o
+    cuadragesimoprimero: class=adj-o
+    cuadragesimoquinto: class=adj-o
+    cuadragesimosegundo: class=adj-o
+    cuadragesimosexto: class=adj-o
+    cuadragesimoséptimo: class=adj-o
+    cuadragesimotercero: class=adj-o
     cuadragésima: class=noun-a
-    cuadragésimo: class=noun-o
+    cuadragésimo: class=noun-o class=adj-o
     cuadrangular: class=adj-l
     cuadrantanopia: class=noun-a
     cuadrantanopsia: class=noun-a
@@ -29178,6 +28114,7 @@ morphology
     cuadrilongo: class=noun-o class=adj-o
     cuadrilátero: class=noun-o class=adj-o
     cuadrilítero: class=adj-o
+    cuadringentésimo: class=adj-o
     cuadrinomio: class=noun-o
     cuadripartido: class=adj-o
     cuadriplicación: class=noun-ón
@@ -29268,16 +28205,17 @@ morphology
     cuarcita: class=noun-a
     cuarcífero: class=adj-o
     cuarcítico: class=adj-o
-    cuarentaicincoavo: class=noun-o-2
-    cuarentaicuatroavo: class=noun-o-2
-    cuarentaidosavo: class=noun-o-2
-    cuarentainueveavo: class=noun-o-2
-    cuarentaiochoavo: class=noun-oavo
-    cuarentaiseisavo: class=noun-o-2
-    cuarentaisieteavo: class=noun-o-2
-    cuarentaitresavo: class=noun-o-2
-    cuarentaiunavo: class=noun-o-2
-    cuarentavo: class=noun-o-2
+    cuarentaicincoavo: class=adj-o class=noun-o-2
+    cuarentaicuatroavo: class=adj-o class=noun-o-2
+    cuarentaidosavo: class=adj-o class=noun-o-2
+    cuarentainueveavo: class=adj-o class=noun-o-2
+    cuarentaiochavo: class=adj-o
+    cuarentaiochoavo: class=adj-o class=noun-oavo
+    cuarentaiseisavo: class=adj-o class=noun-o-2
+    cuarentaisieteavo: class=adj-o class=noun-o-2
+    cuarentaitresavo: class=adj-o class=noun-o-2
+    cuarentaiunavo: class=adj-o class=noun-o-2
+    cuarentavo: class=adj-o class=noun-o-2
     cuarentena: class=noun-a
     cuarentón: class=adj-ón class=noun-ón-3
     cuaresma: class=noun-a
@@ -29301,7 +28239,7 @@ morphology
     cuartilla: class=noun-a
     cuartillero: class=noun-o-2
     cuartillo: class=noun-o
-    cuarto: class=noun-o
+    cuarto: class=noun-o class=adj-o
     cuartofinalista: class=noun-a-2
     cuartón: class=noun-ón-2
     cuarzita: class=noun-a
@@ -29340,7 +28278,7 @@ morphology
     cuatripartito: class=adj-o
     cuatrisílabo: class=adj-o class=noun-o-2
     cuatrocentista: class=adj-e
-    cuatrocientosavo: class=noun-o-2
+    cuatrocientosavo: class=adj-o class=noun-o-2
     cuatropea: class=noun-a
     cuatrotanto: class=noun-o
     cuba: class=noun-a
@@ -30247,8 +29185,16 @@ morphology
     decimal: class=noun-r class=adj-l
     decimalización: class=noun-ón
     decimanovena: class=noun-a
+    decimoctavo: class=adj-o
+    decimocuarto: class=adj-o
+    decimonono: class=adj-o
+    decimonoveno: class=adj-o
     decimonónico: class=adj-o
     decimooctavo: class=adj-o
+    decimoquinto: class=adj-o
+    decimosexto: class=adj-o
+    decimoséptimo: class=adj-o
+    decimotercero: class=adj-o
     decimotercio: class=adj-o class=noun-o-2
     decimétrico: class=adj-o
     decinormal: class=adj-l
@@ -34160,14 +33106,15 @@ morphology
     didáctilo: class=adj-o
     didélfido: class=noun-o
     didímeo: class=adj-o
-    diecinueveavo: class=noun-o-2
+    diecinueveavo: class=adj-o class=noun-o-2
+    dieciochavo: class=adj-o
     dieciocheno: class=adj-o
     dieciochesco: class=adj-o
     dieciochismo: class=noun-o
     dieciochista: class=adj-e
-    dieciochoavo: class=noun-oavo
-    dieciseisavo: class=noun-o-2
-    diecisieteavo: class=noun-o-2
+    dieciochoavo: class=adj-o class=noun-oavo
+    dieciseisavo: class=adj-o class=noun-o-2
+    diecisieteavo: class=adj-o class=noun-o-2
     diedro: class=noun-o
     dieldrina: class=noun-a
     dielectricidad: class=noun-a-3
@@ -34201,9 +33148,9 @@ morphology
     dietético: class=adj-o
     diezmar: class=verb-ar
     diezmesino: class=adj-o class=noun-o-2
-    diezmillonésimo: class=noun-o-2
-    diezmilmillonésimo: class=noun-o-2
-    diezmilésimo: class=noun-o-2
+    diezmillonésimo: class=adj-o class=noun-o-2
+    diezmilmillonésimo: class=adj-o class=noun-o-2
+    diezmilésimo: class=adj-o class=noun-o-2
     diezmilímetro: class=noun-o
     diezmo: class=noun-o
     difamación: class=noun-ón
@@ -35011,7 +33958,7 @@ morphology
     doblista: class=noun-a-2
     doblón: class=noun-ón-2
     dobok: class=noun-o
-    doceavo: class=noun-o-2
+    doceavo: class=adj-o class=noun-o-2
     doceañista: class=adj-e class=noun-a-2
     docemesino: class=adj-o
     docena: class=noun-a
@@ -35274,7 +34221,7 @@ morphology
     dos: class=noun-p
     dosalbo: class=adj-o
     dosañal: class=adj-l
-    doscientosavo: class=noun-o-2
+    doscientosavo: class=adj-o class=noun-o-2
     dosel: class=noun-r
     doselera: class=noun-a
     doselete: class=noun-o
@@ -35414,7 +34361,7 @@ morphology
     ducal: class=adj-l
     ducción: class=noun-ón
     duce: class=noun-o
-    ducentésimo: class=noun-o-2
+    ducentésimo: class=adj-o class=noun-o-2
     ducha: class=noun-a
     duchar: class=verb-ar
     ductibilidad: class=noun-d
@@ -35474,6 +34421,7 @@ morphology
     duodeno: class=noun-o class=adj-o
     duodenomesocólico: class=adj-o
     duodenoyeyunal: class=adj-l
+    duodécimo: class=adj-o
     duodécuplo: class=noun-o
     duolineal: class=adj-l
     duomesino: class=adj-o
@@ -35532,7 +34480,7 @@ morphology
     débito: class=noun-o
     década: class=noun-a
     décima: class=noun-a
-    décimo: class=noun-o
+    décimo: class=noun-o class=adj-o
     décuple: class=adj-e class=noun-a-2
     décuplo: class=adj-o class=noun-o-2
     dédalo: class=noun-o
@@ -57197,8 +56145,7 @@ morphology
     megavatio: class=noun-o
     megawatio: class=noun-o
     meggiorista: class=noun-a-2
-    mego: class=adj-o
-      m01: form=none pos=adj gender=feminine number=singular
+    mego: class=adj-o-6
     megáfono: class=noun-o
     megóhmetro: class=noun-o
     mehala: class=noun-a
@@ -58341,9 +57288,9 @@ morphology
     millonada: class=noun-a
     millonario: class=adj-o class=noun-o-2
     milloncito: class=noun-o
-    millonésimo: class=noun-o-2
+    millonésimo: class=adj-o class=noun-o-2
     millón: class=noun-ón-2
-    milmillonésimo: class=noun-o-2
+    milmillonésimo: class=adj-o class=noun-o-2
     milocha: class=noun-a
     milohioideo: class=adj-o
     milonga: class=noun-a
@@ -58355,7 +57302,7 @@ morphology
     milpiés: class=noun-s-2
     milán: class=noun-án
     milésima: class=noun-a
-    milésimo: class=noun-o
+    milésimo: class=noun-o class=adj-o
     milígramo: class=noun-o
     milímetro: class=noun-o
       m01: form=mm pos=noun gender=masculine
@@ -61092,13 +60039,24 @@ morphology
     nonada: class=noun-a
     nonadecanoato: class=noun-o
     nonagenario: class=adj-o class=noun-o-2
-    nonagésimo: class=noun-o-2
+    nonagesimoctavo: class=adj-o
+    nonagesimocuarto: class=adj-o
+    nonagesimonono: class=adj-o
+    nonagesimonoveno: class=adj-o
+    nonagesimoprimero: class=adj-o
+    nonagesimoquinto: class=adj-o
+    nonagesimosegundo: class=adj-o
+    nonagesimosexto: class=adj-o
+    nonagesimoséptimo: class=adj-o
+    nonagesimotercero: class=adj-o
+    nonagésimo: class=adj-o class=noun-o-2
     nonaldecanoico: class=adj-o
     nonanoato: class=noun-o
     nonato: class=adj-o
-    nonigentésimo: class=noun-o-2
+    nonigentésimo: class=adj-o class=noun-o-2
     nonilamina: class=noun-a
     nonilbenceno: class=noun-o
+    noningentésimo: class=adj-o
     nonio: class=noun-o
     nonius: class=noun-s-2
     nono: class=noun-o
@@ -61217,7 +60175,7 @@ morphology
     novar: class=verb-ar
     novatada: class=noun-a
     novato: class=adj-o class=noun-o-2
-    novecientosavo: class=noun-o-2
+    novecientosavo: class=adj-o class=noun-o-2
     novedad: class=noun-d
     novedoso: class=adj-o
     novel: class=adj-l class=noun-l
@@ -61235,17 +60193,18 @@ morphology
     novelón: class=noun-ón-2
     novena: class=noun-a
     novenario: class=noun-o
-    noveno: class=noun-o
-    noventaicincoavo: class=noun-o-2
-    noventaicuatroavo: class=noun-o-2
-    noventaidosavo: class=noun-o-2
-    noventainueveavo: class=noun-o-2
-    noventaiochoavo: class=noun-oavo
-    noventaiseisavo: class=noun-o-2
-    noventaisieteavo: class=noun-o-2
-    noventaitresavo: class=noun-o-2
-    noventaiunavo: class=noun-o-2
-    noventavo: class=noun-o-2
+    noveno: class=noun-o class=adj-o
+    noventaicincoavo: class=adj-o class=noun-o-2
+    noventaicuatroavo: class=adj-o class=noun-o-2
+    noventaidosavo: class=adj-o class=noun-o-2
+    noventainueveavo: class=adj-o class=noun-o-2
+    noventaiochavo: class=adj-o
+    noventaiochoavo: class=adj-o class=noun-oavo
+    noventaiseisavo: class=adj-o class=noun-o-2
+    noventaisieteavo: class=adj-o class=noun-o-2
+    noventaitresavo: class=adj-o class=noun-o-2
+    noventaiunavo: class=adj-o class=noun-o-2
+    noventavo: class=adj-o class=noun-o-2
     noventón: class=adj-ón class=noun-ón-3
     noviazgo: class=noun-o
     noviciado: class=noun-o
@@ -61623,21 +60582,22 @@ morphology
     oceánida: class=noun-a
     ochava: class=noun-a
     ochavado: class=adj-o
-    ochavo: class=noun-o
+    ochavo: class=noun-o class=adj-o
     ochavón: class=adj-ón class=noun-ón-3
-    ochentaicincoavo: class=noun-o-2
-    ochentaicuatroavo: class=noun-o-2
-    ochentaidosavo: class=noun-o-2
-    ochentainueveavo: class=noun-o-2
-    ochentaiochoavo: class=noun-oavo
-    ochentaiseisavo: class=noun-o-2
-    ochentaisieteavo: class=noun-o-2
-    ochentaitresavo: class=noun-o-2
-    ochentaiunavo: class=noun-o-2
-    ochentavo: class=noun-o-2
+    ochentaicincoavo: class=adj-o class=noun-o-2
+    ochentaicuatroavo: class=adj-o class=noun-o-2
+    ochentaidosavo: class=adj-o class=noun-o-2
+    ochentainueveavo: class=adj-o class=noun-o-2
+    ochentaiochavo: class=adj-o
+    ochentaiochoavo: class=adj-o class=noun-oavo
+    ochentaiseisavo: class=adj-o class=noun-o-2
+    ochentaisieteavo: class=adj-o class=noun-o-2
+    ochentaitresavo: class=adj-o class=noun-o-2
+    ochentaiunavo: class=adj-o class=noun-o-2
+    ochentavo: class=adj-o class=noun-o-2
     ochentón: class=adj-ón class=noun-ón-3
     ochocentista: class=adj-e
-    ochocientosavo: class=noun-o-2
+    ochocientosavo: class=adj-o class=noun-o-2
     ocio: class=noun-o
     ociosear: class=verb-ar
     ociosidad: class=noun-d
@@ -61663,6 +60623,7 @@ morphology
     octaedrito: class=noun-o
     octaedro: class=noun-o
     octagonal: class=adj-l
+    octagésimo: class=adj-o
     octal: class=noun-r class=adj-l
     octanaje: class=noun-o
     octanal: class=noun-r class=adj-l
@@ -61674,16 +60635,28 @@ morphology
     octavario: class=noun-o
     octaviano: class=adj-o
     octavilla: class=noun-a
-    octavo: class=noun-o
+    octavo: class=noun-o class=adj-o
     octavín: class=noun-ín
     octaédrico: class=adj-o
     octaóxido: class=noun-o
     octeto: class=noun-o
     octigentésimo: class=adj-o class=noun-o-2
     octilamina: class=noun-a
+    octingentésimo: class=adj-o
     octoato: class=noun-o
     octogenario: class=adj-o class=noun-o-2
+    octogesimoctavo: class=adj-o
+    octogesimocuarto: class=adj-o
+    octogesimonono: class=adj-o
+    octogesimonoveno: class=adj-o
+    octogesimoprimero: class=adj-o
+    octogesimoquinto: class=adj-o
+    octogesimosegundo: class=adj-o
+    octogesimosexto: class=adj-o
+    octogesimoséptimo: class=adj-o
+    octogesimotercero: class=adj-o
     octogonal: class=adj-l
+    octogésimo: class=adj-o
     octosilábico: class=adj-o
     octosílabo: class=noun-o class=adj-o
     octovalente: class=adj-e
@@ -62133,7 +61106,7 @@ morphology
     onagro: class=noun-o
     onanismo: class=noun-o
     onanista: class=adj-e
-    onceavo: class=noun-o-2
+    onceavo: class=adj-o class=noun-o-2
     onceno: class=noun-o-2
     oncofetal: class=adj-l
     oncogén: class=noun-én
@@ -68772,7 +67745,7 @@ morphology
     primera: class=noun-a
     primeramente: class=adv-o
     primerizo: class=adj-o class=noun-o-2
-    primero: class=adv-o
+    primero: class=adv-o class=adj-o-5
     primerísimo: class=adj-o
     primevo: class=adj-o
     primicerio: class=adj-o
@@ -70485,7 +69458,7 @@ morphology
     quincalla: class=noun-a
     quincallero: class=noun-o-2
     quincallería: class=noun-a
-    quinceavo: class=noun-o-2
+    quinceavo: class=adj-o class=noun-o-2
     quinceañero: class=noun-o-2
     quincena: class=noun-a
     quincenal: class=adj-l
@@ -70496,20 +69469,30 @@ morphology
     quinchonchillo: class=noun-o
     quincuagena: class=noun-a
     quincuagenario: class=noun-o class=adj-o
-    quincuagésimo: class=noun-o-2
+    quincuagesimoctavo: class=adj-o
+    quincuagesimocuarto: class=adj-o
+    quincuagesimonono: class=adj-o
+    quincuagesimonoveno: class=adj-o
+    quincuagesimoprimero: class=adj-o
+    quincuagesimoquinto: class=adj-o
+    quincuagesimosegundo: class=adj-o
+    quincuagesimosexto: class=adj-o
+    quincuagesimoséptimo: class=adj-o
+    quincuagesimotercero: class=adj-o
+    quincuagésimo: class=adj-o class=noun-o-2
     quindecemviro: class=noun-o
     quindecenviro: class=noun-o
     quindenial: class=adj-l
     quindenio: class=noun-o
     quindécimo: class=adj-o class=noun-o-2
-    quingentésimo: class=noun-o-2
+    quingentésimo: class=adj-o class=noun-o-2
     quingombó: class=noun-ó
     quinhidrona: class=noun-a
     quinidina: class=noun-a
     quiniela: class=noun-a
     quinielista: class=noun-a-2
     quinientista: class=adj-e
-    quinientosavo: class=noun-o-2
+    quinientosavo: class=adj-o class=noun-o-2
     quinina: class=noun-a
     quinismo: class=noun-o
     quino: class=noun-o
@@ -70544,7 +69527,7 @@ morphology
     quintillizo: class=adj-o class=noun-o-2
     quintillo: class=noun-o
     quintillón: class=noun-ón-2
-    quinto: class=noun-o-2
+    quinto: class=adj-o class=noun-o-2
     quintuplicación: class=noun-ón
     quintuplicar: class=verb-car
     quinzavo: class=adj-o class=noun-o-2
@@ -76435,7 +75418,7 @@ morphology
     segundero: class=noun-o class=adj-o
     segundilla: class=noun-a
     segundillo: class=noun-o
-    segundo:
+    segundo: class=adj-o
       m01: form=seg pos=noun gender=masculine
       m02: form=s pos=noun gender=masculine weight=1
       m03: form=segundo pos=noun gender=masculine number=singular
@@ -76447,9 +75430,9 @@ morphology
     seguridad: class=noun-d
     seguro: class=noun-o class=adj-o class=adv-o
     según: class=adv-o class=conj-o class=prep-e
-    seisavo: class=noun-o-2
+    seisavo: class=adj-o class=noun-o-2
     seiscientos: class=noun-s-2
-    seiscientosavo: class=noun-o-2
+    seiscientosavo: class=adj-o class=noun-o-2
     seisillo: class=noun-o
     seje: class=noun-o
     selacio: class=noun-o
@@ -76884,11 +75867,23 @@ morphology
       m03: form=sep pos=noun gender=masculine number=singular weight=1
       m04: form=septiembres pos=noun gender=masculine number=plural
     septillo: class=noun-o
+    septingentésimo: class=adj-o
     septisílabo: class=adj-o
     septisómico: class=adj-o
     septo: class=noun-o
     septoplastia: class=noun-a
     septuagenario: class=adj-o class=noun-o-2
+    septuagesimoctavo: class=adj-o
+    septuagesimocuarto: class=adj-o
+    septuagesimonono: class=adj-o
+    septuagesimonoveno: class=adj-o
+    septuagesimoprimero: class=adj-o
+    septuagesimoquinto: class=adj-o
+    septuagesimosegundo: class=adj-o
+    septuagesimosexto: class=adj-o
+    septuagesimoséptimo: class=adj-o
+    septuagesimotercero: class=adj-o
+    septuagésimo: class=adj-o
     septuplicación: class=noun-ón
     septuplicar: class=verb-car
     sepulcral: class=adj-l
@@ -77183,16 +76178,17 @@ morphology
     sesamoideo: class=adj-o
     sesamolina: class=noun-a
     sesear: class=verb-ar
-    sesentaicincoavo: class=noun-o-2
-    sesentaicuatroavo: class=noun-o-2
-    sesentaidosavo: class=noun-o-2
-    sesentainueveavo: class=noun-o-2
-    sesentaiochoavo: class=noun-oavo
-    sesentaiseisavo: class=noun-o-2
-    sesentaisieteavo: class=noun-o-2
-    sesentaitresavo: class=noun-o-2
-    sesentaiunavo: class=noun-o-2
-    sesentavo: class=noun-o-2
+    sesentaicincoavo: class=adj-o class=noun-o-2
+    sesentaicuatroavo: class=adj-o class=noun-o-2
+    sesentaidosavo: class=adj-o class=noun-o-2
+    sesentainueveavo: class=adj-o class=noun-o-2
+    sesentaiochavo: class=adj-o
+    sesentaiochoavo: class=adj-o class=noun-oavo
+    sesentaiseisavo: class=adj-o class=noun-o-2
+    sesentaisieteavo: class=adj-o class=noun-o-2
+    sesentaitresavo: class=adj-o class=noun-o-2
+    sesentaiunavo: class=adj-o class=noun-o-2
+    sesentavo: class=adj-o class=noun-o-2
     sesentón: class=adj-ón class=noun-ón-3
     seseo: class=noun-o
     sesera: class=noun-a
@@ -77223,18 +76219,19 @@ morphology
     set: class=noun-o
     seta: class=noun-a
     setal: class=noun-r
-    setecientosavo: class=noun-o-2
+    setecientosavo: class=adj-o class=noun-o-2
     setenado: class=noun-o class=adj-o
-    setentaicincoavo: class=noun-o-2
-    setentaicuatroavo: class=noun-o-2
-    setentaidosavo: class=noun-o-2
-    setentainueveavo: class=noun-o-2
-    setentaiochoavo: class=noun-oavo
-    setentaiseisavo: class=noun-o-2
-    setentaisieteavo: class=noun-o-2
-    setentaitresavo: class=noun-o-2
-    setentaiunavo: class=noun-o-2
-    setentavo: class=noun-o-2
+    setentaicincoavo: class=adj-o class=noun-o-2
+    setentaicuatroavo: class=adj-o class=noun-o-2
+    setentaidosavo: class=adj-o class=noun-o-2
+    setentainueveavo: class=adj-o class=noun-o-2
+    setentaiochavo: class=adj-o
+    setentaiochoavo: class=adj-o class=noun-oavo
+    setentaiseisavo: class=adj-o class=noun-o-2
+    setentaisieteavo: class=adj-o class=noun-o-2
+    setentaitresavo: class=adj-o class=noun-o-2
+    setentaiunavo: class=adj-o class=noun-o-2
+    setentavo: class=adj-o class=noun-o-2
     setentón: class=adj-ón class=noun-ón-3
     setiembre: class=noun-o
     seto: class=noun-o
@@ -77280,9 +76277,21 @@ morphology
     sexador: class=adj-r
     sexagenario: class=adj-o class=noun-o-2
     sexagesimal: class=adj-l
+    sexagesimoctavo: class=adj-o
+    sexagesimocuarto: class=adj-o
+    sexagesimonono: class=adj-o
+    sexagesimonoveno: class=adj-o
+    sexagesimoprimero: class=adj-o
+    sexagesimoquinto: class=adj-o
+    sexagesimosegundo: class=adj-o
+    sexagesimosexto: class=adj-o
+    sexagesimoséptimo: class=adj-o
+    sexagesimotercero: class=adj-o
     sexagonal: class=adj-l
+    sexagésimo: class=adj-o
     sexaje: class=noun-o
     sexappeal: class=noun-s-2
+    sexcentésimo: class=adj-o
     sexenio: class=noun-o
     sexi: class=adj-e
     sexismo: class=noun-o
@@ -77300,7 +76309,7 @@ morphology
     sextilla: class=noun-a
     sextillo: class=noun-o
     sextina: class=noun-a
-    sexto: class=noun-o-2
+    sexto: class=adj-o class=noun-o-2
     sextuplicación: class=noun-ón
     sextuplicar: class=verb-car
     sexuado: class=adj-o
@@ -79905,7 +78914,7 @@ morphology
     sénior: class=adj-e class=noun-r-9
     sépalo: class=noun-o
     séptico: class=adj-o
-    séptimo: class=noun-o-2
+    séptimo: class=adj-o class=noun-o-2
     séptum: class=noun-s-2
     séptuple: class=adj-e class=noun-a-2
     séptuplo: class=adj-o class=noun-o-2
@@ -79913,6 +78922,7 @@ morphology
     sérico: class=adj-o
     sésamo: class=noun-o
     sésil: class=adj-l
+    sétimo: class=adj-o
     séviro: class=noun-o
     séxtica: class=noun-a
     séxtico: class=adj-o
@@ -81219,7 +80229,7 @@ morphology
     tercerilla: class=noun-a
     tercerismo: class=noun-o
     tercermundista: class=adj-e class=noun-a-2
-    tercero: class=noun-o-2
+    tercero: class=noun-o-2 class=adj-o-5
     tercerol: class=noun-r
     tercerola: class=noun-a
     tercería: class=noun-a
@@ -83187,7 +82197,7 @@ morphology
     trebeliánico: class=adj-o
     trebolado: class=adj-o
     trebolar: class=noun-r
-    treceavo: class=noun-o-2
+    treceavo: class=adj-o class=noun-o-2
     trecenario: class=noun-o
     trecentista: class=adj-e
     trecento: class=noun-o
@@ -83196,6 +82206,7 @@ morphology
     trecheo: class=noun-o
     trecho: class=noun-o
     trechor: class=noun-r
+    trecésimo: class=adj-o
     trefe: class=adj-e
     trefilado: class=noun-o
     trefilador: class=adj-r class=noun-r-2
@@ -83203,11 +82214,12 @@ morphology
     trefilar: class=verb-ar
     trefilería: class=noun-a
     tregua: class=noun-a
-    treintaicincoavo: class=noun-o-2
-    treintaicuatroavo: class=noun-o-2
-    treintaidosavo: class=noun-o-2
-    treintainueveavo: class=noun-o-2
-    treintaiochoavo:
+    treintaicincoavo: class=adj-o class=noun-o-2
+    treintaicuatroavo: class=adj-o class=noun-o-2
+    treintaidosavo: class=adj-o class=noun-o-2
+    treintainueveavo: class=adj-o class=noun-o-2
+    treintaiochavo: class=adj-o
+    treintaiochoavo: class=adj-o-6
       m01: form=treintaiochoavo pos=noun gender=masculine number=singular
       m02: form=treintaiochavo pos=noun gender=masculine number=singular weight=1
       m03: form=treintaiochoavos pos=noun gender=masculine number=plural
@@ -83215,12 +82227,12 @@ morphology
       m05: form=treintaiochava pos=noun gender=feminine number=singular
       m06: form=treintaiochoavas pos=noun gender=feminine number=plural
       m07: form=treintaiochavas pos=noun gender=feminine number=plural weight=1
-    treintaiseisavo: class=noun-o-2
-    treintaisieteavo: class=noun-o-2
-    treintaitresavo: class=noun-o-2
-    treintaiunavo: class=noun-o-2
+    treintaiseisavo: class=adj-o class=noun-o-2
+    treintaisieteavo: class=adj-o class=noun-o-2
+    treintaitresavo: class=adj-o class=noun-o-2
+    treintaiunavo: class=adj-o class=noun-o-2
     treintanario: class=noun-o
-    treintavo: class=noun-o-2
+    treintavo: class=adj-o class=noun-o-2
     treintañal: class=adj-l
     treintena: class=noun-a
     treja: class=noun-a
@@ -83273,7 +82285,7 @@ morphology
     tresalbo: class=adj-o
     tresañal: class=adj-l
     tresañejo: class=adj-o
-    trescientosavo: class=noun-o-2
+    trescientosavo: class=adj-o class=noun-o-2
     tresdoblar: class=verb-ar
     tresdoble: class=adj-e class=noun-a-2
     tresillista: class=noun-a-2
@@ -83345,6 +82357,7 @@ morphology
     tricarbalilato: class=noun-o
     tricenal: class=adj-l
     tricentenario: class=noun-o class=adj-o
+    tricentésimo: class=adj-o
     triciclo: class=noun-o
     triclinio: class=noun-o
     tricloroacetato: class=noun-o
@@ -83387,6 +82400,7 @@ morphology
     tricálcico: class=adj-o
     tricéfalo: class=adj-o
     tricéntrico: class=adj-o
+    tricésimo: class=adj-o
     tricíclico: class=adj-o
     tricípite: class=adj-e
     tricóptero: class=noun-o
@@ -83445,6 +82459,15 @@ morphology
     triga: class=noun-a
     trigal: class=noun-r
     trigeminal: class=adj-l
+    trigesimoctavo: class=adj-o
+    trigesimocuarto: class=adj-o
+    trigesimonono: class=adj-o
+    trigesimonoveno: class=adj-o
+    trigesimoprimero: class=adj-o
+    trigesimoquinto: class=adj-o
+    trigesimosegundo: class=adj-o
+    trigesimosexto: class=adj-o
+    trigesimoséptimo: class=adj-o
     triglicérido: class=noun-o
     triglifo: class=noun-o
     trigo: class=noun-o
@@ -83455,6 +82478,7 @@ morphology
     triguero: class=adj-o class=noun-o-2
     trigueño: class=adj-o
     trigémino: class=noun-o class=adj-o
+    trigésimo: class=adj-o
     trigón: class=noun-ón-2
     trihidrato: class=noun-o
     trihidrocloruro: class=noun-o
@@ -84372,6 +83396,7 @@ morphology
     undulante: class=adj-e
     undular: class=verb-ar
     undulatorio: class=adj-o
+    undécimo: class=adj-o
     undécuplo: class=adj-o class=noun-o-2
     undísono: class=adj-o
     undívago: class=adj-o
@@ -85044,23 +84069,25 @@ morphology
     vehicular: class=verb-ar class=adj-l
     vehiculizar: class=verb-zar
     vehículo: class=noun-o
-    veintavo: class=noun-o-2
-    veinteavo: class=noun-o-2
+    veintavo: class=adj-o class=noun-o-2
+    veinteavo: class=adj-o class=noun-o-2
     veintena: class=noun-a
     veintenar: class=noun-r
     veintenario: class=adj-o
     veinteñal: class=adj-l
-    veinticincoavo: class=noun-o-2
-    veinticuatroavo: class=noun-o-2
-    veintidosavo: class=noun-o-2
-    veintinueveavo: class=noun-o-2
-    veintiochoavo: class=noun-oavo
-    veintiseisavo: class=noun-o-2
-    veintisieteavo: class=noun-o-2
+    veinticincoavo: class=adj-o class=noun-o-2
+    veinticuatroavo: class=adj-o class=noun-o-2
+    veintidosavo: class=adj-o class=noun-o-2
+    veintinueveavo: class=adj-o class=noun-o-2
+    veintiochavo: class=adj-o
+    veintiochoavo: class=adj-o class=noun-oavo
+    veintiseisavo: class=adj-o class=noun-o-2
+    veintisieteavo: class=adj-o class=noun-o-2
     veintitantos: class=adj-os
     veintitodos: class=adj-os
-    veintitresavo: class=noun-o-2
-    veintiunavo: class=noun-o-2
+    veintitresavo: class=adj-o class=noun-o-2
+    veintiunavo: class=adj-o class=noun-o-2
+    veintésimo: class=adj-o
     vejación: class=noun-ón-4
     vejador: class=adj-r class=noun-r-2
     vejamen: class=noun-amen
@@ -85674,6 +84701,7 @@ morphology
     victoriato: class=noun-o
     victorioso: class=adj-o class=noun-o-2
     vicuña: class=noun-a
+    vicésimo: class=adj-o
     vid: class=noun-d
     vida: class=noun-a
     vidente: class=adj-e class=noun-a-2
@@ -85732,6 +84760,16 @@ morphology
     vigencia: class=noun-a
     vigente: class=adj-e
     vigesimal: class=adj-l
+    vigesimoctavo: class=adj-o
+    vigesimocuarto: class=adj-o
+    vigesimonono: class=adj-o
+    vigesimonoveno: class=adj-o
+    vigesimoprimero: class=adj-o
+    vigesimoquinto: class=adj-o
+    vigesimosegundo: class=adj-o
+    vigesimosexto: class=adj-o
+    vigesimoséptimo: class=adj-o
+    vigesimotercero: class=adj-o
     vigilancia: class=noun-a
     vigilante: class=adj-e class=noun-a-2
     vigilar: class=verb-ar
@@ -85748,6 +84786,7 @@ morphology
     viguería: class=noun-a
     vigueta: class=noun-a
     vigués: class=adj-és class=noun-és
+    vigésimo: class=adj-o
     vigía: class=noun-o
     vihuela: class=noun-a
     vihuelista: class=noun-a-2

@@ -488015,6 +488015,9 @@ lemas
   estagnávamos: raiz=estagnar
   estagnáveis: raiz=estagnar
   estagnícolas: raiz=estagnícola
+  estai: raiz=estai
+    m01: pos=s raiz=estai
+    m02: pos=v raiz=estar
   estais: raiz=estai
     m01: pos=s raiz=estai
     m02: pos=v raiz=estar
@@ -489647,7 +489650,6 @@ lemas
   esteiráveis: raiz=esteirar
   esteirões: raiz=esteirão
   esteja: raiz=estar
-  estejai: raiz=estar
   estejais: raiz=estar
   estejam: raiz=estar
   estejamo: raiz=estar
