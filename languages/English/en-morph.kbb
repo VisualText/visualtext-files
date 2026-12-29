@@ -658,6 +658,9 @@ morphology
       m02: end=-un vform=pastpart
     verb-y-7: like=verb-t root=-y
       m01: end=-ies vform=pres3sg tense=present person=3 number=singular
+    noun-e-5: pos=noun root=-
+      m01: end=- number=plural
+      m02: end=-s number=plural weight=1
     noun-v: like=noun-e root=-
       m01: end=-a number=plural
     noun-d-3: pos=noun root=-
@@ -671,7 +674,7 @@ morphology
     noun-s-9: pos=noun root=-
       m01: end=-es number=plural
       m02: end=-s number=plural weight=1
-    noun-e-5: like=noun-e root=-
+    noun-e-6: like=noun-e root=-
       m01: end=-n number=plural
     noun-o-5: pos=noun root=-
       m01: end=- number=singular
@@ -687,11 +690,11 @@ morphology
       m01: end=-ar number=singular
       m02: end=-roth number=plural
       m03: end=-ars number=plural weight=1
-    noun-e-6: pos=noun root=-e
+    noun-e-7: pos=noun root=-e
       m01: end=-e number=singular
       m02: end=-ae number=plural
       m03: end=-es number=plural weight=1
-    noun-e-7: like=noun-e root=-e
+    noun-e-8: like=noun-e root=-e
       m01: end=-ia number=plural
     noun-eder: pos=noun root=-eder
       m01: end=-eder number=singular
@@ -13989,7 +13992,8 @@ morphology
     cattily: class=adv-y
     cattiness: class=noun-s-2
     cattish: class=adj-d
-    cattle: class=noun-s
+    cattle:
+      m01: form=cattle pos=noun number=plural
     cattleman: class=noun-an
     cattleya: class=noun-e
     catty: class=adj-d class=noun-y
@@ -32019,7 +32023,7 @@ morphology
     fecundation: class=noun-e
     fecundity: class=noun-y
     fed: class=noun-e
-    fedayee: class=noun-e-5
+    fedayee: class=noun-e-6
     federacy: class=noun-y
     federal: class=noun-e class=adj-d
     federalese: class=noun-e
@@ -64962,7 +64966,7 @@ morphology
     peonage: class=noun-e
     peonism: class=noun-e
     peony: class=noun-y
-    people: class=noun-e class=verb-e
+    people: class=verb-e class=noun-e-5
     peopled: class=adj-d
     peoplehood: class=noun-e
     peopleless: class=adj-d
@@ -67711,7 +67715,7 @@ morphology
     polestar: class=noun-e
     poleward: class=adj-d class=adv-y
     poleyn: class=noun-e
-    police: class=noun-e class=verb-e
+    police: class=verb-e class=noun-e-5
     policeman: class=noun-an
     policewoman: class=noun-an
     policy: class=noun-y
@@ -71762,7 +71766,7 @@ morphology
     quakily: class=adv-y
     quaking: class=adj-d
     quaky: class=adj-d
-    quale: class=noun-e-7
+    quale: class=noun-e-8
     qualifiable: class=adj-d
     qualification: class=noun-e
     qualified: class=adj-d
@@ -72602,7 +72606,7 @@ morphology
     raped: class=adj-d
     raper: class=noun-e
     rapeseed: class=noun-e
-    raphe: class=noun-e-6
+    raphe: class=noun-e-7
     raphia: class=noun-e
     raphide: class=noun-e
     raphis: class=noun-s
@@ -75676,7 +75680,7 @@ morphology
     retaxing: class=adj-d
     retch: class=verb-h
     retd: class=abbr-d
-    rete: class=noun-e-7
+    rete: class=noun-e-8
     reteach: class=noun-s-2 class=verb-h-2
     reteaching: class=noun-s
     reteam: class=verb-t
@@ -78681,7 +78685,7 @@ morphology
     schtick: class=noun-e
     schtik: class=noun-e
     schuit: class=noun-e
-    schul: class=noun-e-5
+    schul: class=noun-e-6
     schuss: class=verb-h
     schussboomer: class=noun-e
     schusser: class=noun-e
@@ -85270,7 +85274,7 @@ morphology
     stela: class=noun-s
     stelai: class=noun-s
     stelar: class=adj-d
-    stele: class=noun-e-6
+    stele: class=noun-e-7
     stelene: class=adj-d
     stelic: class=adj-d
     stella: class=noun-e

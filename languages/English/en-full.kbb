@@ -48849,7 +48849,7 @@ dictionary
   cattish:
     m01: pos=adj
   cattle:
-    m01: pos=noun number=singular freq_noun=25
+    m01: pos=noun number=plural freq_noun=25
   cattleman:
     m01: pos=noun number=singular freq_noun=2
   cattlemen:
@@ -238299,7 +238299,7 @@ dictionary
   peony:
     m01: pos=noun number=singular freq_noun=2
   people:
-    m01: pos=noun number=singular freq_noun=289
+    m01: pos=noun number=plural freq_noun=289
     m02: pos=verb vform=base tense=present freq_verb=1
   peopled:
     m01: pos=adj freq_adj=1
@@ -248281,7 +248281,7 @@ dictionary
   poleyns:
     m01: pos=noun root=poleyn number=plural
   police:
-    m01: pos=noun number=singular freq_noun=34
+    m01: pos=noun number=plural freq_noun=34
     m02: pos=verb vform=base tense=present freq_verb=4
   policed:
     m01: pos=verb root=police vform=past tense=past freq_verb=4
