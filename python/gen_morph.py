@@ -34,6 +34,7 @@ In Portuguese, some forms have the same attributes as another form of the word.
 These get one more, which the lexicon doesn't have (see mark):
 
     clitic=1             a verb before -lo, -la, -nos...: cantamo, cantá, fê
+    negative=1           the command after "não", of tu and vós: cantes, canteis
     degree=diminutive    casinha, casita
     degree=superlative   altíssimo, paupérrimo
 
@@ -345,6 +346,13 @@ def degree(form, root):
 
 def mark(all_entries):
     """Tell apart the forms of a word that have the same attributes."""
+    # The .kbb lists canta and (não) cantes as the same imperative. The negative
+    # ones of tu and vós are the present subjunctive, and all end in -s; no
+    # affirmative one does.
+    all_entries = {(form, root, attrs + ("negative=1",)
+                    if "mood=imperative" in attrs and "person=2" in attrs and form.endswith("s")
+                    else attrs) for form, root, attrs in all_entries}
+
     forms = collections.defaultdict(set)
     for form, root, attrs in all_entries:
         forms[root, attrs].add(form)

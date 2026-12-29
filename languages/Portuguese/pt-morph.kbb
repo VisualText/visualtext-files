@@ -190,12 +190,12 @@ morphology
       m65: end=-ardes mood=subjunctive tense=future person=2 number=plural
       m66: end=-arem mood=subjunctive tense=future person=3 number=plural
       m67: end=-a mood=imperative person=2 number=singular
-      m68: end=-es mood=imperative person=2 number=singular
+      m68: end=-es mood=imperative person=2 number=singular negative=1
       m69: end=-e mood=imperative person=3 number=singular
       m70: end=-emos mood=imperative person=1 number=plural
       m71: end=-emo mood=imperative person=1 number=plural clitic=1
       m72: end=-ai mood=imperative person=2 number=plural
-      m73: end=-eis mood=imperative person=2 number=plural
+      m73: end=-eis mood=imperative person=2 number=plural negative=1
       m74: end=-em mood=imperative person=3 number=plural
       m75: end=-á vform=persinf person=1 number=singular clitic=1
       m76: end=-ares vform=persinf person=2 number=singular
@@ -267,14 +267,12 @@ morphology
       m05: end=-quemos mood=subjunctive tense=present person=1 number=plural
       m06: end=-queis mood=subjunctive tense=present person=2 number=plural
       m07: end=-quem mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ca mood=imperative person=2 number=singular
-      m09: end=-ques mood=imperative person=2 number=singular
-      m10: end=-que mood=imperative person=3 number=singular
-      m11: end=-quemos mood=imperative person=1 number=plural
-      m12: end=-quemo mood=imperative person=1 number=plural clitic=1
-      m13: end=-cai mood=imperative person=2 number=plural
-      m14: end=-queis mood=imperative person=2 number=plural
-      m15: end=-quem mood=imperative person=3 number=plural
+      m08: end=-ques mood=imperative person=2 number=singular negative=1
+      m09: end=-que mood=imperative person=3 number=singular
+      m10: end=-quemos mood=imperative person=1 number=plural
+      m11: end=-quemo mood=imperative person=1 number=plural clitic=1
+      m12: end=-queis mood=imperative person=2 number=plural negative=1
+      m13: end=-quem mood=imperative person=3 number=plural
     noun-m: like=noun-a root=-m
       m01: end=-ns gender=feminine number=plural
     adj-r-2: like=adj-e root=-
@@ -289,7 +287,7 @@ morphology
       m07: end=-ie mood=subjunctive tense=present person=3 number=singular
       m08: end=-iem mood=subjunctive tense=present person=3 number=plural
       m09: end=-ia mood=imperative person=2 number=singular
-      m10: end=-ies mood=imperative person=2 number=singular
+      m10: end=-ies mood=imperative person=2 number=singular negative=1
       m11: end=-ie mood=imperative person=3 number=singular
       m12: end=-iem mood=imperative person=3 number=plural
     noun-m-2: like=noun-o root=-m
@@ -312,14 +310,12 @@ morphology
       m05: end=-uemos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ueis mood=subjunctive tense=present person=2 number=plural
       m07: end=-uem mood=subjunctive tense=present person=3 number=plural
-      m08: end=-a mood=imperative person=2 number=singular
-      m09: end=-ues mood=imperative person=2 number=singular
-      m10: end=-ue mood=imperative person=3 number=singular
-      m11: end=-uemos mood=imperative person=1 number=plural
-      m12: end=-uemo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ai mood=imperative person=2 number=plural
-      m14: end=-ueis mood=imperative person=2 number=plural
-      m15: end=-uem mood=imperative person=3 number=plural
+      m08: end=-ues mood=imperative person=2 number=singular negative=1
+      m09: end=-ue mood=imperative person=3 number=singular
+      m10: end=-uemos mood=imperative person=1 number=plural
+      m11: end=-uemo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ueis mood=imperative person=2 number=plural negative=1
+      m13: end=-uem mood=imperative person=3 number=plural
     verb-çar: like=verb-ar root=-çar
       m01: end=-cei tense=past person=1 number=singular
       m02: end=-ce mood=subjunctive tense=present person=1 number=singular
@@ -328,14 +324,12 @@ morphology
       m05: end=-cemos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ceis mood=subjunctive tense=present person=2 number=plural
       m07: end=-cem mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ces mood=imperative person=2 number=singular
-      m09: end=-ça mood=imperative person=2 number=singular
-      m10: end=-ce mood=imperative person=3 number=singular
-      m11: end=-cemos mood=imperative person=1 number=plural
-      m12: end=-cemo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ceis mood=imperative person=2 number=plural
-      m14: end=-çai mood=imperative person=2 number=plural
-      m15: end=-cem mood=imperative person=3 number=plural
+      m08: end=-ces mood=imperative person=2 number=singular negative=1
+      m09: end=-ce mood=imperative person=3 number=singular
+      m10: end=-cemos mood=imperative person=1 number=plural
+      m11: end=-cemo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ceis mood=imperative person=2 number=plural negative=1
+      m13: end=-cem mood=imperative person=3 number=plural
     verb-ar-6: like=verb-ar-3 root=-ar
       m01: end=none vform=inf clitic=1
       m02: end=none tense=present person=2 number=plural clitic=1
@@ -431,13 +425,13 @@ morphology
       m64: end=-irmos mood=subjunctive tense=future person=1 number=plural
       m65: end=-irdes mood=subjunctive tense=future person=2 number=plural
       m66: end=-irem mood=subjunctive tense=future person=3 number=plural
-      m67: end=-as mood=imperative person=2 number=singular
-      m68: end=-e mood=imperative person=2 number=singular
+      m67: end=-e mood=imperative person=2 number=singular
+      m68: end=-as mood=imperative person=2 number=singular negative=1
       m69: end=-a mood=imperative person=3 number=singular
       m70: end=-amos mood=imperative person=1 number=plural
       m71: end=-amo mood=imperative person=1 number=plural clitic=1
-      m72: end=-ais mood=imperative person=2 number=plural
-      m73: end=-i mood=imperative person=2 number=plural
+      m72: end=-i mood=imperative person=2 number=plural
+      m73: end=-ais mood=imperative person=2 number=plural negative=1
       m74: end=-am mood=imperative person=3 number=plural
       m75: end=-i vform=persinf person=1 number=singular clitic=1
       m76: end=-ires vform=persinf person=2 number=singular
@@ -523,12 +517,12 @@ morphology
       m65: end=-cerdes mood=subjunctive tense=future person=2 number=plural
       m66: end=-cerem mood=subjunctive tense=future person=3 number=plural
       m67: end=-ce mood=imperative person=2 number=singular
-      m68: end=-ças mood=imperative person=2 number=singular
+      m68: end=-ças mood=imperative person=2 number=singular negative=1
       m69: end=-ça mood=imperative person=3 number=singular
       m70: end=-çamos mood=imperative person=1 number=plural
       m71: end=-çamo mood=imperative person=1 number=plural clitic=1
       m72: end=-cei mood=imperative person=2 number=plural
-      m73: end=-çais mood=imperative person=2 number=plural
+      m73: end=-çais mood=imperative person=2 number=plural negative=1
       m74: end=-çam mood=imperative person=3 number=plural
       m75: end=-cê vform=persinf person=1 number=singular clitic=1
       m76: end=-ceres vform=persinf person=2 number=singular
@@ -620,13 +614,13 @@ morphology
       m64: end=-ermos mood=subjunctive tense=future person=1 number=plural
       m65: end=-erdes mood=subjunctive tense=future person=2 number=plural
       m66: end=-erem mood=subjunctive tense=future person=3 number=plural
-      m67: end=-as mood=imperative person=2 number=singular
-      m68: end=-e mood=imperative person=2 number=singular
+      m67: end=-e mood=imperative person=2 number=singular
+      m68: end=-as mood=imperative person=2 number=singular negative=1
       m69: end=-a mood=imperative person=3 number=singular
       m70: end=-amos mood=imperative person=1 number=plural
       m71: end=-amo mood=imperative person=1 number=plural clitic=1
-      m72: end=-ais mood=imperative person=2 number=plural
-      m73: end=-ei mood=imperative person=2 number=plural
+      m72: end=-ei mood=imperative person=2 number=plural
+      m73: end=-ais mood=imperative person=2 number=plural negative=1
       m74: end=-am mood=imperative person=3 number=plural
       m75: end=-ê vform=persinf person=1 number=singular clitic=1
       m76: end=-eres vform=persinf person=2 number=singular
@@ -694,11 +688,13 @@ morphology
       m06: end=-queis mood=subjunctive tense=present person=2 number=plural
       m07: end=-quem mood=subjunctive tense=present person=3 number=plural
       m08: end=none mood=imperative person=2 number=singular
-      m09: end=none mood=imperative person=3 number=singular
-      m10: end=none mood=imperative person=1 number=plural
-      m11: end=none mood=imperative person=1 number=plural clitic=1
-      m12: end=none mood=imperative person=2 number=plural
-      m13: end=none mood=imperative person=3 number=plural
+      m09: end=none mood=imperative person=2 number=singular negative=1
+      m10: end=none mood=imperative person=3 number=singular
+      m11: end=none mood=imperative person=1 number=plural
+      m12: end=none mood=imperative person=1 number=plural clitic=1
+      m13: end=none mood=imperative person=2 number=plural
+      m14: end=none mood=imperative person=2 number=plural negative=1
+      m15: end=none mood=imperative person=3 number=plural
     noun-el: like=noun-o root=-el
       m01: end=-éis gender=masculine number=plural
     noun-a-4: like=noun-a root=-
@@ -826,17 +822,15 @@ morphology
       m28: end=-íssem mood=subjunctive tense=imperfect person=3 number=plural
       m29: end=-íres mood=subjunctive tense=future person=2 number=singular
       m30: end=-írem mood=subjunctive tense=future person=3 number=plural
-      m31: end=-as mood=imperative person=2 number=singular
-      m32: end=-i mood=imperative person=2 number=singular
-      m33: end=-ais mood=imperative person=2 number=plural
-      m34: end=-í mood=imperative person=2 number=plural
-      m35: end=-íres vform=persinf person=2 number=singular
-      m36: end=-íre vform=persinf person=2 number=singular clitic=1
-      m37: end=-írem vform=persinf person=3 number=plural
-      m38: end=-ído vform=pastpart gender=masculine number=singular
-      m39: end=-ídos vform=pastpart gender=masculine number=plural
-      m40: end=-ída vform=pastpart gender=feminine number=singular
-      m41: end=-ídas vform=pastpart gender=feminine number=plural
+      m31: end=-i mood=imperative person=2 number=singular
+      m32: end=-í mood=imperative person=2 number=plural
+      m33: end=-íres vform=persinf person=2 number=singular
+      m34: end=-íre vform=persinf person=2 number=singular clitic=1
+      m35: end=-írem vform=persinf person=3 number=plural
+      m36: end=-ído vform=pastpart gender=masculine number=singular
+      m37: end=-ídos vform=pastpart gender=masculine number=plural
+      m38: end=-ída vform=pastpart gender=feminine number=singular
+      m39: end=-ídas vform=pastpart gender=feminine number=plural
     conj-o: pos=conj root=-
       m01: end=-
     noun-e: like=noun-o root=-e
@@ -850,14 +844,12 @@ morphology
       m05: end=-jamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-jais mood=subjunctive tense=present person=2 number=plural
       m07: end=-jam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ge mood=imperative person=2 number=singular
-      m09: end=-jas mood=imperative person=2 number=singular
-      m10: end=-ja mood=imperative person=3 number=singular
-      m11: end=-jamos mood=imperative person=1 number=plural
-      m12: end=-jamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-gi mood=imperative person=2 number=plural
-      m14: end=-jais mood=imperative person=2 number=plural
-      m15: end=-jam mood=imperative person=3 number=plural
+      m08: end=-jas mood=imperative person=2 number=singular negative=1
+      m09: end=-ja mood=imperative person=3 number=singular
+      m10: end=-jamos mood=imperative person=1 number=plural
+      m11: end=-jamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-jais mood=imperative person=2 number=plural negative=1
+      m13: end=-jam mood=imperative person=3 number=plural
     adj-or: like=adj-r root=-or
       m01: end=-eira gender=feminine number=singular
       m02: end=-ora gender=feminine number=singular
@@ -886,13 +878,11 @@ morphology
       m05: end=-quemos mood=subjunctive tense=present person=1 number=plural
       m06: end=-queis mood=subjunctive tense=present person=2 number=plural
       m07: end=-quem mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ca mood=imperative person=2 number=singular
-      m09: end=-ques mood=imperative person=2 number=singular
-      m10: end=-que mood=imperative person=3 number=singular
-      m11: end=-quemos mood=imperative person=1 number=plural
-      m12: end=-cai mood=imperative person=2 number=plural
-      m13: end=-queis mood=imperative person=2 number=plural
-      m14: end=-quem mood=imperative person=3 number=plural
+      m08: end=-ques mood=imperative person=2 number=singular negative=1
+      m09: end=-que mood=imperative person=3 number=singular
+      m10: end=-quemos mood=imperative person=1 number=plural
+      m11: end=-queis mood=imperative person=2 number=plural negative=1
+      m12: end=-quem mood=imperative person=3 number=plural
     adj-a-2: like=adj-e root=-
       m01: end=-zinho gender=masculine number=singular degree=diminutive
       m02: end=-zito gender=masculine number=singular degree=diminutive
@@ -994,13 +984,13 @@ morphology
       m64: end=-usermos mood=subjunctive tense=future person=1 number=plural
       m65: end=-userdes mood=subjunctive tense=future person=2 number=plural
       m66: end=-userem mood=subjunctive tense=future person=3 number=plural
-      m67: end=-onhas mood=imperative person=2 number=singular
-      m68: end=-õe mood=imperative person=2 number=singular
+      m67: end=-õe mood=imperative person=2 number=singular
+      m68: end=-onhas mood=imperative person=2 number=singular negative=1
       m69: end=-onha mood=imperative person=3 number=singular
       m70: end=-onhamos mood=imperative person=1 number=plural
       m71: end=-onhamo mood=imperative person=1 number=plural clitic=1
       m72: end=-onde mood=imperative person=2 number=plural
-      m73: end=-onhais mood=imperative person=2 number=plural
+      m73: end=-onhais mood=imperative person=2 number=plural negative=1
       m74: end=-onham mood=imperative person=3 number=plural
       m75: end=-ô vform=persinf person=1 number=singular clitic=1
       m76: end=-ores vform=persinf person=2 number=singular
@@ -1060,14 +1050,12 @@ morphology
       m05: end=-iramos mood=subjunctive tense=present person=1 number=plural
       m06: end=-irais mood=subjunctive tense=present person=2 number=plural
       m07: end=-iram mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ere mood=imperative person=2 number=singular
-      m09: end=-iras mood=imperative person=2 number=singular
-      m10: end=-ira mood=imperative person=3 number=singular
-      m11: end=-iramos mood=imperative person=1 number=plural
-      m12: end=-iramo mood=imperative person=1 number=plural clitic=1
-      m13: end=-eri mood=imperative person=2 number=plural
-      m14: end=-irais mood=imperative person=2 number=plural
-      m15: end=-iram mood=imperative person=3 number=plural
+      m08: end=-iras mood=imperative person=2 number=singular negative=1
+      m09: end=-ira mood=imperative person=3 number=singular
+      m10: end=-iramos mood=imperative person=1 number=plural
+      m11: end=-iramo mood=imperative person=1 number=plural clitic=1
+      m12: end=-irais mood=imperative person=2 number=plural negative=1
+      m13: end=-iram mood=imperative person=3 number=plural
     noun-e-2: like=noun-a-2 root=-
       m01: end=- gender=masculine number=singular
     noun-e-3: like=noun-e-2 root=-
@@ -1213,18 +1201,17 @@ morphology
       m53: end=-izerem mood=subjunctive tense=future person=3 number=plural
       m54: end=-az mood=imperative person=2 number=singular
       m55: end=-aze mood=imperative person=2 number=singular
-      m56: end=-aças mood=imperative person=2 number=singular
-      m57: end=-á mood=imperative person=2 number=singular clitic=1
+      m56: end=-á mood=imperative person=2 number=singular clitic=1
+      m57: end=-aças mood=imperative person=2 number=singular negative=1
       m58: end=-aça mood=imperative person=3 number=singular
       m59: end=-açamos mood=imperative person=1 number=plural
       m60: end=-açamo mood=imperative person=1 number=plural clitic=1
-      m61: end=-azei mood=imperative person=2 number=plural
-      m62: end=-açais mood=imperative person=2 number=plural
-      m63: end=-açam mood=imperative person=3 number=plural
-      m64: end=-eito vform=pastpart gender=masculine number=singular
-      m65: end=-eitos vform=pastpart gender=masculine number=plural
-      m66: end=-eita vform=pastpart gender=feminine number=singular
-      m67: end=-eitas vform=pastpart gender=feminine number=plural
+      m61: end=-açais mood=imperative person=2 number=plural negative=1
+      m62: end=-açam mood=imperative person=3 number=plural
+      m63: end=-eito vform=pastpart gender=masculine number=singular
+      m64: end=-eitos vform=pastpart gender=masculine number=plural
+      m65: end=-eita vform=pastpart gender=feminine number=singular
+      m66: end=-eitas vform=pastpart gender=feminine number=plural
     verb-ger: like=verb-er root=-ger
       m01: end=-jo tense=present person=1 number=singular
       m02: end=-ja mood=subjunctive tense=present person=1 number=singular
@@ -1233,14 +1220,12 @@ morphology
       m05: end=-jamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-jais mood=subjunctive tense=present person=2 number=plural
       m07: end=-jam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ge mood=imperative person=2 number=singular
-      m09: end=-jas mood=imperative person=2 number=singular
-      m10: end=-ja mood=imperative person=3 number=singular
-      m11: end=-jamos mood=imperative person=1 number=plural
-      m12: end=-jamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-gei mood=imperative person=2 number=plural
-      m14: end=-jais mood=imperative person=2 number=plural
-      m15: end=-jam mood=imperative person=3 number=plural
+      m08: end=-jas mood=imperative person=2 number=singular negative=1
+      m09: end=-ja mood=imperative person=3 number=singular
+      m10: end=-jamos mood=imperative person=1 number=plural
+      m11: end=-jamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-jais mood=imperative person=2 number=plural negative=1
+      m13: end=-jam mood=imperative person=3 number=plural
     verb-gir-2: like=verb-gir root=-gir
       m01: end=none vform=inf clitic=1
       m02: end=none tense=present person=2 number=plural clitic=1
@@ -1268,14 +1253,12 @@ morphology
       m05: end=-iamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-iais mood=subjunctive tense=present person=2 number=plural
       m07: end=-iam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-i mood=imperative person=2 number=singular
-      m09: end=-ias mood=imperative person=2 number=singular
-      m10: end=-ia mood=imperative person=3 number=singular
-      m11: end=-iamos mood=imperative person=1 number=plural
-      m12: end=-iamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-iais mood=imperative person=2 number=plural
-      m14: end=-í mood=imperative person=2 number=plural
-      m15: end=-iam mood=imperative person=3 number=plural
+      m08: end=-ias mood=imperative person=2 number=singular negative=1
+      m09: end=-ia mood=imperative person=3 number=singular
+      m10: end=-iamos mood=imperative person=1 number=plural
+      m11: end=-iamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-iais mood=imperative person=2 number=plural negative=1
+      m13: end=-iam mood=imperative person=3 number=plural
     noun-ça: like=noun-a root=-ça
       m01: end=-cinha gender=feminine number=singular degree=diminutive
       m02: end=-cita gender=feminine number=singular degree=diminutive
@@ -1286,8 +1269,7 @@ morphology
     verb-ir-6: like=verb-ir root=-ir
       m01: end=- tense=present person=3 number=singular
       m02: end=- mood=imperative person=2 number=singular
-      m03: end=-as mood=imperative person=2 number=singular
-      m04: end=-e mood=imperative person=2 number=singular
+      m03: end=-e mood=imperative person=2 number=singular
     adj-o-11: like=adj-o-7 root=-o
       m01: end=-íssimo gender=masculine number=singular degree=superlative
       m02: end=-íssimos gender=masculine number=plural degree=superlative
@@ -1362,14 +1344,12 @@ morphology
       m05: end=-intamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-intais mood=subjunctive tense=present person=2 number=plural
       m07: end=-intam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ente mood=imperative person=2 number=singular
-      m09: end=-intas mood=imperative person=2 number=singular
-      m10: end=-inta mood=imperative person=3 number=singular
-      m11: end=-intamos mood=imperative person=1 number=plural
-      m12: end=-intamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-enti mood=imperative person=2 number=plural
-      m14: end=-intais mood=imperative person=2 number=plural
-      m15: end=-intam mood=imperative person=3 number=plural
+      m08: end=-intas mood=imperative person=2 number=singular negative=1
+      m09: end=-inta mood=imperative person=3 number=singular
+      m10: end=-intamos mood=imperative person=1 number=plural
+      m11: end=-intamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-intais mood=imperative person=2 number=plural negative=1
+      m13: end=-intam mood=imperative person=3 number=plural
     verb-ever: like=verb-er root=-ever
       m01: end=-ito vform=pastpart gender=masculine number=singular
       m02: end=-itos vform=pastpart gender=masculine number=plural
@@ -1426,18 +1406,17 @@ morphology
       m48: end=-ssermos mood=subjunctive tense=future person=1 number=plural
       m49: end=-sserdes mood=subjunctive tense=future person=2 number=plural
       m50: end=-sserem mood=subjunctive tense=future person=3 number=plural
-      m51: end=-gas mood=imperative person=2 number=singular
-      m52: end=-z mood=imperative person=2 number=singular
+      m51: end=-z mood=imperative person=2 number=singular
+      m52: end=-gas mood=imperative person=2 number=singular negative=1
       m53: end=-ga mood=imperative person=3 number=singular
       m54: end=-gamos mood=imperative person=1 number=plural
       m55: end=-gamo mood=imperative person=1 number=plural clitic=1
-      m56: end=-gais mood=imperative person=2 number=plural
-      m57: end=-zei mood=imperative person=2 number=plural
-      m58: end=-gam mood=imperative person=3 number=plural
-      m59: end=-to vform=pastpart gender=masculine number=singular
-      m60: end=-tos vform=pastpart gender=masculine number=plural
-      m61: end=-ta vform=pastpart gender=feminine number=singular
-      m62: end=-tas vform=pastpart gender=feminine number=plural
+      m56: end=-gais mood=imperative person=2 number=plural negative=1
+      m57: end=-gam mood=imperative person=3 number=plural
+      m58: end=-to vform=pastpart gender=masculine number=singular
+      m59: end=-tos vform=pastpart gender=masculine number=plural
+      m60: end=-ta vform=pastpart gender=feminine number=singular
+      m61: end=-tas vform=pastpart gender=feminine number=plural
     adj-o-12: like=adj-o root=-o
       m01: end=-o gender=common
     noun-il: like=noun-o root=-il
@@ -1480,14 +1459,12 @@ morphology
       m05: end=-çamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-çais mood=subjunctive tense=present person=2 number=plural
       m07: end=-çam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-de mood=imperative person=2 number=singular
-      m09: end=-ças mood=imperative person=2 number=singular
-      m10: end=-ça mood=imperative person=3 number=singular
-      m11: end=-çamos mood=imperative person=1 number=plural
-      m12: end=-çamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-di mood=imperative person=2 number=plural
-      m14: end=-çais mood=imperative person=2 number=plural
-      m15: end=-çam mood=imperative person=3 number=plural
+      m08: end=-ças mood=imperative person=2 number=singular negative=1
+      m09: end=-ça mood=imperative person=3 number=singular
+      m10: end=-çamos mood=imperative person=1 number=plural
+      m11: end=-çamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-çais mood=imperative person=2 number=plural negative=1
+      m13: end=-çam mood=imperative person=3 number=plural
     verb-er-4: like=verb-er root=-er
       m01: end=-enho tense=present person=1 number=singular
       m02: end=-éns tense=present person=2 number=singular
@@ -1539,13 +1516,13 @@ morphology
       m48: end=-ivermos mood=subjunctive tense=future person=1 number=plural
       m49: end=-iverdes mood=subjunctive tense=future person=2 number=plural
       m50: end=-iverem mood=subjunctive tense=future person=3 number=plural
-      m51: end=-enhas mood=imperative person=2 number=singular
-      m52: end=-ém mood=imperative person=2 number=singular
+      m51: end=-ém mood=imperative person=2 number=singular
+      m52: end=-enhas mood=imperative person=2 number=singular negative=1
       m53: end=-enha mood=imperative person=3 number=singular
       m54: end=-enhamos mood=imperative person=1 number=plural
       m55: end=-enhamo mood=imperative person=1 number=plural clitic=1
       m56: end=-ende mood=imperative person=2 number=plural
-      m57: end=-enhais mood=imperative person=2 number=plural
+      m57: end=-enhais mood=imperative person=2 number=plural negative=1
       m58: end=-enham mood=imperative person=3 number=plural
     verb-ergir: like=verb-ir root=-ergir
       m01: end=-irjo tense=present person=1 number=singular
@@ -1555,14 +1532,12 @@ morphology
       m05: end=-irjamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-irjais mood=subjunctive tense=present person=2 number=plural
       m07: end=-irjam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-erge mood=imperative person=2 number=singular
-      m09: end=-irjas mood=imperative person=2 number=singular
-      m10: end=-irja mood=imperative person=3 number=singular
-      m11: end=-irjamos mood=imperative person=1 number=plural
-      m12: end=-irjamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ergi mood=imperative person=2 number=plural
-      m14: end=-irjais mood=imperative person=2 number=plural
-      m15: end=-irjam mood=imperative person=3 number=plural
+      m08: end=-irjas mood=imperative person=2 number=singular negative=1
+      m09: end=-irja mood=imperative person=3 number=singular
+      m10: end=-irjamos mood=imperative person=1 number=plural
+      m11: end=-irjamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-irjais mood=imperative person=2 number=plural negative=1
+      m13: end=-irjam mood=imperative person=3 number=plural
     verb-iar: like=verb-ar root=-iar
       m01: end=-eio tense=present person=1 number=singular
       m02: end=-eias tense=present person=2 number=singular
@@ -1573,14 +1548,13 @@ morphology
       m07: end=-eie mood=subjunctive tense=present person=3 number=singular
       m08: end=-eiem mood=subjunctive tense=present person=3 number=plural
       m09: end=-eia mood=imperative person=2 number=singular
-      m10: end=-eies mood=imperative person=2 number=singular
+      m10: end=-eies mood=imperative person=2 number=singular negative=1
       m11: end=-eie mood=imperative person=3 number=singular
       m12: end=-eiem mood=imperative person=3 number=plural
     verb-ir-8: like=verb-ir-2 root=-ir
       m01: end=- tense=present person=3 number=singular
       m02: end=- mood=imperative person=2 number=singular
-      m03: end=-as mood=imperative person=2 number=singular
-      m04: end=-e mood=imperative person=2 number=singular
+      m03: end=-e mood=imperative person=2 number=singular
     verb-udar: like=verb-ar root=-udar
       m01: end=-údo tense=present person=1 number=singular
       m02: end=-údas tense=present person=2 number=singular
@@ -1591,7 +1565,7 @@ morphology
       m07: end=-úde mood=subjunctive tense=present person=3 number=singular
       m08: end=-údem mood=subjunctive tense=present person=3 number=plural
       m09: end=-úda mood=imperative person=2 number=singular
-      m10: end=-údes mood=imperative person=2 number=singular
+      m10: end=-údes mood=imperative person=2 number=singular negative=1
       m11: end=-úde mood=imperative person=3 number=singular
       m12: end=-údem mood=imperative person=3 number=plural
     adj-r-4: like=adj-o-6 root=-
@@ -1671,14 +1645,12 @@ morphology
       m05: end=-igamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-igais mood=subjunctive tense=present person=2 number=plural
       m07: end=-igam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-egue mood=imperative person=2 number=singular
-      m09: end=-igas mood=imperative person=2 number=singular
-      m10: end=-iga mood=imperative person=3 number=singular
-      m11: end=-igamos mood=imperative person=1 number=plural
-      m12: end=-igamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-egui mood=imperative person=2 number=plural
-      m14: end=-igais mood=imperative person=2 number=plural
-      m15: end=-igam mood=imperative person=3 number=plural
+      m08: end=-igas mood=imperative person=2 number=singular negative=1
+      m09: end=-iga mood=imperative person=3 number=singular
+      m10: end=-igamos mood=imperative person=1 number=plural
+      m11: end=-igamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-igais mood=imperative person=2 number=plural negative=1
+      m13: end=-igam mood=imperative person=3 number=plural
     verb-ir-9: like=verb-ir-2 root=-ir
       m01: end=-enho tense=present person=1 number=singular
       m02: end=-éns tense=present person=2 number=singular
@@ -1725,12 +1697,12 @@ morphology
       m43: end=-ierdes mood=subjunctive tense=future person=2 number=plural
       m44: end=-ierem mood=subjunctive tense=future person=3 number=plural
       m45: end=-em mood=imperative person=2 number=singular
-      m46: end=-enhas mood=imperative person=2 number=singular
+      m46: end=-enhas mood=imperative person=2 number=singular negative=1
       m47: end=-enha mood=imperative person=3 number=singular
       m48: end=-enhamos mood=imperative person=1 number=plural
       m49: end=-enhamo mood=imperative person=1 number=plural clitic=1
-      m50: end=-enhais mood=imperative person=2 number=plural
-      m51: end=-inde mood=imperative person=2 number=plural
+      m50: end=-inde mood=imperative person=2 number=plural
+      m51: end=-enhais mood=imperative person=2 number=plural negative=1
       m52: end=-enham mood=imperative person=3 number=plural
       m53: end=-indo vform=pastpart gender=masculine number=singular
       m54: end=-indos vform=pastpart gender=masculine number=plural
@@ -1857,13 +1829,13 @@ morphology
       m38: end=-irmos mood=subjunctive tense=future person=1 number=plural
       m39: end=-irdes mood=subjunctive tense=future person=2 number=plural
       m40: end=-irem mood=subjunctive tense=future person=3 number=plural
-      m41: end=-ejas mood=imperative person=2 number=singular
-      m42: end=-ê mood=imperative person=2 number=singular
+      m41: end=-ê mood=imperative person=2 number=singular
+      m42: end=-ejas mood=imperative person=2 number=singular negative=1
       m43: end=-eja mood=imperative person=3 number=singular
       m44: end=-ejamos mood=imperative person=1 number=plural
       m45: end=-ejamo mood=imperative person=1 number=plural clitic=1
       m46: end=-ede mood=imperative person=2 number=plural
-      m47: end=-ejais mood=imperative person=2 number=plural
+      m47: end=-ejais mood=imperative person=2 number=plural negative=1
       m48: end=-ejam mood=imperative person=3 number=plural
       m49: end=-isto vform=pastpart gender=masculine number=singular
       m50: end=-istos vform=pastpart gender=masculine number=plural
@@ -1877,14 +1849,12 @@ morphology
       m05: end=-istamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-istais mood=subjunctive tense=present person=2 number=plural
       m07: end=-istam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-este mood=imperative person=2 number=singular
-      m09: end=-istas mood=imperative person=2 number=singular
-      m10: end=-ista mood=imperative person=3 number=singular
-      m11: end=-istamos mood=imperative person=1 number=plural
-      m12: end=-istamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-esti mood=imperative person=2 number=plural
-      m14: end=-istais mood=imperative person=2 number=plural
-      m15: end=-istam mood=imperative person=3 number=plural
+      m08: end=-istas mood=imperative person=2 number=singular negative=1
+      m09: end=-ista mood=imperative person=3 number=singular
+      m10: end=-istamos mood=imperative person=1 number=plural
+      m11: end=-istamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-istais mood=imperative person=2 number=plural negative=1
+      m13: end=-istam mood=imperative person=3 number=plural
     verb-ir-10: like=verb-ir-5 root=-ir
       m01: end=none vform=inf clitic=1
       m02: end=none tense=present person=2 number=plural clitic=1
@@ -1906,12 +1876,11 @@ morphology
       m06: end=-oía tense=imperfect person=3 number=singular
       m07: end=-oíam tense=imperfect person=3 number=plural
       m08: end=-oí tense=past person=1 number=singular
-      m09: end=-oas mood=imperative person=2 number=singular
-      m10: end=-ói mood=imperative person=2 number=singular
-      m11: end=-oído vform=pastpart gender=masculine number=singular
-      m12: end=-oídos vform=pastpart gender=masculine number=plural
-      m13: end=-oída vform=pastpart gender=feminine number=singular
-      m14: end=-oídas vform=pastpart gender=feminine number=plural
+      m09: end=-ói mood=imperative person=2 number=singular
+      m10: end=-oído vform=pastpart gender=masculine number=singular
+      m11: end=-oídos vform=pastpart gender=masculine number=plural
+      m12: end=-oída vform=pastpart gender=feminine number=singular
+      m13: end=-oídas vform=pastpart gender=feminine number=plural
     verb-uir: like=verb-ir-3 root=-uir
       m01: end=-uis tense=present person=2 number=singular
       m02: end=-óis tense=present person=2 number=singular
@@ -1920,9 +1889,8 @@ morphology
       m05: end=-oem tense=present person=3 number=plural
       m06: end=-uem tense=present person=3 number=plural
       m07: end=-i mood=imperative person=2 number=singular
-      m08: end=-uas mood=imperative person=2 number=singular
-      m09: end=-ui mood=imperative person=2 number=singular
-      m10: end=-ói mood=imperative person=2 number=singular
+      m08: end=-ui mood=imperative person=2 number=singular
+      m09: end=-ói mood=imperative person=2 number=singular
     adj-r-5: like=adj-r-2 root=-
       m01: end=-íssimo gender=masculine number=singular degree=superlative
       m02: end=-íssimos gender=masculine number=plural degree=superlative
@@ -1985,18 +1953,15 @@ morphology
       m05: end=-ilamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ilais mood=subjunctive tense=present person=2 number=plural
       m07: end=-ilam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ele mood=imperative person=2 number=singular
-      m09: end=-ilas mood=imperative person=2 number=singular
-      m10: end=-ila mood=imperative person=3 number=singular
-      m11: end=-ilamos mood=imperative person=1 number=plural
-      m12: end=-ilamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-eli mood=imperative person=2 number=plural
-      m14: end=-ilais mood=imperative person=2 number=plural
-      m15: end=-ilam mood=imperative person=3 number=plural
+      m08: end=-ilas mood=imperative person=2 number=singular negative=1
+      m09: end=-ila mood=imperative person=3 number=singular
+      m10: end=-ilamos mood=imperative person=1 number=plural
+      m11: end=-ilamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ilais mood=imperative person=2 number=plural negative=1
+      m13: end=-ilam mood=imperative person=3 number=plural
     verb-ir-11: like=verb-ir-4 root=-ir
       m01: end=- tense=present person=3 number=singular
       m02: end=- mood=imperative person=2 number=singular
-      m03: end=-as mood=imperative person=2 number=singular
     verb-izar: like=verb-ar root=-izar
       m01: end=-ízo tense=present person=1 number=singular
       m02: end=-ízas tense=present person=2 number=singular
@@ -2007,7 +1972,7 @@ morphology
       m07: end=-íze mood=subjunctive tense=present person=3 number=singular
       m08: end=-ízem mood=subjunctive tense=present person=3 number=plural
       m09: end=-íza mood=imperative person=2 number=singular
-      m10: end=-ízes mood=imperative person=2 number=singular
+      m10: end=-ízes mood=imperative person=2 number=singular negative=1
       m11: end=-íze mood=imperative person=3 number=singular
       m12: end=-ízem mood=imperative person=3 number=plural
     verb-ugir: like=verb-gir-2 root=-ugir
@@ -2015,7 +1980,6 @@ morphology
       m02: end=-oge tense=present person=3 number=singular
       m03: end=-ogem tense=present person=3 number=plural
       m04: end=-oge mood=imperative person=2 number=singular
-      m05: end=-ujas mood=imperative person=2 number=singular
     verb-uir-2: like=verb-ir root=-uir
       m01: end=-o tense=present person=1 number=singular
       m02: end=-a mood=subjunctive tense=present person=1 number=singular
@@ -2024,14 +1988,12 @@ morphology
       m05: end=-amos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ais mood=subjunctive tense=present person=2 number=plural
       m07: end=-am mood=subjunctive tense=present person=3 number=plural
-      m08: end=-as mood=imperative person=2 number=singular
-      m09: end=-ue mood=imperative person=2 number=singular
-      m10: end=-a mood=imperative person=3 number=singular
-      m11: end=-amos mood=imperative person=1 number=plural
-      m12: end=-amo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ais mood=imperative person=2 number=plural
-      m14: end=-ui mood=imperative person=2 number=plural
-      m15: end=-am mood=imperative person=3 number=plural
+      m08: end=-as mood=imperative person=2 number=singular negative=1
+      m09: end=-a mood=imperative person=3 number=singular
+      m10: end=-amos mood=imperative person=1 number=plural
+      m11: end=-amo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ais mood=imperative person=2 number=plural negative=1
+      m13: end=-am mood=imperative person=3 number=plural
     adj-e-6: like=adj-e-2 root=-e
       m01: end=-ezinho gender=masculine number=singular degree=diminutive
       m02: end=-ezito gender=masculine number=singular degree=diminutive
@@ -2148,14 +2110,12 @@ morphology
       m05: end=-ictamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ictais mood=subjunctive tense=present person=2 number=plural
       m07: end=-ictam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ecte mood=imperative person=2 number=singular
-      m09: end=-ictas mood=imperative person=2 number=singular
-      m10: end=-icta mood=imperative person=3 number=singular
-      m11: end=-ictamos mood=imperative person=1 number=plural
-      m12: end=-ictamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ecti mood=imperative person=2 number=plural
-      m14: end=-ictais mood=imperative person=2 number=plural
-      m15: end=-ictam mood=imperative person=3 number=plural
+      m08: end=-ictas mood=imperative person=2 number=singular negative=1
+      m09: end=-icta mood=imperative person=3 number=singular
+      m10: end=-ictamos mood=imperative person=1 number=plural
+      m11: end=-ictamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ictais mood=imperative person=2 number=plural negative=1
+      m13: end=-ictam mood=imperative person=3 number=plural
     verb-ir-12: like=verb-ir-7 root=-ir
       m01: end=none tense=present person=1 number=plural clitic=1
       m02: end=none tense=imperfect person=1 number=plural clitic=1
@@ -2184,20 +2144,18 @@ morphology
       m05: end=-ulamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ulais mood=subjunctive tense=present person=2 number=plural
       m07: end=-ulam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ole mood=imperative person=2 number=singular
-      m09: end=-ulas mood=imperative person=2 number=singular
-      m10: end=-ula mood=imperative person=3 number=singular
-      m11: end=-ulamos mood=imperative person=1 number=plural
-      m12: end=-ulamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ulais mood=imperative person=2 number=plural
-      m14: end=-uli mood=imperative person=2 number=plural
-      m15: end=-ulam mood=imperative person=3 number=plural
+      m08: end=-ulas mood=imperative person=2 number=singular negative=1
+      m09: end=-ula mood=imperative person=3 number=singular
+      m10: end=-ulamos mood=imperative person=1 number=plural
+      m11: end=-ulamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-uli mood=imperative person=2 number=plural
+      m13: end=-ulais mood=imperative person=2 number=plural negative=1
+      m14: end=-ulam mood=imperative person=3 number=plural
     verb-umir: like=verb-ir-2 root=-umir
       m01: end=-omes tense=present person=2 number=singular
       m02: end=-ome tense=present person=3 number=singular
       m03: end=-omem tense=present person=3 number=plural
       m04: end=-ome mood=imperative person=2 number=singular
-      m05: end=-umas mood=imperative person=2 number=singular
     adj-o-17: like=adj-o-6 root=-
       m01: end=-zinho gender=masculine number=singular degree=diminutive
       m02: end=-zito gender=masculine number=singular degree=diminutive
@@ -2413,14 +2371,13 @@ morphology
       m34: end=-oubermos mood=subjunctive tense=future person=1 number=plural
       m35: end=-ouberdes mood=subjunctive tense=future person=2 number=plural
       m36: end=-ouberem mood=subjunctive tense=future person=3 number=plural
-      m37: end=-abe mood=imperative person=2 number=singular
-      m38: end=-aibas mood=imperative person=2 number=singular
-      m39: end=-aiba mood=imperative person=3 number=singular
-      m40: end=-aibamos mood=imperative person=1 number=plural
-      m41: end=-aibamo mood=imperative person=1 number=plural clitic=1
-      m42: end=-aibais mood=imperative person=2 number=plural
-      m43: end=-aibei mood=imperative person=2 number=plural
-      m44: end=-aibam mood=imperative person=3 number=plural
+      m37: end=-aibas mood=imperative person=2 number=singular negative=1
+      m38: end=-aiba mood=imperative person=3 number=singular
+      m39: end=-aibamos mood=imperative person=1 number=plural
+      m40: end=-aibamo mood=imperative person=1 number=plural clitic=1
+      m41: end=-aibei mood=imperative person=2 number=plural
+      m42: end=-aibais mood=imperative person=2 number=plural negative=1
+      m43: end=-aibam mood=imperative person=3 number=plural
     verb-ar-12: like=verb-ar root=-ar
       m01: end=-ado vform=pastpart gender=masculine number=singular
       m02: end=-o vform=pastpart gender=masculine number=singular
@@ -2441,14 +2398,13 @@ morphology
       m08: end=-inamos mood=subjunctive tense=present person=1 number=plural
       m09: end=-inais mood=subjunctive tense=present person=2 number=plural
       m10: end=-inam mood=subjunctive tense=present person=3 number=plural
-      m11: end=-inas mood=imperative person=2 number=singular
-      m12: end=-ine mood=imperative person=2 number=singular
+      m11: end=-ine mood=imperative person=2 number=singular
+      m12: end=-inas mood=imperative person=2 number=singular negative=1
       m13: end=-ina mood=imperative person=3 number=singular
       m14: end=-inamos mood=imperative person=1 number=plural
       m15: end=-inamo mood=imperative person=1 number=plural clitic=1
-      m16: end=-eni mood=imperative person=2 number=plural
-      m17: end=-inais mood=imperative person=2 number=plural
-      m18: end=-inam mood=imperative person=3 number=plural
+      m16: end=-inais mood=imperative person=2 number=plural negative=1
+      m17: end=-inam mood=imperative person=3 number=plural
     verb-er-6: like=verb-er root=-er
       m01: end=-eio tense=present person=1 number=singular
       m02: end=-ês tense=present person=2 number=singular
@@ -2462,13 +2418,13 @@ morphology
       m10: end=-eamos mood=subjunctive tense=present person=1 number=plural
       m11: end=-eais mood=subjunctive tense=present person=2 number=plural
       m12: end=-eiam mood=subjunctive tense=present person=3 number=plural
-      m13: end=-eias mood=imperative person=2 number=singular
-      m14: end=-ê mood=imperative person=2 number=singular
+      m13: end=-ê mood=imperative person=2 number=singular
+      m14: end=-eias mood=imperative person=2 number=singular negative=1
       m15: end=-eia mood=imperative person=3 number=singular
       m16: end=-eamos mood=imperative person=1 number=plural
       m17: end=-eamo mood=imperative person=1 number=plural clitic=1
-      m18: end=-eais mood=imperative person=2 number=plural
-      m19: end=-ede mood=imperative person=2 number=plural
+      m18: end=-ede mood=imperative person=2 number=plural
+      m19: end=-eais mood=imperative person=2 number=plural negative=1
       m20: end=-eiam mood=imperative person=3 number=plural
     verb-erer: like=verb-er root=-erer
       m01: end=-er tense=present person=3 number=singular
@@ -2508,14 +2464,13 @@ morphology
       m35: end=-isermos mood=subjunctive tense=future person=1 number=plural
       m36: end=-iserdes mood=subjunctive tense=future person=2 number=plural
       m37: end=-iserem mood=subjunctive tense=future person=3 number=plural
-      m38: end=-eiras mood=imperative person=2 number=singular
-      m39: end=-er mood=imperative person=2 number=singular
+      m38: end=-er mood=imperative person=2 number=singular
+      m39: end=-eiras mood=imperative person=2 number=singular negative=1
       m40: end=-eira mood=imperative person=3 number=singular
       m41: end=-eiramos mood=imperative person=1 number=plural
       m42: end=-eiramo mood=imperative person=1 number=plural clitic=1
-      m43: end=-eirais mood=imperative person=2 number=plural
-      m44: end=-erei mood=imperative person=2 number=plural
-      m45: end=-eiram mood=imperative person=3 number=plural
+      m43: end=-eirais mood=imperative person=2 number=plural negative=1
+      m44: end=-eiram mood=imperative person=3 number=plural
     verb-ertir: like=verb-ir root=-ertir
       m01: end=-irto tense=present person=1 number=singular
       m02: end=-irta mood=subjunctive tense=present person=1 number=singular
@@ -2524,14 +2479,12 @@ morphology
       m05: end=-irtamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-irtais mood=subjunctive tense=present person=2 number=plural
       m07: end=-irtam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-erte mood=imperative person=2 number=singular
-      m09: end=-irtas mood=imperative person=2 number=singular
-      m10: end=-irta mood=imperative person=3 number=singular
-      m11: end=-irtamos mood=imperative person=1 number=plural
-      m12: end=-irtamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-erti mood=imperative person=2 number=plural
-      m14: end=-irtais mood=imperative person=2 number=plural
-      m15: end=-irtam mood=imperative person=3 number=plural
+      m08: end=-irtas mood=imperative person=2 number=singular negative=1
+      m09: end=-irta mood=imperative person=3 number=singular
+      m10: end=-irtamos mood=imperative person=1 number=plural
+      m11: end=-irtamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-irtais mood=imperative person=2 number=plural negative=1
+      m13: end=-irtam mood=imperative person=3 number=plural
     verb-gir-3: like=verb-gir-2 root=-gir
       m01: end=none tense=present person=1 number=plural clitic=1
       m02: end=none tense=imperfect person=1 number=plural clitic=1
@@ -2559,9 +2512,9 @@ morphology
       m15: end=-eiem mood=subjunctive tense=present person=3 number=plural
       m16: end=-iem mood=subjunctive tense=present person=3 number=plural
       m17: end=-eia mood=imperative person=2 number=singular
-      m18: end=-eies mood=imperative person=2 number=singular
-      m19: end=-ia mood=imperative person=2 number=singular
-      m20: end=-ies mood=imperative person=2 number=singular
+      m18: end=-ia mood=imperative person=2 number=singular
+      m19: end=-eies mood=imperative person=2 number=singular negative=1
+      m20: end=-ies mood=imperative person=2 number=singular negative=1
       m21: end=-eie mood=imperative person=3 number=singular
       m22: end=-ie mood=imperative person=3 number=singular
       m23: end=-eiem mood=imperative person=3 number=plural
@@ -2574,30 +2527,26 @@ morphology
       m05: end=-ubramos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ubrais mood=subjunctive tense=present person=2 number=plural
       m07: end=-ubram mood=subjunctive tense=present person=3 number=plural
-      m08: end=-obre mood=imperative person=2 number=singular
-      m09: end=-ubras mood=imperative person=2 number=singular
-      m10: end=-ubra mood=imperative person=3 number=singular
-      m11: end=-ubramos mood=imperative person=1 number=plural
-      m12: end=-ubramo mood=imperative person=1 number=plural clitic=1
-      m13: end=-obri mood=imperative person=2 number=plural
-      m14: end=-ubrais mood=imperative person=2 number=plural
-      m15: end=-ubram mood=imperative person=3 number=plural
-      m16: end=-oberto vform=pastpart gender=masculine number=singular
-      m17: end=-obrido vform=pastpart gender=masculine number=singular
-      m18: end=-obertos vform=pastpart gender=masculine number=plural
-      m19: end=-obridos vform=pastpart gender=masculine number=plural
-      m20: end=-oberta vform=pastpart gender=feminine number=singular
-      m21: end=-obrida vform=pastpart gender=feminine number=singular
-      m22: end=-obertas vform=pastpart gender=feminine number=plural
-      m23: end=-obridas vform=pastpart gender=feminine number=plural
+      m08: end=-ubras mood=imperative person=2 number=singular negative=1
+      m09: end=-ubra mood=imperative person=3 number=singular
+      m10: end=-ubramos mood=imperative person=1 number=plural
+      m11: end=-ubramo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ubrais mood=imperative person=2 number=plural negative=1
+      m13: end=-ubram mood=imperative person=3 number=plural
+      m14: end=-oberto vform=pastpart gender=masculine number=singular
+      m15: end=-obrido vform=pastpart gender=masculine number=singular
+      m16: end=-obertos vform=pastpart gender=masculine number=plural
+      m17: end=-obridos vform=pastpart gender=masculine number=plural
+      m18: end=-oberta vform=pastpart gender=feminine number=singular
+      m19: end=-obrida vform=pastpart gender=feminine number=singular
+      m20: end=-obertas vform=pastpart gender=feminine number=plural
+      m21: end=-obridas vform=pastpart gender=feminine number=plural
     verb-olir-2: like=verb-olir root=-olir
       m01: end=-ules tense=present person=2 number=singular
       m02: end=-ule tense=present person=3 number=singular
       m03: end=-ulem tense=present person=3 number=plural
-      m04: end=-ulas mood=imperative person=2 number=singular
-      m05: end=-ule mood=imperative person=2 number=singular
-      m06: end=-oli mood=imperative person=2 number=plural
-      m07: end=-ulais mood=imperative person=2 number=plural
+      m04: end=-ule mood=imperative person=2 number=singular
+      m05: end=-oli mood=imperative person=2 number=plural
     verb-uar-2: like=verb-ar-2 root=-uar
       m01: end=-úe mood=subjunctive tense=present person=1 number=singular
       m02: end=-úes mood=subjunctive tense=present person=2 number=singular
@@ -2613,14 +2562,12 @@ morphology
       m05: end=-amos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ais mood=subjunctive tense=present person=2 number=plural
       m07: end=-am mood=subjunctive tense=present person=3 number=plural
-      m08: end=-as mood=imperative person=2 number=singular
-      m09: end=-ue mood=imperative person=2 number=singular
-      m10: end=-a mood=imperative person=3 number=singular
-      m11: end=-amos mood=imperative person=1 number=plural
-      m12: end=-amo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ais mood=imperative person=2 number=plural
-      m14: end=-uei mood=imperative person=2 number=plural
-      m15: end=-am mood=imperative person=3 number=plural
+      m08: end=-as mood=imperative person=2 number=singular negative=1
+      m09: end=-a mood=imperative person=3 number=singular
+      m10: end=-amos mood=imperative person=1 number=plural
+      m11: end=-amo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ais mood=imperative person=2 number=plural negative=1
+      m13: end=-am mood=imperative person=3 number=plural
     verb-upir: like=verb-ir root=-upir
       m01: end=-opes tense=present person=2 number=singular
       m02: end=-upes tense=present person=2 number=singular
@@ -2629,8 +2576,7 @@ morphology
       m05: end=-opem tense=present person=3 number=plural
       m06: end=-upem tense=present person=3 number=plural
       m07: end=-ope mood=imperative person=2 number=singular
-      m08: end=-upas mood=imperative person=2 number=singular
-      m09: end=-upe mood=imperative person=2 number=singular
+      m08: end=-upe mood=imperative person=2 number=singular
     verb-çar-4: like=verb-çar root=-çar
       m01: end=none tense=present person=3 number=singular
       m02: end=none tense=imperfect person=1 number=singular
@@ -2644,18 +2590,20 @@ morphology
       m10: end=none mood=subjunctive tense=imperfect person=1 number=singular
       m11: end=none mood=subjunctive tense=future person=1 number=singular
       m12: end=none mood=imperative person=2 number=singular
-      m13: end=-cemo mood=imperative person=1 number=plural
-      m14: end=none mood=imperative person=1 number=plural clitic=1
-      m15: end=none mood=imperative person=2 number=plural
-      m16: end=none mood=imperative person=3 number=plural
-      m17: end=none vform=persinf person=1 number=singular clitic=1
-      m18: end=-çare vform=persinf person=2 number=singular
-      m19: end=none vform=persinf person=2 number=singular clitic=1
-      m20: end=-çarmo vform=persinf person=1 number=plural
-      m21: end=none vform=persinf person=1 number=plural clitic=1
-      m22: end=-çarde vform=persinf person=2 number=plural
-      m23: end=none vform=persinf person=2 number=plural clitic=1
-      m24: end=none vform=persinf person=3 number=plural
+      m13: end=none mood=imperative person=2 number=singular negative=1
+      m14: end=-cemo mood=imperative person=1 number=plural
+      m15: end=none mood=imperative person=1 number=plural clitic=1
+      m16: end=none mood=imperative person=2 number=plural
+      m17: end=none mood=imperative person=2 number=plural negative=1
+      m18: end=none mood=imperative person=3 number=plural
+      m19: end=none vform=persinf person=1 number=singular clitic=1
+      m20: end=-çare vform=persinf person=2 number=singular
+      m21: end=none vform=persinf person=2 number=singular clitic=1
+      m22: end=-çarmo vform=persinf person=1 number=plural
+      m23: end=none vform=persinf person=1 number=plural clitic=1
+      m24: end=-çarde vform=persinf person=2 number=plural
+      m25: end=none vform=persinf person=2 number=plural clitic=1
+      m26: end=none vform=persinf person=3 number=plural
     adj-u-2: like=adj-r root=-
       m01: end=-inho gender=masculine number=singular degree=diminutive
       m02: end=-ito gender=masculine number=singular degree=diminutive
@@ -3009,11 +2957,10 @@ morphology
       m07: end=none tense=pluperfect person=2 number=singular clitic=1
       m08: end=none tense=pluperfect person=2 number=plural clitic=1
       m09: end=-abei mood=imperative person=2 number=plural
-      m10: end=-aibais mood=imperative person=2 number=plural
-      m11: end=none vform=persinf person=1 number=singular clitic=1
-      m12: end=none vform=persinf person=2 number=singular clitic=1
-      m13: end=none vform=persinf person=3 number=singular clitic=1
-      m14: end=none vform=persinf person=2 number=plural clitic=1
+      m10: end=none vform=persinf person=1 number=singular clitic=1
+      m11: end=none vform=persinf person=2 number=singular clitic=1
+      m12: end=none vform=persinf person=3 number=singular clitic=1
+      m13: end=none vform=persinf person=2 number=plural clitic=1
     verb-ar-13: like=verb-ar root=-ar
       m01: end=none tense=present person=1 number=singular
     verb-ar-14: like=verb-ar root=-ar
@@ -3028,7 +2975,7 @@ morphology
       m09: end=none mood=subjunctive tense=future person=1 number=singular
       m10: end=none mood=subjunctive tense=future person=3 number=singular
       m11: end=none mood=subjunctive tense=future person=3 number=plural
-      m12: end=-es mood=imperative person=2 number=singular
+      m12: end=none mood=imperative person=2 number=singular
       m13: end=none mood=imperative person=3 number=singular
       m14: end=none mood=imperative person=3 number=plural
       m15: end=none vform=persinf person=1 number=singular clitic=1
@@ -3065,7 +3012,7 @@ morphology
       m30: end=-ésseis mood=subjunctive tense=imperfect person=2 number=plural
       m31: end=-essem mood=subjunctive tense=imperfect person=3 number=plural
       m32: end=-á mood=imperative person=2 number=singular
-      m33: end=-ês mood=imperative person=2 number=singular
+      m33: end=-ês mood=imperative person=2 number=singular negative=1
       m34: end=-ê mood=imperative person=3 number=singular
       m35: end=-êmos mood=imperative person=1 number=plural
       m36: end=-êmo mood=imperative person=1 number=plural clitic=1
@@ -3114,14 +3061,12 @@ morphology
       m05: end=-camos mood=subjunctive tense=present person=1 number=plural
       m06: end=-cais mood=subjunctive tense=present person=2 number=plural
       m07: end=-cam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-cas mood=imperative person=2 number=singular
-      m09: end=-de mood=imperative person=2 number=singular
-      m10: end=-ca mood=imperative person=3 number=singular
-      m11: end=-camos mood=imperative person=1 number=plural
-      m12: end=-camo mood=imperative person=1 number=plural clitic=1
-      m13: end=-cais mood=imperative person=2 number=plural
-      m14: end=-dei mood=imperative person=2 number=plural
-      m15: end=-cam mood=imperative person=3 number=plural
+      m08: end=-cas mood=imperative person=2 number=singular negative=1
+      m09: end=-ca mood=imperative person=3 number=singular
+      m10: end=-camos mood=imperative person=1 number=plural
+      m11: end=-camo mood=imperative person=1 number=plural clitic=1
+      m12: end=-cais mood=imperative person=2 number=plural negative=1
+      m13: end=-cam mood=imperative person=3 number=plural
     verb-edir: like=verb-ir root=-edir
       m01: end=-ido tense=present person=1 number=singular
       m02: end=-ides tense=present person=2 number=singular
@@ -3133,14 +3078,13 @@ morphology
       m08: end=-idamos mood=subjunctive tense=present person=1 number=plural
       m09: end=-idais mood=subjunctive tense=present person=2 number=plural
       m10: end=-idam mood=subjunctive tense=present person=3 number=plural
-      m11: end=-idas mood=imperative person=2 number=singular
-      m12: end=-ide mood=imperative person=2 number=singular
+      m11: end=-ide mood=imperative person=2 number=singular
+      m12: end=-idas mood=imperative person=2 number=singular negative=1
       m13: end=-ida mood=imperative person=3 number=singular
       m14: end=-idamos mood=imperative person=1 number=plural
       m15: end=-idamo mood=imperative person=1 number=plural clitic=1
-      m16: end=-edi mood=imperative person=2 number=plural
-      m17: end=-idais mood=imperative person=2 number=plural
-      m18: end=-idam mood=imperative person=3 number=plural
+      m16: end=-idais mood=imperative person=2 number=plural negative=1
+      m17: end=-idam mood=imperative person=3 number=plural
     verb-edir-2: like=verb-edir root=-edir
       m01: end=none vform=inf clitic=1
       m02: end=none tense=present person=2 number=plural clitic=1
@@ -3160,8 +3104,7 @@ morphology
       m02: end=-eiais mood=subjunctive tense=present person=2 number=plural
       m03: end=-eiamos mood=imperative person=1 number=plural
       m04: end=-eiamo mood=imperative person=1 number=plural clitic=1
-      m05: end=-ede mood=imperative person=2 number=plural
-      m06: end=-eiais mood=imperative person=2 number=plural
+      m05: end=-eiais mood=imperative person=2 number=plural negative=1
     verb-erir-2: like=verb-ir-4 root=-erir
       m01: end=-iro tense=present person=1 number=singular
       m02: end=-ira mood=subjunctive tense=present person=1 number=singular
@@ -3170,13 +3113,11 @@ morphology
       m05: end=-iramos mood=subjunctive tense=present person=1 number=plural
       m06: end=-irais mood=subjunctive tense=present person=2 number=plural
       m07: end=-iram mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ere mood=imperative person=2 number=singular
-      m09: end=-iras mood=imperative person=2 number=singular
-      m10: end=-ira mood=imperative person=3 number=singular
-      m11: end=-iramos mood=imperative person=1 number=plural
-      m12: end=-eri mood=imperative person=2 number=plural
-      m13: end=-irais mood=imperative person=2 number=plural
-      m14: end=-iram mood=imperative person=3 number=plural
+      m08: end=-iras mood=imperative person=2 number=singular negative=1
+      m09: end=-ira mood=imperative person=3 number=singular
+      m10: end=-iramos mood=imperative person=1 number=plural
+      m11: end=-irais mood=imperative person=2 number=plural negative=1
+      m12: end=-iram mood=imperative person=3 number=plural
     verb-ernir: like=verb-ir root=-ernir
       m01: end=-irno tense=present person=1 number=singular
       m02: end=-irna mood=subjunctive tense=present person=1 number=singular
@@ -3185,14 +3126,12 @@ morphology
       m05: end=-irnamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-irnais mood=subjunctive tense=present person=2 number=plural
       m07: end=-irnam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-erne mood=imperative person=2 number=singular
-      m09: end=-irnas mood=imperative person=2 number=singular
-      m10: end=-irna mood=imperative person=3 number=singular
-      m11: end=-irnamos mood=imperative person=1 number=plural
-      m12: end=-irnamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-erni mood=imperative person=2 number=plural
-      m14: end=-irnais mood=imperative person=2 number=plural
-      m15: end=-irnam mood=imperative person=3 number=plural
+      m08: end=-irnas mood=imperative person=2 number=singular negative=1
+      m09: end=-irna mood=imperative person=3 number=singular
+      m10: end=-irnamos mood=imperative person=1 number=plural
+      m11: end=-irnamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-irnais mood=imperative person=2 number=plural negative=1
+      m13: end=-irnam mood=imperative person=3 number=plural
     verb-ervir: like=verb-ir root=-ervir
       m01: end=-irvo tense=present person=1 number=singular
       m02: end=-irva mood=subjunctive tense=present person=1 number=singular
@@ -3201,14 +3140,12 @@ morphology
       m05: end=-irvamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-irvais mood=subjunctive tense=present person=2 number=plural
       m07: end=-irvam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-erve mood=imperative person=2 number=singular
-      m09: end=-irvas mood=imperative person=2 number=singular
-      m10: end=-irva mood=imperative person=3 number=singular
-      m11: end=-irvamos mood=imperative person=1 number=plural
-      m12: end=-irvamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ervi mood=imperative person=2 number=plural
-      m14: end=-irvais mood=imperative person=2 number=plural
-      m15: end=-irvam mood=imperative person=3 number=plural
+      m08: end=-irvas mood=imperative person=2 number=singular negative=1
+      m09: end=-irva mood=imperative person=3 number=singular
+      m10: end=-irvamos mood=imperative person=1 number=plural
+      m11: end=-irvamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-irvais mood=imperative person=2 number=plural negative=1
+      m13: end=-irvam mood=imperative person=3 number=plural
     verb-espir: like=verb-ir root=-espir
       m01: end=-ispo tense=present person=1 number=singular
       m02: end=-ispa mood=subjunctive tense=present person=1 number=singular
@@ -3217,14 +3154,12 @@ morphology
       m05: end=-ispamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-ispais mood=subjunctive tense=present person=2 number=plural
       m07: end=-ispam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-espe mood=imperative person=2 number=singular
-      m09: end=-ispas mood=imperative person=2 number=singular
-      m10: end=-ispa mood=imperative person=3 number=singular
-      m11: end=-ispamos mood=imperative person=1 number=plural
-      m12: end=-ispamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-espi mood=imperative person=2 number=plural
-      m14: end=-ispais mood=imperative person=2 number=plural
-      m15: end=-ispam mood=imperative person=3 number=plural
+      m08: end=-ispas mood=imperative person=2 number=singular negative=1
+      m09: end=-ispa mood=imperative person=3 number=singular
+      m10: end=-ispamos mood=imperative person=1 number=plural
+      m11: end=-ispamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-ispais mood=imperative person=2 number=plural negative=1
+      m13: end=-ispam mood=imperative person=3 number=plural
     verb-estir-2: like=verb-ir-4 root=-estir
       m01: end=-isto tense=present person=1 number=singular
       m02: end=-ista mood=subjunctive tense=present person=1 number=singular
@@ -3233,13 +3168,11 @@ morphology
       m05: end=-istamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-istais mood=subjunctive tense=present person=2 number=plural
       m07: end=-istam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-este mood=imperative person=2 number=singular
-      m09: end=-istas mood=imperative person=2 number=singular
-      m10: end=-ista mood=imperative person=3 number=singular
-      m11: end=-istamos mood=imperative person=1 number=plural
-      m12: end=-esti mood=imperative person=2 number=plural
-      m13: end=-istais mood=imperative person=2 number=plural
-      m14: end=-istam mood=imperative person=3 number=plural
+      m08: end=-istas mood=imperative person=2 number=singular negative=1
+      m09: end=-ista mood=imperative person=3 number=singular
+      m10: end=-istamos mood=imperative person=1 number=plural
+      m11: end=-istais mood=imperative person=2 number=plural negative=1
+      m12: end=-istam mood=imperative person=3 number=plural
     verb-ger-2: like=verb-ger root=-ger
       m01: end=none vform=inf clitic=1
       m02: end=none tense=present person=2 number=plural clitic=1
@@ -3269,8 +3202,8 @@ morphology
       m06: end=-íbas mood=subjunctive tense=present person=2 number=singular
       m07: end=-íba mood=subjunctive tense=present person=3 number=singular
       m08: end=-íbam mood=subjunctive tense=present person=3 number=plural
-      m09: end=-íbas mood=imperative person=2 number=singular
-      m10: end=-íbe mood=imperative person=2 number=singular
+      m09: end=-íbe mood=imperative person=2 number=singular
+      m10: end=-íbas mood=imperative person=2 number=singular negative=1
       m11: end=-íba mood=imperative person=3 number=singular
       m12: end=-íbam mood=imperative person=3 number=plural
     verb-ir-14: like=verb-ir root=-ir
@@ -3288,12 +3221,12 @@ morphology
       m10: end=-iais mood=subjunctive tense=present person=2 number=plural
       m11: end=-iam mood=subjunctive tense=present person=3 number=plural
       m12: end=-i mood=imperative person=2 number=singular
-      m13: end=-ias mood=imperative person=2 number=singular
+      m13: end=-ias mood=imperative person=2 number=singular negative=1
       m14: end=-ia mood=imperative person=3 number=singular
       m15: end=-iamos mood=imperative person=1 number=plural
       m16: end=-iamo mood=imperative person=1 number=plural clitic=1
-      m17: end=-iais mood=imperative person=2 number=plural
-      m18: end=-ide mood=imperative person=2 number=plural
+      m17: end=-ide mood=imperative person=2 number=plural
+      m18: end=-iais mood=imperative person=2 number=plural negative=1
       m19: end=-iam mood=imperative person=3 number=plural
     verb-ir-16: like=verb-ir-10 root=-ir
       m01: end=none tense=present person=1 number=plural clitic=1
@@ -3312,14 +3245,12 @@ morphology
       m05: end=-udamos mood=subjunctive tense=present person=1 number=plural
       m06: end=-udais mood=subjunctive tense=present person=2 number=plural
       m07: end=-udam mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ode mood=imperative person=2 number=singular
-      m09: end=-udas mood=imperative person=2 number=singular
-      m10: end=-uda mood=imperative person=3 number=singular
-      m11: end=-udamos mood=imperative person=1 number=plural
-      m12: end=-udamo mood=imperative person=1 number=plural clitic=1
-      m13: end=-odi mood=imperative person=2 number=plural
-      m14: end=-udais mood=imperative person=2 number=plural
-      m15: end=-udam mood=imperative person=3 number=plural
+      m08: end=-udas mood=imperative person=2 number=singular negative=1
+      m09: end=-uda mood=imperative person=3 number=singular
+      m10: end=-udamos mood=imperative person=1 number=plural
+      m11: end=-udamo mood=imperative person=1 number=plural clitic=1
+      m12: end=-udais mood=imperative person=2 number=plural negative=1
+      m13: end=-udam mood=imperative person=3 number=plural
     verb-orir: like=verb-ir root=-orir
       m01: end=-uro tense=present person=1 number=singular
       m02: end=-ura mood=subjunctive tense=present person=1 number=singular
@@ -3328,14 +3259,12 @@ morphology
       m05: end=-uramos mood=subjunctive tense=present person=1 number=plural
       m06: end=-urais mood=subjunctive tense=present person=2 number=plural
       m07: end=-uram mood=subjunctive tense=present person=3 number=plural
-      m08: end=-ore mood=imperative person=2 number=singular
-      m09: end=-uras mood=imperative person=2 number=singular
-      m10: end=-ura mood=imperative person=3 number=singular
-      m11: end=-uramos mood=imperative person=1 number=plural
-      m12: end=-uramo mood=imperative person=1 number=plural clitic=1
-      m13: end=-ori mood=imperative person=2 number=plural
-      m14: end=-urais mood=imperative person=2 number=plural
-      m15: end=-uram mood=imperative person=3 number=plural
+      m08: end=-uras mood=imperative person=2 number=singular negative=1
+      m09: end=-ura mood=imperative person=3 number=singular
+      m10: end=-uramos mood=imperative person=1 number=plural
+      m11: end=-uramo mood=imperative person=1 number=plural clitic=1
+      m12: end=-urais mood=imperative person=2 number=plural negative=1
+      m13: end=-uram mood=imperative person=3 number=plural
     verb-orquir: like=verb-ir root=-orquir
       m01: end=-urco tense=present person=1 number=singular
       m02: end=-orques tense=present person=2 number=singular
@@ -3351,14 +3280,13 @@ morphology
       m12: end=-urcais mood=subjunctive tense=present person=2 number=plural
       m13: end=-urcam mood=subjunctive tense=present person=3 number=plural
       m14: end=-orque mood=imperative person=2 number=singular
-      m15: end=-urcas mood=imperative person=2 number=singular
-      m16: end=-urque mood=imperative person=2 number=singular
+      m15: end=-urque mood=imperative person=2 number=singular
+      m16: end=-urcas mood=imperative person=2 number=singular negative=1
       m17: end=-urca mood=imperative person=3 number=singular
       m18: end=-urcamos mood=imperative person=1 number=plural
       m19: end=-urcamo mood=imperative person=1 number=plural clitic=1
-      m20: end=-orqui mood=imperative person=2 number=plural
-      m21: end=-urcais mood=imperative person=2 number=plural
-      m22: end=-urcam mood=imperative person=3 number=plural
+      m20: end=-urcais mood=imperative person=2 number=plural negative=1
+      m21: end=-urcam mood=imperative person=3 number=plural
     verb-s+la: pos=verb root=-s+la
       m01: end=--la vform=pastpart
     verb-s+las: pos=verb root=-s+las
@@ -3372,19 +3300,16 @@ morphology
       m02: end=-obe tense=present person=3 number=singular
       m03: end=-obem tense=present person=3 number=plural
       m04: end=-obe mood=imperative person=2 number=singular
-      m05: end=-ubas mood=imperative person=2 number=singular
     verb-udir: like=verb-ir root=-udir
       m01: end=-odes tense=present person=2 number=singular
       m02: end=-ode tense=present person=3 number=singular
       m03: end=-odem tense=present person=3 number=plural
       m04: end=-ode mood=imperative person=2 number=singular
-      m05: end=-udas mood=imperative person=2 number=singular
     verb-uir-3: like=verb-ir root=-uir
       m01: end=-úis tense=present person=2 number=singular
       m02: end=-úi tense=present person=3 number=singular
       m03: end=-úem tense=present person=3 number=plural
-      m04: end=-uas mood=imperative person=2 number=singular
-      m05: end=-úi mood=imperative person=2 number=singular
+      m04: end=-úi mood=imperative person=2 number=singular
     verb-uvir: like=verb-ir root=-uvir
       m01: end=-iço tense=present person=1 number=singular
       m02: end=-uço tense=present person=1 number=singular
@@ -3400,20 +3325,18 @@ morphology
       m12: end=-uçais mood=subjunctive tense=present person=2 number=plural
       m13: end=-içam mood=subjunctive tense=present person=3 number=plural
       m14: end=-uçam mood=subjunctive tense=present person=3 number=plural
-      m15: end=-iças mood=imperative person=2 number=singular
-      m16: end=-uve mood=imperative person=2 number=singular
-      m17: end=-uças mood=imperative person=2 number=singular
-      m18: end=-iça mood=imperative person=3 number=singular
-      m19: end=-uça mood=imperative person=3 number=singular
-      m20: end=-içamos mood=imperative person=1 number=plural
-      m21: end=-uçamos mood=imperative person=1 number=plural
-      m22: end=-içamo mood=imperative person=1 number=plural clitic=1
-      m23: end=-uçamo mood=imperative person=1 number=plural clitic=1
-      m24: end=-içais mood=imperative person=2 number=plural
-      m25: end=-uvi mood=imperative person=2 number=plural
-      m26: end=-uçais mood=imperative person=2 number=plural
-      m27: end=-içam mood=imperative person=3 number=plural
-      m28: end=-uçam mood=imperative person=3 number=plural
+      m15: end=-iças mood=imperative person=2 number=singular negative=1
+      m16: end=-uças mood=imperative person=2 number=singular negative=1
+      m17: end=-iça mood=imperative person=3 number=singular
+      m18: end=-uça mood=imperative person=3 number=singular
+      m19: end=-içamos mood=imperative person=1 number=plural
+      m20: end=-uçamos mood=imperative person=1 number=plural
+      m21: end=-içamo mood=imperative person=1 number=plural clitic=1
+      m22: end=-uçamo mood=imperative person=1 number=plural clitic=1
+      m23: end=-içais mood=imperative person=2 number=plural negative=1
+      m24: end=-uçais mood=imperative person=2 number=plural negative=1
+      m25: end=-içam mood=imperative person=3 number=plural
+      m26: end=-uçam mood=imperative person=3 number=plural
   words
     a: class=noun-o-3 class=prep-s
     aacheniano: class=noun-o-2
@@ -3696,7 +3619,7 @@ morphology
       m06: form=abaúle pos=verb mood=subjunctive tense=present person=3 number=singular
       m07: form=abaúlem pos=verb mood=subjunctive tense=present person=3 number=plural
       m08: form=abaúla pos=verb mood=imperative person=2 number=singular
-      m09: form=abaúles pos=verb mood=imperative person=2 number=singular
+      m09: form=abaúles pos=verb mood=imperative person=2 number=singular negative=1
       m10: form=abaúle pos=verb mood=imperative person=3 number=singular
       m11: form=abaúlem pos=verb mood=imperative person=3 number=plural
     abaunilhado: class=adj-o
@@ -5214,14 +5137,13 @@ morphology
       m08: form=acuprimamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m09: form=acuprimais pos=verb mood=subjunctive tense=present person=2 number=plural
       m10: form=acuprimam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m11: form=acuprimas pos=verb mood=imperative person=2 number=singular
-      m12: form=acuprime pos=verb mood=imperative person=2 number=singular
+      m11: form=acuprime pos=verb mood=imperative person=2 number=singular
+      m12: form=acuprimas pos=verb mood=imperative person=2 number=singular negative=1
       m13: form=acuprima pos=verb mood=imperative person=3 number=singular
       m14: form=acuprimamos pos=verb mood=imperative person=1 number=plural
       m15: form=acuprimamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m16: form=acupremi pos=verb mood=imperative person=2 number=plural
-      m17: form=acuprimais pos=verb mood=imperative person=2 number=plural
-      m18: form=acuprimam pos=verb mood=imperative person=3 number=plural
+      m16: form=acuprimais pos=verb mood=imperative person=2 number=plural negative=1
+      m17: form=acuprimam pos=verb mood=imperative person=3 number=plural
     acupressura: class=noun-a
     acupressão: class=noun-ão
     acupunctor: class=noun-r
@@ -6573,14 +6495,13 @@ morphology
       m08: form=aguirramos pos=verb mood=subjunctive tense=present person=1 number=plural
       m09: form=aguirrais pos=verb mood=subjunctive tense=present person=2 number=plural
       m10: form=aguirram pos=verb mood=subjunctive tense=present person=3 number=plural
-      m11: form=aguirras pos=verb mood=imperative person=2 number=singular
-      m12: form=aguirre pos=verb mood=imperative person=2 number=singular
+      m11: form=aguirre pos=verb mood=imperative person=2 number=singular
+      m12: form=aguirras pos=verb mood=imperative person=2 number=singular negative=1
       m13: form=aguirra pos=verb mood=imperative person=3 number=singular
       m14: form=aguirramos pos=verb mood=imperative person=1 number=plural
       m15: form=aguirramo pos=verb mood=imperative person=1 number=plural clitic=1
-      m16: form=aguerri pos=verb mood=imperative person=2 number=plural
-      m17: form=aguirrais pos=verb mood=imperative person=2 number=plural
-      m18: form=aguirram pos=verb mood=imperative person=3 number=plural
+      m16: form=aguirrais pos=verb mood=imperative person=2 number=plural negative=1
+      m17: form=aguirram pos=verb mood=imperative person=3 number=plural
     aguiar: class=verb-ar-2
     aguiarense: class=adj-e
     aguieiro: class=noun-o
@@ -12485,11 +12406,11 @@ morphology
       m09: form=arrace pos=verb mood=subjunctive tense=present person=1 number=singular
       m10: form=arraçasse pos=verb mood=subjunctive tense=imperfect person=1 number=singular
       m11: form=arraçar pos=verb mood=subjunctive tense=future person=1 number=singular
-      m12: form=arraces pos=verb mood=imperative person=2 number=singular
-      m13: form=arraça pos=verb mood=imperative person=2 number=singular
+      m12: form=arraça pos=verb mood=imperative person=2 number=singular
+      m13: form=arraces pos=verb mood=imperative person=2 number=singular negative=1
       m14: form=arracemos pos=verb mood=imperative person=1 number=plural
-      m15: form=arraceis pos=verb mood=imperative person=2 number=plural
-      m16: form=arraçai pos=verb mood=imperative person=2 number=plural
+      m15: form=arraçai pos=verb mood=imperative person=2 number=plural
+      m16: form=arraceis pos=verb mood=imperative person=2 number=plural negative=1
       m17: form=arracem pos=verb mood=imperative person=3 number=plural
       m18: form=arraçar pos=verb vform=persinf person=1 number=singular
       m19: form=arraçá pos=verb vform=persinf person=1 number=singular clitic=1
@@ -12585,11 +12506,11 @@ morphology
       m09: form=arregace pos=verb mood=subjunctive tense=present person=1 number=singular
       m10: form=arregaçasse pos=verb mood=subjunctive tense=imperfect person=1 number=singular
       m11: form=arregaçar pos=verb mood=subjunctive tense=future person=1 number=singular
-      m12: form=arregaces pos=verb mood=imperative person=2 number=singular
-      m13: form=arregaça pos=verb mood=imperative person=2 number=singular
+      m12: form=arregaça pos=verb mood=imperative person=2 number=singular
+      m13: form=arregaces pos=verb mood=imperative person=2 number=singular negative=1
       m14: form=arregacemos pos=verb mood=imperative person=1 number=plural
-      m15: form=arregaceis pos=verb mood=imperative person=2 number=plural
-      m16: form=arregaçai pos=verb mood=imperative person=2 number=plural
+      m15: form=arregaçai pos=verb mood=imperative person=2 number=plural
+      m16: form=arregaceis pos=verb mood=imperative person=2 number=plural negative=1
       m17: form=arregacem pos=verb mood=imperative person=3 number=plural
       m18: form=arregaçar pos=verb vform=persinf person=1 number=singular
       m19: form=arregaçá pos=verb vform=persinf person=1 number=singular clitic=1
@@ -12762,11 +12683,11 @@ morphology
       m09: form=arrice pos=verb mood=subjunctive tense=present person=1 number=singular
       m10: form=arriçasse pos=verb mood=subjunctive tense=imperfect person=1 number=singular
       m11: form=arriçar pos=verb mood=subjunctive tense=future person=1 number=singular
-      m12: form=arrices pos=verb mood=imperative person=2 number=singular
-      m13: form=arriça pos=verb mood=imperative person=2 number=singular
+      m12: form=arriça pos=verb mood=imperative person=2 number=singular
+      m13: form=arrices pos=verb mood=imperative person=2 number=singular negative=1
       m14: form=arricemos pos=verb mood=imperative person=1 number=plural
-      m15: form=arriceis pos=verb mood=imperative person=2 number=plural
-      m16: form=arriçai pos=verb mood=imperative person=2 number=plural
+      m15: form=arriçai pos=verb mood=imperative person=2 number=plural
+      m16: form=arriceis pos=verb mood=imperative person=2 number=plural negative=1
       m17: form=arricem pos=verb mood=imperative person=3 number=plural
       m18: form=arriçar pos=verb vform=persinf person=1 number=singular
       m19: form=arriçá pos=verb vform=persinf person=1 number=singular clitic=1
@@ -12873,11 +12794,13 @@ morphology
       m07: form=arruíne pos=verb mood=subjunctive tense=present person=3 number=singular
       m08: form=arruínem pos=verb mood=subjunctive tense=present person=3 number=plural
       m09: form=none pos=verb mood=imperative person=2 number=singular
-      m10: form=none pos=verb mood=imperative person=3 number=singular
-      m11: form=none pos=verb mood=imperative person=1 number=plural
-      m12: form=none pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=none pos=verb mood=imperative person=2 number=plural
-      m14: form=none pos=verb mood=imperative person=3 number=plural
+      m10: form=none pos=verb mood=imperative person=2 number=singular negative=1
+      m11: form=none pos=verb mood=imperative person=3 number=singular
+      m12: form=none pos=verb mood=imperative person=1 number=plural
+      m13: form=none pos=verb mood=imperative person=1 number=plural clitic=1
+      m14: form=none pos=verb mood=imperative person=2 number=plural
+      m15: form=none pos=verb mood=imperative person=2 number=plural negative=1
+      m16: form=none pos=verb mood=imperative person=3 number=plural
     arruinável: class=adj-l
     arruivado: class=adj-o
     arruivascado: class=adj-o
@@ -17386,7 +17309,7 @@ morphology
       m07: form=bóie pos=verb mood=subjunctive tense=present person=3 number=singular
       m08: form=bóiem pos=verb mood=subjunctive tense=present person=3 number=plural
       m09: form=bóia pos=verb mood=imperative person=2 number=singular
-      m10: form=bóies pos=verb mood=imperative person=2 number=singular
+      m10: form=bóies pos=verb mood=imperative person=2 number=singular negative=1
       m11: form=bóie pos=verb mood=imperative person=3 number=singular
       m12: form=bóiem pos=verb mood=imperative person=3 number=plural
     boiardo: class=noun-o
@@ -22467,14 +22390,13 @@ morphology
       m11: form=cirzais pos=verb mood=subjunctive tense=present person=2 number=plural
       m12: form=cirzam pos=verb mood=subjunctive tense=present person=3 number=plural
       m13: form=cerze pos=verb mood=imperative person=2 number=singular
-      m14: form=cirzas pos=verb mood=imperative person=2 number=singular
-      m15: form=cirze pos=verb mood=imperative person=2 number=singular
+      m14: form=cirze pos=verb mood=imperative person=2 number=singular
+      m15: form=cirzas pos=verb mood=imperative person=2 number=singular negative=1
       m16: form=cirza pos=verb mood=imperative person=3 number=singular
       m17: form=cirzamos pos=verb mood=imperative person=1 number=plural
       m18: form=cirzamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m19: form=cerzi pos=verb mood=imperative person=2 number=plural
-      m20: form=cirzais pos=verb mood=imperative person=2 number=plural
-      m21: form=cirzam pos=verb mood=imperative person=3 number=plural
+      m19: form=cirzais pos=verb mood=imperative person=2 number=plural negative=1
+      m20: form=cirzam pos=verb mood=imperative person=3 number=plural
     ceráceo: class=adj-o
     ceráunia: class=noun-a
     cerâmcio: class=adj-o
@@ -24390,6 +24312,7 @@ morphology
       m01: form=côas pos=verb tense=present person=2 number=singular
       m02: form=côa pos=verb tense=present person=3 number=singular
       m03: form=côa pos=verb mood=imperative person=2 number=singular
+      m04: form=none pos=verb mood=imperative person=2 number=singular negative=1
     coarctada: class=noun-a
     coarctar: class=verb-ar
     coarctação: class=noun-ão
@@ -25325,14 +25248,12 @@ morphology
       m05: form=compitamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=compitais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=compitam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=compete pos=verb mood=imperative person=2 number=singular
-      m09: form=compitas pos=verb mood=imperative person=2 number=singular
-      m10: form=compita pos=verb mood=imperative person=3 number=singular
-      m11: form=compitamos pos=verb mood=imperative person=1 number=plural
-      m12: form=compitamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=competi pos=verb mood=imperative person=2 number=plural
-      m14: form=compitais pos=verb mood=imperative person=2 number=plural
-      m15: form=compitam pos=verb mood=imperative person=3 number=plural
+      m08: form=compitas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=compita pos=verb mood=imperative person=3 number=singular
+      m10: form=compitamos pos=verb mood=imperative person=1 number=plural
+      m11: form=compitamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=compitais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=compitam pos=verb mood=imperative person=3 number=plural
     competitividade: class=noun-a
     competitivo: class=adj-o
     competição: class=noun-ão
@@ -26414,7 +26335,6 @@ morphology
       m02: form=consome pos=verb tense=present person=3 number=singular
       m03: form=consomem pos=verb tense=present person=3 number=plural
       m04: form=consome pos=verb mood=imperative person=2 number=singular
-      m05: form=consumas pos=verb mood=imperative person=2 number=singular
     consumismo: class=noun-o
     consumista: class=adj-e
     consumição: class=noun-ão
@@ -28880,7 +28800,6 @@ morphology
       m02: form=cospe pos=verb tense=present person=3 number=singular
       m03: form=cospem pos=verb tense=present person=3 number=plural
       m04: form=cospe pos=verb mood=imperative person=2 number=singular
-      m05: form=cuspas pos=verb mood=imperative person=2 number=singular
     cuspo: class=noun-o
     cusso: class=noun-o
     custa: class=noun-a
@@ -30001,10 +29920,10 @@ morphology
       m14: form=delínqua pos=verb mood=subjunctive tense=present person=3 number=singular
       m15: form=delinquam pos=verb mood=subjunctive tense=present person=3 number=plural
       m16: form=delínquam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m17: form=delinqúas pos=verb mood=imperative person=2 number=singular
-      m18: form=delinqúe pos=verb mood=imperative person=2 number=singular
-      m19: form=delínquas pos=verb mood=imperative person=2 number=singular
-      m20: form=delínque pos=verb mood=imperative person=2 number=singular
+      m17: form=delinqúe pos=verb mood=imperative person=2 number=singular
+      m18: form=delínque pos=verb mood=imperative person=2 number=singular
+      m19: form=delinqúas pos=verb mood=imperative person=2 number=singular negative=1
+      m20: form=delínquas pos=verb mood=imperative person=2 number=singular negative=1
       m21: form=delinqúa pos=verb mood=imperative person=3 number=singular
       m22: form=delínqua pos=verb mood=imperative person=3 number=singular
       m23: form=delinquam pos=verb mood=imperative person=3 number=plural
@@ -30219,14 +30138,13 @@ morphology
       m08: form=denigramos pos=verb mood=subjunctive tense=present person=1 number=plural
       m09: form=denigrais pos=verb mood=subjunctive tense=present person=2 number=plural
       m10: form=denigram pos=verb mood=subjunctive tense=present person=3 number=plural
-      m11: form=denigras pos=verb mood=imperative person=2 number=singular
-      m12: form=denigre pos=verb mood=imperative person=2 number=singular
+      m11: form=denigre pos=verb mood=imperative person=2 number=singular
+      m12: form=denigras pos=verb mood=imperative person=2 number=singular negative=1
       m13: form=denigra pos=verb mood=imperative person=3 number=singular
       m14: form=denigramos pos=verb mood=imperative person=1 number=plural
       m15: form=denigramo pos=verb mood=imperative person=1 number=plural clitic=1
-      m16: form=denegri pos=verb mood=imperative person=2 number=plural
-      m17: form=denigrais pos=verb mood=imperative person=2 number=plural
-      m18: form=denigram pos=verb mood=imperative person=3 number=plural
+      m16: form=denigrais pos=verb mood=imperative person=2 number=plural negative=1
+      m17: form=denigram pos=verb mood=imperative person=3 number=plural
     denegrível: class=adj-l
     dengoso: class=adj-o
     dengue: class=adj-e class=noun-a-5
@@ -36073,25 +35991,24 @@ morphology
     doentio: class=adj-o
     doença: class=noun-a
     doençaria: class=noun-a
-    doer: class=verb-oer
-      m01: form=none pos=verb vform=inf clitic=1
+    doer: class=verb-er-2
+      m01: form=dóis pos=verb tense=present person=2 number=singular
       m02: form=none pos=verb tense=present person=3 number=singular
       m03: form=none pos=verb tense=present person=2 number=plural
-      m04: form=none pos=verb tense=present person=2 number=plural clitic=1
-      m05: form=doem pos=verb tense=present person=3 number=plural
-      m06: form=dói pos=verb tense=present person=3 number=plural
-      m07: form=none pos=verb tense=imperfect person=2 number=singular clitic=1
-      m08: form=none pos=verb tense=imperfect person=2 number=plural clitic=1
-      m09: form=none pos=verb tense=past person=2 number=plural clitic=1
-      m10: form=none pos=verb tense=pluperfect person=2 number=singular clitic=1
-      m11: form=none pos=verb tense=pluperfect person=2 number=plural clitic=1
-      m12: form=doais pos=verb mood=imperative person=2 number=plural
-      m13: form=doeis pos=verb mood=imperative person=2 number=plural
-      m14: form=doei pos=verb mood=imperative person=2 number=plural clitic=1
-      m15: form=none pos=verb vform=persinf person=1 number=singular clitic=1
-      m16: form=none pos=verb vform=persinf person=2 number=singular clitic=1
-      m17: form=none pos=verb vform=persinf person=3 number=singular clitic=1
-      m18: form=none pos=verb vform=persinf person=2 number=plural clitic=1
+      m04: form=doem pos=verb tense=present person=3 number=plural
+      m05: form=dói pos=verb tense=present person=3 number=plural
+      m06: form=doía pos=verb tense=imperfect person=1 number=singular
+      m07: form=doías pos=verb tense=imperfect person=2 number=singular
+      m08: form=doía pos=verb tense=imperfect person=3 number=singular
+      m09: form=doíam pos=verb tense=imperfect person=3 number=plural
+      m10: form=doí pos=verb tense=past person=1 number=singular
+      m11: form=dói pos=verb mood=imperative person=2 number=singular
+      m12: form=doais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=doeis pos=verb mood=imperative person=2 number=plural negative=1
+      m14: form=doído pos=verb vform=pastpart gender=masculine number=singular
+      m15: form=doídos pos=verb vform=pastpart gender=masculine number=plural
+      m16: form=doída pos=verb vform=pastpart gender=feminine number=singular
+      m17: form=doídas pos=verb vform=pastpart gender=feminine number=plural
     doestador: class=noun-r
     doestar: class=verb-ar
     doesto: class=noun-o
@@ -36256,14 +36173,12 @@ morphology
       m05: form=durmamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=durmais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=durmam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=dorme pos=verb mood=imperative person=2 number=singular
-      m09: form=durmas pos=verb mood=imperative person=2 number=singular
-      m10: form=durma pos=verb mood=imperative person=3 number=singular
-      m11: form=durmamos pos=verb mood=imperative person=1 number=plural
-      m12: form=durmamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=dormi pos=verb mood=imperative person=2 number=plural
-      m14: form=durmais pos=verb mood=imperative person=2 number=plural
-      m15: form=durmam pos=verb mood=imperative person=3 number=plural
+      m08: form=durmas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=durma pos=verb mood=imperative person=3 number=singular
+      m10: form=durmamos pos=verb mood=imperative person=1 number=plural
+      m11: form=durmamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=durmais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=durmam pos=verb mood=imperative person=3 number=plural
     dormitar: class=verb-ar-2
     dormitação: class=noun-ão
     dormitivo: class=adj-o
@@ -42587,8 +42502,8 @@ morphology
       m06: form=esmiúçarias pos=verb tense=conditional person=2 number=singular
       m07: form=esmiúçaria pos=verb tense=conditional person=3 number=singular
       m08: form=esmiúçariam pos=verb tense=conditional person=3 number=plural
-      m09: form=esmiúces pos=verb mood=imperative person=2 number=singular
-      m10: form=esmiúça pos=verb mood=imperative person=2 number=singular
+      m09: form=esmiúça pos=verb mood=imperative person=2 number=singular
+      m10: form=esmiúces pos=verb mood=imperative person=2 number=singular negative=1
       m11: form=esmiúce pos=verb mood=imperative person=3 number=singular
       m12: form=esmiúcem pos=verb mood=imperative person=3 number=plural
     esmiuçável: class=adj-l
@@ -43681,13 +43596,13 @@ morphology
       m34: form=estivermos pos=verb mood=subjunctive tense=future person=1 number=plural
       m35: form=estiverdes pos=verb mood=subjunctive tense=future person=2 number=plural
       m36: form=estiverem pos=verb mood=subjunctive tense=future person=3 number=plural
-      m37: form=estejas pos=verb mood=imperative person=2 number=singular
-      m38: form=está pos=verb mood=imperative person=2 number=singular
+      m37: form=está pos=verb mood=imperative person=2 number=singular
+      m38: form=estejas pos=verb mood=imperative person=2 number=singular negative=1
       m39: form=esteja pos=verb mood=imperative person=3 number=singular
       m40: form=estejamos pos=verb mood=imperative person=1 number=plural
       m41: form=estejamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m42: form=estejais pos=verb mood=imperative person=2 number=plural
-      m43: form=estejai pos=verb mood=imperative person=2 number=plural clitic=1
+      m42: form=estejai pos=verb mood=imperative person=2 number=plural
+      m43: form=estejais pos=verb mood=imperative person=2 number=plural negative=1
       m44: form=estejam pos=verb mood=imperative person=3 number=plural
     estardalhar: class=verb-ar-2
     estardalhaço: class=noun-o
@@ -48972,14 +48887,12 @@ morphology
       m05: form=frimamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=frimais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=frimam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=freme pos=verb mood=imperative person=2 number=singular
-      m09: form=frimas pos=verb mood=imperative person=2 number=singular
-      m10: form=frima pos=verb mood=imperative person=3 number=singular
-      m11: form=frimamos pos=verb mood=imperative person=1 number=plural
-      m12: form=frimamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=fremi pos=verb mood=imperative person=2 number=plural
-      m14: form=frimais pos=verb mood=imperative person=2 number=plural
-      m15: form=frimam pos=verb mood=imperative person=3 number=plural
+      m08: form=frimas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=frima pos=verb mood=imperative person=3 number=singular
+      m10: form=frimamos pos=verb mood=imperative person=1 number=plural
+      m11: form=frimamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=frimais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=frimam pos=verb mood=imperative person=3 number=plural
     fremência: class=noun-a
     frenal: class=adj-l
     frenar: class=verb-ar
@@ -49079,15 +48992,14 @@ morphology
       m02: form=frege pos=verb tense=present person=3 number=singular
       m03: form=fregem pos=verb tense=present person=3 number=plural
       m04: form=frege pos=verb mood=imperative person=2 number=singular
-      m05: form=frijas pos=verb mood=imperative person=2 number=singular
-      m06: form=frigido pos=verb vform=pastpart gender=masculine number=singular
-      m07: form=frito pos=verb vform=pastpart gender=masculine number=singular
-      m08: form=frigidos pos=verb vform=pastpart gender=masculine number=plural
-      m09: form=fritos pos=verb vform=pastpart gender=masculine number=plural
-      m10: form=frigida pos=verb vform=pastpart gender=feminine number=singular
-      m11: form=frita pos=verb vform=pastpart gender=feminine number=singular
-      m12: form=frigidas pos=verb vform=pastpart gender=feminine number=plural
-      m13: form=fritas pos=verb vform=pastpart gender=feminine number=plural
+      m05: form=frigido pos=verb vform=pastpart gender=masculine number=singular
+      m06: form=frito pos=verb vform=pastpart gender=masculine number=singular
+      m07: form=frigidos pos=verb vform=pastpart gender=masculine number=plural
+      m08: form=fritos pos=verb vform=pastpart gender=masculine number=plural
+      m09: form=frigida pos=verb vform=pastpart gender=feminine number=singular
+      m10: form=frita pos=verb vform=pastpart gender=feminine number=singular
+      m11: form=frigidas pos=verb vform=pastpart gender=feminine number=plural
+      m12: form=fritas pos=verb vform=pastpart gender=feminine number=plural
     frigoria: class=noun-a
     frigorificar: class=verb-car
     frigorífero: class=adj-o
@@ -53323,14 +53235,13 @@ morphology
       m45: form=houvermos pos=verb mood=subjunctive tense=future person=1 number=plural
       m46: form=houverdes pos=verb mood=subjunctive tense=future person=2 number=plural
       m47: form=houverem pos=verb mood=subjunctive tense=future person=3 number=plural
-      m48: form=hajas pos=verb mood=imperative person=2 number=singular
-      m49: form=há pos=verb mood=imperative person=2 number=singular
+      m48: form=há pos=verb mood=imperative person=2 number=singular
+      m49: form=hajas pos=verb mood=imperative person=2 number=singular negative=1
       m50: form=haja pos=verb mood=imperative person=3 number=singular
       m51: form=hajamos pos=verb mood=imperative person=1 number=plural
       m52: form=hajamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m53: form=hajais pos=verb mood=imperative person=2 number=plural
-      m54: form=havei pos=verb mood=imperative person=2 number=plural
-      m55: form=hajam pos=verb mood=imperative person=3 number=plural
+      m53: form=hajais pos=verb mood=imperative person=2 number=plural negative=1
+      m54: form=hajam pos=verb mood=imperative person=3 number=plural
     haveres: class=noun-s-2
     havido: class=adj-o
     haxixe: class=noun-o
@@ -59167,12 +59078,12 @@ morphology
       m42: form=fordes pos=verb mood=subjunctive tense=future person=2 number=plural
       m43: form=forem pos=verb mood=subjunctive tense=future person=3 number=plural
       m44: form=vai pos=verb mood=imperative person=2 number=singular
-      m45: form=vás pos=verb mood=imperative person=2 number=singular
+      m45: form=vás pos=verb mood=imperative person=2 number=singular negative=1
       m46: form=vá pos=verb mood=imperative person=3 number=singular
       m47: form=vamos pos=verb mood=imperative person=1 number=plural
       m48: form=vamo pos=verb mood=imperative person=1 number=plural clitic=1
       m49: form=ide pos=verb mood=imperative person=2 number=plural
-      m50: form=vades pos=verb mood=imperative person=2 number=plural
+      m50: form=vades pos=verb mood=imperative person=2 number=plural negative=1
       m51: form=vão pos=verb mood=imperative person=3 number=plural
     iracemapolense: class=noun-a-2
     iracundo: class=adj-o
@@ -64581,7 +64492,7 @@ morphology
       m13: form=none pos=verb mood=subjunctive tense=future person=1 number=singular
       m14: form=none pos=verb mood=subjunctive tense=future person=3 number=singular
       m15: form=none pos=verb mood=subjunctive tense=future person=3 number=plural
-      m16: form=mançupais pos=verb mood=imperative person=2 number=plural
+      m16: form=none pos=verb mood=imperative person=2 number=plural
       m17: form=none pos=verb vform=persinf person=1 number=singular clitic=1
     mané: class=adj-e class=noun-a-2
     maníaco: class=adj-o class=noun-o-2
@@ -73443,8 +73354,7 @@ morphology
     parar: class=verb-ar
       m01: form=para pos=verb tense=present person=2 number=singular clitic=1
       m02: form=pára pos=verb tense=present person=3 number=singular
-      m03: form=pares pos=verb mood=imperative person=2 number=singular
-      m04: form=pára pos=verb mood=imperative person=2 number=singular
+      m03: form=pára pos=verb mood=imperative person=2 number=singular
     parasceve: class=noun-a
     parasita: class=noun-o class=adj-e
     parasitagem: class=noun-m
@@ -76928,14 +76838,12 @@ morphology
       m34: form=pudermos pos=verb mood=subjunctive tense=future person=1 number=plural
       m35: form=puderdes pos=verb mood=subjunctive tense=future person=2 number=plural
       m36: form=puderem pos=verb mood=subjunctive tense=future person=3 number=plural
-      m37: form=pode pos=verb mood=imperative person=2 number=singular
-      m38: form=possas pos=verb mood=imperative person=2 number=singular
-      m39: form=possa pos=verb mood=imperative person=3 number=singular
-      m40: form=possamos pos=verb mood=imperative person=1 number=plural
-      m41: form=possamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m42: form=podei pos=verb mood=imperative person=2 number=plural
-      m43: form=possais pos=verb mood=imperative person=2 number=plural
-      m44: form=possam pos=verb mood=imperative person=3 number=plural
+      m37: form=possas pos=verb mood=imperative person=2 number=singular negative=1
+      m38: form=possa pos=verb mood=imperative person=3 number=singular
+      m39: form=possamos pos=verb mood=imperative person=1 number=plural
+      m40: form=possamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m41: form=possais pos=verb mood=imperative person=2 number=plural negative=1
+      m42: form=possam pos=verb mood=imperative person=3 number=plural
     poderes: class=noun-s-2
     poderio: class=noun-o
     poderoso: class=noun-o-2 class=adj-o-2
@@ -78336,21 +78244,20 @@ morphology
       m08: form=primamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m09: form=primais pos=verb mood=subjunctive tense=present person=2 number=plural
       m10: form=primam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m11: form=primas pos=verb mood=imperative person=2 number=singular
-      m12: form=prime pos=verb mood=imperative person=2 number=singular
+      m11: form=prime pos=verb mood=imperative person=2 number=singular
+      m12: form=primas pos=verb mood=imperative person=2 number=singular negative=1
       m13: form=prima pos=verb mood=imperative person=3 number=singular
       m14: form=primamos pos=verb mood=imperative person=1 number=plural
       m15: form=primamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m16: form=premi pos=verb mood=imperative person=2 number=plural
-      m17: form=primais pos=verb mood=imperative person=2 number=plural
-      m18: form=primam pos=verb mood=imperative person=3 number=plural
-      m19: form=premido pos=verb vform=pastpart
-      m20: form=premidas pos=verb vform=pastpart gender=masculine number=singular
-      m21: form=premidos pos=verb vform=pastpart gender=masculine number=singular
-      m22: form=premida pos=verb vform=pastpart gender=masculine number=singular clitic=1
-      m23: form=none pos=verb vform=pastpart gender=masculine number=plural
-      m24: form=none pos=verb vform=pastpart gender=feminine number=singular
-      m25: form=none pos=verb vform=pastpart gender=feminine number=plural
+      m16: form=primais pos=verb mood=imperative person=2 number=plural negative=1
+      m17: form=primam pos=verb mood=imperative person=3 number=plural
+      m18: form=premido pos=verb vform=pastpart
+      m19: form=premidas pos=verb vform=pastpart gender=masculine number=singular
+      m20: form=premidos pos=verb vform=pastpart gender=masculine number=singular
+      m21: form=premida pos=verb vform=pastpart gender=masculine number=singular clitic=1
+      m22: form=none pos=verb vform=pastpart gender=masculine number=plural
+      m23: form=none pos=verb vform=pastpart gender=feminine number=singular
+      m24: form=none pos=verb vform=pastpart gender=feminine number=plural
     premissa: class=noun-a
     premiável: class=adj-l
     premonitoriamente: class=adv-e
@@ -79472,14 +79379,12 @@ morphology
       m05: form=provejamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=provejais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=provejam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=provejas pos=verb mood=imperative person=2 number=singular
-      m09: form=provê pos=verb mood=imperative person=2 number=singular
-      m10: form=proveja pos=verb mood=imperative person=3 number=singular
-      m11: form=provejamos pos=verb mood=imperative person=1 number=plural
-      m12: form=provejamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=provede pos=verb mood=imperative person=2 number=plural
-      m14: form=provejais pos=verb mood=imperative person=2 number=plural
-      m15: form=provejam pos=verb mood=imperative person=3 number=plural
+      m08: form=provejas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=proveja pos=verb mood=imperative person=3 number=singular
+      m10: form=provejamos pos=verb mood=imperative person=1 number=plural
+      m11: form=provejamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=provejais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=provejam pos=verb mood=imperative person=3 number=plural
     proverbial: class=adj-l
     proverbializar: class=verb-ar
     proverbiar: class=verb-ar
@@ -80351,13 +80256,13 @@ morphology
       m64: form=pusermos pos=verb mood=subjunctive tense=future person=1 number=plural
       m65: form=puserdes pos=verb mood=subjunctive tense=future person=2 number=plural
       m66: form=puserem pos=verb mood=subjunctive tense=future person=3 number=plural
-      m67: form=ponhas pos=verb mood=imperative person=2 number=singular
-      m68: form=põe pos=verb mood=imperative person=2 number=singular
+      m67: form=põe pos=verb mood=imperative person=2 number=singular
+      m68: form=ponhas pos=verb mood=imperative person=2 number=singular negative=1
       m69: form=ponha pos=verb mood=imperative person=3 number=singular
       m70: form=ponhamos pos=verb mood=imperative person=1 number=plural
       m71: form=ponhamo pos=verb mood=imperative person=1 number=plural clitic=1
       m72: form=ponde pos=verb mood=imperative person=2 number=plural
-      m73: form=ponhais pos=verb mood=imperative person=2 number=plural
+      m73: form=ponhais pos=verb mood=imperative person=2 number=plural negative=1
       m74: form=ponham pos=verb mood=imperative person=3 number=plural
       m75: form=pô pos=verb vform=persinf person=1 number=singular clitic=1
       m76: form=pores pos=verb vform=persinf person=2 number=singular
@@ -82144,11 +82049,10 @@ morphology
       m30: form=reouverdes pos=verb mood=subjunctive tense=future person=2 number=plural
       m31: form=reouverem pos=verb mood=subjunctive tense=future person=3 number=plural
       m32: form=reavei pos=verb mood=imperative person=2 number=plural
-      m33: form=reavejais pos=verb mood=imperative person=2 number=plural
-      m34: form=reavido pos=verb vform=pastpart gender=masculine number=singular
-      m35: form=reavidos pos=verb vform=pastpart gender=masculine number=plural
-      m36: form=reavida pos=verb vform=pastpart gender=feminine number=singular
-      m37: form=reavidas pos=verb vform=pastpart gender=feminine number=plural
+      m33: form=reavido pos=verb vform=pastpart gender=masculine number=singular
+      m34: form=reavidos pos=verb vform=pastpart gender=masculine number=plural
+      m35: form=reavida pos=verb vform=pastpart gender=feminine number=singular
+      m36: form=reavidas pos=verb vform=pastpart gender=feminine number=plural
     reaviso: class=noun-o
     reavivado: class=adj-o
     reavivamento: class=noun-o
@@ -82490,17 +82394,15 @@ morphology
       m05: form=recubramos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=recubrais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=recubram pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=recobre pos=verb mood=imperative person=2 number=singular
-      m09: form=recubras pos=verb mood=imperative person=2 number=singular
-      m10: form=recubra pos=verb mood=imperative person=3 number=singular
-      m11: form=recubramos pos=verb mood=imperative person=1 number=plural
-      m12: form=recobri pos=verb mood=imperative person=2 number=plural
-      m13: form=recubrais pos=verb mood=imperative person=2 number=plural
-      m14: form=recubram pos=verb mood=imperative person=3 number=plural
-      m15: form=recoberto pos=verb vform=pastpart gender=masculine number=singular
-      m16: form=recobertos pos=verb vform=pastpart gender=masculine number=plural
-      m17: form=recoberta pos=verb vform=pastpart gender=feminine number=singular
-      m18: form=recobertas pos=verb vform=pastpart gender=feminine number=plural
+      m08: form=recubras pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=recubra pos=verb mood=imperative person=3 number=singular
+      m10: form=recubramos pos=verb mood=imperative person=1 number=plural
+      m11: form=recubrais pos=verb mood=imperative person=2 number=plural negative=1
+      m12: form=recubram pos=verb mood=imperative person=3 number=plural
+      m13: form=recoberto pos=verb vform=pastpart gender=masculine number=singular
+      m14: form=recobertos pos=verb vform=pastpart gender=masculine number=plural
+      m15: form=recoberta pos=verb vform=pastpart gender=feminine number=singular
+      m16: form=recobertas pos=verb vform=pastpart gender=feminine number=plural
     recobro: class=noun-o
     recobrável: class=adj-l
     recodificar: class=verb-car-3
@@ -82624,8 +82526,7 @@ morphology
       m01: form=reconstróis pos=verb tense=present person=2 number=singular
       m02: form=reconstrói pos=verb tense=present person=3 number=singular
       m03: form=reconstroem pos=verb tense=present person=3 number=plural
-      m04: form=reconstruas pos=verb mood=imperative person=2 number=singular
-      m05: form=reconstrói pos=verb mood=imperative person=2 number=singular
+      m04: form=reconstrói pos=verb mood=imperative person=2 number=singular
     reconstrutivo: class=adj-o
     reconstrutor: class=adj-r class=noun-r
     reconstrução: class=noun-ão
@@ -82849,7 +82750,7 @@ morphology
       m30: form=redásseis pos=verb mood=subjunctive tense=imperfect person=2 number=plural
       m31: form=redassem pos=verb mood=subjunctive tense=imperfect person=3 number=plural
       m32: form=reda pos=verb mood=imperative person=2 number=singular
-      m33: form=redes pos=verb mood=imperative person=2 number=singular
+      m33: form=redes pos=verb mood=imperative person=2 number=singular negative=1
       m34: form=rede pos=verb mood=imperative person=3 number=singular
       m35: form=redemos pos=verb mood=imperative person=1 number=plural
       m36: form=redemo pos=verb mood=imperative person=1 number=plural clitic=1
@@ -82893,23 +82794,21 @@ morphology
       m12: form=redescubrais pos=verb mood=subjunctive tense=present person=2 number=plural
       m13: form=redescobram pos=verb mood=subjunctive tense=present person=3 number=plural
       m14: form=redescubram pos=verb mood=subjunctive tense=present person=3 number=plural
-      m15: form=redescobras pos=verb mood=imperative person=2 number=singular
-      m16: form=redescobre pos=verb mood=imperative person=2 number=singular
-      m17: form=redescubras pos=verb mood=imperative person=2 number=singular
-      m18: form=redescobra pos=verb mood=imperative person=3 number=singular
-      m19: form=redescubra pos=verb mood=imperative person=3 number=singular
-      m20: form=redescobramos pos=verb mood=imperative person=1 number=plural
-      m21: form=redescubramos pos=verb mood=imperative person=1 number=plural
-      m22: form=redescobramo pos=verb mood=imperative person=1 number=plural clitic=1
-      m23: form=redescobrais pos=verb mood=imperative person=2 number=plural
-      m24: form=redescobri pos=verb mood=imperative person=2 number=plural
-      m25: form=redescubrais pos=verb mood=imperative person=2 number=plural
-      m26: form=redescobram pos=verb mood=imperative person=3 number=plural
-      m27: form=redescubram pos=verb mood=imperative person=3 number=plural
-      m28: form=redescoberto pos=verb vform=pastpart gender=masculine number=singular
-      m29: form=redescobertos pos=verb vform=pastpart gender=masculine number=plural
-      m30: form=redescoberta pos=verb vform=pastpart gender=feminine number=singular
-      m31: form=redescobertas pos=verb vform=pastpart gender=feminine number=plural
+      m15: form=redescobras pos=verb mood=imperative person=2 number=singular negative=1
+      m16: form=redescubras pos=verb mood=imperative person=2 number=singular negative=1
+      m17: form=redescobra pos=verb mood=imperative person=3 number=singular
+      m18: form=redescubra pos=verb mood=imperative person=3 number=singular
+      m19: form=redescobramos pos=verb mood=imperative person=1 number=plural
+      m20: form=redescubramos pos=verb mood=imperative person=1 number=plural
+      m21: form=redescobramo pos=verb mood=imperative person=1 number=plural clitic=1
+      m22: form=redescobrais pos=verb mood=imperative person=2 number=plural negative=1
+      m23: form=redescubrais pos=verb mood=imperative person=2 number=plural negative=1
+      m24: form=redescobram pos=verb mood=imperative person=3 number=plural
+      m25: form=redescubram pos=verb mood=imperative person=3 number=plural
+      m26: form=redescoberto pos=verb vform=pastpart gender=masculine number=singular
+      m27: form=redescobertos pos=verb vform=pastpart gender=masculine number=plural
+      m28: form=redescoberta pos=verb vform=pastpart gender=feminine number=singular
+      m29: form=redescobertas pos=verb vform=pastpart gender=feminine number=plural
     redescontar: class=verb-ar-4
     redesconto: class=noun-o
     redesenhado: class=adj-o
@@ -83099,13 +82998,11 @@ morphology
       m05: form=reergamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=reergais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=reergam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=reergas pos=verb mood=imperative person=2 number=singular
-      m09: form=reergue pos=verb mood=imperative person=2 number=singular
-      m10: form=reerga pos=verb mood=imperative person=3 number=singular
-      m11: form=reergamos pos=verb mood=imperative person=1 number=plural
-      m12: form=reergais pos=verb mood=imperative person=2 number=plural
-      m13: form=reerguei pos=verb mood=imperative person=2 number=plural
-      m14: form=reergam pos=verb mood=imperative person=3 number=plural
+      m08: form=reergas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=reerga pos=verb mood=imperative person=3 number=singular
+      m10: form=reergamos pos=verb mood=imperative person=1 number=plural
+      m11: form=reergais pos=verb mood=imperative person=2 number=plural negative=1
+      m12: form=reergam pos=verb mood=imperative person=3 number=plural
     reescalonamento: class=noun-o
     reescalonar: class=verb-ar-4
     reescrever: class=verb-er-3
@@ -83140,13 +83037,11 @@ morphology
       m05: form=reexpeçamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=reexpeçais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=reexpeçam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=reexpede pos=verb mood=imperative person=2 number=singular
-      m09: form=reexpeças pos=verb mood=imperative person=2 number=singular
-      m10: form=reexpeça pos=verb mood=imperative person=3 number=singular
-      m11: form=reexpeçamos pos=verb mood=imperative person=1 number=plural
-      m12: form=reexpedi pos=verb mood=imperative person=2 number=plural
-      m13: form=reexpeçais pos=verb mood=imperative person=2 number=plural
-      m14: form=reexpeçam pos=verb mood=imperative person=3 number=plural
+      m08: form=reexpeças pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=reexpeça pos=verb mood=imperative person=3 number=singular
+      m10: form=reexpeçamos pos=verb mood=imperative person=1 number=plural
+      m11: form=reexpeçais pos=verb mood=imperative person=2 number=plural negative=1
+      m12: form=reexpeçam pos=verb mood=imperative person=3 number=plural
     reexpedição: class=noun-ão
     reexportador: class=adj-r class=noun-r
     reexportar: class=verb-ar-4
@@ -83179,16 +83074,15 @@ morphology
       m14: form=none pos=verb tense=pluperfect person=1 number=plural clitic=1
       m15: form=none pos=verb tense=pluperfect person=2 number=plural clitic=1
       m16: form=refaz pos=verb mood=imperative person=2 number=singular
-      m17: form=refaças pos=verb mood=imperative person=2 number=singular
-      m18: form=none pos=verb mood=imperative person=2 number=singular clitic=1
-      m19: form=none pos=verb mood=imperative person=1 number=plural clitic=1
-      m20: form=refazer pos=verb vform=persinf person=1 number=singular
-      m21: form=none pos=verb vform=persinf person=1 number=singular clitic=1
-      m22: form=none pos=verb vform=persinf person=2 number=singular clitic=1
-      m23: form=refazer pos=verb vform=persinf person=3 number=singular
-      m24: form=none pos=verb vform=persinf person=3 number=singular clitic=1
-      m25: form=none pos=verb vform=persinf person=1 number=plural clitic=1
-      m26: form=none pos=verb vform=persinf person=2 number=plural clitic=1
+      m17: form=none pos=verb mood=imperative person=2 number=singular clitic=1
+      m18: form=none pos=verb mood=imperative person=1 number=plural clitic=1
+      m19: form=refazer pos=verb vform=persinf person=1 number=singular
+      m20: form=none pos=verb vform=persinf person=1 number=singular clitic=1
+      m21: form=none pos=verb vform=persinf person=2 number=singular clitic=1
+      m22: form=refazer pos=verb vform=persinf person=3 number=singular
+      m23: form=none pos=verb vform=persinf person=3 number=singular clitic=1
+      m24: form=none pos=verb vform=persinf person=1 number=plural clitic=1
+      m25: form=none pos=verb vform=persinf person=2 number=plural clitic=1
     refazimento: class=noun-o
     refece: class=adj-e
     refecer: class=verb-cer-2
@@ -83275,13 +83169,11 @@ morphology
       m05: form=reflitamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=reflitais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=reflitam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=reflete pos=verb mood=imperative person=2 number=singular
-      m09: form=reflitas pos=verb mood=imperative person=2 number=singular
-      m10: form=reflita pos=verb mood=imperative person=3 number=singular
-      m11: form=reflitamos pos=verb mood=imperative person=1 number=plural
-      m12: form=refleti pos=verb mood=imperative person=2 number=plural
-      m13: form=reflitais pos=verb mood=imperative person=2 number=plural
-      m14: form=reflitam pos=verb mood=imperative person=3 number=plural
+      m08: form=reflitas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=reflita pos=verb mood=imperative person=3 number=singular
+      m10: form=reflitamos pos=verb mood=imperative person=1 number=plural
+      m11: form=reflitais pos=verb mood=imperative person=2 number=plural negative=1
+      m12: form=reflitam pos=verb mood=imperative person=3 number=plural
     refletografia: class=noun-a
     reflexibilidade: class=noun-a
     reflexividade: class=noun-a
@@ -83824,12 +83716,12 @@ morphology
       m09: form=releiamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m10: form=releiais pos=verb mood=subjunctive tense=present person=2 number=plural
       m11: form=releiam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m12: form=releias pos=verb mood=imperative person=2 number=singular
-      m13: form=relê pos=verb mood=imperative person=2 number=singular
+      m12: form=relê pos=verb mood=imperative person=2 number=singular
+      m13: form=releias pos=verb mood=imperative person=2 number=singular negative=1
       m14: form=releia pos=verb mood=imperative person=3 number=singular
       m15: form=releiamos pos=verb mood=imperative person=1 number=plural
       m16: form=relede pos=verb mood=imperative person=2 number=plural
-      m17: form=releiais pos=verb mood=imperative person=2 number=plural
+      m17: form=releiais pos=verb mood=imperative person=2 number=plural negative=1
       m18: form=releiam pos=verb mood=imperative person=3 number=plural
     reles: class=adj-o-3
     relevado: class=adj-o
@@ -83937,7 +83829,7 @@ morphology
       m07: form=remedeie pos=verb mood=subjunctive tense=present person=3 number=singular
       m08: form=remedeiem pos=verb mood=subjunctive tense=present person=3 number=plural
       m09: form=remedeia pos=verb mood=imperative person=2 number=singular
-      m10: form=remedeies pos=verb mood=imperative person=2 number=singular
+      m10: form=remedeies pos=verb mood=imperative person=2 number=singular negative=1
       m11: form=remedeie pos=verb mood=imperative person=3 number=singular
       m12: form=remedeiem pos=verb mood=imperative person=3 number=plural
     remediável: class=adj-l
@@ -84038,12 +83930,11 @@ morphology
       m05: form=remoía pos=verb tense=imperfect person=3 number=singular
       m06: form=remoíam pos=verb tense=imperfect person=3 number=plural
       m07: form=remoí pos=verb tense=past person=1 number=singular
-      m08: form=remoas pos=verb mood=imperative person=2 number=singular
-      m09: form=remói pos=verb mood=imperative person=2 number=singular
-      m10: form=remoído pos=verb vform=pastpart gender=masculine number=singular
-      m11: form=remoídos pos=verb vform=pastpart gender=masculine number=plural
-      m12: form=remoída pos=verb vform=pastpart gender=feminine number=singular
-      m13: form=remoídas pos=verb vform=pastpart gender=feminine number=plural
+      m08: form=remói pos=verb mood=imperative person=2 number=singular
+      m09: form=remoído pos=verb vform=pastpart gender=masculine number=singular
+      m10: form=remoídos pos=verb vform=pastpart gender=masculine number=plural
+      m11: form=remoída pos=verb vform=pastpart gender=feminine number=singular
+      m12: form=remoídas pos=verb vform=pastpart gender=feminine number=plural
     remoinhar: class=verb-ar-4
     remoinho: class=noun-o
     remoinhoso: class=adj-o
@@ -84300,14 +84191,12 @@ morphology
       m04: form=repitamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m05: form=repitais pos=verb mood=subjunctive tense=present person=2 number=plural
       m06: form=repitam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m07: form=repete pos=verb mood=imperative person=2 number=singular
-      m08: form=repitas pos=verb mood=imperative person=2 number=singular
-      m09: form=repita pos=verb mood=imperative person=3 number=singular
-      m10: form=repitamos pos=verb mood=imperative person=1 number=plural
-      m11: form=repitamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m12: form=repeti pos=verb mood=imperative person=2 number=plural
-      m13: form=repitais pos=verb mood=imperative person=2 number=plural
-      m14: form=repitam pos=verb mood=imperative person=3 number=plural
+      m07: form=repitas pos=verb mood=imperative person=2 number=singular negative=1
+      m08: form=repita pos=verb mood=imperative person=3 number=singular
+      m09: form=repitamos pos=verb mood=imperative person=1 number=plural
+      m10: form=repitamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m11: form=repitais pos=verb mood=imperative person=2 number=plural negative=1
+      m12: form=repitam pos=verb mood=imperative person=3 number=plural
     repetitivo: class=adj-o
     repetitório: class=adj-o
     repetição: class=noun-ão
@@ -84430,11 +84319,12 @@ morphology
       m08: form=none pos=verb mood=subjunctive tense=present person=2 number=plural
       m09: form=none pos=verb mood=subjunctive tense=present person=3 number=plural
       m10: form=none pos=verb mood=imperative person=2 number=singular
-      m11: form=none pos=verb mood=imperative person=3 number=singular
-      m12: form=none pos=verb mood=imperative person=1 number=plural
-      m13: form=none pos=verb mood=imperative person=1 number=plural clitic=1
-      m14: form=reprimi pos=verb mood=imperative person=2 number=plural
-      m15: form=none pos=verb mood=imperative person=3 number=plural
+      m11: form=none pos=verb mood=imperative person=2 number=singular negative=1
+      m12: form=none pos=verb mood=imperative person=3 number=singular
+      m13: form=none pos=verb mood=imperative person=1 number=plural
+      m14: form=none pos=verb mood=imperative person=1 number=plural clitic=1
+      m15: form=none pos=verb mood=imperative person=2 number=plural negative=1
+      m16: form=none pos=verb mood=imperative person=3 number=plural
     reprimível: class=adj-l
     reprisar: class=verb-ar-4
     reprise: class=noun-a
@@ -84475,13 +84365,13 @@ morphology
       m09: form=reprovamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m10: form=reprovais pos=verb mood=subjunctive tense=present person=2 number=plural
       m11: form=reprovam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m12: form=reprovas pos=verb mood=imperative person=2 number=singular
-      m13: form=reprove pos=verb mood=imperative person=2 number=singular
+      m12: form=reprove pos=verb mood=imperative person=2 number=singular
+      m13: form=reprovas pos=verb mood=imperative person=2 number=singular negative=1
       m14: form=reprova pos=verb mood=imperative person=3 number=singular
       m15: form=reprovamos pos=verb mood=imperative person=1 number=plural
       m16: form=reprovamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m17: form=reprovais pos=verb mood=imperative person=2 number=plural
-      m18: form=reprovei pos=verb mood=imperative person=2 number=plural
+      m17: form=reprovei pos=verb mood=imperative person=2 number=plural
+      m18: form=reprovais pos=verb mood=imperative person=2 number=plural negative=1
       m19: form=reprovam pos=verb mood=imperative person=3 number=plural
     reprovável: class=adj-l
     reps: class=noun-s-3
@@ -84568,13 +84458,12 @@ morphology
       m12: form=requeiramos pos=verb mood=subjunctive tense=present person=1 number=plural
       m13: form=requeirais pos=verb mood=subjunctive tense=present person=2 number=plural
       m14: form=requeiram pos=verb mood=subjunctive tense=present person=3 number=plural
-      m15: form=requeiras pos=verb mood=imperative person=2 number=singular
-      m16: form=requer pos=verb mood=imperative person=2 number=singular
+      m15: form=requer pos=verb mood=imperative person=2 number=singular
+      m16: form=requeiras pos=verb mood=imperative person=2 number=singular negative=1
       m17: form=requeira pos=verb mood=imperative person=3 number=singular
       m18: form=requeiramos pos=verb mood=imperative person=1 number=plural
-      m19: form=requeirais pos=verb mood=imperative person=2 number=plural
-      m20: form=requerei pos=verb mood=imperative person=2 number=plural
-      m21: form=requeiram pos=verb mood=imperative person=3 number=plural
+      m19: form=requeirais pos=verb mood=imperative person=2 number=plural negative=1
+      m20: form=requeiram pos=verb mood=imperative person=3 number=plural
     requerido: class=adj-o
     requerimento: class=noun-o
     requesta: class=noun-a
@@ -84840,14 +84729,12 @@ morphology
       m05: form=ressarçamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=ressarçais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=ressarçam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=ressarce pos=verb mood=imperative person=2 number=singular
-      m09: form=ressarças pos=verb mood=imperative person=2 number=singular
-      m10: form=ressarça pos=verb mood=imperative person=3 number=singular
-      m11: form=ressarçamos pos=verb mood=imperative person=1 number=plural
-      m12: form=ressarçamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=ressarci pos=verb mood=imperative person=2 number=plural
-      m14: form=ressarçais pos=verb mood=imperative person=2 number=plural
-      m15: form=ressarçam pos=verb mood=imperative person=3 number=plural
+      m08: form=ressarças pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=ressarça pos=verb mood=imperative person=3 number=singular
+      m10: form=ressarçamos pos=verb mood=imperative person=1 number=plural
+      m11: form=ressarçamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=ressarçais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=ressarçam pos=verb mood=imperative person=3 number=plural
     ressaudar: class=verb-udar
     ressaudação: class=noun-ão
     ressecar: class=verb-car
@@ -84874,14 +84761,13 @@ morphology
       m08: form=ressicamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m09: form=ressicais pos=verb mood=subjunctive tense=present person=2 number=plural
       m10: form=ressicam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m11: form=ressicas pos=verb mood=imperative person=2 number=singular
-      m12: form=ressique pos=verb mood=imperative person=2 number=singular
+      m11: form=ressique pos=verb mood=imperative person=2 number=singular
+      m12: form=ressicas pos=verb mood=imperative person=2 number=singular negative=1
       m13: form=ressica pos=verb mood=imperative person=3 number=singular
       m14: form=ressicamos pos=verb mood=imperative person=1 number=plural
       m15: form=ressicamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m16: form=ressequi pos=verb mood=imperative person=2 number=plural
-      m17: form=ressicais pos=verb mood=imperative person=2 number=plural
-      m18: form=ressicam pos=verb mood=imperative person=3 number=plural
+      m16: form=ressicais pos=verb mood=imperative person=2 number=plural negative=1
+      m17: form=ressicam pos=verb mood=imperative person=3 number=plural
     resserenar: class=verb-ar
     ressereno: class=adj-o
     ressesso: class=adj-o
@@ -85028,12 +84914,12 @@ morphology
     retabular: class=adj-r-2
     retacar: class=verb-ar-10
       m01: form=retaca pos=verb mood=imperative person=2 number=singular
-      m02: form=retaques pos=verb mood=imperative person=2 number=singular
+      m02: form=retaques pos=verb mood=imperative person=2 number=singular negative=1
       m03: form=retaque pos=verb mood=imperative person=3 number=singular
       m04: form=retaquemos pos=verb mood=imperative person=1 number=plural
       m05: form=retaquemo pos=verb mood=imperative person=1 number=plural clitic=1
       m06: form=retacai pos=verb mood=imperative person=2 number=plural
-      m07: form=retaqueis pos=verb mood=imperative person=2 number=plural
+      m07: form=retaqueis pos=verb mood=imperative person=2 number=plural negative=1
       m08: form=retaquem pos=verb mood=imperative person=3 number=plural
     retacá: class=verb-á
     retada: class=noun-a
@@ -85333,8 +85219,8 @@ morphology
       m06: form=reúnas pos=verb mood=subjunctive tense=present person=2 number=singular
       m07: form=reúna pos=verb mood=subjunctive tense=present person=3 number=singular
       m08: form=reúnam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m09: form=reúnas pos=verb mood=imperative person=2 number=singular
-      m10: form=reúne pos=verb mood=imperative person=2 number=singular
+      m09: form=reúne pos=verb mood=imperative person=2 number=singular
+      m10: form=reúnas pos=verb mood=imperative person=2 number=singular negative=1
       m11: form=reúna pos=verb mood=imperative person=3 number=singular
       m12: form=reúnam pos=verb mood=imperative person=3 number=plural
     reunião: class=noun-ão
@@ -93772,7 +93658,6 @@ morphology
       m01: form=tens pos=verb tense=present person=2 number=singular
       m02: form=tem pos=verb tense=present person=3 number=singular
       m03: form=tem pos=verb mood=imperative person=2 number=singular
-      m04: form=tenhas pos=verb mood=imperative person=2 number=singular
     terapeuta: class=noun-a-2
     terapeuticamente: class=adv-e
     terapia: class=noun-a
@@ -95091,22 +94976,21 @@ morphology
     tossegueira: class=noun-a
     tosseguento: class=adj-o
     tosseira: class=noun-a
-    tossicar: class=verb-car-2
+    tossicar: class=verb-ar-2
       m01: form=tussico pos=verb tense=present person=1 number=singular
-      m02: form=tussique pos=verb mood=subjunctive tense=present person=1 number=singular
-      m03: form=tussiques pos=verb mood=subjunctive tense=present person=2 number=singular
-      m04: form=tussique pos=verb mood=subjunctive tense=present person=3 number=singular
-      m05: form=tussiquemos pos=verb mood=subjunctive tense=present person=1 number=plural
-      m06: form=tussiqueis pos=verb mood=subjunctive tense=present person=2 number=plural
-      m07: form=tussiquem pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=tossica pos=verb mood=imperative person=2 number=singular
-      m09: form=tussiques pos=verb mood=imperative person=2 number=singular
+      m02: form=tossiquei pos=verb tense=past person=1 number=singular
+      m03: form=tussique pos=verb mood=subjunctive tense=present person=1 number=singular
+      m04: form=tussiques pos=verb mood=subjunctive tense=present person=2 number=singular
+      m05: form=tussique pos=verb mood=subjunctive tense=present person=3 number=singular
+      m06: form=tussiquemos pos=verb mood=subjunctive tense=present person=1 number=plural
+      m07: form=tussiqueis pos=verb mood=subjunctive tense=present person=2 number=plural
+      m08: form=tussiquem pos=verb mood=subjunctive tense=present person=3 number=plural
+      m09: form=tussiques pos=verb mood=imperative person=2 number=singular negative=1
       m10: form=tussique pos=verb mood=imperative person=3 number=singular
       m11: form=tussiquemos pos=verb mood=imperative person=1 number=plural
       m12: form=tussiquemo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=tossicai pos=verb mood=imperative person=2 number=plural
-      m14: form=tussiqueis pos=verb mood=imperative person=2 number=plural
-      m15: form=tussiquem pos=verb mood=imperative person=3 number=plural
+      m13: form=tussiqueis pos=verb mood=imperative person=2 number=plural negative=1
+      m14: form=tussiquem pos=verb mood=imperative person=3 number=plural
     tossidela: class=noun-a
     tossido: class=noun-o
     tossiquento: class=adj-o
@@ -95118,14 +95002,12 @@ morphology
       m05: form=tussamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=tussais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=tussam pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=tosse pos=verb mood=imperative person=2 number=singular
-      m09: form=tussas pos=verb mood=imperative person=2 number=singular
-      m10: form=tussa pos=verb mood=imperative person=3 number=singular
-      m11: form=tussamos pos=verb mood=imperative person=1 number=plural
-      m12: form=tussamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=tossi pos=verb mood=imperative person=2 number=plural
-      m14: form=tussais pos=verb mood=imperative person=2 number=plural
-      m15: form=tussam pos=verb mood=imperative person=3 number=plural
+      m08: form=tussas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=tussa pos=verb mood=imperative person=3 number=singular
+      m10: form=tussamos pos=verb mood=imperative person=1 number=plural
+      m11: form=tussamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=tussais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=tussam pos=verb mood=imperative person=3 number=plural
     tosta: class=noun-a
     tostadela: class=noun-a
     tostado: class=adj-o
@@ -95970,13 +95852,12 @@ morphology
       m28: form=trouxermos pos=verb mood=subjunctive tense=future person=1 number=plural
       m29: form=trouxerdes pos=verb mood=subjunctive tense=future person=2 number=plural
       m30: form=trouxerem pos=verb mood=subjunctive tense=future person=3 number=plural
-      m31: form=tragas pos=verb mood=imperative person=2 number=singular
-      m32: form=traz pos=verb mood=imperative person=2 number=singular
-      m33: form=traze pos=verb mood=imperative person=2 number=singular
-      m34: form=trazido pos=verb vform=pastpart gender=masculine number=singular
-      m35: form=trazidos pos=verb vform=pastpart gender=masculine number=plural
-      m36: form=trazida pos=verb vform=pastpart gender=feminine number=singular
-      m37: form=trazidas pos=verb vform=pastpart gender=feminine number=plural
+      m31: form=traz pos=verb mood=imperative person=2 number=singular
+      m32: form=traze pos=verb mood=imperative person=2 number=singular
+      m33: form=trazido pos=verb vform=pastpart gender=masculine number=singular
+      m34: form=trazidos pos=verb vform=pastpart gender=masculine number=plural
+      m35: form=trazida pos=verb vform=pastpart gender=feminine number=singular
+      m36: form=trazidas pos=verb vform=pastpart gender=feminine number=plural
     trazida: class=noun-a
     trazido: class=adj-o
     traça: class=noun-a
@@ -98354,14 +98235,12 @@ morphology
       m05: form=valhamos pos=verb mood=subjunctive tense=present person=1 number=plural
       m06: form=valhais pos=verb mood=subjunctive tense=present person=2 number=plural
       m07: form=valham pos=verb mood=subjunctive tense=present person=3 number=plural
-      m08: form=vale pos=verb mood=imperative person=2 number=singular
-      m09: form=valhas pos=verb mood=imperative person=2 number=singular
-      m10: form=valha pos=verb mood=imperative person=3 number=singular
-      m11: form=valhamos pos=verb mood=imperative person=1 number=plural
-      m12: form=valhamo pos=verb mood=imperative person=1 number=plural clitic=1
-      m13: form=valei pos=verb mood=imperative person=2 number=plural
-      m14: form=valhais pos=verb mood=imperative person=2 number=plural
-      m15: form=valham pos=verb mood=imperative person=3 number=plural
+      m08: form=valhas pos=verb mood=imperative person=2 number=singular negative=1
+      m09: form=valha pos=verb mood=imperative person=3 number=singular
+      m10: form=valhamos pos=verb mood=imperative person=1 number=plural
+      m11: form=valhamo pos=verb mood=imperative person=1 number=plural clitic=1
+      m12: form=valhais pos=verb mood=imperative person=2 number=plural negative=1
+      m13: form=valham pos=verb mood=imperative person=3 number=plural
     valerato: class=noun-o
     valeriana: class=noun-a
     valerianato: class=noun-o
