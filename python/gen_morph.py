@@ -392,14 +392,15 @@ def mark(all_entries):
 
 # ---------------------------------------------------- the best of several forms
 
-def choose(all_entries, cost):
-    """Give weight 1 to every form that has the attributes of a better one."""
+def choose(all_entries, cost, root_first=True):
+    """Give weight 1 to every form that has the attributes of a better one. The
+    root itself is the best, unless COST decides that too."""
     forms = collections.defaultdict(set)
     for form, root, attrs in all_entries:
         forms[root, attrs].add(form)
     out = {}
     for (root, attrs), some in forms.items():
-        best = min(some, key=lambda form: (form != root,) + cost(form, root, attrs) + (form,))
+        best = min(some, key=lambda form: (root_first and form != root,) + cost(form, root, attrs) + (form,))
         for form in some:
             out[form, root, attrs] = int(form != best)
     return out
@@ -507,6 +508,90 @@ SECOND = set("""
     upswollen whipsawn wrought
 """.split())
 
+# Past forms that are the usual ones in American English, as this file has traveled
+# and color, but that the engine's list lacks or that it has another form for.
+EN_USUAL = dict(line.split(" ", 1) for line in """
+arc arced
+bend bent
+bestride bestridden
+bless blessed
+burn burned
+bust busted
+chide chided
+cleave cleaved
+diagram diagrammed
+dognap dognapped
+dream dreamed
+enrol enrolled
+forbid forbade forbidden
+grind ground
+heave heaved
+interplead interpleaded
+kidnap kidnapped
+knit knitted
+lean leaned
+leap leaped
+learn learned
+lie lay lain
+light lit
+may might
+misplead mispleaded
+misspell misspelled
+mow mowed
+nonplus nonplussed
+parallel paralleled
+plead pleaded
+rend rent
+saw sawed
+slay slew slain
+spell spelled
+spill spilled
+spit spat
+spoil spoiled
+symbol symboled
+talc talced
+thrive thrived
+unlearn unlearned
+wind wound
+worship worshipped
+""".strip().split("\n"))
+# The same for the -ing form, where the spelling rules give another.
+EN_ING = {"enrol": "enrolling", "kidnap": "kidnapping", "dognap": "dognapping",
+          "worship": "worshipping", "diagram": "diagramming", "nonplus": "nonplussing",
+          "typeset": "typesetting", "eye": "eyeing", "binge": "bingeing", "tinge": "tingeing",
+          "cue": "cueing", "queue": "queuing", "ante": "anteing"}
+
+# Nouns whose usual plural isn't the regular one. For the others that have both,
+# such as aquarium, it is.
+EN_PLURAL = set("""
+    calf cloverleaf dwarf forehoof hoof jackknife knife leaf leatherleaf loaf midwife
+    quarterstaff scarf self sheaf shinleaf wharf wife wolf
+    child flatfoot foot louse mouse ox people police salesperson tenderfoot tooth
+    manservant
+    axilla bursa cercaria cochlea conferva fossa fovea lacuna lamella lamina larva
+    amphora chela fibula mycorrhiza patella rickettsia stele
+    macula maxilla nebula nova pupa scapula supernova tibia trabecula ulna vertebra
+    acetabulum antiserum antrum atrium colloquium consortium continuum curriculum datum
+    equilibrium flagellum honorarium inoculum labrum medium memorandum millennium
+    arcanum candelabrum dictum effluvium momentum paramecium residuum scholium simulacrum
+    operculum optimum phylum reticulum septum spectrum stratum symposium
+    annulus aphelion perihelion
+    automaton criterion etymon ganglion phenomenon taxon
+    cactus calculus colossus cumulonimbus esophagus fungus genus gladiolus humerus
+    incubus macronucleus meniscus micronucleus nucleus papyrus polypus pronucleus radius
+    sarcophagus subgenus succubus syllabus talus terminus thallus
+    appendix caudex cicatrix cortex executrix helix matrix radix spadix vertex vortex
+    foramen genu plasmodesma stoma
+    bandeau bijou chateau flambeau rondeau tableau trousseau
+    goy krone litas seraph
+""".split())
+NOT_MAN = {"dolman", "dragoman", "german", "liman"}
+# Nouns and verbs in -o that take -es; with others both are right, or only -s.
+EN_OES = set("""
+    bastinado buffalo desperado do domino echo embargo go hero mango mosquito mulatto
+    no peccadillo redo stratovolcano tornado torpedo veto volcano
+""".split())
+
 
 def english(stems):
     """STEMS is the engine's list of irregular forms, data/words/en-stems.txt."""
@@ -523,7 +608,13 @@ def english(stems):
         if end == "s":
             if re.search(r"[^aeiou]y$", root):
                 return {root[:-1] + "ies"}
+            if root in EN_OES:
+                return {root + "es"}
+            if re.search(r"^[^aeiou]*u?[aeiou]z$", root):                       # quiz
+                return {root + "zes"}
             return {root + ("es" if re.search(r"(s|x|z|ch|sh)$", root) else "s")}
+        if end == "ing" and re.search(r"^[^aeiou]*ie$", root):                  # die
+            return {root[:-2] + "ying"}
         if re.search(r"[^aeo]e$", root):
             return {root[:-1] + end}
         if end == "ed" and re.search(r"[^aeiou]y$", root):
@@ -532,18 +623,38 @@ def english(stems):
             return {root + root[-1] + end}
         return {(root[:-1] if root[-1] == "e" and end == "ed" else root) + end}
 
+    def irregular_plural(form, root):
+        if root in EN_PLURAL:
+            return form not in regular(root, ("number=plural",))
+        return bool(re.search("[sx]es$", form) and re.search("[sx]is$", root)       # emphases
+                    and len(form) == len(root)
+                    or root.endswith("man") and form.endswith("men") and root not in NOT_MAN
+                    or root.endswith("hedron") and form.endswith("hedra"))
+
     def cost(form, root, attrs):
+        if "vform=ger" in attrs or "vform=pres3sg" in attrs:
+            # The lexicon has a few bare roots here: sting, torpedo.
+            return (3 if form == root else
+                    0 if form in ("is", "has", "does", "degasses", "nonplusses", EN_ING.get(root)) else
+                    1 if form in regular(root, attrs) else 2,)
+        if "number=plural" in attrs:
+            if irregular_plural(form, root):
+                return (0, (form, root) not in irregular)       # children, not childes
+            return (1 if form in regular(root, attrs) else 2,)
+        if form in EN_USUAL.get(root, "").split():
+            return (0,)
         if form in SECOND and form != root:
-            return (4,)
+            return (6,)
         # mown, sewn, shown are participles first, though listed as past forms too.
         if "vform=past" in attrs and re.search(r"(w|e|r)n$", form):
-            return (3,)
-        return (0 if (form, root) in irregular else 1 if form in regular(root, attrs) else 2,)
+            return (5,)
+        return (1 if form == root else 2 if (form, root) in irregular else
+                3 if form in regular(root, attrs) else 4,)
 
     # A base form is the root itself: gan isn't one of gin.
     return choose({(form, root, attrs) for form, root, attrs
                    in read_kbb(os.path.join(LANGUAGES, "English", "en-full.kbb"))
-                   if not ("vform=base" in attrs and form != root)}, cost)
+                   if not ("vform=base" in attrs and form != root)}, cost, root_first=False)
 
 
 # ------------------------------------------------------------------ the files

@@ -80,7 +80,7 @@ instagramou instagramar past 1
 What differs between the languages:
 
 - **Portuguese** marks special forms. **clitic=1** is a verb as written before *-lo* or *-la*, such as *cantamo*. **negative=1** is the command after *não* for *tu* and *vós*, such as *cantes*: [inflect](inflect.md) gives *canta* unless you ask for it. **degree=diminutive** is a word like *casinha*, **degree=superlative** one like *altíssimo*, and **degree=augmentative** one like *golaço*. It is the only one of the three that guesses at unknown words.
-- **English** has no comparatives: *better* isn't linked to *good*.
+- **English** has no comparatives: *better* isn't linked to *good*. Where a word has two forms, [inflect](inflect.md) gives the usual American one: *burned*, *traveled*, *aquariums*. For *lie* that is *lay* and *lain*, not *lied*. [inflections](inflections.md) gives the others too.
 
 If the analyzer also has a dictionary that gives parts of speech, such as **pt-full.dict**, the words in it don't get readings from here.
 
