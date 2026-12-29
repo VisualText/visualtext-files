@@ -29,7 +29,7 @@ An array of the word's readings, as [readings](readings.md) gives for a node. Th
 
 The tokenizer already uses the transducers on words that the dictionary gives no part of speech. **morph** is for the other cases, as it doesn't look in the dictionary. For example, it gives the verb readings of a word that the dictionary has only as a noun.
 
-Transducers that guess (see [Transducers](Transducers.md)) are used only if no other knows the word, or if you name one. The endings that guess in a [morphology file](Morphology_Files.md#guessing) are a transducer of their own: those of **pt-morph.kbb** are "pt-morph-guess".
+Transducers that guess (see [Transducers](Transducers.md)) are used only if no other knows the word, or if you name one. The endings that guess in a [morphology file](Morphology_Files.md#guessing) are a transducer of their own: those of **pt-morph.kbb** are "pt-morph-guess". Endings with **guess=lower** give nothing for a word that has a capital letter: use [strtolower](strtolower.md) to have it guessed anyway.
 
 To go the other way, from a root to a form, use [inflect](inflect.md).
 
