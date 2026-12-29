@@ -267,12 +267,21 @@ def guesses():
             out.append((form, sing, ("pos=adj", "gender=common", "number=" + num)))
     for form, num in ("dora", "singular"), ("doras", "plural"):
         out.append((form, "dor", ("pos=noun", "gender=feminine", "number=" + num)))
+    # These are adjectives too: partido trabalhista, força motivadora.
+    for form, gender, num in (("dor", "masculine", "singular"), ("dora", "feminine", "singular"),
+                              ("dores", "masculine", "plural"), ("doras", "feminine", "plural")):
+        out.append((form, "dor", ("pos=adj", "gender=" + gender, "number=" + num)))
+    for form, num in ("ista", "singular"), ("istas", "plural"):
+        out.append((form, "ista", ("pos=adj", "gender=common", "number=" + num)))
     out.append(("mente", "mente", ("pos=adv",)))
     return out
 
 
 def guess_classes():
-    """The same as classes of the file, which no word uses."""
+    """The same as classes of the file, which no word uses. An unknown word with a
+    capital is nearly always a name: Fernando isn't a form of fernar. So guess=lower,
+    but not for -mente, which no name ends in. (Before 5.1.1 the engine takes
+    guess=lower for guess=1.)"""
     classes = collections.OrderedDict()
     for form, root, attrs in guesses():
         classes.setdefault((root, attrs[0]), []).append((form, in_order(attrs[1:])))
@@ -282,7 +291,8 @@ def guess_classes():
         out.append("    %s: %s root=-%s" % (name, pos, root))
         rows.sort(key=lambda r: rank(r[1]))
         for i, (form, attrs) in enumerate(rows, 1):
-            out.append("      m%02d: %s" % (i, " ".join(("end=-" + form,) + attrs + ("guess=1",))))
+            out.append("      m%02d: %s" % (i, " ".join(("end=-" + form,) + attrs +
+                                                 ("guess=1" if root == "mente" else "guess=lower",))))
     return out
 
 
@@ -325,6 +335,11 @@ class Transducer:
                 else:
                     todo.append((to, j, root + up, attrs))
         return out
+
+
+def plain_vowels(word):
+    """Without accents, but with its ç and tildes: cristãmente."""
+    return "".join(plain(c) if c not in "çãõ" else c for c in word)
 
 
 def plain(word):
@@ -421,11 +436,32 @@ PT_USUAL = [(re.compile(root + "$"), re.compile(form)) for root, form in (
 )]
 
 
+POSSESSIVE = {"meu", "teu", "seu", "nosso", "vosso"}
+
+
+def adverbs(all_entries):
+    """Those in -mente that the lexicon lacks, such as principalmente, made from the
+    feminine of its adjectives: rapidamente, of rápida. As with those it has, the
+    adverb is its own root."""
+    known = {form for form, _, _ in all_entries}
+    out = set()
+    for form, root, attrs in all_entries:
+        if attrs[0] == "pos=adj" and "number=singular" in attrs and "gender=masculine" not in attrs \
+                and "degree=" not in " ".join(attrs) and form.isalpha() and root not in POSSESSIVE:
+            # portuguesmente, superiormente: from the masculine, but assustadoramente.
+            if root.endswith(("ês", "ior")):
+                form = root
+            out.add(plain_vowels(form) + "mente")
+    return {(form, form, ("pos=adv",)) for form in out - known}
+
+
 def portuguese():
     folder = os.path.join(LANGUAGES, "Portuguese")
     out = set()
     for name in "pt-full.kbb", "pt-verbs-extra.kbb":
         out.update(read_kbb(os.path.join(folder, name)))
+    out = mark(out)
+    out |= adverbs(out)
 
     def cost(form, root, attrs):
         start = next((f for r, f in PT_USUAL if r.match(root)), None)
@@ -447,7 +483,7 @@ def portuguese():
                 int("vform=pastpart" in attrs and not start and not re.search(r"d[oa]s?$", form)),
                 -len(os.path.commonprefix([plain(form), plain(root)])), len(form),
                 -len(os.path.commonprefix([form, root])))
-    return choose({(form, root, in_order(attrs)) for form, root, attrs in mark(out)}, cost)
+    return choose({(form, root, in_order(attrs)) for form, root, attrs in out}, cost)
 
 
 # Spanish words with two sets of forms: how the usual one starts.
@@ -660,7 +696,8 @@ def english(stems):
 # ------------------------------------------------------------------ the files
 
 HEADERS = {
-    "pt": """# Portuguese morphology: every form in pt-full.kbb and pt-verbs-extra.kbb.
+    "pt": """# Portuguese morphology: every form in pt-full.kbb and pt-verbs-extra.kbb, and
+# adverbs in -mente made from their adjectives.
 # Made by python/gen_morph.py. Derived from FreeLing's dictionary, and under the
 # GNU GPL v3, not the MIT License, except the guess-... classes, which are MIT.
 # See THIRD-PARTY-NOTICES.md.""",
