@@ -440,6 +440,16 @@ def spanish():
     return choose(set(read_kbb(os.path.join(LANGUAGES, "Spanish", "es-full.kbb"))), cost)
 
 
+# English forms that are old, rare or mostly adjectives now, where the verb has a
+# usual form too: they are read, but inflect() gives worked, not wrought.
+SECOND = set("""
+    addrest begat begirt benempt bypast clad clept yclept curst dought gan gelt
+    gilt gnawn graven gript lain molten pent proven reft rove shaven slidden smit
+    snuck spotlit strown sunken thriven transfixt unclad undergirt unrove uphove
+    upswollen whipsawn wrought
+""".split())
+
+
 def english(stems):
     """STEMS is the engine's list of irregular forms, data/words/en-stems.txt."""
     irregular = set()
@@ -465,6 +475,8 @@ def english(stems):
         return {(root[:-1] if root[-1] == "e" and end == "ed" else root) + end}
 
     def cost(form, root, attrs):
+        if form in SECOND and form != root:
+            return (4,)
         # mown, sewn, shown are participles first, though listed as past forms too.
         if "vform=past" in attrs and re.search(r"(w|e|r)n$", form):
             return (3,)

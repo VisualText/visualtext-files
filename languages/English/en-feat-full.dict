@@ -389,7 +389,8 @@ abortiveness pos=noun number=singular
 abortivenesses pos=noun root=abortiveness number=plural
 aborts pos=verb root=abort vform=pres3sg tense=present person=3 number=singular
 abos pos=noun root=abo number=plural freq_noun=2
-abought pos=verb root=aby vform=base tense=present
+abought pos=verb root=aby vform=past tense=past
+abought pos=verb root=aby vform=pastpart
 aboulia pos=noun number=singular
 aboulias pos=noun root=aboulia number=plural
 aboulic pos=adj
@@ -715,7 +716,7 @@ abvolts pos=noun root=abvolt number=plural
 abwatt pos=noun number=singular
 abwatts pos=noun root=abwatt number=plural
 aby pos=verb vform=base tense=present
-abye pos=verb root=aby vform=base tense=present
+abye pos=verb vform=base tense=present
 abyes pos=verb root=abye vform=pres3sg tense=present person=3 number=singular
 abying pos=verb root=aby vform=ger
 abys pos=verb root=aby vform=pres3sg tense=present person=3 number=singular
@@ -1840,7 +1841,8 @@ addressers pos=noun root=addresser number=plural
 addresses pos=noun root=address number=plural freq_noun=30
 addresses pos=verb root=address vform=pres3sg tense=present person=3 number=singular freq_verb=28
 addressing pos=verb root=address vform=ger freq_verb=28
-addrest pos=verb root=address vform=base tense=present freq_verb=28
+addrest pos=verb root=address vform=past tense=past freq_verb=28
+addrest pos=verb root=address vform=pastpart freq_verb=28
 adds pos=verb root=add vform=pres3sg tense=present person=3 number=singular freq_verb=203
 adduce pos=verb vform=base tense=present
 adduced pos=verb root=adduce vform=past tense=past
@@ -14686,7 +14688,7 @@ begalled pos=verb root=begall vform=pastpart
 begalling pos=verb root=begall vform=ger
 begalls pos=verb root=begall vform=pres3sg tense=present person=3 number=singular
 began pos=verb root=begin vform=past tense=past freq_verb=468
-begat pos=verb root=beget vform=base tense=present freq_verb=2
+begat pos=verb root=beget vform=past tense=past freq_verb=2
 begaze pos=verb vform=base tense=present
 begazed pos=verb root=begaze vform=past tense=past
 begazed pos=verb root=begaze vform=pastpart
@@ -14737,7 +14739,8 @@ begirdled pos=verb root=begirdle vform=pastpart
 begirdles pos=verb root=begirdle vform=pres3sg tense=present person=3 number=singular
 begirdling pos=verb root=begirdle vform=ger
 begirds pos=verb root=begird vform=pres3sg tense=present person=3 number=singular
-begirt pos=verb root=begird vform=base tense=present
+begirt pos=verb root=begird vform=past tense=past
+begirt pos=verb root=begird vform=pastpart
 beglad pos=noun number=singular
 begladded pos=verb vform=base tense=present
 begladding pos=verb vform=base tense=present
@@ -14859,7 +14862,7 @@ behindhand pos=adv
 behinds pos=noun root=behind number=plural freq_noun=1
 behold pos=verb vform=base tense=present freq_verb=7
 beholden pos=adj
-beholden pos=verb root=behold vform=base tense=present freq_verb=7
+beholden pos=verb root=behold vform=pastpart freq_verb=7
 beholder pos=noun number=singular
 beholders pos=noun root=beholder number=plural
 beholding pos=noun number=singular
@@ -15333,7 +15336,7 @@ benefits pos=noun root=benefit number=plural freq_noun=32
 benefits pos=verb root=benefit vform=pres3sg tense=present person=3 number=singular freq_verb=22
 benefitted pos=verb root=benefit vform=past tense=past freq_verb=22
 benefitting pos=verb root=benefit vform=ger freq_verb=22
-benempt pos=verb root=bename vform=base tense=present
+benempt pos=verb root=bename vform=pastpart
 benempted pos=verb root=benempt vform=past tense=past
 benempted pos=verb root=benempt vform=pastpart
 benes pos=noun root=ben number=plural
@@ -15774,7 +15777,7 @@ bestrew pos=verb vform=base tense=present
 bestrewed pos=verb root=bestrew vform=past tense=past
 bestrewed pos=verb root=bestrew vform=pastpart
 bestrewing pos=verb root=bestrew vform=ger
-bestrewn pos=verb root=bestrew vform=base tense=present
+bestrewn pos=verb root=bestrew vform=pastpart
 bestrews pos=verb root=bestrew vform=pres3sg tense=present person=3 number=singular
 bestrid pos=verb root=bestride vform=pastpart
 bestridden pos=verb root=bestride vform=pastpart
@@ -15809,7 +15812,7 @@ beta pos=noun number=singular freq_noun=1
 betaine pos=noun number=singular
 betaines pos=noun root=betaine number=plural
 betake pos=verb vform=base tense=present
-betaken pos=verb root=betake vform=base tense=present
+betaken pos=verb root=betake vform=pastpart
 betakes pos=verb root=betake vform=pres3sg tense=present person=3 number=singular
 betaking pos=verb root=betake vform=ger
 betas pos=noun root=beta number=plural freq_noun=1
@@ -15843,7 +15846,8 @@ bethorned pos=verb root=bethorn vform=past tense=past
 bethorned pos=verb root=bethorn vform=pastpart
 bethorning pos=verb root=bethorn vform=ger
 bethorns pos=verb root=bethorn vform=pres3sg tense=present person=3 number=singular
-bethought pos=verb root=bethink vform=base tense=present freq_verb=4
+bethought pos=verb root=bethink vform=past tense=past freq_verb=4
+bethought pos=verb root=bethink vform=pastpart freq_verb=4
 beths pos=noun root=beth number=plural
 bethump pos=verb vform=base tense=present
 bethumped pos=verb root=bethump vform=past tense=past
@@ -15868,7 +15872,7 @@ beton pos=noun number=singular
 betonies pos=noun root=betony number=plural
 betons pos=noun root=beton number=plural
 betony pos=noun number=singular
-betook pos=verb root=betake vform=base tense=present
+betook pos=verb root=betake vform=past tense=past
 betray pos=verb vform=base tense=present freq_verb=15
 betrayal pos=noun number=singular freq_noun=2
 betrayals pos=noun root=betrayal number=plural freq_noun=2
@@ -22657,8 +22661,8 @@ busload pos=noun number=singular
 busloads pos=noun root=busload number=plural
 busman pos=noun number=singular
 busmen pos=noun root=busman number=plural
-buss pos=noun root=bus number=plural freq_noun=2
-buss pos=verb root=bus vform=base tense=present
+buss pos=noun number=singular freq_noun=2
+buss pos=verb vform=base tense=present
 bussed pos=verb root=buss vform=past tense=past
 bussed pos=verb root=buss vform=pastpart
 busses pos=noun root=bus number=plural freq_noun=2
@@ -22948,7 +22952,7 @@ bypasses pos=noun root=bypass number=plural freq_noun=1
 bypasses pos=verb root=bypass vform=pres3sg tense=present person=3 number=singular freq_verb=4
 bypassing pos=verb root=bypass vform=ger freq_verb=4
 bypast pos=adj
-bypast pos=verb root=bypass vform=base tense=present freq_verb=4
+bypast pos=verb root=bypass vform=pastpart freq_verb=4
 bypath pos=noun number=singular
 bypaths pos=noun root=bypath number=plural
 byplay pos=noun number=singular
@@ -24437,8 +24441,8 @@ canvases pos=noun root=canvas number=plural freq_noun=12
 canvases pos=verb root=canvas vform=pres3sg tense=present person=3 number=singular
 canvasing pos=verb root=canvas vform=ger
 canvaslike pos=adj
-canvass pos=noun root=canvas number=plural freq_noun=12
-canvass pos=verb root=canvas vform=base tense=present freq_verb=4
+canvass pos=noun number=singular freq_noun=12
+canvass pos=verb vform=base tense=present freq_verb=4
 canvassed pos=verb root=canvass vform=past tense=past freq_verb=4
 canvassed pos=verb root=canvass vform=pastpart freq_verb=4
 canvasser pos=noun number=singular
@@ -25106,8 +25110,8 @@ carer pos=noun number=singular
 carers pos=noun root=carer number=plural
 cares pos=noun root=care number=plural freq_noun=17
 cares pos=verb root=care vform=pres3sg tense=present person=3 number=singular freq_verb=85
-caress pos=noun root=cares number=plural freq_noun=2
-caress pos=verb root=cares vform=base tense=present freq_verb=5
+caress pos=noun number=singular freq_noun=2
+caress pos=verb vform=base tense=present freq_verb=5
 caressed pos=verb root=caress vform=past tense=past freq_verb=5
 caressed pos=verb root=caress vform=pastpart freq_verb=5
 caresser pos=noun number=singular
@@ -26206,7 +26210,7 @@ cattiness pos=noun number=singular
 cattinesses pos=noun root=cattiness number=plural
 catting pos=verb root=cat vform=ger
 cattish pos=adj
-cattle pos=noun number=singular freq_noun=25
+cattle pos=noun number=plural freq_noun=25
 cattleman pos=noun number=singular freq_noun=2
 cattlemen pos=noun root=cattleman number=plural freq_noun=2
 cattleya pos=noun number=singular
@@ -30172,7 +30176,8 @@ clacking pos=verb root=clack vform=ger
 clacks pos=noun root=clack number=plural
 clacks pos=verb root=clack vform=pres3sg tense=present person=3 number=singular
 clad pos=adj freq_adj=4
-clad pos=verb root=clothe vform=base tense=present freq_verb=6
+clad pos=verb root=clothe vform=past tense=past freq_verb=6
+clad pos=verb root=clothe vform=pastpart freq_verb=6
 cladding pos=noun number=singular
 claddings pos=noun root=cladding number=plural
 clade pos=noun number=singular
@@ -30718,7 +30723,8 @@ cleping pos=verb root=clepe vform=ger
 clepsydra pos=noun number=singular
 clepsydrae pos=noun root=clepsydra number=plural
 clepsydras pos=noun root=clepsydra number=plural
-clept pos=verb root=clepe vform=base tense=present
+clept pos=verb root=clepe vform=past tense=past
+clept pos=verb root=clepe vform=pastpart
 clerestories pos=noun root=clerestory number=plural
 clerestory pos=noun number=singular
 clergies pos=noun root=clergy number=plural freq_noun=2
@@ -41206,7 +41212,8 @@ cursorinesses pos=noun root=cursoriness number=plural
 cursors pos=noun root=cursor number=plural
 cursory pos=adj freq_adj=1
 curst pos=adj
-curst pos=verb root=curse vform=base tense=present freq_verb=29
+curst pos=verb root=curse vform=past tense=past freq_verb=29
+curst pos=verb root=curse vform=pastpart freq_verb=29
 curt pos=adj
 curtail pos=verb vform=base tense=present freq_verb=5
 curtailed pos=verb root=curtail vform=past tense=past freq_verb=5
@@ -51856,7 +51863,7 @@ dosimetric pos=adj
 dosimetries pos=noun root=dosimetry number=plural
 dosimetry pos=noun number=singular
 dosing pos=verb root=dose vform=ger freq_verb=1
-doss pos=verb root=dos vform=base tense=present
+doss pos=verb vform=base tense=present
 dossal pos=noun number=singular
 dossals pos=noun root=dossal number=plural
 dossed pos=verb root=doss vform=past tense=past
@@ -51994,7 +52001,8 @@ doughnut pos=noun number=singular
 doughnutlike pos=adj
 doughnuts pos=noun root=doughnut number=plural
 doughs pos=noun root=dough number=plural freq_noun=4
-dought pos=verb root=dow vform=base tense=present
+dought pos=verb root=dow vform=past tense=past
+dought pos=verb root=dow vform=pastpart
 doughtier pos=adj
 doughtiest pos=adj
 doughtily pos=adv
@@ -67296,7 +67304,7 @@ ford pos=verb vform=base tense=present
 fordable pos=adj
 forded pos=verb root=ford vform=past tense=past
 forded pos=verb root=ford vform=pastpart
-fordid pos=verb root=fordo vform=base tense=present
+fordid pos=verb root=fordo vform=past tense=past
 fording pos=noun number=singular
 fording pos=verb root=ford vform=ger
 fordless pos=adj
@@ -67383,11 +67391,11 @@ foredates pos=verb root=foredate vform=pres3sg tense=present person=3 number=sin
 foredating pos=verb root=foredate vform=ger
 foredeck pos=noun number=singular
 foredecks pos=noun root=foredeck number=plural
-foredid pos=verb root=foredo vform=base tense=present
+foredid pos=verb root=foredo vform=past tense=past
 foredo pos=verb vform=base tense=present
 foredoes pos=verb root=foredo vform=pres3sg tense=present person=3 number=singular
 foredoing pos=verb root=foredo vform=ger
-foredone pos=verb root=foredo vform=base tense=present
+foredone pos=verb root=foredo vform=pastpart
 foredoom pos=verb vform=base tense=present
 foredoomed pos=verb root=foredoom vform=past tense=past
 foredoomed pos=verb root=foredoom vform=pastpart
@@ -67460,12 +67468,12 @@ forejudged pos=verb root=forejudge vform=past tense=past
 forejudged pos=verb root=forejudge vform=pastpart
 forejudges pos=verb root=forejudge vform=pres3sg tense=present person=3 number=singular
 forejudging pos=verb root=forejudge vform=ger
-foreknew pos=verb root=foreknow vform=base tense=present freq_verb=1
+foreknew pos=verb root=foreknow vform=past tense=past freq_verb=1
 foreknow pos=verb vform=base tense=present freq_verb=1
 foreknowing pos=verb root=foreknow vform=ger freq_verb=1
 foreknowledge pos=noun number=singular freq_noun=1
 foreknowledges pos=noun root=foreknowledge number=plural freq_noun=1
-foreknown pos=verb root=foreknow vform=base tense=present freq_verb=1
+foreknown pos=verb root=foreknow vform=pastpart freq_verb=1
 foreknows pos=verb root=foreknow vform=pres3sg tense=present person=3 number=singular freq_verb=1
 foreladies pos=noun root=forelady number=plural
 forelady pos=noun number=singular
@@ -67573,7 +67581,7 @@ foreshow pos=verb vform=base tense=present
 foreshowed pos=verb root=foreshow vform=past tense=past
 foreshowed pos=verb root=foreshow vform=pastpart
 foreshowing pos=verb root=foreshow vform=ger
-foreshown pos=verb root=foreshow vform=base tense=present
+foreshown pos=verb root=foreshow vform=pastpart
 foreshows pos=verb root=foreshow vform=pres3sg tense=present person=3 number=singular
 foreside pos=noun number=singular
 foresides pos=noun root=foreside number=plural
@@ -70593,7 +70601,7 @@ gams pos=noun root=gam number=plural
 gamut pos=noun number=singular freq_noun=2
 gamuts pos=noun root=gamut number=plural freq_noun=2
 gamy pos=adj
-gan pos=verb root=gin vform=base tense=present
+gan pos=verb root=gin vform=past tense=past
 ganache pos=noun number=singular
 ganaches pos=noun root=ganache number=plural
 gander pos=noun number=singular
@@ -71443,7 +71451,8 @@ gels pos=verb root=gel vform=pres3sg tense=present person=3 number=singular
 gelsemia pos=noun root=gelsemium number=plural
 gelsemium pos=noun number=singular
 gelt pos=noun number=singular
-gelt pos=verb root=geld vform=base tense=present
+gelt pos=verb root=geld vform=past tense=past
+gelt pos=verb root=geld vform=pastpart
 gelts pos=noun root=gelt number=plural
 gem pos=noun number=singular freq_noun=1
 gem pos=verb vform=base tense=present
@@ -72332,7 +72341,8 @@ gillyflowers pos=noun root=gillyflower number=plural
 gillying pos=verb vform=base tense=present
 gilt pos=adj freq_adj=2
 gilt pos=noun number=singular
-gilt pos=verb root=gild vform=base tense=present freq_verb=1
+gilt pos=verb root=gild vform=past tense=past freq_verb=1
+gilt pos=verb root=gild vform=pastpart freq_verb=1
 gilthead pos=noun number=singular
 giltheads pos=noun root=gilthead number=plural
 gilts pos=noun root=gilt number=plural
@@ -73421,7 +73431,7 @@ gnawer pos=noun number=singular
 gnawers pos=noun root=gnawer number=plural
 gnawing pos=verb root=gnaw vform=ger freq_verb=3
 gnawings pos=noun number=singular
-gnawn pos=verb root=gnaw vform=base tense=present freq_verb=3
+gnawn pos=verb root=gnaw vform=pastpart freq_verb=3
 gnaws pos=verb root=gnaw vform=pres3sg tense=present person=3 number=singular freq_verb=3
 gneiss pos=noun number=singular
 gneisses pos=noun root=gneiss number=plural
@@ -74686,7 +74696,7 @@ gravels pos=noun root=gravel number=plural freq_noun=3
 gravels pos=verb root=gravel vform=pres3sg tense=present person=3 number=singular
 gravely pos=adv freq_adv=4
 graven pos=adj
-graven pos=verb root=grave vform=base tense=present
+graven pos=verb root=grave vform=pastpart
 graveness pos=noun number=singular
 gravenesses pos=noun root=graveness number=plural
 graver pos=adj
@@ -75196,7 +75206,8 @@ grips pos=noun root=grip number=plural freq_noun=9
 grips pos=verb root=grip vform=pres3sg tense=present person=3 number=singular freq_verb=15
 gripsack pos=noun number=singular
 gripsacks pos=noun root=gripsack number=plural
-gript pos=verb root=grip vform=base tense=present freq_verb=15
+gript pos=verb root=grip vform=past tense=past freq_verb=15
+gript pos=verb root=grip vform=pastpart freq_verb=15
 gripy pos=adj
 grisaille pos=noun number=singular
 grisailles pos=noun root=grisaille number=plural
@@ -86871,7 +86882,8 @@ indwellers pos=noun root=indweller number=plural
 indwelling pos=adj
 indwelling pos=verb root=indwell vform=ger
 indwells pos=verb root=indwell vform=pres3sg tense=present person=3 number=singular
-indwelt pos=verb root=indwell vform=base tense=present
+indwelt pos=verb root=indwell vform=past tense=past
+indwelt pos=verb root=indwell vform=pastpart
 inearth pos=verb vform=base tense=present
 inearthed pos=verb root=inearth vform=past tense=past
 inearthed pos=verb root=inearth vform=pastpart
@@ -90626,8 +90638,8 @@ inwind pos=noun number=singular
 inwinding pos=verb vform=base tense=present
 inwinds pos=noun root=inwind number=plural
 inwound pos=verb vform=base tense=present
-inwove pos=verb root=inweave vform=base tense=present
-inwoven pos=verb root=inweave vform=base tense=present
+inwove pos=verb root=inweave vform=past tense=past
+inwoven pos=verb root=inweave vform=pastpart
 inwrap pos=noun number=singular
 inwrapped pos=verb vform=base tense=present
 inwrapping pos=verb vform=base tense=present
@@ -95427,7 +95439,7 @@ laid pos=verb root=lay vform=past tense=past freq_verb=45
 laid pos=verb root=lay vform=pastpart freq_verb=45
 laigh pos=noun number=singular
 laighs pos=noun root=laigh number=plural
-lain pos=verb root=lie vform=base tense=present freq_verb=192
+lain pos=verb root=lie vform=pastpart freq_verb=192
 lair pos=noun number=singular freq_noun=1
 laird pos=noun number=singular
 lairdly pos=adv
@@ -107437,9 +107449,9 @@ misgauged pos=verb root=misgauge vform=past tense=past freq_verb=1
 misgauged pos=verb root=misgauge vform=pastpart freq_verb=1
 misgauges pos=verb root=misgauge vform=pres3sg tense=present person=3 number=singular freq_verb=1
 misgauging pos=verb root=misgauge vform=ger freq_verb=1
-misgave pos=verb root=misgive vform=base tense=present
+misgave pos=verb root=misgive vform=past tense=past
 misgive pos=verb vform=base tense=present
-misgiven pos=verb root=misgive vform=base tense=present
+misgiven pos=verb root=misgive vform=pastpart
 misgives pos=verb root=misgive vform=pres3sg tense=present person=3 number=singular
 misgiving pos=noun number=singular freq_noun=4
 misgiving pos=verb root=misgive vform=ger
@@ -108839,7 +108851,7 @@ molt pos=verb vform=base tense=present
 molted pos=verb root=molt vform=past tense=past
 molted pos=verb root=molt vform=pastpart
 molten pos=adj freq_adj=3
-molten pos=verb root=melt vform=base tense=present freq_verb=8
+molten pos=verb root=melt vform=pastpart freq_verb=8
 moltenly pos=adv
 molter pos=noun number=singular
 molters pos=noun root=molter number=plural
@@ -120132,7 +120144,7 @@ outdrags pos=noun root=outdrag number=plural
 outdrank pos=verb vform=base tense=present
 outdraw pos=verb vform=base tense=present freq_verb=1
 outdrawing pos=verb root=outdraw vform=ger freq_verb=1
-outdrawn pos=verb root=outdraw vform=base tense=present freq_verb=1
+outdrawn pos=verb root=outdraw vform=pastpart freq_verb=1
 outdraws pos=verb root=outdraw vform=pres3sg tense=present person=3 number=singular freq_verb=1
 outdream pos=verb vform=base tense=present
 outdreamed pos=verb root=outdream vform=past tense=past
@@ -120145,7 +120157,7 @@ outdressed pos=verb root=outdress vform=past tense=past
 outdressed pos=verb root=outdress vform=pastpart
 outdresses pos=verb root=outdress vform=pres3sg tense=present person=3 number=singular
 outdressing pos=verb root=outdress vform=ger
-outdrew pos=verb root=outdraw vform=base tense=present freq_verb=1
+outdrew pos=verb root=outdraw vform=past tense=past freq_verb=1
 outdrink pos=noun number=singular
 outdrinking pos=noun number=singular
 outdrinking pos=verb vform=base tense=present
@@ -120301,7 +120313,8 @@ outfooted pos=verb root=outfoot vform=past tense=past
 outfooted pos=verb root=outfoot vform=pastpart
 outfooting pos=verb root=outfoot vform=ger
 outfoots pos=verb root=outfoot vform=pres3sg tense=present person=3 number=singular
-outfought pos=verb root=outfight vform=base tense=present freq_verb=1
+outfought pos=verb root=outfight vform=past tense=past freq_verb=1
+outfought pos=verb root=outfight vform=pastpart freq_verb=1
 outfound pos=adj
 outfound pos=noun number=singular
 outfound pos=verb vform=base tense=present
@@ -120871,7 +120884,7 @@ outreproduced pos=verb root=outreproduce vform=past tense=past
 outreproduced pos=verb root=outreproduce vform=pastpart
 outreproduces pos=verb root=outreproduce vform=pres3sg tense=present person=3 number=singular
 outreproducing pos=verb root=outreproduce vform=ger
-outridden pos=verb root=outride vform=base tense=present
+outridden pos=verb root=outride vform=pastpart
 outride pos=verb vform=base tense=present
 outrider pos=noun number=singular
 outriders pos=noun root=outrider number=plural
@@ -120906,7 +120919,7 @@ outrocked pos=verb root=outrock vform=past tense=past
 outrocked pos=verb root=outrock vform=pastpart
 outrocking pos=verb root=outrock vform=ger
 outrocks pos=verb root=outrock vform=pres3sg tense=present person=3 number=singular
-outrode pos=verb root=outride vform=base tense=present
+outrode pos=verb root=outride vform=past tense=past
 outroll pos=verb vform=base tense=present
 outrolled pos=verb root=outroll vform=past tense=past
 outrolled pos=verb root=outroll vform=pastpart
@@ -121102,7 +121115,8 @@ outsoared pos=verb root=outsoar vform=past tense=past
 outsoared pos=verb root=outsoar vform=pastpart
 outsoaring pos=verb root=outsoar vform=ger
 outsoars pos=verb root=outsoar vform=pres3sg tense=present person=3 number=singular
-outsold pos=verb root=outsell vform=base tense=present
+outsold pos=verb root=outsell vform=past tense=past
+outsold pos=verb root=outsell vform=pastpart
 outsole pos=noun number=singular
 outsoles pos=noun root=outsole number=plural
 outsourcing pos=noun number=singular
@@ -121645,7 +121659,7 @@ overbetted pos=verb vform=base tense=present
 overbetting pos=verb vform=base tense=present
 overbid pos=noun number=singular
 overbid pos=verb vform=base tense=present
-overbidden pos=verb root=overbid vform=base tense=present
+overbidden pos=verb root=overbid vform=pastpart
 overbidding pos=verb root=overbid vform=ger
 overbids pos=noun root=overbid number=plural
 overbids pos=verb root=overbid vform=pres3sg tense=present person=3 number=singular
@@ -122291,7 +122305,7 @@ overfished pos=verb vform=base tense=present
 overfishes pos=noun number=singular
 overfishing pos=noun number=singular
 overfishing pos=verb vform=base tense=present
-overflew pos=verb root=overfly vform=base tense=present
+overflew pos=verb root=overfly vform=past tense=past
 overflies pos=verb root=overfly vform=pres3sg tense=present person=3 number=singular
 overflight pos=noun number=singular
 overflights pos=noun root=overflight number=plural
@@ -122302,7 +122316,7 @@ overflowed pos=verb root=overflow vform=pastpart freq_verb=2
 overflowing pos=adj
 overflowing pos=noun number=singular
 overflowing pos=verb root=overflow vform=ger freq_verb=2
-overflown pos=verb root=overflow vform=base tense=present freq_verb=2
+overflown pos=verb root=overfly vform=pastpart freq_verb=2
 overflows pos=noun root=overflow number=plural freq_noun=1
 overflows pos=verb root=overflow vform=pres3sg tense=present person=3 number=singular freq_verb=2
 overfly pos=verb vform=base tense=present
@@ -123160,7 +123174,7 @@ oversewed pos=verb root=oversew vform=past tense=past
 oversewed pos=verb root=oversew vform=pastpart
 oversewing pos=verb root=oversew vform=ger
 oversewn pos=adj
-oversewn pos=verb root=oversew vform=base tense=present
+oversewn pos=verb root=oversew vform=pastpart
 oversews pos=verb root=oversew vform=pres3sg tense=present person=3 number=singular
 oversexed pos=adj
 overshadow pos=verb vform=base tense=present freq_verb=1
@@ -123261,7 +123275,8 @@ overspender pos=noun number=singular
 overspenders pos=noun root=overspender number=plural
 overspending pos=verb root=overspend vform=ger
 overspends pos=verb root=overspend vform=pres3sg tense=present person=3 number=singular
-overspent pos=verb root=overspend vform=base tense=present
+overspent pos=verb root=overspend vform=past tense=past
+overspent pos=verb root=overspend vform=pastpart
 overspill pos=noun number=singular
 overspills pos=noun root=overspill number=plural
 overspin pos=noun number=singular
@@ -127518,7 +127533,8 @@ pensters pos=noun root=penster number=plural
 penstock pos=noun number=singular
 penstocks pos=noun root=penstock number=plural
 pent pos=adj
-pent pos=verb root=pen vform=base tense=present freq_verb=3
+pent pos=verb root=pen vform=past tense=past freq_verb=3
+pent pos=verb root=pen vform=pastpart freq_verb=3
 pentachlorophenol pos=noun number=singular
 pentachlorophenols pos=noun root=pentachlorophenol number=plural
 pentacle pos=noun number=singular
@@ -127625,7 +127641,7 @@ peonism pos=noun number=singular
 peonisms pos=noun root=peonism number=plural
 peons pos=noun root=peon number=plural
 peony pos=noun number=singular freq_noun=2
-people pos=noun number=singular freq_noun=289
+people pos=noun number=plural freq_noun=289
 people pos=verb vform=base tense=present freq_verb=1
 peopled pos=adj freq_adj=1
 peopled pos=verb root=people vform=past tense=past freq_verb=1
@@ -132921,7 +132937,7 @@ poleward pos=adj
 poleward pos=adv
 poleyn pos=noun number=singular
 poleyns pos=noun root=poleyn number=plural
-police pos=noun number=singular freq_noun=34
+police pos=noun number=plural freq_noun=34
 police pos=verb vform=base tense=present freq_verb=4
 policed pos=verb root=police vform=past tense=past freq_verb=4
 policed pos=verb root=police vform=pastpart freq_verb=4
@@ -138927,7 +138943,7 @@ proved pos=adj freq_adj=1
 proved pos=verb root=prove vform=past tense=past freq_verb=113
 proved pos=verb root=prove vform=pastpart freq_verb=113
 proven pos=adj
-proven pos=verb root=prove vform=base tense=present freq_verb=113
+proven pos=verb root=prove vform=pastpart freq_verb=113
 provenance pos=noun number=singular freq_noun=1
 provenances pos=noun root=provenance number=plural freq_noun=1
 provender pos=noun number=singular
@@ -146268,7 +146284,8 @@ refry pos=noun number=singular
 refrying pos=noun number=singular
 refrying pos=verb vform=base tense=present
 refs pos=noun root=ref number=plural
-reft pos=verb root=reave vform=base tense=present
+reft pos=verb root=reave vform=past tense=past
+reft pos=verb root=reave vform=pastpart
 refuel pos=verb vform=base tense=present freq_verb=3
 refueled pos=verb root=refuel vform=past tense=past freq_verb=3
 refueled pos=verb root=refuel vform=pastpart freq_verb=3
@@ -146741,7 +146758,8 @@ rehashes pos=noun root=rehash number=plural
 rehashes pos=verb root=rehash vform=pres3sg tense=present person=3 number=singular freq_verb=1
 rehashing pos=verb root=rehash vform=ger freq_verb=1
 rehear pos=verb vform=base tense=present
-reheard pos=verb root=rehear vform=base tense=present
+reheard pos=verb root=rehear vform=past tense=past
+reheard pos=verb root=rehear vform=pastpart
 rehearing pos=noun number=singular freq_noun=1
 rehearing pos=verb root=rehear vform=ger
 rehearings pos=noun root=rehearing number=plural freq_noun=1
@@ -149563,7 +149581,7 @@ resewed pos=verb root=resew vform=past tense=past
 resewed pos=verb root=resew vform=pastpart
 resewing pos=verb root=resew vform=ger
 resewn pos=adj
-resewn pos=verb root=resew vform=base tense=present
+resewn pos=verb root=resew vform=pastpart
 resews pos=verb root=resew vform=pres3sg tense=present person=3 number=singular
 resh pos=noun number=singular
 reshape pos=verb vform=base tense=present freq_verb=1
@@ -152439,7 +152457,7 @@ rivals pos=verb root=rival vform=pres3sg tense=present person=3 number=singular 
 rive pos=verb vform=base tense=present freq_verb=1
 rived pos=verb root=rive vform=past tense=past freq_verb=1
 rived pos=verb root=rive vform=pastpart freq_verb=1
-riven pos=verb root=rive vform=base tense=present freq_verb=1
+riven pos=verb root=rive vform=pastpart freq_verb=1
 river pos=noun number=singular freq_noun=55
 riverbank pos=noun number=singular freq_noun=2
 riverbanks pos=noun root=riverbank number=plural freq_noun=2
@@ -153432,7 +153450,9 @@ routinizing pos=verb root=routinize vform=ger
 routs pos=noun root=rout number=plural
 routs pos=verb root=rout vform=pres3sg tense=present person=3 number=singular freq_verb=1
 roux pos=noun number=singular
-rove pos=verb root=reeve vform=base tense=present freq_verb=2
+rove pos=verb vform=base tense=present freq_verb=2
+rove pos=verb root=reeve vform=past tense=past freq_verb=2
+rove pos=verb root=reeve vform=pastpart freq_verb=2
 roved pos=verb root=rove vform=past tense=past freq_verb=2
 roved pos=verb root=rove vform=pastpart freq_verb=2
 roven pos=adj
@@ -160202,7 +160222,7 @@ shaved pos=verb root=shave vform=pastpart freq_verb=9
 shaveling pos=noun number=singular
 shavelings pos=noun root=shaveling number=plural
 shaven pos=adj freq_adj=1
-shaven pos=verb root=shave vform=base tense=present freq_verb=9
+shaven pos=verb root=shave vform=pastpart freq_verb=9
 shaver pos=noun number=singular
 shavers pos=noun root=shaver number=plural
 shaves pos=noun root=shave number=plural
@@ -160522,7 +160542,7 @@ shewed pos=verb root=shew vform=pastpart
 shewer pos=noun number=singular
 shewers pos=noun root=shewer number=plural
 shewing pos=verb root=shew vform=ger
-shewn pos=verb root=shew vform=base tense=present
+shewn pos=verb root=shew vform=pastpart
 shews pos=verb root=shew vform=pres3sg tense=present person=3 number=singular
 shh pos=int
 shiatsu pos=noun number=singular
@@ -161891,11 +161911,11 @@ sightlinesses pos=noun root=sightliness number=plural
 sightly pos=adj
 sights pos=noun root=sight number=plural freq_noun=42
 sights pos=verb root=sight vform=pres3sg tense=present person=3 number=singular freq_verb=4
-sightsaw pos=verb root=sightsee vform=base tense=present
+sightsaw pos=verb root=sightsee vform=past tense=past
 sightsee pos=verb vform=base tense=present
 sightseeing pos=noun number=singular freq_noun=2
 sightseeing pos=verb root=sightsee vform=ger
-sightseen pos=verb root=sightsee vform=base tense=present
+sightseen pos=verb root=sightsee vform=pastpart
 sightseer pos=noun number=singular
 sightseers pos=noun root=sightseer number=plural
 sightsees pos=verb root=sightsee vform=pres3sg tense=present person=3 number=singular
@@ -163653,7 +163673,7 @@ slicks pos=verb root=slick vform=pres3sg tense=present person=3 number=singular
 slid pos=verb root=slide vform=past tense=past freq_verb=35
 slid pos=verb root=slide vform=pastpart freq_verb=35
 slidable pos=adj
-slidden pos=verb root=slide vform=base tense=present freq_verb=35
+slidden pos=verb root=slide vform=pastpart freq_verb=35
 slide pos=noun number=singular freq_noun=6
 slide pos=verb vform=base tense=present freq_verb=35
 slider pos=noun number=singular
@@ -164380,7 +164400,7 @@ smirks pos=verb root=smirk vform=pres3sg tense=present person=3 number=singular 
 smirky pos=adj
 smirky pos=adv
 smirky pos=verb vform=base tense=present
-smit pos=verb root=smite vform=base tense=present freq_verb=2
+smit pos=verb root=smite vform=pastpart freq_verb=2
 smite pos=verb vform=base tense=present freq_verb=2
 smiter pos=noun number=singular
 smiters pos=noun root=smiter number=plural
@@ -165169,7 +165189,8 @@ snubness pos=noun number=singular
 snubnesses pos=noun root=snubness number=plural
 snubs pos=noun root=snub number=plural
 snubs pos=verb root=snub vform=pres3sg tense=present person=3 number=singular freq_verb=4
-snuck pos=verb root=sneak vform=base tense=present freq_verb=3
+snuck pos=verb root=sneak vform=past tense=past freq_verb=3
+snuck pos=verb root=sneak vform=pastpart freq_verb=3
 snuff pos=adj
 snuff pos=noun number=singular
 snuff pos=verb vform=base tense=present
@@ -167341,7 +167362,8 @@ spellbinding pos=verb root=spellbind vform=ger
 spellbindingly pos=adv
 spellbinds pos=verb root=spellbind vform=pres3sg tense=present person=3 number=singular
 spellbound pos=adj freq_adj=3
-spellbound pos=verb root=spellbind vform=base tense=present
+spellbound pos=verb root=spellbind vform=past tense=past
+spellbound pos=verb root=spellbind vform=pastpart
 spelled pos=verb root=spell vform=past tense=past freq_verb=5
 spelled pos=verb root=spell vform=pastpart freq_verb=5
 speller pos=noun number=singular
@@ -168370,7 +168392,8 @@ spotlighted pos=verb root=spotlight vform=pastpart freq_verb=1
 spotlighting pos=verb root=spotlight vform=ger freq_verb=1
 spotlights pos=noun root=spotlight number=plural freq_noun=1
 spotlights pos=verb root=spotlight vform=pres3sg tense=present person=3 number=singular freq_verb=1
-spotlit pos=verb root=spotlight vform=base tense=present freq_verb=1
+spotlit pos=verb root=spotlight vform=past tense=past freq_verb=1
+spotlit pos=verb root=spotlight vform=pastpart freq_verb=1
 spots pos=noun root=spot number=plural freq_noun=34
 spots pos=verb root=spot vform=pres3sg tense=present person=3 number=singular freq_verb=18
 spottable pos=adj
@@ -168964,7 +168987,7 @@ squigglier pos=adj
 squiggliest pos=adj
 squiggling pos=verb vform=base tense=present
 squiggly pos=adj
-squilgee pos=verb root=squeegee vform=base tense=present
+squilgee pos=verb vform=base tense=present
 squilgeed pos=verb root=squilgee vform=past tense=past
 squilgeed pos=verb root=squilgee vform=pastpart
 squilgeeing pos=verb root=squilgee vform=ger
@@ -171846,7 +171869,7 @@ strow pos=verb vform=base tense=present
 strowed pos=verb root=strow vform=past tense=past
 strowed pos=verb root=strow vform=pastpart
 strowing pos=verb root=strow vform=ger
-strown pos=verb root=strow vform=base tense=present
+strown pos=verb root=strow vform=pastpart
 strows pos=verb root=strow vform=pres3sg tense=present person=3 number=singular
 stroy pos=verb vform=base tense=present
 stroyed pos=verb root=stroy vform=past tense=past
@@ -174155,7 +174178,7 @@ sunhats pos=noun root=sunhat number=plural
 sunk pos=adj
 sunk pos=verb root=sink vform=pastpart freq_verb=29
 sunken pos=adj freq_adj=2
-sunken pos=verb root=sink vform=base tense=present freq_verb=29
+sunken pos=verb root=sink vform=pastpart freq_verb=29
 sunket pos=noun number=singular
 sunkets pos=noun root=sunket number=plural
 sunlamp pos=noun number=singular
@@ -180774,7 +180797,7 @@ thrips pos=noun root=thrip number=plural
 thrive pos=verb vform=base tense=present freq_verb=4
 thrived pos=verb root=thrive vform=past tense=past freq_verb=4
 thrived pos=verb root=thrive vform=pastpart freq_verb=4
-thriven pos=verb root=thrive vform=base tense=present freq_verb=4
+thriven pos=verb root=thrive vform=pastpart freq_verb=4
 thriver pos=noun number=singular
 thrivers pos=noun root=thriver number=plural
 thrives pos=verb root=thrive vform=pres3sg tense=present person=3 number=singular freq_verb=4
@@ -183760,7 +183783,8 @@ transfixes pos=verb root=transfix vform=pres3sg tense=present person=3 number=si
 transfixing pos=verb root=transfix vform=ger freq_verb=1
 transfixion pos=noun number=singular
 transfixions pos=noun root=transfixion number=plural
-transfixt pos=verb root=transfix vform=base tense=present freq_verb=1
+transfixt pos=verb root=transfix vform=past tense=past freq_verb=1
+transfixt pos=verb root=transfix vform=pastpart freq_verb=1
 transform pos=verb vform=base tense=present freq_verb=27
 transformable pos=adj
 transformation pos=noun number=singular freq_noun=3
@@ -183799,7 +183823,7 @@ transgressions pos=noun root=transgression number=plural freq_noun=1
 transgressive pos=adj
 transgressor pos=noun number=singular
 transgressors pos=noun root=transgressor number=plural
-tranship pos=verb root=transship vform=base tense=present
+tranship pos=verb vform=base tense=present
 transhipped pos=verb root=tranship vform=past tense=past
 transhipped pos=verb root=tranship vform=pastpart
 transhipping pos=verb root=tranship vform=ger
@@ -186871,8 +186895,8 @@ typewriting pos=noun number=singular freq_noun=1
 typewriting pos=verb root=typewrite vform=ger
 typewritings pos=noun root=typewriting number=plural freq_noun=1
 typewritten pos=adj
-typewritten pos=verb root=typewrite vform=base tense=present
-typewrote pos=verb root=typewrite vform=base tense=present
+typewritten pos=verb root=typewrite vform=pastpart
+typewrote pos=verb root=typewrite vform=past tense=past
 typey pos=adj
 typhlosole pos=noun number=singular
 typhlosoles pos=noun root=typhlosole number=plural
@@ -188165,7 +188189,8 @@ uncivil pos=adj
 uncivilized pos=adj
 uncivilly pos=adv
 unclad pos=adj
-unclad pos=verb root=unclothe vform=base tense=present
+unclad pos=verb root=unclothe vform=past tense=past
+unclad pos=verb root=unclothe vform=pastpart
 unclaimed pos=adj freq_adj=1
 unclamp pos=verb vform=base tense=present
 unclamped pos=verb root=unclamp vform=past tense=past
@@ -188790,7 +188815,8 @@ undergirded pos=verb root=undergird vform=past tense=past
 undergirded pos=verb root=undergird vform=pastpart
 undergirding pos=verb root=undergird vform=ger
 undergirds pos=verb root=undergird vform=pres3sg tense=present person=3 number=singular
-undergirt pos=verb root=undergird vform=base tense=present
+undergirt pos=verb root=undergird vform=past tense=past
+undergirt pos=verb root=undergird vform=pastpart
 underglaze pos=noun number=singular
 underglazes pos=noun root=underglaze number=plural
 undergo pos=verb vform=base tense=present
@@ -188828,7 +188854,8 @@ underinvestments pos=noun root=underinvestment number=plural
 underjaw pos=noun number=singular
 underjaws pos=noun root=underjaw number=plural
 underlaid pos=adj
-underlaid pos=verb root=underlay vform=base tense=present
+underlaid pos=verb root=underlay vform=past tense=past
+underlaid pos=verb root=underlay vform=pastpart
 underlain pos=verb root=underlie vform=pastpart freq_verb=8
 underlap pos=noun number=singular
 underlapped pos=verb vform=base tense=present
@@ -189625,9 +189652,9 @@ unfrocked pos=verb root=unfrock vform=past tense=past
 unfrocked pos=verb root=unfrock vform=pastpart
 unfrocking pos=verb root=unfrock vform=ger
 unfrocks pos=verb root=unfrock vform=pres3sg tense=present person=3 number=singular
-unfroze pos=verb root=unfreeze vform=base tense=present
+unfroze pos=verb root=unfreeze vform=past tense=past
 unfrozen pos=adj freq_adj=2
-unfrozen pos=verb root=unfreeze vform=base tense=present
+unfrozen pos=verb root=unfreeze vform=pastpart
 unfruitful pos=adj
 unfruitfully pos=adv
 unfruitfulness pos=noun number=singular
@@ -190397,7 +190424,8 @@ unlucky pos=adj freq_adj=1
 unlyrical pos=adj
 unmacho pos=adj
 unmade pos=adj
-unmade pos=verb root=unmake vform=base tense=present
+unmade pos=verb root=unmake vform=past tense=past
+unmade pos=verb root=unmake vform=pastpart
 unmagnified pos=adj
 unmagnified pos=verb vform=base tense=present
 unmake pos=verb vform=base tense=present
@@ -191102,7 +191130,8 @@ unrounded pos=verb root=unround vform=past tense=past
 unrounded pos=verb root=unround vform=pastpart
 unrounding pos=verb root=unround vform=ger
 unrounds pos=verb root=unround vform=pres3sg tense=present person=3 number=singular
-unrove pos=verb root=unreeve vform=base tense=present
+unrove pos=verb root=unreeve vform=past tense=past
+unrove pos=verb root=unreeve vform=pastpart
 unroven pos=verb vform=base tense=present
 unruffled pos=adj
 unruled pos=adj
@@ -191544,7 +191573,8 @@ unstringing pos=verb root=unstring vform=ger
 unstrings pos=verb root=unstring vform=pres3sg tense=present person=3 number=singular
 unstructured pos=adj freq_adj=12
 unstrung pos=adj freq_adj=1
-unstrung pos=verb root=unstring vform=base tense=present
+unstrung pos=verb root=unstring vform=past tense=past
+unstrung pos=verb root=unstring vform=pastpart
 unstuck pos=adj
 unstudied pos=adj
 unstuffy pos=adj
@@ -191642,7 +191672,8 @@ untapped pos=adj
 untarnished pos=adj
 untasted pos=adj
 untaught pos=adj
-untaught pos=verb root=unteach vform=base tense=present freq_verb=1
+untaught pos=verb root=unteach vform=past tense=past freq_verb=1
+untaught pos=verb root=unteach vform=pastpart freq_verb=1
 untaxed pos=adj
 unteach pos=verb vform=base tense=present freq_verb=1
 unteachable pos=adj
@@ -192235,7 +192266,8 @@ upholsteries pos=noun root=upholstery number=plural
 upholstering pos=verb root=upholster vform=ger freq_verb=1
 upholsters pos=verb root=upholster vform=pres3sg tense=present person=3 number=singular freq_verb=1
 upholstery pos=noun number=singular
-uphove pos=verb root=upheave vform=base tense=present
+uphove pos=verb root=upheave vform=past tense=past
+uphove pos=verb root=upheave vform=pastpart
 uphroe pos=noun number=singular
 uphroes pos=noun root=uphroe number=plural
 upkeep pos=noun number=singular freq_noun=2
@@ -192362,7 +192394,7 @@ uprightnesses pos=noun root=uprightness number=plural
 uprights pos=noun root=upright number=plural
 uprise pos=noun number=singular
 uprise pos=verb vform=base tense=present
-uprisen pos=verb root=uprise vform=base tense=present
+uprisen pos=verb root=uprise vform=pastpart
 upriser pos=noun number=singular
 uprisers pos=noun root=upriser number=plural
 uprises pos=noun root=uprise number=plural
@@ -192387,7 +192419,7 @@ uprooter pos=noun number=singular
 uprooters pos=noun root=uprooter number=plural
 uprooting pos=verb root=uproot vform=ger freq_verb=1
 uproots pos=verb root=uproot vform=pres3sg tense=present person=3 number=singular freq_verb=1
-uprose pos=verb root=uprise vform=base tense=present
+uprose pos=verb root=uprise vform=past tense=past
 uprouse pos=verb vform=base tense=present
 uproused pos=verb root=uprouse vform=past tense=past
 uproused pos=verb root=uprouse vform=pastpart
@@ -192521,7 +192553,7 @@ upswinging pos=noun number=singular
 upswinging pos=verb vform=base tense=present
 upswings pos=noun root=upswing number=plural
 upswollen pos=adj
-upswollen pos=verb root=upswell vform=base tense=present
+upswollen pos=verb root=upswell vform=pastpart
 upswung pos=verb vform=base tense=present
 uptake pos=noun number=singular freq_noun=5
 uptakes pos=noun root=uptake number=plural freq_noun=5
@@ -198316,7 +198348,7 @@ whipsaw pos=verb vform=base tense=present
 whipsawed pos=verb root=whipsaw vform=past tense=past
 whipsawed pos=verb root=whipsaw vform=pastpart
 whipsawing pos=verb root=whipsaw vform=ger
-whipsawn pos=verb root=whipsaw vform=base tense=present
+whipsawn pos=verb root=whipsaw vform=pastpart
 whipsaws pos=noun root=whipsaw number=plural
 whipsaws pos=verb root=whipsaw vform=pres3sg tense=present person=3 number=singular
 whipstitch pos=noun number=singular
@@ -199401,7 +199433,7 @@ wispish pos=adj
 wisplike pos=adj
 wisps pos=noun root=wisp number=plural freq_noun=1
 wispy pos=adj
-wiss pos=verb root=wis vform=base tense=present
+wiss pos=verb vform=base tense=present
 wissed pos=verb root=wiss vform=past tense=past
 wissed pos=verb root=wiss vform=pastpart
 wisses pos=verb root=wiss vform=pres3sg tense=present person=3 number=singular
@@ -200225,7 +200257,6 @@ wounding pos=verb root=wound vform=ger freq_verb=5
 woundless pos=adj
 wounds pos=noun root=wound number=plural freq_noun=24
 wounds pos=verb root=wound vform=pres3sg tense=present person=3 number=singular freq_verb=5
-wove pos=verb root=weave vform=base tense=present freq_verb=6
 wove pos=verb root=weave vform=past tense=past freq_verb=6
 woven pos=adj freq_adj=1
 woven pos=verb root=weave vform=pastpart freq_verb=6
@@ -200488,7 +200519,8 @@ wrote pos=verb root=write vform=past tense=past freq_verb=286
 wroth pos=adj
 wrothful pos=adj
 wrought pos=adj
-wrought pos=verb root=work vform=base tense=present freq_verb=228
+wrought pos=verb root=work vform=past tense=past freq_verb=228
+wrought pos=verb root=work vform=pastpart freq_verb=228
 wrung pos=verb root=wring vform=past tense=past freq_verb=2
 wrung pos=verb root=wring vform=pastpart freq_verb=2
 wry pos=adj freq_adj=1
@@ -200892,7 +200924,7 @@ yay pos=noun number=singular
 yays pos=noun root=yay number=plural
 ycleped pos=verb root=clepe vform=past tense=past
 ycleped pos=verb root=clepe vform=pastpart
-yclept pos=verb root=clepe vform=base tense=present
+yclept pos=verb root=clepe vform=pastpart
 ye pos=det
 ye pos=pro
 yea pos=adv
