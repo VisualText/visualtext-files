@@ -738,7 +738,8 @@ dictionary
   abos:
     m01: pos=noun root=abo number=plural freq_noun=2
   abought:
-    m01: pos=verb root=aby vform=base tense=present
+    m01: pos=verb root=aby vform=past tense=past
+    m02: pos=verb root=aby vform=pastpart
   aboulia:
     m01: pos=noun number=singular
   aboulias:
@@ -1342,7 +1343,7 @@ dictionary
   aby:
     m01: pos=verb vform=base tense=present
   abye:
-    m01: pos=verb root=aby vform=base tense=present
+    m01: pos=verb vform=base tense=present
   abyes:
     m01: pos=verb root=abye vform=pres3sg tense=present person=3 number=singular
   abying:
@@ -3454,7 +3455,8 @@ dictionary
   addressing:
     m01: pos=verb root=address vform=ger freq_verb=28
   addrest:
-    m01: pos=verb root=address vform=base tense=present freq_verb=28
+    m01: pos=verb root=address vform=past tense=past freq_verb=28
+    m02: pos=verb root=address vform=pastpart freq_verb=28
   adds:
     m01: pos=verb root=add vform=pres3sg tense=present person=3 number=singular freq_verb=203
   adduce:
@@ -27648,7 +27650,7 @@ dictionary
   began:
     m01: pos=verb root=begin vform=past tense=past freq_verb=468
   begat:
-    m01: pos=verb root=beget vform=base tense=present freq_verb=2
+    m01: pos=verb root=beget vform=past tense=past freq_verb=2
   begaze:
     m01: pos=verb vform=base tense=present
   begazed:
@@ -27740,7 +27742,8 @@ dictionary
   begirds:
     m01: pos=verb root=begird vform=pres3sg tense=present person=3 number=singular
   begirt:
-    m01: pos=verb root=begird vform=base tense=present
+    m01: pos=verb root=begird vform=past tense=past
+    m02: pos=verb root=begird vform=pastpart
   beglad:
     m01: pos=noun number=singular
   begladded:
@@ -27958,7 +27961,7 @@ dictionary
     m01: pos=verb vform=base tense=present freq_verb=7
   beholden:
     m01: pos=adj
-    m02: pos=verb root=behold vform=base tense=present freq_verb=7
+    m02: pos=verb root=behold vform=pastpart freq_verb=7
   beholder:
     m01: pos=noun number=singular
   beholders:
@@ -28806,7 +28809,7 @@ dictionary
   benefitting:
     m01: pos=verb root=benefit vform=ger freq_verb=22
   benempt:
-    m01: pos=verb root=bename vform=base tense=present
+    m01: pos=verb root=bename vform=pastpart
   benempted:
     m01: pos=verb root=benempt vform=past tense=past
     m02: pos=verb root=benempt vform=pastpart
@@ -29614,7 +29617,7 @@ dictionary
   bestrewing:
     m01: pos=verb root=bestrew vform=ger
   bestrewn:
-    m01: pos=verb root=bestrew vform=base tense=present
+    m01: pos=verb root=bestrew vform=pastpart
   bestrews:
     m01: pos=verb root=bestrew vform=pres3sg tense=present person=3 number=singular
   bestrid:
@@ -29678,7 +29681,7 @@ dictionary
   betake:
     m01: pos=verb vform=base tense=present
   betaken:
-    m01: pos=verb root=betake vform=base tense=present
+    m01: pos=verb root=betake vform=pastpart
   betakes:
     m01: pos=verb root=betake vform=pres3sg tense=present person=3 number=singular
   betaking:
@@ -29743,7 +29746,8 @@ dictionary
   bethorns:
     m01: pos=verb root=bethorn vform=pres3sg tense=present person=3 number=singular
   bethought:
-    m01: pos=verb root=bethink vform=base tense=present freq_verb=4
+    m01: pos=verb root=bethink vform=past tense=past freq_verb=4
+    m02: pos=verb root=bethink vform=pastpart freq_verb=4
   beths:
     m01: pos=noun root=beth number=plural
   bethump:
@@ -29790,7 +29794,7 @@ dictionary
   betony:
     m01: pos=noun number=singular
   betook:
-    m01: pos=verb root=betake vform=base tense=present
+    m01: pos=verb root=betake vform=past tense=past
   betray:
     m01: pos=verb vform=base tense=present freq_verb=15
   betrayal:
@@ -42221,8 +42225,8 @@ dictionary
   busmen:
     m01: pos=noun root=busman number=plural
   buss:
-    m01: pos=noun root=bus number=plural freq_noun=2
-    m02: pos=verb root=bus vform=base tense=present
+    m01: pos=noun number=singular freq_noun=2
+    m02: pos=verb vform=base tense=present
   bussed:
     m01: pos=verb root=buss vform=past tense=past
     m02: pos=verb root=buss vform=pastpart
@@ -42741,7 +42745,7 @@ dictionary
     m01: pos=verb root=bypass vform=ger freq_verb=4
   bypast:
     m01: pos=adj
-    m02: pos=verb root=bypass vform=base tense=present freq_verb=4
+    m02: pos=verb root=bypass vform=pastpart freq_verb=4
   bypath:
     m01: pos=noun number=singular
   bypaths:
@@ -45538,8 +45542,8 @@ dictionary
   canvaslike:
     m01: pos=adj
   canvass:
-    m01: pos=noun root=canvas number=plural freq_noun=12
-    m02: pos=verb root=canvas vform=base tense=present freq_verb=4
+    m01: pos=noun number=singular freq_noun=12
+    m02: pos=verb vform=base tense=present freq_verb=4
   canvassed:
     m01: pos=verb root=canvass vform=past tense=past freq_verb=4
     m02: pos=verb root=canvass vform=pastpart freq_verb=4
@@ -46799,8 +46803,8 @@ dictionary
     m01: pos=noun root=care number=plural freq_noun=17
     m02: pos=verb root=care vform=pres3sg tense=present person=3 number=singular freq_verb=85
   caress:
-    m01: pos=noun root=cares number=plural freq_noun=2
-    m02: pos=verb root=cares vform=base tense=present freq_verb=5
+    m01: pos=noun number=singular freq_noun=2
+    m02: pos=verb vform=base tense=present freq_verb=5
   caressed:
     m01: pos=verb root=caress vform=past tense=past freq_verb=5
     m02: pos=verb root=caress vform=pastpart freq_verb=5
@@ -56284,7 +56288,8 @@ dictionary
     m02: pos=verb root=clack vform=pres3sg tense=present person=3 number=singular
   clad:
     m01: pos=adj freq_adj=4
-    m02: pos=verb root=clothe vform=base tense=present freq_verb=6
+    m02: pos=verb root=clothe vform=past tense=past freq_verb=6
+    m03: pos=verb root=clothe vform=pastpart freq_verb=6
   cladding:
     m01: pos=noun number=singular
   claddings:
@@ -57264,7 +57269,8 @@ dictionary
   clepsydras:
     m01: pos=noun root=clepsydra number=plural
   clept:
-    m01: pos=verb root=clepe vform=base tense=present
+    m01: pos=verb root=clepe vform=past tense=past
+    m02: pos=verb root=clepe vform=pastpart
   clerestories:
     m01: pos=noun root=clerestory number=plural
   clerestory:
@@ -76664,7 +76670,8 @@ dictionary
     m01: pos=adj freq_adj=1
   curst:
     m01: pos=adj
-    m02: pos=verb root=curse vform=base tense=present freq_verb=29
+    m02: pos=verb root=curse vform=past tense=past freq_verb=29
+    m03: pos=verb root=curse vform=pastpart freq_verb=29
   curt:
     m01: pos=adj
   curtail:
@@ -96421,7 +96428,7 @@ dictionary
   dosing:
     m01: pos=verb root=dose vform=ger freq_verb=1
   doss:
-    m01: pos=verb root=dos vform=base tense=present
+    m01: pos=verb vform=base tense=present
   dossal:
     m01: pos=noun number=singular
   dossals:
@@ -96676,7 +96683,8 @@ dictionary
   doughs:
     m01: pos=noun root=dough number=plural freq_noun=4
   dought:
-    m01: pos=verb root=dow vform=base tense=present
+    m01: pos=verb root=dow vform=past tense=past
+    m02: pos=verb root=dow vform=pastpart
   doughtier:
     m01: pos=adj
   doughtiest:
@@ -125235,7 +125243,7 @@ dictionary
     m01: pos=verb root=ford vform=past tense=past
     m02: pos=verb root=ford vform=pastpart
   fordid:
-    m01: pos=verb root=fordo vform=base tense=present
+    m01: pos=verb root=fordo vform=past tense=past
   fording:
     m01: pos=noun number=singular
     m02: pos=verb root=ford vform=ger
@@ -125388,7 +125396,7 @@ dictionary
   foredecks:
     m01: pos=noun root=foredeck number=plural
   foredid:
-    m01: pos=verb root=foredo vform=base tense=present
+    m01: pos=verb root=foredo vform=past tense=past
   foredo:
     m01: pos=verb vform=base tense=present
   foredoes:
@@ -125396,7 +125404,7 @@ dictionary
   foredoing:
     m01: pos=verb root=foredo vform=ger
   foredone:
-    m01: pos=verb root=foredo vform=base tense=present
+    m01: pos=verb root=foredo vform=pastpart
   foredoom:
     m01: pos=verb vform=base tense=present
   foredoomed:
@@ -125530,7 +125538,7 @@ dictionary
   forejudging:
     m01: pos=verb root=forejudge vform=ger
   foreknew:
-    m01: pos=verb root=foreknow vform=base tense=present freq_verb=1
+    m01: pos=verb root=foreknow vform=past tense=past freq_verb=1
   foreknow:
     m01: pos=verb vform=base tense=present freq_verb=1
   foreknowing:
@@ -125540,7 +125548,7 @@ dictionary
   foreknowledges:
     m01: pos=noun root=foreknowledge number=plural freq_noun=1
   foreknown:
-    m01: pos=verb root=foreknow vform=base tense=present freq_verb=1
+    m01: pos=verb root=foreknow vform=pastpart freq_verb=1
   foreknows:
     m01: pos=verb root=foreknow vform=pres3sg tense=present person=3 number=singular freq_verb=1
   foreladies:
@@ -125746,7 +125754,7 @@ dictionary
   foreshowing:
     m01: pos=verb root=foreshow vform=ger
   foreshown:
-    m01: pos=verb root=foreshow vform=base tense=present
+    m01: pos=verb root=foreshow vform=pastpart
   foreshows:
     m01: pos=verb root=foreshow vform=pres3sg tense=present person=3 number=singular
   foreside:
@@ -131340,7 +131348,7 @@ dictionary
   gamy:
     m01: pos=adj
   gan:
-    m01: pos=verb root=gin vform=base tense=present
+    m01: pos=verb root=gin vform=past tense=past
   ganache:
     m01: pos=noun number=singular
   ganaches:
@@ -132912,7 +132920,8 @@ dictionary
     m01: pos=noun number=singular
   gelt:
     m01: pos=noun number=singular
-    m02: pos=verb root=geld vform=base tense=present
+    m02: pos=verb root=geld vform=past tense=past
+    m03: pos=verb root=geld vform=pastpart
   gelts:
     m01: pos=noun root=gelt number=plural
   gem:
@@ -134610,7 +134619,8 @@ dictionary
   gilt:
     m01: pos=adj freq_adj=2
     m02: pos=noun number=singular
-    m03: pos=verb root=gild vform=base tense=present freq_verb=1
+    m03: pos=verb root=gild vform=past tense=past freq_verb=1
+    m04: pos=verb root=gild vform=pastpart freq_verb=1
   gilthead:
     m01: pos=noun number=singular
   giltheads:
@@ -136646,7 +136656,7 @@ dictionary
   gnawings:
     m01: pos=noun number=singular
   gnawn:
-    m01: pos=verb root=gnaw vform=base tense=present freq_verb=3
+    m01: pos=verb root=gnaw vform=pastpart freq_verb=3
   gnaws:
     m01: pos=verb root=gnaw vform=pres3sg tense=present person=3 number=singular freq_verb=3
   gneiss:
@@ -139030,7 +139040,7 @@ dictionary
     m01: pos=adv freq_adv=4
   graven:
     m01: pos=adj
-    m02: pos=verb root=grave vform=base tense=present
+    m02: pos=verb root=grave vform=pastpart
   graveness:
     m01: pos=noun number=singular
   gravenesses:
@@ -139980,7 +139990,8 @@ dictionary
   gripsacks:
     m01: pos=noun root=gripsack number=plural
   gript:
-    m01: pos=verb root=grip vform=base tense=present freq_verb=15
+    m01: pos=verb root=grip vform=past tense=past freq_verb=15
+    m02: pos=verb root=grip vform=pastpart freq_verb=15
   gripy:
     m01: pos=adj
   grisaille:
@@ -161985,7 +161996,8 @@ dictionary
   indwells:
     m01: pos=verb root=indwell vform=pres3sg tense=present person=3 number=singular
   indwelt:
-    m01: pos=verb root=indwell vform=base tense=present
+    m01: pos=verb root=indwell vform=past tense=past
+    m02: pos=verb root=indwell vform=pastpart
   inearth:
     m01: pos=verb vform=base tense=present
   inearthed:
@@ -169021,9 +169033,9 @@ dictionary
   inwound:
     m01: pos=verb vform=base tense=present
   inwove:
-    m01: pos=verb root=inweave vform=base tense=present
+    m01: pos=verb root=inweave vform=past tense=past
   inwoven:
-    m01: pos=verb root=inweave vform=base tense=present
+    m01: pos=verb root=inweave vform=pastpart
   inwrap:
     m01: pos=noun number=singular
   inwrapped:
@@ -178082,7 +178094,7 @@ dictionary
   laighs:
     m01: pos=noun root=laigh number=plural
   lain:
-    m01: pos=verb root=lie vform=base tense=present freq_verb=192
+    m01: pos=verb root=lie vform=pastpart freq_verb=192
   lair:
     m01: pos=noun number=singular freq_noun=1
   laird:
@@ -200709,11 +200721,11 @@ dictionary
   misgauging:
     m01: pos=verb root=misgauge vform=ger freq_verb=1
   misgave:
-    m01: pos=verb root=misgive vform=base tense=present
+    m01: pos=verb root=misgive vform=past tense=past
   misgive:
     m01: pos=verb vform=base tense=present
   misgiven:
-    m01: pos=verb root=misgive vform=base tense=present
+    m01: pos=verb root=misgive vform=pastpart
   misgives:
     m01: pos=verb root=misgive vform=pres3sg tense=present person=3 number=singular
   misgiving:
@@ -203239,7 +203251,7 @@ dictionary
     m02: pos=verb root=molt vform=pastpart
   molten:
     m01: pos=adj freq_adj=3
-    m02: pos=verb root=melt vform=base tense=present freq_verb=8
+    m02: pos=verb root=melt vform=pastpart freq_verb=8
   moltenly:
     m01: pos=adv
   molter:
@@ -224578,7 +224590,7 @@ dictionary
   outdrawing:
     m01: pos=verb root=outdraw vform=ger freq_verb=1
   outdrawn:
-    m01: pos=verb root=outdraw vform=base tense=present freq_verb=1
+    m01: pos=verb root=outdraw vform=pastpart freq_verb=1
   outdraws:
     m01: pos=verb root=outdraw vform=pres3sg tense=present person=3 number=singular freq_verb=1
   outdream:
@@ -224602,7 +224614,7 @@ dictionary
   outdressing:
     m01: pos=verb root=outdress vform=ger
   outdrew:
-    m01: pos=verb root=outdraw vform=base tense=present freq_verb=1
+    m01: pos=verb root=outdraw vform=past tense=past freq_verb=1
   outdrink:
     m01: pos=noun number=singular
   outdrinking:
@@ -224873,7 +224885,8 @@ dictionary
   outfoots:
     m01: pos=verb root=outfoot vform=pres3sg tense=present person=3 number=singular
   outfought:
-    m01: pos=verb root=outfight vform=base tense=present freq_verb=1
+    m01: pos=verb root=outfight vform=past tense=past freq_verb=1
+    m02: pos=verb root=outfight vform=pastpart freq_verb=1
   outfound:
     m01: pos=adj
     m02: pos=noun number=singular
@@ -225875,7 +225888,7 @@ dictionary
   outreproducing:
     m01: pos=verb root=outreproduce vform=ger
   outridden:
-    m01: pos=verb root=outride vform=base tense=present
+    m01: pos=verb root=outride vform=pastpart
   outride:
     m01: pos=verb vform=base tense=present
   outrider:
@@ -225938,7 +225951,7 @@ dictionary
   outrocks:
     m01: pos=verb root=outrock vform=pres3sg tense=present person=3 number=singular
   outrode:
-    m01: pos=verb root=outride vform=base tense=present
+    m01: pos=verb root=outride vform=past tense=past
   outroll:
     m01: pos=verb vform=base tense=present
   outrolled:
@@ -226274,7 +226287,8 @@ dictionary
   outsoars:
     m01: pos=verb root=outsoar vform=pres3sg tense=present person=3 number=singular
   outsold:
-    m01: pos=verb root=outsell vform=base tense=present
+    m01: pos=verb root=outsell vform=past tense=past
+    m02: pos=verb root=outsell vform=pastpart
   outsole:
     m01: pos=noun number=singular
   outsoles:
@@ -227248,7 +227262,7 @@ dictionary
     m01: pos=noun number=singular
     m02: pos=verb vform=base tense=present
   overbidden:
-    m01: pos=verb root=overbid vform=base tense=present
+    m01: pos=verb root=overbid vform=pastpart
   overbidding:
     m01: pos=verb root=overbid vform=ger
   overbids:
@@ -228400,7 +228414,7 @@ dictionary
     m01: pos=noun number=singular
     m02: pos=verb vform=base tense=present
   overflew:
-    m01: pos=verb root=overfly vform=base tense=present
+    m01: pos=verb root=overfly vform=past tense=past
   overflies:
     m01: pos=verb root=overfly vform=pres3sg tense=present person=3 number=singular
   overflight:
@@ -228418,7 +228432,7 @@ dictionary
     m02: pos=noun number=singular
     m03: pos=verb root=overflow vform=ger freq_verb=2
   overflown:
-    m01: pos=verb root=overflow vform=base tense=present freq_verb=2
+    m01: pos=verb root=overfly vform=pastpart freq_verb=2
   overflows:
     m01: pos=noun root=overflow number=plural freq_noun=1
     m02: pos=verb root=overflow vform=pres3sg tense=present person=3 number=singular freq_verb=2
@@ -229930,7 +229944,7 @@ dictionary
     m01: pos=verb root=oversew vform=ger
   oversewn:
     m01: pos=adj
-    m02: pos=verb root=oversew vform=base tense=present
+    m02: pos=verb root=oversew vform=pastpart
   oversews:
     m01: pos=verb root=oversew vform=pres3sg tense=present person=3 number=singular
   oversexed:
@@ -230112,7 +230126,8 @@ dictionary
   overspends:
     m01: pos=verb root=overspend vform=pres3sg tense=present person=3 number=singular
   overspent:
-    m01: pos=verb root=overspend vform=base tense=present
+    m01: pos=verb root=overspend vform=past tense=past
+    m02: pos=verb root=overspend vform=pastpart
   overspill:
     m01: pos=noun number=singular
   overspills:
@@ -238070,7 +238085,8 @@ dictionary
     m01: pos=noun root=penstock number=plural
   pent:
     m01: pos=adj
-    m02: pos=verb root=pen vform=base tense=present freq_verb=3
+    m02: pos=verb root=pen vform=past tense=past freq_verb=3
+    m03: pos=verb root=pen vform=pastpart freq_verb=3
   pentachlorophenol:
     m01: pos=noun number=singular
   pentachlorophenols:
@@ -259403,7 +259419,7 @@ dictionary
     m03: pos=verb root=prove vform=pastpart freq_verb=113
   proven:
     m01: pos=adj
-    m02: pos=verb root=prove vform=base tense=present freq_verb=113
+    m02: pos=verb root=prove vform=pastpart freq_verb=113
   provenance:
     m01: pos=noun number=singular freq_noun=1
   provenances:
@@ -272947,7 +272963,8 @@ dictionary
   refs:
     m01: pos=noun root=ref number=plural
   reft:
-    m01: pos=verb root=reave vform=base tense=present
+    m01: pos=verb root=reave vform=past tense=past
+    m02: pos=verb root=reave vform=pastpart
   refuel:
     m01: pos=verb vform=base tense=present freq_verb=3
   refueled:
@@ -273796,7 +273813,8 @@ dictionary
   rehear:
     m01: pos=verb vform=base tense=present
   reheard:
-    m01: pos=verb root=rehear vform=base tense=present
+    m01: pos=verb root=rehear vform=past tense=past
+    m02: pos=verb root=rehear vform=pastpart
   rehearing:
     m01: pos=noun number=singular freq_noun=1
     m02: pos=verb root=rehear vform=ger
@@ -278883,7 +278901,7 @@ dictionary
     m01: pos=verb root=resew vform=ger
   resewn:
     m01: pos=adj
-    m02: pos=verb root=resew vform=base tense=present
+    m02: pos=verb root=resew vform=pastpart
   resews:
     m01: pos=verb root=resew vform=pres3sg tense=present person=3 number=singular
   resh:
@@ -284103,7 +284121,7 @@ dictionary
     m01: pos=verb root=rive vform=past tense=past freq_verb=1
     m02: pos=verb root=rive vform=pastpart freq_verb=1
   riven:
-    m01: pos=verb root=rive vform=base tense=present freq_verb=1
+    m01: pos=verb root=rive vform=pastpart freq_verb=1
   river:
     m01: pos=noun number=singular freq_noun=55
   riverbank:
@@ -285942,7 +285960,9 @@ dictionary
   roux:
     m01: pos=noun number=singular
   rove:
-    m01: pos=verb root=reeve vform=base tense=present freq_verb=2
+    m01: pos=verb vform=base tense=present freq_verb=2
+    m02: pos=verb root=reeve vform=past tense=past freq_verb=2
+    m03: pos=verb root=reeve vform=pastpart freq_verb=2
   roved:
     m01: pos=verb root=rove vform=past tense=past freq_verb=2
     m02: pos=verb root=rove vform=pastpart freq_verb=2
@@ -298552,7 +298572,7 @@ dictionary
     m01: pos=noun root=shaveling number=plural
   shaven:
     m01: pos=adj freq_adj=1
-    m02: pos=verb root=shave vform=base tense=present freq_verb=9
+    m02: pos=verb root=shave vform=pastpart freq_verb=9
   shaver:
     m01: pos=noun number=singular
   shavers:
@@ -299144,7 +299164,7 @@ dictionary
   shewing:
     m01: pos=verb root=shew vform=ger
   shewn:
-    m01: pos=verb root=shew vform=base tense=present
+    m01: pos=verb root=shew vform=pastpart
   shews:
     m01: pos=verb root=shew vform=pres3sg tense=present person=3 number=singular
   shh:
@@ -301605,14 +301625,14 @@ dictionary
     m01: pos=noun root=sight number=plural freq_noun=42
     m02: pos=verb root=sight vform=pres3sg tense=present person=3 number=singular freq_verb=4
   sightsaw:
-    m01: pos=verb root=sightsee vform=base tense=present
+    m01: pos=verb root=sightsee vform=past tense=past
   sightsee:
     m01: pos=verb vform=base tense=present
   sightseeing:
     m01: pos=noun number=singular freq_noun=2
     m02: pos=verb root=sightsee vform=ger
   sightseen:
-    m01: pos=verb root=sightsee vform=base tense=present
+    m01: pos=verb root=sightsee vform=pastpart
   sightseer:
     m01: pos=noun number=singular
   sightseers:
@@ -304806,7 +304826,7 @@ dictionary
   slidable:
     m01: pos=adj
   slidden:
-    m01: pos=verb root=slide vform=base tense=present freq_verb=35
+    m01: pos=verb root=slide vform=pastpart freq_verb=35
   slide:
     m01: pos=noun number=singular freq_noun=6
     m02: pos=verb vform=base tense=present freq_verb=35
@@ -306100,7 +306120,7 @@ dictionary
     m02: pos=adv
     m03: pos=verb vform=base tense=present
   smit:
-    m01: pos=verb root=smite vform=base tense=present freq_verb=2
+    m01: pos=verb root=smite vform=pastpart freq_verb=2
   smite:
     m01: pos=verb vform=base tense=present freq_verb=2
   smiter:
@@ -307514,7 +307534,8 @@ dictionary
     m01: pos=noun root=snub number=plural
     m02: pos=verb root=snub vform=pres3sg tense=present person=3 number=singular freq_verb=4
   snuck:
-    m01: pos=verb root=sneak vform=base tense=present freq_verb=3
+    m01: pos=verb root=sneak vform=past tense=past freq_verb=3
+    m02: pos=verb root=sneak vform=pastpart freq_verb=3
   snuff:
     m01: pos=adj
     m02: pos=noun number=singular
@@ -311520,7 +311541,8 @@ dictionary
     m01: pos=verb root=spellbind vform=pres3sg tense=present person=3 number=singular
   spellbound:
     m01: pos=adj freq_adj=3
-    m02: pos=verb root=spellbind vform=base tense=present
+    m02: pos=verb root=spellbind vform=past tense=past
+    m03: pos=verb root=spellbind vform=pastpart
   spelled:
     m01: pos=verb root=spell vform=past tense=past freq_verb=5
     m02: pos=verb root=spell vform=pastpart freq_verb=5
@@ -313426,7 +313448,8 @@ dictionary
     m01: pos=noun root=spotlight number=plural freq_noun=1
     m02: pos=verb root=spotlight vform=pres3sg tense=present person=3 number=singular freq_verb=1
   spotlit:
-    m01: pos=verb root=spotlight vform=base tense=present freq_verb=1
+    m01: pos=verb root=spotlight vform=past tense=past freq_verb=1
+    m02: pos=verb root=spotlight vform=pastpart freq_verb=1
   spots:
     m01: pos=noun root=spot number=plural freq_noun=34
     m02: pos=verb root=spot vform=pres3sg tense=present person=3 number=singular freq_verb=18
@@ -314474,7 +314497,7 @@ dictionary
   squiggly:
     m01: pos=adj
   squilgee:
-    m01: pos=verb root=squeegee vform=base tense=present
+    m01: pos=verb vform=base tense=present
   squilgeed:
     m01: pos=verb root=squilgee vform=past tense=past
     m02: pos=verb root=squilgee vform=pastpart
@@ -319740,7 +319763,7 @@ dictionary
   strowing:
     m01: pos=verb root=strow vform=ger
   strown:
-    m01: pos=verb root=strow vform=base tense=present
+    m01: pos=verb root=strow vform=pastpart
   strows:
     m01: pos=verb root=strow vform=pres3sg tense=present person=3 number=singular
   stroy:
@@ -324042,7 +324065,7 @@ dictionary
     m02: pos=verb root=sink vform=pastpart freq_verb=29
   sunken:
     m01: pos=adj freq_adj=2
-    m02: pos=verb root=sink vform=base tense=present freq_verb=29
+    m02: pos=verb root=sink vform=pastpart freq_verb=29
   sunket:
     m01: pos=noun number=singular
   sunkets:
@@ -336435,7 +336458,7 @@ dictionary
     m01: pos=verb root=thrive vform=past tense=past freq_verb=4
     m02: pos=verb root=thrive vform=pastpart freq_verb=4
   thriven:
-    m01: pos=verb root=thrive vform=base tense=present freq_verb=4
+    m01: pos=verb root=thrive vform=pastpart freq_verb=4
   thriver:
     m01: pos=noun number=singular
   thrivers:
@@ -341959,7 +341982,8 @@ dictionary
   transfixions:
     m01: pos=noun root=transfixion number=plural
   transfixt:
-    m01: pos=verb root=transfix vform=base tense=present freq_verb=1
+    m01: pos=verb root=transfix vform=past tense=past freq_verb=1
+    m02: pos=verb root=transfix vform=pastpart freq_verb=1
   transform:
     m01: pos=verb vform=base tense=present freq_verb=27
   transformable:
@@ -342032,7 +342056,7 @@ dictionary
   transgressors:
     m01: pos=noun root=transgressor number=plural
   tranship:
-    m01: pos=verb root=transship vform=base tense=present
+    m01: pos=verb vform=base tense=present
   transhipped:
     m01: pos=verb root=tranship vform=past tense=past
     m02: pos=verb root=tranship vform=pastpart
@@ -347749,9 +347773,9 @@ dictionary
     m01: pos=noun root=typewriting number=plural freq_noun=1
   typewritten:
     m01: pos=adj
-    m02: pos=verb root=typewrite vform=base tense=present
+    m02: pos=verb root=typewrite vform=pastpart
   typewrote:
-    m01: pos=verb root=typewrite vform=base tense=present
+    m01: pos=verb root=typewrite vform=past tense=past
   typey:
     m01: pos=adj
   typhlosole:
@@ -350161,7 +350185,8 @@ dictionary
     m01: pos=adv
   unclad:
     m01: pos=adj
-    m02: pos=verb root=unclothe vform=base tense=present
+    m02: pos=verb root=unclothe vform=past tense=past
+    m03: pos=verb root=unclothe vform=pastpart
   unclaimed:
     m01: pos=adj freq_adj=1
   unclamp:
@@ -351315,7 +351340,8 @@ dictionary
   undergirds:
     m01: pos=verb root=undergird vform=pres3sg tense=present person=3 number=singular
   undergirt:
-    m01: pos=verb root=undergird vform=base tense=present
+    m01: pos=verb root=undergird vform=past tense=past
+    m02: pos=verb root=undergird vform=pastpart
   underglaze:
     m01: pos=noun number=singular
   underglazes:
@@ -351386,7 +351412,8 @@ dictionary
     m01: pos=noun root=underjaw number=plural
   underlaid:
     m01: pos=adj
-    m02: pos=verb root=underlay vform=base tense=present
+    m02: pos=verb root=underlay vform=past tense=past
+    m03: pos=verb root=underlay vform=pastpart
   underlain:
     m01: pos=verb root=underlie vform=pastpart freq_verb=8
   underlap:
@@ -352872,10 +352899,10 @@ dictionary
   unfrocks:
     m01: pos=verb root=unfrock vform=pres3sg tense=present person=3 number=singular
   unfroze:
-    m01: pos=verb root=unfreeze vform=base tense=present
+    m01: pos=verb root=unfreeze vform=past tense=past
   unfrozen:
     m01: pos=adj freq_adj=2
-    m02: pos=verb root=unfreeze vform=base tense=present
+    m02: pos=verb root=unfreeze vform=pastpart
   unfruitful:
     m01: pos=adj
   unfruitfully:
@@ -354313,7 +354340,8 @@ dictionary
     m01: pos=adj
   unmade:
     m01: pos=adj
-    m02: pos=verb root=unmake vform=base tense=present
+    m02: pos=verb root=unmake vform=past tense=past
+    m03: pos=verb root=unmake vform=pastpart
   unmagnified:
     m01: pos=adj
     m02: pos=verb vform=base tense=present
@@ -355636,7 +355664,8 @@ dictionary
   unrounds:
     m01: pos=verb root=unround vform=pres3sg tense=present person=3 number=singular
   unrove:
-    m01: pos=verb root=unreeve vform=base tense=present
+    m01: pos=verb root=unreeve vform=past tense=past
+    m02: pos=verb root=unreeve vform=pastpart
   unroven:
     m01: pos=verb vform=base tense=present
   unruffled:
@@ -356454,7 +356483,8 @@ dictionary
     m01: pos=adj freq_adj=12
   unstrung:
     m01: pos=adj freq_adj=1
-    m02: pos=verb root=unstring vform=base tense=present
+    m02: pos=verb root=unstring vform=past tense=past
+    m03: pos=verb root=unstring vform=pastpart
   unstuck:
     m01: pos=adj
   unstudied:
@@ -356638,7 +356668,8 @@ dictionary
     m01: pos=adj
   untaught:
     m01: pos=adj
-    m02: pos=verb root=unteach vform=base tense=present freq_verb=1
+    m02: pos=verb root=unteach vform=past tense=past freq_verb=1
+    m03: pos=verb root=unteach vform=pastpart freq_verb=1
   untaxed:
     m01: pos=adj
   unteach:
@@ -357716,7 +357747,8 @@ dictionary
   upholstery:
     m01: pos=noun number=singular
   uphove:
-    m01: pos=verb root=upheave vform=base tense=present
+    m01: pos=verb root=upheave vform=past tense=past
+    m02: pos=verb root=upheave vform=pastpart
   uphroe:
     m01: pos=noun number=singular
   uphroes:
@@ -357940,7 +357972,7 @@ dictionary
     m01: pos=noun number=singular
     m02: pos=verb vform=base tense=present
   uprisen:
-    m01: pos=verb root=uprise vform=base tense=present
+    m01: pos=verb root=uprise vform=pastpart
   upriser:
     m01: pos=noun number=singular
   uprisers:
@@ -357989,7 +358021,7 @@ dictionary
   uproots:
     m01: pos=verb root=uproot vform=pres3sg tense=present person=3 number=singular freq_verb=1
   uprose:
-    m01: pos=verb root=uprise vform=base tense=present
+    m01: pos=verb root=uprise vform=past tense=past
   uprouse:
     m01: pos=verb vform=base tense=present
   uproused:
@@ -358218,7 +358250,7 @@ dictionary
     m01: pos=noun root=upswing number=plural
   upswollen:
     m01: pos=adj
-    m02: pos=verb root=upswell vform=base tense=present
+    m02: pos=verb root=upswell vform=pastpart
   upswung:
     m01: pos=verb vform=base tense=present
   uptake:
@@ -369062,7 +369094,7 @@ dictionary
   whipsawing:
     m01: pos=verb root=whipsaw vform=ger
   whipsawn:
-    m01: pos=verb root=whipsaw vform=base tense=present
+    m01: pos=verb root=whipsaw vform=pastpart
   whipsaws:
     m01: pos=noun root=whipsaw number=plural
     m02: pos=verb root=whipsaw vform=pres3sg tense=present person=3 number=singular
@@ -371056,7 +371088,7 @@ dictionary
   wispy:
     m01: pos=adj
   wiss:
-    m01: pos=verb root=wis vform=base tense=present
+    m01: pos=verb vform=base tense=present
   wissed:
     m01: pos=verb root=wiss vform=past tense=past
     m02: pos=verb root=wiss vform=pastpart
@@ -372594,8 +372626,7 @@ dictionary
     m01: pos=noun root=wound number=plural freq_noun=24
     m02: pos=verb root=wound vform=pres3sg tense=present person=3 number=singular freq_verb=5
   wove:
-    m01: pos=verb root=weave vform=base tense=present freq_verb=6
-    m02: pos=verb root=weave vform=past tense=past freq_verb=6
+    m01: pos=verb root=weave vform=past tense=past freq_verb=6
   woven:
     m01: pos=adj freq_adj=1
     m02: pos=verb root=weave vform=pastpart freq_verb=6
@@ -373056,7 +373087,8 @@ dictionary
     m01: pos=adj
   wrought:
     m01: pos=adj
-    m02: pos=verb root=work vform=base tense=present freq_verb=228
+    m02: pos=verb root=work vform=past tense=past freq_verb=228
+    m03: pos=verb root=work vform=pastpart freq_verb=228
   wrung:
     m01: pos=verb root=wring vform=past tense=past freq_verb=2
     m02: pos=verb root=wring vform=pastpart freq_verb=2
@@ -373821,7 +373853,7 @@ dictionary
     m01: pos=verb root=clepe vform=past tense=past
     m02: pos=verb root=clepe vform=pastpart
   yclept:
-    m01: pos=verb root=clepe vform=base tense=present
+    m01: pos=verb root=clepe vform=pastpart
   ye:
     m01: pos=det
     m02: pos=pro
