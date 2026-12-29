@@ -20,6 +20,8 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
+(5.1.1) **No guesses at names.** An ending with [guess=lower](Morphology_Files.md#guessing) in a morphology file is not tried on an unknown word that has a capital letter. The Portuguese file uses it, so *Fernando* is no longer read as a verb form.
+
 (5.1.0) **Morphology in a `.kbb`.** A [morphology file](Morphology_Files.md), `…-morph.kbb`, lists roots and classes of endings, and works as a [transducer](Transducers.md). It can be written and corrected in VS Code. Files for [Portuguese, Spanish and English](Transducers.md#ready-made-files) come with the VisualText files. `nlp -MORPH` converts `.att` files to this format and back. [inflect](inflect.md) makes a form of a word from its root, such as *went* from *go*, and [inflections](inflections.md) makes all that fit.
 
 (5.0.0) **Finite-state transducers.** Put a [transducer](Transducers.md) (a `.att` file, in the text format foma and HFST write) in an analyzer's `kb/user`, and the tokenizer uses it to analyze every word that the dictionary gives no part of speech. The word gets [readings](readings.md), with its root, part of speech and features. A file named `…-guess.att` guesses at words nothing else knows. [morph](morph.md) analyzes any word from code. An analyzer without a `.att` file runs as before.
