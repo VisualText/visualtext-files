@@ -140,7 +140,7 @@ A guess is often wrong: this one turns any unknown word that ends in *am* into a
 
 ### Remarks on .att files
 
-- Weights put a word's readings in order, lowest first.
+- Weights put a word's readings in order, lowest first. A reading has its weight as the attribute **weight** if it isn't 0 (engine 5.1.2). See [Weights](Morphology_Files.md#weights). Use [fltval](fltval.md) for one that isn't a whole number.
 - Flag diacritics are not supported. Remove them before exporting, with **eliminate flags** in foma or **hfst-eliminate-flags**.
 - A file with a mistake is reported when the analyzer starts, with the line that is wrong, and isn't used at all.
 - To edit one in VS Code, [convert it](Morphology_Files.md#converting-to-and-from-att) to a **-morph.kbb**.

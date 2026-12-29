@@ -28,6 +28,8 @@ The first [reading](reading.md) that has every value in the condition, or 0 if t
 
 The condition is one string of attribute=value pairs, written like a line of a **.dict** file without the word. Put a value that contains blanks in double quotes.
 
+**weight=0** also fits a reading that has no weight (engine 5.1.2). See [Weights](Morphology_Files.md#weights).
+
 **NEW 4.3.0**
 
 ## Example
