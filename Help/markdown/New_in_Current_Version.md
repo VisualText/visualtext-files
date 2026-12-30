@@ -20,6 +20,8 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
+(5.2.0) **Dot notation for variables.** `L.con` is the same as `L("con")`, `N2.pos` the same as `N("pos", 2)`, and `N2` the same as `N(2)`. A name with a space keeps its quotes: `L."from value"`. The older notation works as before, and the two can be mixed. The VS Code extension can convert an analyzer. See [Dot Notation](NLP_PP_Stuff/About_NLP++_Variables.md#dot-notation).
+
 (5.1.7) **More than `while`.** NLP++ has a [for](for.md) loop, and [break](break.md) and [continue](continue.md) for both kinds of loop. They are keywords in code only: a rule still matches the words *for*, *break* and *continue*. A user-defined function with one of these names must be renamed.
 
 (5.1.6) **CHANGED:** arrows, math signs and bullets (`⇒`, `≤`, `●`) are punctuation tokens, not emoji. A rule that matched them with `_xEMOJI` must use [_xPUNCT](_xPUNCT.md). Emoji and Chinese characters are now recognized by Unicode's own data, and a flag such as Scotland's is one token.
