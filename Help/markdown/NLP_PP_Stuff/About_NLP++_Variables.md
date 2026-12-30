@@ -27,7 +27,7 @@ The shorthand notations **N(varname)** and **X(varname)** refer to the last elem
 
 There is no notion of a local variable or pointer, at this time. **S** variables are often used as an idiom for local variables (the difference is that they "hang around" if a new node is suggested by the current rule).
 
-| **Note**: Variable names must be quoted. E.g., N("unknown word", 2) |
+| **Note**: Variable names must be quoted. E.g., N("unknown word", 2). [Dot notation](#dot-notation) needs quotes only around some names: N2.pos, N2."unknown word" |
 | --- |
 
 **WARNING:** **X(varname,num)** does **NOT** refer to the **num**th member of a @NODES list. That list is not a path in the parse tree. We recommend using **X(varname)** with @NODES, to avoid "blindly" traversing down the parse tree. Using X(varname,2), for example, implies that you know what the nodes immediately below the root are. Such a use should be clearly documented.
@@ -38,13 +38,82 @@ To get useful information from the parse tree and other sources when analyzing a
 
 Note the following about using special variables:
 
-1. Special variable names must be quoted. E.g., N("$text", 2).
+1. Special variable names must be quoted, e.g., N("$text", 2), except in [dot notation](#dot-notation), e.g., N2.$text.
 
 1. You should not assign to or create your own "dollar" variables. NLP++ reserves all variable names that start with a dollar sign.
 
 1. The $uppercase, $lowercase, $cap, and $unknown differ from the analogous PRE Actions in that they all traverse down to the "leafiest" node they can find, in order to perform their check. The corresponding PRE Actions only chain down if the [s] flag is present in the associated phrase element(s). Also, the $ variables are not stopped by a [base] attribute in a node.
 
 See[Special NLP++ Variables](Special_Variables.md) for a listing of the special variables.
+
+## Dot Notation
+
+From NLP++ engine 5.2.0, a variable can also be written with a dot. Both notations name the same variable, and a pass file can use both.
+
+| **DOT NOTATION** | **SAME AS** |
+| --- | --- |
+| `L.con` | `L("con")` |
+| `G.count` | `G("count")` |
+| `S.pos` | `S("pos")` |
+| `N.pos` | `N("pos")` |
+| `N2.pos` | `N("pos", 2)` |
+| `X3.name` | `X("name", 3)` |
+| `N2.$text` | `N("$text", 2)` |
+| `N2` | `N(2)`, the node itself |
+| `G.list[0]` | `G("list")[0]` |
+| `L."from value"` | `L("from value")` |
+| `N2."from value"` | `N("from value", 2)` |
+
+For example:
+
+```nlp
+@DECL
+total(L.price, L.count) {
+	L.sum = 0;
+	while (L.count > 0) {
+		L.sum = L.sum + L.price;
+		L.count--;
+	}
+	return L.sum;
+}
+
+@POST
+	S.text = N2.$text;
+	S."word count" = N3.count;
+	single();
+@RULES
+_price <- _currency _number _unit @@
+```
+
+Note the following about dot notation:
+
+1. A name needs quotes unless it is a single word of letters, digits and underscores that doesn't start with a digit. A special variable, such as `$text`, needs none.
+
+1. An underscore is not a space: `L.from_value` and `L."from value"` are different variables.
+
+1. Only **N** and **X** take a number. `L2.con`, `G2.con` and `S2.con` are syntax errors, and so is `N(2).pos`.
+
+1. There is no space between the dot and the name.
+
+1. Functions that take the name of a variable still take a string: [pnvar](../pnvar.md)`(N2, "pos")`.
+
+1. Engines before 5.2.0 report dot notation as a syntax error.
+
+### Converting an Analyzer
+
+In the VS Code extension, right-click the analyzer in the Analyzers view and choose **Convert Variables to Dot Notation**. It rewrites the variables in all the analyzer's pass files. It needs engine 5.2.0 or later.
+
+To convert many analyzers at once, use the command line:
+
+```
+npm install -g nlpplus-language-server
+nlpplus-convert-variables C:\analyzers
+nlpplus-convert-variables C:\analyzers --write
+```
+
+The first run only shows what would change, in every analyzer under the folder. With `--write` it changes the files.
+
+The conversion changes how variables are written, never their names, and leaves strings, comments and rules alone. The converted analyzer does exactly what it did before.
 
 ## Special Node References
 
