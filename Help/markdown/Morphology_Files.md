@@ -112,7 +112,7 @@ A class can be there only for guessing, with no words that use it.
 
 **weight=1** on a line puts that form or reading after those with less weight, which is 0 if you don't give one. The ready-made English file has *childes* that way, so that *children* comes first.
 
-Since engine 5.1.2, the reading of such a form has the attribute **weight**. A weight of 0 is not written on a reading, but a condition can ask for it:
+Since engine 5.1.4, the reading of such a form has the attribute **weight**. A weight of 0 is not written on a reading, but a condition can ask for it:
 
 ```
 L("all") = inflections("child","number=plural");             # children, childes

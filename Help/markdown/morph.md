@@ -31,7 +31,7 @@ The tokenizer already uses the transducers on words that the dictionary gives no
 
 Transducers that guess (see [Transducers](Transducers.md)) are used only if no other knows the word, or if you name one. The endings that guess in a [morphology file](Morphology_Files.md#guessing) are a transducer of their own: those of **pt-morph.kbb** are "pt-morph-guess". Endings with **guess=lower** give nothing for a word that has a capital letter: use [strtolower](strtolower.md) to have it guessed anyway.
 
-A reading that is a second choice has the attribute **weight** (engine 5.1.2). See [Weights](Morphology_Files.md#weights).
+A reading that is a second choice has the attribute **weight** (engine 5.1.4). See [Weights](Morphology_Files.md#weights).
 
 To go the other way, from a root to a form, use [inflect](inflect.md).
 
