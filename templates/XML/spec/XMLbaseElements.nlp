@@ -18,28 +18,28 @@
  ###############################################
 
 @CODE
-	G("root") = findroot() ;
-	G("tmp") = getconcept(G("root"),"tmp");
-	G("gramtab") = getconcept(G("tmp"),"gram") ;
+	G.root = findroot() ;
+	G.tmp = getconcept(G.root,"tmp");
+	G.gramtab = getconcept(G.tmp,"gram") ;
 
 	#in case someone is so thoughtless as not to specify a doc type
-	G("DocTypeName") = "XML";
-	G("EntityName") = "Entities";
-	G("ElementName") = "Elements";
-	G("CurrentDocType") = findconcept(G("gramtab"),G("DocTypeName")) ;
-	if (G("CurrentDocType") == 0 ) {
-		makeconcept(G("gramtab"),G("DocTypeName")) ;
-		G("CurrentDocType") = findconcept(G("gramtab"),G("DocTypeName")) ;
+	G.DocTypeName = "XML";
+	G.EntityName = "Entities";
+	G.ElementName = "Elements";
+	G.CurrentDocType = findconcept(G.gramtab,G.DocTypeName) ;
+	if (G.CurrentDocType == 0 ) {
+		makeconcept(G.gramtab,G.DocTypeName) ;
+		G.CurrentDocType = findconcept(G.gramtab,G.DocTypeName) ;
 	}
-	G("Entities") = findconcept(G("CurrentDocType"),G("EntityName")) ;
-	if (G("Entities") == 0 ) {
-		makeconcept(G("CurrentDocType"),G("EntityName")) ;
-		G("Entities") = findconcept(G("CurrentDocType"),G("EntityName")) ;
+	G.Entities = findconcept(G.CurrentDocType,G.EntityName) ;
+	if (G.Entities == 0 ) {
+		makeconcept(G.CurrentDocType,G.EntityName) ;
+		G.Entities = findconcept(G.CurrentDocType,G.EntityName) ;
 	}
-	G("Elements") = findconcept(G("CurrentDocType"),G("ElementName")) ;
-	if (G("Elements") == 0 ) {
-		makeconcept(G("CurrentDocType"),G("ElementName")) ;
-		G("Elements") = findconcept(G("CurrentDocType"),G("ElementName")) ;
+	G.Elements = findconcept(G.CurrentDocType,G.ElementName) ;
+	if (G.Elements == 0 ) {
+		makeconcept(G.CurrentDocType,G.ElementName) ;
+		G.Elements = findconcept(G.CurrentDocType,G.ElementName) ;
 	}
 @@CODE
 
@@ -113,37 +113,37 @@ _StartXML <-
 	#get the name of the document type we're working on here
 	#and attach that to the tag we're bulding for the doctype
 	#statement
-	G("buffer1") = str(0) ;
-	G("buffer2") = str(0) ;
-	G("ElementName") = "Elements" ;
-	G("EntityName") = "Entities" ;
-	if (N("$text",5))
-		G("buffer1") = str(N("$text",5)) ;
-	if (N("$text",6))
-		G("buffer2") = str(N("$text",6)) ;
-	if (N("$text",5) && N("$text",6)) {
-		G("DocTypeName") = G("buffer1") + G("buffer2") ;
+	G.buffer1 = str(0) ;
+	G.buffer2 = str(0) ;
+	G.ElementName = "Elements" ;
+	G.EntityName = "Entities" ;
+	if (N5.$text)
+		G.buffer1 = str(N5.$text) ;
+	if (N6.$text)
+		G.buffer2 = str(N6.$text) ;
+	if (N5.$text && N6.$text) {
+		G.DocTypeName = G.buffer1 + G.buffer2 ;
 	}
-	else if (N("$text",5))
-		G("DocTypeName") = G("buffer1") ;
-	else if (N("$text",6))
-		G("DocTypeName") = G("buffer2") ;
-	S("DocTypeName") = G("DocTypeName");
+	else if (N5.$text)
+		G.DocTypeName = G.buffer1 ;
+	else if (N6.$text)
+		G.DocTypeName = G.buffer2 ;
+	S.DocTypeName = G.DocTypeName;
 		
-	G("CurrentDocType") = findconcept(G("gramtab"),G("DocTypeName")) ;
-	if (G("CurrentDocType") == 0 ) {
-		makeconcept(G("gramtab"),G("DocTypeName")) ;
-		G("CurrentDocType") = findconcept(G("gramtab"),G("DocTypeName")) ;
+	G.CurrentDocType = findconcept(G.gramtab,G.DocTypeName) ;
+	if (G.CurrentDocType == 0 ) {
+		makeconcept(G.gramtab,G.DocTypeName) ;
+		G.CurrentDocType = findconcept(G.gramtab,G.DocTypeName) ;
 	}
-	G("Entities") = findconcept(G("CurrentDocType"),G("EntityName")) ;
-	if (G("Entities") == 0 ) {
-		makeconcept(G("CurrentDocType"),G("EntityName")) ;
-		G("Entities") = findconcept(G("CurrentDocType"),G("EntityName")) ;
+	G.Entities = findconcept(G.CurrentDocType,G.EntityName) ;
+	if (G.Entities == 0 ) {
+		makeconcept(G.CurrentDocType,G.EntityName) ;
+		G.Entities = findconcept(G.CurrentDocType,G.EntityName) ;
 	}
-	G("Elements") = findconcept(G("CurrentDocType"),G("ElementName")) ;
-	if (G("Elements") == 0 ) {
-		makeconcept(G("CurrentDocType"),G("ElementName")) ;
-		G("Elements") = findconcept(G("CurrentDocType"),G("ElementName")) ;
+	G.Elements = findconcept(G.CurrentDocType,G.ElementName) ;
+	if (G.Elements == 0 ) {
+		makeconcept(G.CurrentDocType,G.ElementName) ;
+		G.Elements = findconcept(G.CurrentDocType,G.ElementName) ;
 	}
 	single() ;
 @@POST
@@ -238,21 +238,21 @@ _PEReference <-
 
 @POST
 	#Get the name of the element we are declaring here
-	S("buffer1") = N("$text",5) ;
-	S("buffer2") = N("$text",6) ;
-	if (S("buffer1") != 0 && S("buffer2") != 0 ) {
-		S("ElementName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = N5.$text ;
+	S.buffer2 = N6.$text ;
+	if (S.buffer1 != 0 && S.buffer2 != 0 ) {
+		S.ElementName = S.buffer1 + S.buffer2 ;
 	}
-	else if (S("buffer1") !=0)
-		S("ElementName") = S("buffer1") ;
+	else if (S.buffer1 !=0)
+		S.ElementName = S.buffer1 ;
 	else
-		S("ElementName") = S("buffer2") ;
+		S.ElementName = S.buffer2 ;
 
 	#record the elements we've identified as part of the DTD
-	S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
-	if (S("CurrentElement") == 0) {
-		makeconcept(G("Elements"),S("ElementName")) ;
-		S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
+	S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
+	if (S.CurrentElement == 0) {
+		makeconcept(G.Elements,S.ElementName) ;
+		S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
 	}	
 	single() ;
 @@POST
@@ -279,22 +279,22 @@ _NotationDeclStart <-
 @@RULES
 
 @POST
-	S("buffer1") = str(N("$text",5)) ;
-	S("buffer2") = str(N("$text",6)) ;
-	if (N("$text",5) && N("$text",6)) {
-		S("ElementName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = str(N5.$text) ;
+	S.buffer2 = str(N6.$text) ;
+	if (N5.$text && N6.$text) {
+		S.ElementName = S.buffer1 + S.buffer2 ;
 	}
-	else if (N("$text",5)) {
-		S("ElementName") = N("$text",5) ;
+	else if (N5.$text) {
+		S.ElementName = N5.$text ;
 	}
-	else if (N("$text",6)) {
-		S("ElementName") = N("$text",6) ;
+	else if (N6.$text) {
+		S.ElementName = N6.$text ;
 	}
 
-	S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
-	if (S("CurrentElement") == 0) {
-		makeconcept(G("Elements"),S("ElementName")) ;
-		S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
+	S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
+	if (S.CurrentElement == 0) {
+		makeconcept(G.Elements,S.ElementName) ;
+		S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
 	}	
 	single() ;
 @@POST

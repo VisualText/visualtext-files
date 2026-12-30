@@ -10,9 +10,9 @@
 #===================== First Record Item ======================
 
 @POST
-	X("field con") = down(G("fields con"));
-	if (!N("value")) N("value") = " ";
-	addstrval(X("record con"),conceptname(X("field con")),N("value"));
+	X."field con" = down(G."fields con");
+	if (!N.value) N.value = " ";
+	addstrval(X."record con",conceptname(X."field con"),N.value);
 @RULES
 _xNIL <-
     _xSTART [s]	### (1)
@@ -22,9 +22,9 @@ _xNIL <-
 #======================= Rest of Items ========================
 
 @POST
-	X("field con") = next(X("field con"));
-	if (!N("value")) N("value") = " ";
-	addstrval(X("record con"),conceptname(X("field con")),N("value"));
+	X."field con" = next(X."field con");
+	if (!N.value) N.value = " ";
+	addstrval(X."record con",conceptname(X."field con"),N.value);
 @RULES
 _xNIL <-
     _item	### (1)

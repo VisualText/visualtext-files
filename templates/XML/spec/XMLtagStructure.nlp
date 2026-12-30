@@ -12,38 +12,38 @@
 
 @CHECK
 	#XML tags have to match
-	if (!strequal(N("tagName",1),N("tagName",3))) {
+	if (!strequal(N1.tagName,N3.tagName)) {
 		"output.txt" << "XML error: mismatched tags\n";
 		fail() ;
 	}
 @@CHECK
 @POST
 	#make sure our current tag is registered in our DTD info
-	S("tagName") = str(N("tagName",1)) ;
-	G("CurrentChildTag") = lasteltnode(2) ;
-	G("Continue") = 1 ;
-	G("PlaceInKB") = findconcept(G("Elements"),S("tagName")) ;
-	while (G("Continue") != 0 ) {
-      	       G("CurrentChildTagName") = pnvar(G("CurrentChildTag"),"tagName") ;
-		G("nextC") = pnprev(G("CurrentChildTag")) ;
-		if (G("nextC")==0) {
-			G("Continue") = 0 ;
+	S.tagName = str(N1.tagName) ;
+	G.CurrentChildTag = lasteltnode(2) ;
+	G.Continue = 1 ;
+	G.PlaceInKB = findconcept(G.Elements,S.tagName) ;
+	while (G.Continue != 0 ) {
+      	       G.CurrentChildTagName = pnvar(G.CurrentChildTag,"tagName") ;
+		G.nextC = pnprev(G.CurrentChildTag) ;
+		if (G.nextC==0) {
+			G.Continue = 0 ;
 		}
-		else if (G("CurrentChildTagName") == 0 ) {
-			G("CurrentChildTag") = G("nextC") ;
+		else if (G.CurrentChildTagName == 0 ) {
+			G.CurrentChildTag = G.nextC ;
 		}
-		else if ( strequal(S("tagName"),G("CurrentChildTagName"))
+		else if ( strequal(S.tagName,G.CurrentChildTagName)
 			) {
-				G("Continue") = 0 ;
+				G.Continue = 0 ;
 		}
 		else {
-			if (G("CurrentChildTagName") != 0 ) {
-				G("ChildPlaceInKB") = findconcept(G("PlaceInKB"),G("CurrentChildTagName"));
-				if (G("ChildPlaceInKB")==0) {
-					makeconcept(G("PlaceInKB"),G("CurrentChildTagName"));
+			if (G.CurrentChildTagName != 0 ) {
+				G.ChildPlaceInKB = findconcept(G.PlaceInKB,G.CurrentChildTagName);
+				if (G.ChildPlaceInKB==0) {
+					makeconcept(G.PlaceInKB,G.CurrentChildTagName);
 				}			
 			}
-			G("CurrentChildTag") = G("nextC") ;
+			G.CurrentChildTag = G.nextC ;
 		}
 	}
 	single() ;

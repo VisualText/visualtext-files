@@ -6,10 +6,10 @@
 ###############################################
 
 @CODE
-G("enclosed by") = "\"";
-G("separator") = ",";
-G("lineTerminator") = "\n";
-G("escaped by") = "\"";
+G."enclosed by" = "\"";
+G.separator = ",";
+G.lineTerminator = "\n";
+G."escaped by" = "\"";
 @@CODE
 
 @NODES _ROOT

@@ -11,19 +11,19 @@
 @PATH _ROOT _doctypedecl
 
 @POST
-	S("buf") = "Grammar" ;
-	S("Grammar") = str(N("$text",3)) ;
-	G("CurrentConcept") = findconcept(G("Elements"),N("ElementName",1)) ;
-	G("attr") = findattr(G("CurrentConcept"),S("buf")) ;
-       if (G("attr") == 0 ) {
-		addattr(G("CurrentConcept"),S("buf")) ;
-		addstrval(G("CurrentConcept"),S("buf"),S("Grammar")) ;
+	S.buf = "Grammar" ;
+	S.Grammar = str(N3.$text) ;
+	G.CurrentConcept = findconcept(G.Elements,N1.ElementName) ;
+	G.attr = findattr(G.CurrentConcept,S.buf) ;
+       if (G.attr == 0 ) {
+		addattr(G.CurrentConcept,S.buf) ;
+		addstrval(G.CurrentConcept,S.buf,S.Grammar) ;
 	}
-	G("attrName") = "sortedYet" ;
-	G("attr") = findattr(G("CurrentConcept"),G("attrName")) ;
-       if (G("attr") == 0 ) {
-		addattr(G("CurrentConcept"),G("attrName")) ;
-		addsval(G("CurrentConcept"),G("attrName"),0) ;
+	G.attrName = "sortedYet" ;
+	G.attr = findattr(G.CurrentConcept,G.attrName) ;
+       if (G.attr == 0 ) {
+		addattr(G.CurrentConcept,G.attrName) ;
+		addsval(G.CurrentConcept,G.attrName,0) ;
 	}
 	single() ;
 @@POST

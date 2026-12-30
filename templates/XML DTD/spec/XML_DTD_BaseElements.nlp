@@ -21,27 +21,27 @@
 
 	#Now we need to make sure that the doc type is in the KB
 	#and properly identified for this document
-	G("root") = findroot() ;
-	G("tmp") = getconcept(G("root"),"tmp");
-	G("gramtab") = getconcept(G("tmp"),"gram") ;
-	G("ElementName") = "Elements" ;
-	G("EntityName") = "Entities" ;
+	G.root = findroot() ;
+	G.tmp = getconcept(G.root,"tmp");
+	G.gramtab = getconcept(G.tmp,"gram") ;
+	G.ElementName = "Elements" ;
+	G.EntityName = "Entities" ;
 	#we get the doc type name from the name of the DTD file
-	G("DocTypeName") =  G("$inputhead") ;
-	G("CurrentDocType") = findconcept(G("gramtab"),G("DocTypeName")) ;
-	if (G("CurrentDocType") == 0 ) {
-		makeconcept(G("gramtab"),G("DocTypeName")) ;
-		G("CurrentDocType") = findconcept(G("gramtab"),G("DocTypeName")) ;
+	G.DocTypeName =  G.$inputhead ;
+	G.CurrentDocType = findconcept(G.gramtab,G.DocTypeName) ;
+	if (G.CurrentDocType == 0 ) {
+		makeconcept(G.gramtab,G.DocTypeName) ;
+		G.CurrentDocType = findconcept(G.gramtab,G.DocTypeName) ;
 	}
-	G("Entities") = findconcept(G("CurrentDocType"),G("EntityName")) ;
-	if (G("Entities") == 0 ) {
-		makeconcept(G("CurrentDocType"),G("EntityName")) ;
-		G("Entities") = findconcept(G("CurrentDocType"),G("EntityName")) ;
+	G.Entities = findconcept(G.CurrentDocType,G.EntityName) ;
+	if (G.Entities == 0 ) {
+		makeconcept(G.CurrentDocType,G.EntityName) ;
+		G.Entities = findconcept(G.CurrentDocType,G.EntityName) ;
 	}
-	G("Elements") = findconcept(G("CurrentDocType"),G("ElementName")) ;
-	if (G("Elements") == 0 ) {
-		makeconcept(G("CurrentDocType"),G("ElementName")) ;
-		G("Elements") = findconcept(G("CurrentDocType"),G("ElementName")) ;
+	G.Elements = findconcept(G.CurrentDocType,G.ElementName) ;
+	if (G.Elements == 0 ) {
+		makeconcept(G.CurrentDocType,G.ElementName) ;
+		G.Elements = findconcept(G.CurrentDocType,G.ElementName) ;
 	}
 @@CODE
 
@@ -186,19 +186,19 @@ _PEReference <-
 
 @POST
 	#find the name of the entity we're declaring
-	S("buffer1") = N("$text",5) ;
-	S("buffer2") = N("$text",6) ;
-	if (S("buffer1") != 0 && S("buffer2") != 0 ) {
-		S("ElementName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = N5.$text ;
+	S.buffer2 = N6.$text ;
+	if (S.buffer1 != 0 && S.buffer2 != 0 ) {
+		S.ElementName = S.buffer1 + S.buffer2 ;
 	}
-	else if (S("buffer1") !=0)
-		S("ElementName") = S("buffer1") ;
+	else if (S.buffer1 !=0)
+		S.ElementName = S.buffer1 ;
 	else
-		S("ElementName") = S("buffer2") ;
-	S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
-	if (S("CurrentElement") == 0) {
-		makeconcept(G("Elements"),S("ElementName")) ;
-		S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
+		S.ElementName = S.buffer2 ;
+	S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
+	if (S.CurrentElement == 0) {
+		makeconcept(G.Elements,S.ElementName) ;
+		S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
 	}	
 	single() ;
 @@POST
@@ -227,21 +227,21 @@ _NotationDeclStart <-
 
 @POST
 	#find the name of the element we're declaring
-	S("buffer1") = str(N("$text",5)) ;
-	S("buffer2") = str(N("$text",6)) ;
-	if (N("$text",5) && N("$text",6)) {
-		S("ElementName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = str(N5.$text) ;
+	S.buffer2 = str(N6.$text) ;
+	if (N5.$text && N6.$text) {
+		S.ElementName = S.buffer1 + S.buffer2 ;
 	}
-	else if (N("$text",5)) {
-		S("ElementName") = N("$text",5) ;
+	else if (N5.$text) {
+		S.ElementName = N5.$text ;
 	}
-	else if (N("$text",6)) {
-		S("ElementName") = N("$text",6) ;
+	else if (N6.$text) {
+		S.ElementName = N6.$text ;
 	}
-	S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
-	if (S("CurrentElement") == 0) {
-		makeconcept(G("Elements"),S("ElementName")) ;
-		S("CurrentElement") = findconcept(G("Elements"),S("ElementName")) ;
+	S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
+	if (S.CurrentElement == 0) {
+		makeconcept(G.Elements,S.ElementName) ;
+		S.CurrentElement = findconcept(G.Elements,S.ElementName) ;
 	}	
 	single() ;
 @@POST

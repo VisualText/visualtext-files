@@ -10,23 +10,23 @@
 @PATH _ROOT _doctypedecl _AttlistDecl
 
 @POST
-	S("buffer1") = str(N("$text",2)) ;
-	S("buffer2") = str(N("$text",3)) ;
-	if (N("$text",2) && N("$text",3)) {
-		S("AttributeName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = str(N2.$text) ;
+	S.buffer2 = str(N3.$text) ;
+	if (N2.$text && N3.$text) {
+		S.AttributeName = S.buffer1 + S.buffer2 ;
 	}
-	else if (N("$text",2))
-		S("AttributeName") = S("buffer1") ;
-	else if (N("$text",3))
-		S("AttributeName") = S("buffer2") ;
-	S("AttribType") = S("AttributeName") + "Type" ;
-	G("currentConcept") = findconcept(G("Elements"),X("ElementName",3));
-	G("currentattr") = findattr(G("currentConcept"),S("AttributeName")) ;
-	if (G("currentattr")==0) {
-		addattr(G("currentConcept"),S("AttributeName")) ;
-		addstrval(G("currentConcept"),S("AttributeName"),N("$text",7)) ;
-		addattr(G("currentConcept"),S("AttribType")) ;
-		addstrval(G("currentConcept"),S("AttribType"),N("$text",5)) ;
+	else if (N2.$text)
+		S.AttributeName = S.buffer1 ;
+	else if (N3.$text)
+		S.AttributeName = S.buffer2 ;
+	S.AttribType = S.AttributeName + "Type" ;
+	G.currentConcept = findconcept(G.Elements,X3.ElementName);
+	G.currentattr = findattr(G.currentConcept,S.AttributeName) ;
+	if (G.currentattr==0) {
+		addattr(G.currentConcept,S.AttributeName) ;
+		addstrval(G.currentConcept,S.AttributeName,N7.$text) ;
+		addattr(G.currentConcept,S.AttribType) ;
+		addstrval(G.currentConcept,S.AttribType,N5.$text) ;
 	}
 	single() ;
 @@POST

@@ -10,23 +10,23 @@
 @NODES _ROOT
 
 @CHECK
-   S("N1") = N("Numeral Value",3) ;
-   if (S("N1")) {
-		   if ( S("N1") < 1 && S("N1") > 31) {
+   S.N1 = N3."Numeral Value" ;
+   if (S.N1) {
+		   if ( S.N1 < 1 && S.N1 > 31) {
 			fail();
 		}
    }
-   if ( strlength(N("$text",12)) != 4 ) {
+   if ( strlength(N12.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",3);
-	S("Year Value") = num(N("$text",12));
-	G("WordStr") = N("$text",9);
-	S("MaxArrayPos") = 0;
-	G("Word") = dictfindword(G("WordStr"));
-       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value" = N3."Numeral Value";
+	S."Year Value" = num(N12.$text);
+	G.WordStr = N9.$text;
+	S.MaxArrayPos = 0;
+	G.Word = dictfindword(G.WordStr);
+       S."Month Value" = numval(G.Word,"Month");
 	single();
 @@POST
 @RULES
@@ -48,24 +48,24 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",3)[0] ;
-   if (S("N1")) {
-		   if ( S("N1") < 1 && S("N1") > 31) {
+   S.N1 = N3."Numeral Value"[0] ;
+   if (S.N1) {
+		   if ( S.N1 < 1 && S.N1 > 31) {
 			fail();
 		}
    }
-   if ( strlength(N("$text",12)) != 4 ) {
+   if ( strlength(N12.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",3);
-	S("Year Value") = num(N("$text",12));
-	G("WordStr") = N("$text",9);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = N("MaxArrayPos",3);
+	S."Date Value List" = N3."Numeral Value";
+	S."Year Value" = num(N12.$text);
+	G.WordStr = N9.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = N3.MaxArrayPos;
 	single();
 @@POST
 @RULES
@@ -87,22 +87,22 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",3);
-   if (S("N1")) {
-	   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N3."Numeral Value";
+   if (S.N1) {
+	   if ( S.N1 < 1 || S.N1 > 31) {
 			fail();
 		}
    }
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",3);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",12);
-	G("WordStr") = N("$text",9);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N3."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N12.YearInCentury;
+	G.WordStr = N9.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -124,22 +124,22 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",3)[0];
-   if (S("N1")) {
-	   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N3."Numeral Value"[0];
+   if (S.N1) {
+	   if ( S.N1 < 1 || S.N1 > 31) {
 			fail();
 		}
    }
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",3);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",12);
-	G("WordStr") = N("$text",9);
-	S("MaxArrayPos") = N("MaxArrayPos",3);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value List" = N3."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N12.YearInCentury;
+	G.WordStr = N9.$text;
+	S.MaxArrayPos = N3.MaxArrayPos;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
 	single();
 @@POST
 @RULES
@@ -161,22 +161,22 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",5);
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N5."Numeral Value";
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",8)) != 4 ) {
+   if ( strlength(N8.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",5);
-	S("Year Value") = num(N("$text",8));
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N5."Numeral Value";
+	S."Year Value" = num(N8.$text);
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -194,22 +194,22 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",5)[0];
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N5."Numeral Value"[0];
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",8)) != 4 ) {
+   if ( strlength(N8.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",5);
-	S("Year Value") = num(N("$text",8));
-	G("WordStr") = N("$text",1);
-	S("MaxArrayPos") = N("MaxArrayPos",5);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value List" = N5."Numeral Value";
+	S."Year Value" = num(N8.$text);
+	G.WordStr = N1.$text;
+	S.MaxArrayPos = N5.MaxArrayPos;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
 	single();
 @@POST
 @RULES
@@ -227,21 +227,21 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",5);
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N5."Numeral Value";
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",5);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",8);
-	G("WordStr") = N("$text",1);
-	G("Word") = 0;
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N5."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N8.YearInCentury;
+	G.WordStr = N1.$text;
+	G.Word = 0;
+	G.Word = dictfindword(G.WordStr);
+	if (G.word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -259,21 +259,21 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",5)[0];
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N5."Numeral Value"[0];
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",5);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",8);
-	G("WordStr") = N("$text",1);
-	G("Word") = 0;
-	S("MaxArrayPos") = N("MaxArrayPos",5);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value List" = N5."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N8.YearInCentury;
+	G.WordStr = N1.$text;
+	G.Word = 0;
+	S.MaxArrayPos = N5.MaxArrayPos;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
 	single();
 @@POST
 @RULES
@@ -290,22 +290,22 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-   S("N1") = N("Numeral Value",1);
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N1."Numeral Value";
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",6)) != 4 ) {
+   if ( strlength(N6.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",1);
-	S("Year Value") = num(N("$text",6));
-	G("WordStr") = N("$text",3);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N1."Numeral Value";
+	S."Year Value" = num(N6.$text);
+	G.WordStr = N3.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -321,22 +321,22 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",1)[0];
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N1."Numeral Value"[0];
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",6)) != 4 ) {
+   if ( strlength(N6.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",1);
-	S("Year Value") = num(N("$text",6));
-	G("WordStr") = N("$text",3);
-	G("Word") = dictfindword(G("WordStr"));
-	S("MaxArrayPos") = N("MaxArrayPos",1);
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value List" = N1."Numeral Value";
+	S."Year Value" = num(N6.$text);
+	G.WordStr = N3.$text;
+	G.Word = dictfindword(G.WordStr);
+	S.MaxArrayPos = N1.MaxArrayPos;
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
 	single();
 @@POST
 @RULES
@@ -351,20 +351,20 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-   S("N1") = N("Numeral Value",1);
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N1."Numeral Value";
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",1);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",6);
-	G("WordStr") = N("$text",3);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       G("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N1."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N6.YearInCentury;
+	G.WordStr = N3.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       G."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -380,20 +380,20 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = N("Numeral Value",1)[0];
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N1."Numeral Value"[0];
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",1);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",6);
-	G("WordStr") = N("$text",3);
-	S("MaxArrayPos") = N("MaxArrayPos",1);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       G("Month Value") = numval(G("Word"),"Month");
+	S."Date Value List" = N1."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N6.YearInCentury;
+	G.WordStr = N3.$text;
+	S.MaxArrayPos = N1.MaxArrayPos;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       G."Month Value" = numval(G.Word,"Month");
 	single();
 @@POST
 @RULES
@@ -408,22 +408,22 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-   S("N1") = num(N("$text",1));
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = num(N1.$text);
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",6)) != 4 ) {
+   if ( strlength(N6.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value") = num(N("$text",1));
-	S("Year Value") = num(N("$text",6));
-	G("WordStr") = N("$text",3);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = num(N1.$text);
+	S."Year Value" = num(N6.$text);
+	G.WordStr = N3.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -438,19 +438,19 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-   S("N1") = num(N("$text",1));
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = num(N1.$text);
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value") = num(N("$text",1));
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",6);
-	G("WordStr") = N("$text",3);
-	G("Word") = dictfindword(G("WordStr"));
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = num(N1.$text);
+	S."Year Value" = 0;
+	S.YearInCentury = N6.YearInCentury;
+	G.WordStr = N3.$text;
+	G.Word = dictfindword(G.WordStr);
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -465,22 +465,22 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-   S("N1") = N("Numeral Value",3);
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = N3."Numeral Value";
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",6)) != 4 ) {
+   if ( strlength(N6.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",3);
-	S("Year Value") = num(N("$text",6));
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N3."Numeral Value";
+	S."Year Value" = num(N6.$text);
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -496,23 +496,23 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = num(N("$text",3));
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = num(N3.$text);
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",6)) != 4 ) {
+   if ( strlength(N6.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",3);
-	S("Year Value") = num(N("$text",6));
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	S("MaxArrayPos") = N("MaxArrayPos",3);
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value List" = N3."Numeral Value";
+	S."Year Value" = num(N6.$text);
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	S.MaxArrayPos = N3.MaxArrayPos;
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -527,24 +527,24 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-   S("N0") = N("Numeral Value",3);
-   S("N1") = S("N0");
-   if ( S("N1") < 1 )
+   S.N0 = N3."Numeral Value";
+   S.N1 = S.N0;
+   if ( S.N1 < 1 )
         fail();
-   if ( S("N1") > 31) {
+   if ( S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",3);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",6);
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word")) {
-	       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value" = N3."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N6.YearInCentury;
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word) {
+	       S."Month Value" = numval(G.Word,"Month");
 	}
-	S("MaxArrayPos") = 0;
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -560,23 +560,23 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N0") = N("$text",3);
-   S("N1") = S("N0");
-   if ( S("N1") < 1 )
+   S.N0 = N3.$text;
+   S.N1 = S.N0;
+   if ( S.N1 < 1 )
         fail();
-   if ( S("N1") > 31) {
+   if ( S.N1 > 31) {
 		fail();
 	}
 @@CHECK
 @POST
-	S("Date Value List") = N("Numeral Value",3);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",6);
-	G("WordStr") = N("$text",1);
-	S("MaxArrayPos") = N("MaxArrayPos",3);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word")) {
-	       S("Month Value") = numval(G("Word"),"Month");
+	S."Date Value List" = N3."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N6.YearInCentury;
+	G.WordStr = N1.$text;
+	S.MaxArrayPos = N3.MaxArrayPos;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word) {
+	       S."Month Value" = numval(G.Word,"Month");
 	}
 	single();
 @@POST
@@ -593,22 +593,22 @@ _dateExpr [base] <-
 
 
 @CHECK
-   S("N1") = num(N("$text",3));
-   if ( S("N1") < 1 || S("N1") > 31) {
+   S.N1 = num(N3.$text);
+   if ( S.N1 < 1 || S.N1 > 31) {
 		fail();
 	}
-   if ( strlength(N("$text",6)) != 4 ) {
+   if ( strlength(N6.$text) != 4 ) {
    		fail(); 
    }
 @@CHECK
 @POST
-	S("Date Value") = num(N("$text",3));
-	S("Year Value") = num(N("$text",6));
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = num(N3.$text);
+	S."Year Value" = num(N6.$text);
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -623,20 +623,20 @@ _dateExpr [base] <-
 @@RULES
 
 @CHECK
-if (N("$text",4)) {
-   if ( strlength(N("$text",4)) != 4 ) {
+if (N4.$text) {
+   if ( strlength(N4.$text) != 4 ) {
    		fail(); 
    }
 }
 @@CHECK
 @POST
-	S("Date Value") = 0;
-	S("Year Value") = num(N("$text",4));
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),"Month");
-	S("MaxArrayPos") = 0;
+	S."Date Value" = 0;
+	S."Year Value" = num(N4.$text);
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	if (G.Word)
+       S."Month Value" = numval(G.Word,"Month");
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -649,23 +649,23 @@ if (N("$text",4)) {
 @@RULES
 
 @CHECK
-   if (N("$text",3)) {
-	   S("N1") = num(N("$text",3));
-	   if ( S("N1") < 1 || S("N1") > 31) {
+   if (N3.$text) {
+	   S.N1 = num(N3.$text);
+	   if ( S.N1 < 1 || S.N1 > 31) {
 			fail();
 		}
    }
 @@CHECK
 @POST
-	S("Date Value") = N("Numeral Value",3);
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",6);
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	G("attrname") = "Month";
-	if (G("Word"))
-       S("Month Value") = numval(G("Word"),G("attrname"));
-	S("MaxArrayPos") = 0;
+	S."Date Value" = N3."Numeral Value";
+	S."Year Value" = 0;
+	S.YearInCentury = N6.YearInCentury;
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	G.attrname = "Month";
+	if (G.Word)
+       S."Month Value" = numval(G.Word,G.attrname);
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
@@ -680,14 +680,14 @@ if (N("$text",4)) {
 @@RULES
 
 @POST
-	S("Date Value") = 0;
-	S("Year Value") = 0;
-	S("YearInCentury") = N("YearInCentury",4);
-	G("WordStr") = N("$text",1);
-	G("Word") = dictfindword(G("WordStr"));
-	G("attrname") = "Month";
-       S("Month Value") = numval(G("Word"),G("attrname"));
-	S("MaxArrayPos") = 0;
+	S."Date Value" = 0;
+	S."Year Value" = 0;
+	S.YearInCentury = N4.YearInCentury;
+	G.WordStr = N1.$text;
+	G.Word = dictfindword(G.WordStr);
+	G.attrname = "Month";
+       S."Month Value" = numval(G.Word,G.attrname);
+	S.MaxArrayPos = 0;
 	single();
 @@POST
 @RULES
