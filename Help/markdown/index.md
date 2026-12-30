@@ -630,7 +630,7 @@ above. They are grouped here so that every page remains reachable from this inde
 
 ### Control Flow Keywords
 
-[else](else.md) &nbsp;|&nbsp; [if](if.md) &nbsp;|&nbsp; [while](while.md)
+[break](break.md) &nbsp;|&nbsp; [continue](continue.md) &nbsp;|&nbsp; [else](else.md) &nbsp;|&nbsp; [for](for.md) &nbsp;|&nbsp; [if](if.md) &nbsp;|&nbsp; [while](while.md)
 
 ### Functions & Actions (reference)
 

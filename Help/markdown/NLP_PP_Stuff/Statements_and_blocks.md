@@ -20,7 +20,7 @@ NLP++ supports if-else statement syntax identical to C/C++.
 
 ## While Statement
 
-The only loop construct currently supported is the **while** loop. Here's an example that prints out 0 thru 9:
+The [while](../while.md) loop repeats a block as long as its test is true. Here's an example that prints out 0 thru 9:
 
 ```
 G("counter") = 0;
@@ -35,6 +35,20 @@ G("counter")++;
 
 }
 ```
+
+## For Statement
+
+The [for](../for.md) loop (engine 5.1.7) has its start, test and step on one line. This also prints out 0 thru 9:
+
+```
+for (L("i") = 0; L("i") < 10; L("i")++) {
+    "output.txt" << "Loop counter = " << L("i") << "\n";
+}
+```
+
+## Break and Continue Statements
+
+Inside a **for** or **while** loop, [break](../break.md) ends the loop, and [continue](../continue.md) skips to its next turn (engine 5.1.7). Both act on the innermost loop only.
 
 ## See Also
 
