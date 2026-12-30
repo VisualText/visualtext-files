@@ -30,6 +30,8 @@ Succeeds (keeps the match) if the leaf token length is within the inclusive rang
 
 The length is measured in Unicode characters. The range must be valid: both numbers non-negative and lengthNumber1 not greater than lengthNumber2, otherwise the action reports a bad-range error and fails. This is a single-leaf-token action: if the matched node covers more than one leaf token, the action automatically fails.
 
+The length is counted in characters. Before 5.1.5, a compiled analyzer counted bytes.
+
 ## Example
 
 ```

@@ -49,6 +49,8 @@ To recover the bare name of an entry, split on `/` and take the last piece, or m
 L("name") = refind(L("path"),"[^/]+$")[0];
 ```
 
+From 5.1.5, the pattern ignores case in every alphabet, and `?` matches one character rather than one byte.
+
 ## Example
 
 ```

@@ -45,6 +45,8 @@ Full ECMAScript syntax, as with [rematch](rematch.md). Pass `"i"` as the flags a
 
 Patterns are compiled once and cached. A malformed pattern or replacement writes a warning to the log and returns no value.
 
+From 5.1.5, this works on any alphabet: `.` and a class such as `[а-я]` match whole characters, `\w` and `\b` know every letter, and the `"i"` flag ignores case in every alphabet. When the pattern or the string holds a character outside ASCII, the match is made by the ICU library, whose [syntax](https://unicode-org.github.io/icu/userguide/strings/regexp.html) is nearly the same as ECMAScript.
+
 ## Example
 
 ```
