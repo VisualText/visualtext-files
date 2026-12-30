@@ -38,3 +38,33 @@ jobs:
           git add analyzer-templates
           git commit -m "Update analyzer-templates submodule to $NEW_SHA"
           git push
+
+      # The VS Code extension gets the templates from visualtext.zip in the
+      # latest release, so a bump reaches users only with a new release.
+      # Comparing with that release, not with the last commit, means that a
+      # release which failed is made by the next run.
+      - name: Release if the latest release has older templates
+        env:
+          # Not GITHUB_TOKEN: a release made with it would not start
+          # "Attach Released Assets", which adds visualtext.zip.
+          GH_TOKEN: ${{ secrets.CLASSIC_PAT }}
+        run: |
+          set -euo pipefail
+          LATEST=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          if [[ ! "$LATEST" =~ ^v([0-9]+)\.([0-9]+)\.([0-9]+)$ ]]; then
+            echo "::error::Cannot work out the version after '$LATEST'."
+            exit 1
+          fi
+          NEXT="v${BASH_REMATCH[1]}.${BASH_REMATCH[2]}.$((BASH_REMATCH[3] + 1))"
+
+          git fetch --depth 1 origin tag "$LATEST"
+          OLD=$(git rev-parse "$LATEST:analyzer-templates")
+          NEW=$(git rev-parse HEAD:analyzer-templates)
+          if [ "$OLD" = "$NEW" ]; then
+            echo "$LATEST already has these templates."
+            exit 0
+          fi
+
+          gh release create "$NEXT" --repo "$GITHUB_REPOSITORY" \
+            --target "$(git rev-parse HEAD)" --title "$NEXT" \
+            --notes "Updates the analyzer templates: https://github.com/VisualText/analyzer-templates/compare/$OLD...$NEW"
