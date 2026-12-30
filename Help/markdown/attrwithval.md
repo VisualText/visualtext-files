@@ -30,6 +30,10 @@ valStr - type: str
 
 If an attribute has multiple values, returns true if one of the values matches *valStr*.  Limited to string-valued attributes.
 
+The value is compared without regard to upper and lower case.
+
+**FIXED in 5.1.5:** the result was reversed: 1 when the value did not match, 0 when it did. Remove any `!` or swapped branch that worked around it.
+
 ## Example
 
 ```
