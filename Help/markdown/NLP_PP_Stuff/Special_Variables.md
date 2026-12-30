@@ -6,7 +6,7 @@ To get useful information from the parse tree and other sources when analyzing a
 
 ## Notes on Special Variables
 
-1. Special variable names must be quoted. E.g., N("$text", 2).
+1. Special variable names must be quoted, e.g., N("$text", 2), except in [dot notation](About_NLP++_Variables.md#dot-notation), e.g., N2.$text.
 
 1. You should not assign to or create your own "dollar" variables. NLP++ reserves all variable names that start with a dollar sign.
 

@@ -20,6 +20,8 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
+(5.2.0) **Dot notation for variables.** `L.con` is the same as `L("con")`, `N2.pos` the same as `N("pos", 2)`, and `N2` the same as `N(2)`. A name with a space keeps its quotes: `L."from value"`. The older notation works as before, and the two can be mixed. The VS Code extension can convert an analyzer. See [Dot Notation](NLP_PP_Stuff/About_NLP++_Variables.md#dot-notation).
+
 (5.1.6) **CHANGED:** arrows, math signs and bullets (`⇒`, `≤`, `●`) are punctuation tokens, not emoji. A rule that matched them with `_xEMOJI` must use [_xPUNCT](_xPUNCT.md). Emoji and Chinese characters are now recognized by Unicode's own data, and a flag such as Scotland's is one token.
 
 (5.1.5) **FIXED:** [attrwithval](attrwithval.md) gave the opposite answer: 1 when the value did not match. An analyzer that worked around this must drop the workaround. **Every alphabet.** These now work on whole characters in any alphabet: [strspellcompare](strspellcompare.md), [strspellcandidate](strspellcandidate.md), [deaccent](deaccent.md), [dejunk](dejunk.md), [rematch](rematch.md), [refind](refind.md), [resubst](resubst.md), [regexp](regexp.md), [regexpi](regexpi.md), [dirlist](dirlist.md), [strtrim](strtrim.md), [strclean](strclean.md), [numrange](numrange.md), [length](length.md) and [lengthr](lengthr.md). `.dict` phrases ignore case in every alphabet, and Persian and Sinhala words are no longer split at the invisible joiners inside them. **FIXED:** in a compiled analyzer, `regexpi` was case-sensitive and `lengthr` counted bytes.
