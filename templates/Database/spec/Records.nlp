@@ -8,9 +8,9 @@
 @NODES _ROOT
 
 @POST
-	G("record count")++;
-	S("record name") = "record" + str(G("record count"));
-	S("record con") = makeconcept(G("records con"),S("record name"));
+	G."record count"++;
+	S."record name" = "record" + str(G."record count");
+	S."record con" = makeconcept(G."records con",S."record name");
 	single();
 
 @RULES

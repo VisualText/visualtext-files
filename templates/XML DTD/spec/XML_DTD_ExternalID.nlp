@@ -10,8 +10,8 @@
 @PATH _ROOT _EntityDecl
 
 @POST
-	S("public")=1 ;
-	S("URI") = N("textValue",3) ;
+	S.public=1 ;
+	S.URI = N3.textValue ;
 	single() ;
 @@POST
 @RULES
@@ -32,8 +32,8 @@ _ExternalID <-
     @@
 @@RULES
 @POST
-	S("public")=0 ;
-	S("URI") = N("textValue",3) ;
+	S.public=0 ;
+	S.URI = N3.textValue ;
 	single() ;
 @@POST
 @RULES

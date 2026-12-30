@@ -84,8 +84,8 @@ _url <-
   #  Email addresses         #
   ############################
 @POST
-S("user name") = N("$text",1) ;
-S("domain name") = N("$text",3) ;
+S."user name" = N1.$text ;
+S."domain name" = N3.$text ;
 single() ;
 @@POST
 @RULES
@@ -105,15 +105,15 @@ _emailAddress <-
   # from time of day to time of day#
   ##################################
 @POST
-	S("start hour") = N("hour",3) ;
-	S("start minute") = N("minute",3) ;
-	S("start second") = N("second",3) ;
-	S("start meridian") = N("meridian",3) ;
-	S("end hour") = N("hour",7) ;
-	S("end minute") = N("minute",7) ;
-	S("end second") = N("second",7) ;
-	S("end meridian") = N("meridian",7) ;
-	S("timeZone") = N("timeZone",7) ;
+	S."start hour" = N3.hour ;
+	S."start minute" = N3.minute ;
+	S."start second" = N3.second ;
+	S."start meridian" = N3.meridian ;
+	S."end hour" = N7.hour ;
+	S."end minute" = N7.minute ;
+	S."end second" = N7.second ;
+	S."end meridian" = N7.meridian ;
+	S.timeZone = N7.timeZone ;
 	single() ;
 @@POST
 @RULES
@@ -135,15 +135,15 @@ _timeRange <-
   # to time of day                 #
   ##################################
 @POST
-	S("start hour") = N("hour",3) ;
-	S("start minute") = N("minute",3) ;
-	S("start second") = N("second",3) ;
-	S("start meridian") = N("meridian",3) ;
-	S("end hour") = N("hour",7) ;
-	S("end minute") = N("minute",7) ;
-	S("end second") = N("second",7) ;
-	S("end meridian") = N("meridian",7) ;
-	S("timeZone") = N("timeZone",7) ;
+	S."start hour" = N3.hour ;
+	S."start minute" = N3.minute ;
+	S."start second" = N3.second ;
+	S."start meridian" = N3.meridian ;
+	S."end hour" = N7.hour ;
+	S."end minute" = N7.minute ;
+	S."end second" = N7.second ;
+	S."end meridian" = N7.meridian ;
+	S.timeZone = N7.timeZone ;
 	single() ;
 @@POST
 @RULES
@@ -163,15 +163,15 @@ _timeRange <-
   # between time of day and time of day#
   ######################################
 @POST
-	S("start hour") = N("hour",3) ;
-	S("start minute") = N("minute",3) ;
-	S("start second") = N("second",3) ;
-	S("start meridian") = N("meridian",3) ;
-	S("end hour") = N("hour",7) ;
-	S("end minute") = N("minute",7) ;
-	S("end second") = N("second",7) ;
-	S("end meridian") = N("meridian",7) ;
-	S("timeZone") = N("timeZone",7) ;
+	S."start hour" = N3.hour ;
+	S."start minute" = N3.minute ;
+	S."start second" = N3.second ;
+	S."start meridian" = N3.meridian ;
+	S."end hour" = N7.hour ;
+	S."end minute" = N7.minute ;
+	S."end second" = N7.second ;
+	S."end meridian" = N7.meridian ;
+	S.timeZone = N7.timeZone ;
 	single() ;
 @@POST
 @RULES
@@ -192,15 +192,15 @@ _timeRange <-
   # between time of day and time of day#
   ######################################
 @POST
-	S("start hour") = N("hour",3) ;
-	S("start minute") = N("minute",3) ;
-	S("start second") = N("second",3) ;
-	S("start meridian") = N("meridian",3) ;
-	S("end hour") = N("hour",7) ;
-	S("end minute") = N("minute",7) ;
-	S("end second") = N("second",7) ;
-	S("end meridian") = N("meridian",7) ;
-	S("timeZone") = N("timeZone",7) ;
+	S."start hour" = N3.hour ;
+	S."start minute" = N3.minute ;
+	S."start second" = N3.second ;
+	S."start meridian" = N3.meridian ;
+	S."end hour" = N7.hour ;
+	S."end minute" = N7.minute ;
+	S."end second" = N7.second ;
+	S."end meridian" = N7.meridian ;
+	S.timeZone = N7.timeZone ;
 	single() ;
 @@POST
 @RULES
@@ -221,7 +221,7 @@ _timeRange <-
   # time abbreviations  #
   #######################
 @POST
-	S("meridian") = "a.m." ;
+	S.meridian = "a.m." ;
 	single() ;
 @@POST
 @RULES
@@ -238,7 +238,7 @@ _timeAbbrev <-
   # time abbreviations  #
   #######################
 @POST
-	S("meridian") = "p.m." ;
+	S.meridian = "p.m." ;
 	single();
 @@POST
 @RULES
@@ -256,15 +256,15 @@ _timeAbbrev <-
   # day expressions                        #
   ##########################################
 @POST
-	S("firstlevel") = 1 ;
-    G("num1T") = N("$text",1) ;
-	G("num1") = num(G("num1T"));
-	G("num2T") = N("$text",3) ;
-	G("num2") = num(G("num2T"));
-    if ( G("num1") > 0 && G("num1") < 25 && G("num2") >= 0 && G("num2") < 61 ) {
-	  	S("hour") = N("$text",1) ;
-		S("minute") = N("$text",3) ;
-		S("possible time") = 1 ;
+	S.firstlevel = 1 ;
+    G.num1T = N1.$text ;
+	G.num1 = num(G.num1T);
+	G.num2T = N3.$text ;
+	G.num2 = num(G.num2T);
+    if ( G.num1 > 0 && G.num1 < 25 && G.num2 >= 0 && G.num2 < 61 ) {
+	  	S.hour = N1.$text ;
+		S.minute = N3.$text ;
+		S."possible time" = 1 ;
 	}
 	single() ;
 @@POST
@@ -286,17 +286,17 @@ _colonNumeral <-
   # expression.         #
   #######################
 @POST
-	G("secT") = N("$text",3);
-	G("sec") = num(G("secT"));
-	if ( N("possible time",1) == 1 &&
-	     N("firstlevel",1) == 1 &&
-	     G("sec") >= 0 &&
-		 G("sec") <= 60
+	G.secT = N3.$text;
+	G.sec = num(G.secT);
+	if ( N1."possible time" == 1 &&
+	     N1.firstlevel == 1 &&
+	     G.sec >= 0 &&
+		 G.sec <= 60
 	   ) {
-	   		S("hour") = N("hour",1) ;
-			S("minute") = N("minute",1) ;
-			S("second") = N("$text",3) ;
-			S("possible time") = 1 ;
+	   		S.hour = N1.hour ;
+			S.minute = N1.minute ;
+			S.second = N3.$text ;
+			S."possible time" = 1 ;
 	   }	
   single() ;
 @@POST
@@ -313,17 +313,17 @@ _colonNumeral <-
   #  explicit time of day with abbrev#
   #################################### 
 @CHECK
-	if (N("possible time",1)) {
+	if (N1."possible time") {
 		succeed() ;
 	}
 	else fail() ;
 @@CHECK
 @POST
-	S("hour") = N("hour",1) ;
-	S("minute") = N("minute",1) ;
-	S("second") = N("second",1) ;
-       S("meridian") = strtolower(N("$text",3)) ;
-	S("timeZone") = N("$text",5) ;
+	S.hour = N1.hour ;
+	S.minute = N1.minute ;
+	S.second = N1.second ;
+       S.meridian = strtolower(N3.$text) ;
+	S.timeZone = N5.$text ;
 	single() ;
 @@POST
 @RULES
@@ -341,24 +341,24 @@ _timeOfDay <-
   #  explicit time of day no periods #
   #################################### 
 @CHECK
-	if (N("possible time",1)) {
+	if (N1."possible time") {
 		succeed() ;
 	}
 	else fail() ;
 @@CHECK
 @POST
-	S("hour") = N("hour",1) ;
-	S("minute") = N("minute",1) ;
-	S("second") = N("second",1) ;
-	if (strequal(N("$text",3),"am"))
-       S("meridian") = "a.m." ;
-	if (strequal(N("$text",3),"pm"))
-       S("meridian") = "p.m." ;
-	if (strequal(N("$text",3),"AM"))
-       S("meridian") = "a.m." ;
-	if (strequal(N("$text",3),"PM"))
-       S("meridian") = "p.m." ;
-	S("timeZone") = N("$text",5) ;
+	S.hour = N1.hour ;
+	S.minute = N1.minute ;
+	S.second = N1.second ;
+	if (strequal(N3.$text,"am"))
+       S.meridian = "a.m." ;
+	if (strequal(N3.$text,"pm"))
+       S.meridian = "p.m." ;
+	if (strequal(N3.$text,"AM"))
+       S.meridian = "a.m." ;
+	if (strequal(N3.$text,"PM"))
+       S.meridian = "p.m." ;
+	S.timeZone = N5.$text ;
 	single() ;
 @@POST
 @RULES
@@ -377,9 +377,9 @@ _timeOfDay <-
   # Abbreviations (capital + period alternating #
   ###############################################
 @CHECK
-G("word") = N("$text",2);
-G("L1") = strlength(G("word")); 
-if (G("L1") > 2)
+G.word = N2.$text;
+G.L1 = strlength(G.word); 
+if (G.L1 > 2)
  	fail();
 @@CHECK
 @RULES
@@ -391,17 +391,17 @@ _abbrev <-
 @@RULES
 
 @CHECK
-G("word") = N("$text",1);
-G("LL") = num(strlength(G("word")));
-if (G("LL") > 2)
+G.word = N1.$text;
+G.LL = num(strlength(G.word));
+if (G.LL > 2)
 	fail();
-G("firstword") = N("$text",1) + N("$text",2);
-G("fwordConcept") = dictfindword(G("firstword"));
-if (G("fwordConcept") && G("LL")==2 && N("$text",3))
+G.firstword = N1.$text + N2.$text;
+G.fwordConcept = dictfindword(G.firstword);
+if (G.fwordConcept && G.LL==2 && N3.$text)
      fail();	
-G("word") = N("$text",4);
-G("LL") = num(strlength(G("word")));
-if (G("LL") > 2)
+G.word = N4.$text;
+G.LL = num(strlength(G.word));
+if (G.LL > 2)
 	fail(); 
 @@CHECK
 @RULES
@@ -420,8 +420,8 @@ _abbrev <-
 #  alphanumeric                #
 ################################
 @POST
-S("noun") = 1;
-S("adjective") = 1;
+S.noun = 1;
+S.adjective = 1;
 single();
 @@POST
 @RULES
@@ -438,8 +438,8 @@ _alphaNumeric <-
 @@RULES
 
 @POST
-	S("noun")=1;
-	S("adjective")=1;
+	S.noun=1;
+	S.adjective=1;
 	single();
 @@POST
 @RULES	
