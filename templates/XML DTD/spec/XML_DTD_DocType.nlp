@@ -46,7 +46,7 @@ _ExternalID <-
     @@
 @@RULES
 @POST
-	S("ElementName") = N("ElementName",1) ;
+	S.ElementName = N1.ElementName ;
 	single() ;
 @@POST
 @RULES		

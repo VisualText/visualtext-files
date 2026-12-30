@@ -11,21 +11,21 @@
 @NODES _ROOT
 
 @CHECK
-  if ( N("Numeral Value",1) <1000000)
+  if ( N1."Numeral Value" <1000000)
   	fail();
-  if ( N("Numeral Value",3) > 999999 )
+  if ( N3."Numeral Value" > 999999 )
        fail();
-  if ( N("Numeral Value",5) > 999 )
+  if ( N5."Numeral Value" > 999 )
        fail();
-  if ( N("Numeral Value",9) > 99 )
+  if ( N9."Numeral Value" > 99 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",3) ;
-   G("num3") = N("Numeral Value",5) ;
-   G("num4") = N("Numeral Value",9) ;
-   S("Numeral Value") =  G("num1") + G("num2") + G("num3") + G("num4") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N3."Numeral Value" ;
+   G.num3 = N5."Numeral Value" ;
+   G.num4 = N9."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 + G.num3 + G.num4 ;
    single();
 @@POST
 @RULES
@@ -56,18 +56,18 @@ _ordinalNumeral <-
 @@RULES
 
 @CHECK
-  if ( N("Numeral Value",1) <1000)
+  if ( N1."Numeral Value" <1000)
   	fail();
-  if ( N("Numeral Value",3) > 999 )
+  if ( N3."Numeral Value" > 999 )
        fail();
-  if ( N("Numeral Value",7) > 99 )
+  if ( N7."Numeral Value" > 99 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",3) ;
-   G("num3") = N("Numeral Value",7) ;
-   S("Numeral Value") =  G("num1") + G("num2") + G("num3") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N3."Numeral Value" ;
+   G.num3 = N7."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 + G.num3 ;
    single();
 @@POST
 @RULES
@@ -94,18 +94,18 @@ _ordinalNumeral <-
 @@RULES
 
 @CHECK
-  if ( N("Numeral Value",1) <1000000)
+  if ( N1."Numeral Value" <1000000)
   	fail();
-  if ( N("Numeral Value",3) > 999999 )
+  if ( N3."Numeral Value" > 999999 )
        fail();
-  if ( N("Numeral Value",7) > 99 )
+  if ( N7."Numeral Value" > 99 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",3) ;
-   G("num3") = N("Numeral Value",7) ;
-   S("Numeral Value") =  G("num1") + G("num2") + G("num3") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N3."Numeral Value" ;
+   G.num3 = N7."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 + G.num3 ;
    single();
 @@POST
 @RULES
@@ -132,18 +132,18 @@ _ordinalNumeral <-
 @@RULES
 
 @CHECK
-  if ( N("Numeral Value",1) <1000)
+  if ( N1."Numeral Value" <1000)
   	fail();
-  if ( N("Numeral Value",3) > 999 )
+  if ( N3."Numeral Value" > 999 )
        fail();
-  if ( N("Numeral Value",7) > 99 )
+  if ( N7."Numeral Value" > 99 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",3) ;
-   G("num3") = N("Numeral Value",7) ;
-   S("Numeral Value") =  G("num1") + G("num2") + G("num3") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N3."Numeral Value" ;
+   G.num3 = N7."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 + G.num3 ;
    single();
 @@POST
 @RULES
@@ -171,15 +171,15 @@ _ordinalNumeral <-
 
 
 @CHECK
-  if ( N("Numeral Value",1) <1000000 )
+  if ( N1."Numeral Value" <1000000 )
   	fail();
-  if ( N("Numeral Value",3) > 999999 )
+  if ( N3."Numeral Value" > 999999 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",3) ;
-   S("Numeral Value") =  G("num1") + G("num2") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N3."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 ;
    single();
 @@POST
 @RULES
@@ -198,15 +198,15 @@ _ordinalNumeral <-
 @@RULES
 
 @CHECK
-  if ( N("Numeral Value",1) <1000 )
+  if ( N1."Numeral Value" <1000 )
   	fail();
-  if ( N("Numeral Value",3) > 999 )
+  if ( N3."Numeral Value" > 999 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",3) ;
-   S("Numeral Value") =  G("num1") + G("num2") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N3."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 ;
    single();
 @@POST
 @RULES
@@ -226,15 +226,15 @@ _ordinalNumeral <-
 
 
 @CHECK
-  if ( N("Numeral Value",1) <100 )
+  if ( N1."Numeral Value" <100 )
   	fail();
-  if ( N("Numeral Value",3) > 99 )
+  if ( N3."Numeral Value" > 99 )
        fail();
 @@CHECK
 @POST
-   G("num1") = N("Numeral Value",1) ;
-   G("num2") = N("Numeral Value",5) ;
-   S("Numeral Value") =  G("num1") + G("num2") ;
+   G.num1 = N1."Numeral Value" ;
+   G.num2 = N5."Numeral Value" ;
+   S."Numeral Value" =  G.num1 + G.num2 ;
    single();
 @@POST
 @RULES

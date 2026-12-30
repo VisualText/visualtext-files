@@ -8,11 +8,11 @@
 @NODES _ROOT
 
 @POST
-	N("field con") = next(N("field con"));
-	while (N("field con"))
+	N."field con" = next(N."field con");
+	while (N."field con")
 		{
-		addstrval(N("record con"),conceptname(N("field con"))," ");
-		N("field con") = next(N("field con"));
+		addstrval(N."record con",conceptname(N."field con")," ");
+		N."field con" = next(N."field con");
 		}
 @RULES
 _xNIL <-

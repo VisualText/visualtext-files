@@ -21,18 +21,18 @@ _EmptyTag  <-
 @@RULES	
 
 @POST
-	S("buffer1") = str(N("$text",2)) ;
-	S("buffer2") = str(N("$text",3)) ;
-	if (N("$text",2) && N("$text",3)) {
-		S("tagName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = str(N2.$text) ;
+	S.buffer2 = str(N3.$text) ;
+	if (N2.$text && N3.$text) {
+		S.tagName = S.buffer1 + S.buffer2 ;
 	}
-	else if (N("$text",2))
-		S("tagName") = S("buffer1") ;
-	else if (N("$text",3))
-		S("tagName") = S("buffer2") ;
-	G("ReferenceIDforConcept") = findconcept(G("Elements"),S("tagName")) ;
-	if (G("ReferenceIDforConcept") == 0 )
-		makeconcept(G("Elements"),S("tagName")) ;
+	else if (N2.$text)
+		S.tagName = S.buffer1 ;
+	else if (N3.$text)
+		S.tagName = S.buffer2 ;
+	G.ReferenceIDforConcept = findconcept(G.Elements,S.tagName) ;
+	if (G.ReferenceIDforConcept == 0 )
+		makeconcept(G.Elements,S.tagName) ;
 	single() ;
 @@POST
 @RULES
@@ -46,18 +46,18 @@ _StartingTag  <-
     @@
 @@RULES	
 @POST
-	S("buffer1") = str(N("$text",3)) ;
-	S("buffer2") = str(N("$text",4)) ;
-	if (N("$text",3) && N("$text",4)) {
-		S("tagName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = str(N3.$text) ;
+	S.buffer2 = str(N4.$text) ;
+	if (N3.$text && N4.$text) {
+		S.tagName = S.buffer1 + S.buffer2 ;
 	}
-	else if (N("$text",3))
-		S("tagName") = S("buffer1") ;
-	else if (N("$text",4))
-		S("tagName") = S("buffer2") ;
-	G("ReferenceIDforConcept") = findconcept(G("Elements"),S("tagName")) ;
-	if (G("ReferenceIDforConcept") == 0 )
-		makeconcept(G("Elements"),S("tagName")) ;
+	else if (N3.$text)
+		S.tagName = S.buffer1 ;
+	else if (N4.$text)
+		S.tagName = S.buffer2 ;
+	G.ReferenceIDforConcept = findconcept(G.Elements,S.tagName) ;
+	if (G.ReferenceIDforConcept == 0 )
+		makeconcept(G.Elements,S.tagName) ;
 	single() ;
 @@POST
 @RULES
