@@ -31,7 +31,7 @@ An array of the forms, best first, each one once. The array is empty if there ar
 
 The condition and the order are as for [inflect](inflect.md). An empty condition, `""`, gives every form of the root, as for searching a text for a word in any form.
 
-To leave out second choices, such as *childes* beside *children*, add **weight=0** to the condition (engine 5.1.2). That is for writing. Many of the forms it leaves out are ordinary words, so don't use it for a search. See [Weights](Morphology_Files.md#weights).
+To leave out second choices, such as *childes* beside *children*, add **weight=0** to the condition (engine 5.1.4). That is for writing. Many of the forms it leaves out are ordinary words, so don't use it for a search. See [Weights](Morphology_Files.md#weights).
 
 **NEW 5.1.0**
 

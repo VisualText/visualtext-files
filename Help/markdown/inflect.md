@@ -39,7 +39,7 @@ The condition can be partial. If several forms fit, the best is the one with:
 
 So `"tense=present person=1 number=singular"` gives *canto*, not the subjunctive *cante*, which has a mood you didn't ask for. To get all the forms that fit, use [inflections](inflections.md).
 
-Add **weight=0** to the condition to get only a preferred form, or **weight=1** to get a second choice (engine 5.1.2). See [Weights](Morphology_Files.md#weights).
+Add **weight=0** to the condition to get only a preferred form, or **weight=1** to get a second choice (engine 5.1.4). See [Weights](Morphology_Files.md#weights).
 
 The root is tried as written, then in lowercase. The form comes back as the transducer has it. Use [strtotitle](strtotitle.md) or [strtoupper](strtoupper.md) to change its case.
 

@@ -20,7 +20,7 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
-(5.1.2) **The weight of a form.** A [reading](readings.md) from a morphology file or transducer shows its [weight](Morphology_Files.md#weights) if it isn't 0, and a condition can ask for it: `inflections("child","number=plural weight=0")` gives *children* without *childes*.
+(5.1.4) **The weight of a form.** A [reading](readings.md) from a morphology file or transducer shows its [weight](Morphology_Files.md#weights) if it isn't 0, and a condition can ask for it: `inflections("child","number=plural weight=0")` gives *children* without *childes*.
 
 (5.1.1) **No guesses at names.** An ending with [guess=lower](Morphology_Files.md#guessing) in a morphology file is not tried on an unknown word that has a capital letter. The Portuguese file uses it, so *Fernando* is no longer read as a verb form.
 
