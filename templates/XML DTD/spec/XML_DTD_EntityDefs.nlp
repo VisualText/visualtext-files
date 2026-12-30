@@ -10,29 +10,29 @@
 @PATH _ROOT _EntityDecl
 
 @POST
-	if (N("$text",4))
-		S("buffer1") = str(N("$text",4)) ;
-	if (N("$text",5))
-		S("buffer2") = str(N("$text",5)) ;
-	if (S("buffer1") && S("buffer2")) {
-		S("EntityName") = S("buffer1") + S("buffer2") ;
+	if (N4.$text)
+		S.buffer1 = str(N4.$text) ;
+	if (N5.$text)
+		S.buffer2 = str(N5.$text) ;
+	if (S.buffer1 && S.buffer2) {
+		S.EntityName = S.buffer1 + S.buffer2 ;
 	}
-	else if (S("buffer1"))
-		S("EntityName") = S("buffer1") ;
-	else if (S("buffer2"))
-		S("EntityName") = S("buffer2") ;
-	G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
-	if (G("CurrentEntity") == 0 ) {
-		makeconcept(G("Entities"),S("EntityName")) ;
-		G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
+	else if (S.buffer1)
+		S.EntityName = S.buffer1 ;
+	else if (S.buffer2)
+		S.EntityName = S.buffer2 ;
+	G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
+	if (G.CurrentEntity == 0 ) {
+		makeconcept(G.Entities,S.EntityName) ;
+		G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
 	}
-	addattr(G("CurrentEntity"),"parameter") ;
-	addsval(G("CurrentEntity"),"parameter",1) ;
-	addattr(G("CurrentEntity"),"internal") ;
-	addsval(G("CurrentEntity"),"internal",0) ;
-	addattr(G("CurrentEntity"),"textValue") ;
-	addattr(G("CurrentEntity"),"URI") ;
-	addstrval(G("CurrentEntity"),"URI",str(N("URI",7))) ;
+	addattr(G.CurrentEntity,"parameter") ;
+	addsval(G.CurrentEntity,"parameter",1) ;
+	addattr(G.CurrentEntity,"internal") ;
+	addsval(G.CurrentEntity,"internal",0) ;
+	addattr(G.CurrentEntity,"textValue") ;
+	addattr(G.CurrentEntity,"URI") ;
+	addstrval(G.CurrentEntity,"URI",str(N7.URI)) ;
       single() ;
 @@POST
 @RULES
@@ -48,28 +48,28 @@ _PEDecl <-
 @@RULES
 
 @POST
-	if (N("$text",4))
-		S("buffer1") = str(N("$text",4)) ;
-	if (N("$text",5))
-		S("buffer2") = str(N("$text",5)) ;
-	if (S("buffer1") && S("buffer2")) {
-		S("EntityName") = S("buffer1") + S("buffer2") ;
+	if (N4.$text)
+		S.buffer1 = str(N4.$text) ;
+	if (N5.$text)
+		S.buffer2 = str(N5.$text) ;
+	if (S.buffer1 && S.buffer2) {
+		S.EntityName = S.buffer1 + S.buffer2 ;
 	}
-	else if (S("buffer1"))
-		S("EntityName") = S("buffer1") ;
-	else if (S("buffer2"))
-		S("EntityName") = S("buffer2") ;
-	G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
-	if (G("CurrentEntity") == 0 ) {
-		makeconcept(G("Entities"),S("EntityName")) ;
-		G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
+	else if (S.buffer1)
+		S.EntityName = S.buffer1 ;
+	else if (S.buffer2)
+		S.EntityName = S.buffer2 ;
+	G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
+	if (G.CurrentEntity == 0 ) {
+		makeconcept(G.Entities,S.EntityName) ;
+		G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
 	}
-	addattr(G("CurrentEntity"),"parameter") ;
-	addsval(G("CurrentEntity"),"parameter",1) ;
-	addattr(G("CurrentEntity"),"internal") ;
-	addsval(G("CurrentEntity"),"internal",1) ;
-	addattr(G("CurrentEntity"),"textValue") ;
-	addstrval(G("CurrentEntity"),"textValue",str(N("textValue",7))) ;
+	addattr(G.CurrentEntity,"parameter") ;
+	addsval(G.CurrentEntity,"parameter",1) ;
+	addattr(G.CurrentEntity,"internal") ;
+	addsval(G.CurrentEntity,"internal",1) ;
+	addattr(G.CurrentEntity,"textValue") ;
+	addstrval(G.CurrentEntity,"textValue",str(N7.textValue)) ;
       single() ;
 @@POST
 @RULES
@@ -96,28 +96,28 @@ _PEDecl <-
 @@RULES
 
 @POST
-	if (N("$text",4))
-		S("buffer1") = str(N("$text",4)) ;
-	if (N("$text",5))
-		S("buffer2") = str(N("$text",5)) ;
-	if (S("buffer1") && S("buffer2")) {
-		S("EntityName") = S("buffer1") + S("buffer2") ;
+	if (N4.$text)
+		S.buffer1 = str(N4.$text) ;
+	if (N5.$text)
+		S.buffer2 = str(N5.$text) ;
+	if (S.buffer1 && S.buffer2) {
+		S.EntityName = S.buffer1 + S.buffer2 ;
 	}
-	else if (S("buffer1"))
-		S("EntityName") = S("buffer1") ;
-	else if (S("buffer2"))
-		S("EntityName") = S("buffer2") ;
-	G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
-	if (G("CurrentEntity") == 0 ) {
-		makeconcept(G("Entities"),S("EntityName")) ;
-		G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
+	else if (S.buffer1)
+		S.EntityName = S.buffer1 ;
+	else if (S.buffer2)
+		S.EntityName = S.buffer2 ;
+	G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
+	if (G.CurrentEntity == 0 ) {
+		makeconcept(G.Entities,S.EntityName) ;
+		G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
 	}
-	addattr(G("CurrentEntity"),"parameter") ;
-	addsval(G("CurrentEntity"),"parameter",1) ;
-	addattr(G("CurrentEntity"),"internal") ;
-	addsval(G("CurrentEntity"),"internal",1) ;
-	addattr(G("CurrentEntity"),"textValue") ;
-	addstrval(G("CurrentEntity"),"textValue",str(N("textValue",7))) ;
+	addattr(G.CurrentEntity,"parameter") ;
+	addsval(G.CurrentEntity,"parameter",1) ;
+	addattr(G.CurrentEntity,"internal") ;
+	addsval(G.CurrentEntity,"internal",1) ;
+	addattr(G.CurrentEntity,"textValue") ;
+	addstrval(G.CurrentEntity,"textValue",str(N7.textValue)) ;
       single() ;
 @@POST
 @RULES
@@ -144,28 +144,28 @@ _PEDecl <-
 
 @@RULES
 @POST
-	if (N("$text",2))
-		S("buffer1") = str(N("$text",2)) ;
-	if (N("$text",3))
-		S("buffer2") = str(N("$text",3)) ;
-	if (N("$text",2) && N("$text",3)) {
-		S("EntityName") = S("buffer1") + S("buffer2") ;
+	if (N2.$text)
+		S.buffer1 = str(N2.$text) ;
+	if (N3.$text)
+		S.buffer2 = str(N3.$text) ;
+	if (N2.$text && N3.$text) {
+		S.EntityName = S.buffer1 + S.buffer2 ;
 	}
-	else if (N("$text",2))
-		S("EntityName") = S("buffer1") ;
-	else if (N("$text",3))
-		S("EntityName") = S("buffer2") ;
-	G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
-	if (G("CurrentEntity") == 0 ) {
-		makeconcept(G("Entities"),S("EntityName")) ;
-		G("CurrentEntity") = findconcept(G("Entities"),S("EntityName")) ;
+	else if (N2.$text)
+		S.EntityName = S.buffer1 ;
+	else if (N3.$text)
+		S.EntityName = S.buffer2 ;
+	G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
+	if (G.CurrentEntity == 0 ) {
+		makeconcept(G.Entities,S.EntityName) ;
+		G.CurrentEntity = findconcept(G.Entities,S.EntityName) ;
 	}
-	addattr(G("CurrentEntity"),"parameter") ;
-	addsval(G("CurrentEntity"),"parameter",0) ;
-	addattr(G("CurrentEntity"),"internal") ;
-	addsval(G("CurrentEntity"),"internal",1) ;
-	addattr(G("CurrentEntity"),"textValue") ;
-	addstrval(G("CurrentEntity"),"textValue",str(N("textValue",5))) ;
+	addattr(G.CurrentEntity,"parameter") ;
+	addsval(G.CurrentEntity,"parameter",0) ;
+	addattr(G.CurrentEntity,"internal") ;
+	addsval(G.CurrentEntity,"internal",1) ;
+	addattr(G.CurrentEntity,"textValue") ;
+	addstrval(G.CurrentEntity,"textValue",str(N5.textValue)) ;
       single() ;
 @@POST
 @RULES

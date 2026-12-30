@@ -10,9 +10,9 @@
 @NODES _ROOT
 
 @POST
-	S("Numeral Value")[0] = num(N("$text",3));
-	S("Numeral Value")[1] = num(N("$text",7));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N3.$text);
+	S."Numeral Value"[1] = num(N7.$text);
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -27,9 +27,9 @@ _cardinalSequence <-
     @@
 @@RULES
 @POST
-	S("Numeral Value")[0] = num(N("Numeral Value",3));
-	S("Numeral Value")[1] = num(N("Numeral Value",7));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N3."Numeral Value");
+	S."Numeral Value"[1] = num(N7."Numeral Value");
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -45,9 +45,9 @@ _cardinalSequence <-
 @@RULES
 
 @POST
-	S("Numeral Value")[0] = num(N("Numeral Value",5));
-	S("Numeral Value")[1] = num(N("Numeral Value",11));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N5."Numeral Value");
+	S."Numeral Value"[1] = num(N11."Numeral Value");
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -67,9 +67,9 @@ _ordinalSequence <-
 @@RULES
 
 @POST
-	S("Numeral Value")[0] = num(N("$text",3));
-	S("Numeral Value")[1] = num(N("$text",7));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N3.$text);
+	S."Numeral Value"[1] = num(N7.$text);
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -84,9 +84,9 @@ _cardinalSequence <-
     @@
 @@RULES
 @POST
-	S("Numeral Value")[0] = num(N("Numeral Value",3));
-	S("Numeral Value")[1] = num(N("Numeral Value",7));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N3."Numeral Value");
+	S."Numeral Value"[1] = num(N7."Numeral Value");
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -102,9 +102,9 @@ _cardinalSequence <-
 @@RULES
 
 @POST
-	S("Numeral Value")[0] = num(N("Numeral Value",5));
-	S("Numeral Value")[1] = num(N("Numeral Value",11));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N5."Numeral Value");
+	S."Numeral Value"[1] = num(N11."Numeral Value");
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES

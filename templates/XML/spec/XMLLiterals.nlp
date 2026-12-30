@@ -18,7 +18,7 @@ _Comment <-
     @@
 
 @POST
-	S("textValue") = N("$text",2) ;
+	S.textValue = N2.$text ;
 	single() ;
 @@POST
 @RULES

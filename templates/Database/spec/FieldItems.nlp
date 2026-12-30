@@ -8,7 +8,7 @@
 @NODES _FIELDS
 
 @POST
-	makeconcept(G("fields con"),N("value"));
+	makeconcept(G."fields con",N.value);
 @RULES
 _xNIL <-
     _item	### (1)

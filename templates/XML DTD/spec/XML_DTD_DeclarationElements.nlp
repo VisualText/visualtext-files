@@ -11,7 +11,7 @@
 @NODES _ROOT
 
 @POST
-	G("CurrentElementName") = str(N("ElementName",1)) ;
+	G.CurrentElementName = str(N1.ElementName) ;
 	noop() ;
 @@POST
 @RULES
@@ -20,7 +20,7 @@ _xNIL <-
     @@
 @@RULES
 @POST
-	G("CurrentElementName") = 0 ;
+	G.CurrentElementName = 0 ;
 	noop() ;
 @@POST
 @RULES
@@ -48,30 +48,30 @@ _Mixed <-
 
 @@RULES
 @CHECK
-	if (strequal(str(N("$text",1)),"EMPTY") ||
-	    strequal(str(N("$text",1)),"ANY")) {
+	if (strequal(str(N1.$text),"EMPTY") ||
+	    strequal(str(N1.$text),"ANY")) {
 		fail() ;
 	}
 @@CHECK
 @POST
-	S("buffer1") = str(N("$text",1)) ;
-	S("buffer2") = str(N("$text",2)) ;
-	if (N("$text",1) && N("$text",2)) {
-		S("ChildElementName") = S("buffer1") + S("buffer2") ;
+	S.buffer1 = str(N1.$text) ;
+	S.buffer2 = str(N2.$text) ;
+	if (N1.$text && N2.$text) {
+		S.ChildElementName = S.buffer1 + S.buffer2 ;
 	}
-	else if ( N("$text",1)) {
-		S("ChildElementName") = S("buffer1") ;
+	else if ( N1.$text) {
+		S.ChildElementName = S.buffer1 ;
 	}
-	else if ( N("$text",2)) {
-		S("ChildElementName") = S("buffer2") ;
+	else if ( N2.$text) {
+		S.ChildElementName = S.buffer2 ;
 	}
-	G("CurrentConcept") = findconcept(G("Elements"),G("CurrentElementName")) ;
-	G("CurrentChildConcept") = findconcept(G("CurrentConcept"),S("ChildElementName")) ;
-	if (G("CurrentChildConcept") == 0 ) {
-		G("CurrentChildConcept") = makeconcept(G("CurrentConcept"),S("ChildElementName")) ;
-		G("ReferenceIDforConcept") = findconcept(G("Elements"),S("ChildElementName")) ;
-		if (G("ReferenceIDforConcept")==0) {
-			makeconcept(G("Elements"),S("ChildElementName")) ;
+	G.CurrentConcept = findconcept(G.Elements,G.CurrentElementName) ;
+	G.CurrentChildConcept = findconcept(G.CurrentConcept,S.ChildElementName) ;
+	if (G.CurrentChildConcept == 0 ) {
+		G.CurrentChildConcept = makeconcept(G.CurrentConcept,S.ChildElementName) ;
+		G.ReferenceIDforConcept = findconcept(G.Elements,S.ChildElementName) ;
+		if (G.ReferenceIDforConcept==0) {
+			makeconcept(G.Elements,S.ChildElementName) ;
 		}
 	}
 	single() ;

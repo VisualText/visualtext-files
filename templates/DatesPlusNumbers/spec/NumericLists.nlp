@@ -13,17 +13,17 @@
 @RULES
 
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1);
-	S("MaxArrayPos") = 1;
-	S("MaxValue") = N("MaxArrayPos",4)+1 ;
-	S("CurrentValue") = 0 ;
-	while ( S("MaxArrayPos") < S("MaxValue") ) {
-		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",4)[S("CurrentValue")] ;
-		S("MaxArrayPos")++;
-		S("CurrentValue")++;
+	S."Numeral Value"[0] = N1."Numeral Value";
+	S.MaxArrayPos = 1;
+	S.MaxValue = N4.MaxArrayPos+1 ;
+	S.CurrentValue = 0 ;
+	while ( S.MaxArrayPos < S.MaxValue ) {
+		S."Numeral Value"[S.MaxArrayPos] = N4."Numeral Value"[S.CurrentValue] ;
+		S.MaxArrayPos++;
+		S.CurrentValue++;
 	}
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",4)[S("CurrentValue")] ;
-	S("MaxArrayPos") = S("MaxArrayPos");
+	S."Numeral Value"[S.MaxArrayPos] = N4."Numeral Value"[S.CurrentValue] ;
+	S.MaxArrayPos = S.MaxArrayPos;
 	single();
 @@POST
 @RULES
@@ -35,18 +35,18 @@ _cardinalList <-
 	@@
 @@RULES
 @POST
-	S("Numeral Value")[0] = num(N("$text",1));
-	S("MaxArrayPos") = 1;
-	S("MaxValue") = N("MaxArrayPos",4) ;
-	S("CurrentValue") = 0 ;
-	while ( S("MinValue") < S("MaxValue") ) {
-		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value")[S("CurrentValue")] ;
-		S("MaxArrayPos")++;
-		S("MinValue")++;
-		S("CurrentValue")++;
+	S."Numeral Value"[0] = num(N1.$text);
+	S.MaxArrayPos = 1;
+	S.MaxValue = N4.MaxArrayPos ;
+	S.CurrentValue = 0 ;
+	while ( S.MinValue < S.MaxValue ) {
+		S."Numeral Value"[S.MaxArrayPos] = N."Numeral Value"[S.CurrentValue] ;
+		S.MaxArrayPos++;
+		S.MinValue++;
+		S.CurrentValue++;
 	}
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",4)[S("CurrentValue")] ;
-	S("MaxArrayPos") = S("MaxArrayPos");
+	S."Numeral Value"[S.MaxArrayPos] = N4."Numeral Value"[S.CurrentValue] ;
+	S.MaxArrayPos = S.MaxArrayPos;
 	single();
 @@POST
 @RULES
@@ -59,35 +59,35 @@ _cardinalList <-
 @@RULES
 @POST
 	#add the sequence of values explicitly to the array for the first sequence
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",1)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N1."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 1;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 1;
 	}
-	S("FirstMax") = S("MaxArrayPos");
+	S.FirstMax = S.MaxArrayPos;
 	#add the sequence of values to the array for the list
-	S("MaxArrayPos") = 0;
-	S("MinValue") = 0 ;
-	S("MaxValue") = N("MaxValue",4)+1;
-	while ( S("MaxArrayPos") < S("MaxValue") ) {
-			S("Numeral Value")[S("FirstMax") + S("MaxArrayPos")] =  N("Numeral Value",4)[S("MaxArrayPos")] ;
-			S("MaxArrayPos")++;
+	S.MaxArrayPos = 0;
+	S.MinValue = 0 ;
+	S.MaxValue = N4.MaxValue+1;
+	while ( S.MaxArrayPos < S.MaxValue ) {
+			S."Numeral Value"[S.FirstMax + S.MaxArrayPos] =  N4."Numeral Value"[S.MaxArrayPos] ;
+			S.MaxArrayPos++;
 		}
- 		S("Numeral Value")[S("FirstMax") + S("MaxArrayPos")] = N("Numeral Value",4)[S("MaxArrayPos")] ;
-	S("MaxArrayPos") = S("FirstMax") +  S("MaxArrayPos");
+ 		S."Numeral Value"[S.FirstMax + S.MaxArrayPos] = N4."Numeral Value"[S.MaxArrayPos] ;
+	S.MaxArrayPos = S.FirstMax +  S.MaxArrayPos;
 	single();
 @@POST
 @RULES
@@ -100,46 +100,46 @@ _cardinalList <-
 @@RULES
 @POST
 	#add the sequence of values explicitly to the array for the first sequence
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",1)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N1."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 1;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 1;
 	}
-	S("MaxArrayPos") = S("MaxArrayPos")+1;
+	S.MaxArrayPos = S.MaxArrayPos+1;
 
 	#add the sequence of values explicitly to the array for the second sequence
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",6)[0];
-	S("MaxArrayPos")++;
-	S("MinValue") = N("Numeral Value",6)[0] ;
-	S("CurrentValue") = N("Numeral Value",6)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",6)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[S.MaxArrayPos] = N6."Numeral Value"[0];
+	S.MaxArrayPos++;
+	S.MinValue = N6."Numeral Value"[0] ;
+	S.CurrentValue = N6."Numeral Value"[0] + 1 ;
+	S.MaxValue = N6."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",6)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N6."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[2] = N("Numeral Value",6)[1];
-		S("MaxArrayPos") = 2;
+		S."Numeral Value"[2] = N6."Numeral Value"[1];
+		S.MaxArrayPos = 2;
 	}
-	S("MaxArrayPos") = S("MaxArrayPos")+1;
+	S.MaxArrayPos = S.MaxArrayPos+1;
 	single();
 @@POST
 @RULES
@@ -154,25 +154,25 @@ _cardinalList <-
 @@RULES
 @POST
 	#add the lone numeral
-	S("Numeral Value")[0] = N("Numeral Value",1);
+	S."Numeral Value"[0] = N1."Numeral Value";
 
 	#add the sequence of values explicitly to the array
-	S("Numeral Value")[1] = N("Numeral Value",6)[0];
-	S("MaxArrayPos") = 2;
-	S("MinValue") = N("Numeral Value",6)[0] ;
-	S("CurrentValue") = N("Numeral Value",6)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",6)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[1] = N6."Numeral Value"[0];
+	S.MaxArrayPos = 2;
+	S.MinValue = N6."Numeral Value"[0] ;
+	S.CurrentValue = N6."Numeral Value"[0] + 1 ;
+	S.MaxValue = N6."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
        }
 	else {
-		S("Numeral Value")[2] = N("Numeral Value",6)[1];
-		S("MaxArrayPos") = 2;
+		S."Numeral Value"[2] = N6."Numeral Value"[1];
+		S.MaxArrayPos = 2;
 	}
 	single();
 @@POST
@@ -190,27 +190,27 @@ _cardinalList <-
 @@RULES
 @POST
 	#add the lone numeral
-	S("Numeral Value")[0] = num(N("$text",1));
+	S."Numeral Value"[0] = num(N1.$text);
 
 	#add the sequence of values explicitly to the array
-	S("Numeral Value")[1] = N("Numeral Value",6)[0];
-	S("MaxArrayPos") = 2;
-	S("MinValue") = N("Numeral Value",6)[0] ;
-	S("CurrentValue") = N("Numeral Value",6)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",6)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[1] = N6."Numeral Value"[0];
+	S.MaxArrayPos = 2;
+	S.MinValue = N6."Numeral Value"[0] ;
+	S.CurrentValue = N6."Numeral Value"[0] + 1 ;
+	S.MaxValue = N6."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
        }
 	else {
-		S("Numeral Value")[2] = N("Numeral Value",6)[1];
-		S("MaxArrayPos") = 2;
+		S."Numeral Value"[2] = N6."Numeral Value"[1];
+		S.MaxArrayPos = 2;
 	}
-	S("MaxArrayPos") = S("MaxArrayPos")+1;
+	S.MaxArrayPos = S.MaxArrayPos+1;
 	single();
 @@POST
 @RULES
@@ -224,26 +224,26 @@ _cardinalList <-
 	@@
 @@RULES
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
 	#add the sequence of values explicitly to the array
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 0;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 0;
 	}
 	#add the lone numeral
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",6);
+	S."Numeral Value"[S.MaxArrayPos] = N6."Numeral Value";
 	single();
 @@POST
 @RULES
@@ -257,27 +257,27 @@ _cardinalList <-
 	@@
 @@RULES
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
 	#add the sequence of values explicitly to the array
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",1)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N1."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 1;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 1;
 	}
 	#add the lone numeral
-	S("Numeral Value")[S("MaxArrayPos")] = num(N("$text",6));
+	S."Numeral Value"[S.MaxArrayPos] = num(N6.$text);
 	single();
 @@POST
 @RULES
@@ -291,9 +291,9 @@ _cardinalList <-
 	@@
 @@RULES
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1);
-	S("Numeral Value")[1] = N("Numeral Value",6);
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = N1."Numeral Value";
+	S."Numeral Value"[1] = N6."Numeral Value";
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -307,9 +307,9 @@ _cardinalList <-
 	@@
 @@RULES
 @POST
-	S("Numeral Value")[0] = num(N("$text",1));
-	S("Numeral Value")[1] = num(N("$text",6));
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = num(N1.$text);
+	S."Numeral Value"[1] = num(N6.$text);
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES
@@ -323,18 +323,18 @@ _cardinalList <-
 	@@
 @@RULES
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1);
-	S("MaxArrayPos") = 1;
-	S("MaxValue") = N("MaxArrayPos",4) ;
-	S("CurrentValue") = 0 ;
-	while ( S("MinValue") < S("MaxValue") ) {
-		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value")[S("CurrentValue")] ;
-		S("MaxArrayPos")++;
-		S("MinValue")++;
-		S("CurrentValue")++;
+	S."Numeral Value"[0] = N1."Numeral Value";
+	S.MaxArrayPos = 1;
+	S.MaxValue = N4.MaxArrayPos ;
+	S.CurrentValue = 0 ;
+	while ( S.MinValue < S.MaxValue ) {
+		S."Numeral Value"[S.MaxArrayPos] = N."Numeral Value"[S.CurrentValue] ;
+		S.MaxArrayPos++;
+		S.MinValue++;
+		S.CurrentValue++;
 	}
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value")[S("CurrentValue")] ;
-	S("MaxArrayPos") = S("MaxArrayPos");
+	S."Numeral Value"[S.MaxArrayPos] = N."Numeral Value"[S.CurrentValue] ;
+	S.MaxArrayPos = S.MaxArrayPos;
 	single();
 @@POST
 @RULES
@@ -347,35 +347,35 @@ _ordinalList <-
 @@RULES
 @POST
 	#add the sequence of values explicitly to the array for the first sequence
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",1)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N1."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 1;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 1;
 	}
-	S("FirstMax") = S("MaxArrayPos");
+	S.FirstMax = S.MaxArrayPos;
 	#add the sequence of values to the array for the list
-	S("MaxArrayPos") = 0;
-	S("MinValue") = 0 ;
-	S("MaxValue") = N("MaxValue",4)+1;
-	while ( S("MaxArrayPos") < S("MaxValue") ) {
-			S("Numeral Value")[S("FirstMax") + S("MaxArrayPos")] =  N("Numeral Value",4)[S("MaxArrayPos")] ;
-			S("MaxArrayPos")++;
+	S.MaxArrayPos = 0;
+	S.MinValue = 0 ;
+	S.MaxValue = N4.MaxValue+1;
+	while ( S.MaxArrayPos < S.MaxValue ) {
+			S."Numeral Value"[S.FirstMax + S.MaxArrayPos] =  N4."Numeral Value"[S.MaxArrayPos] ;
+			S.MaxArrayPos++;
 		}
- 		S("Numeral Value")[S("FirstMax") + S("MaxArrayPos")] = N("Numeral Value",4)[S("MaxArrayPos")] ;
-	S("MaxArrayPos") = S("FirstMax") +  S("MaxArrayPos");
+ 		S."Numeral Value"[S.FirstMax + S.MaxArrayPos] = N4."Numeral Value"[S.MaxArrayPos] ;
+	S.MaxArrayPos = S.FirstMax +  S.MaxArrayPos;
 	single();
 @@POST
 @RULES
@@ -388,46 +388,46 @@ _ordinalList <-
 @@RULES
 @POST
 	#add the sequence of values explicitly to the array for the first sequence
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",1)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N1."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 1;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 1;
 	}
-	S("MaxArrayPos") = S("MaxArrayPos")+1;
+	S.MaxArrayPos = S.MaxArrayPos+1;
 
 	#add the sequence of values explicitly to the array for the second sequence
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",6)[0];
-	S("MaxArrayPos")++;
-	S("MinValue") = N("Numeral Value",6)[0] ;
-	S("CurrentValue") = N("Numeral Value",6)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",6)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[S.MaxArrayPos] = N6."Numeral Value"[0];
+	S.MaxArrayPos++;
+	S.MinValue = N6."Numeral Value"[0] ;
+	S.CurrentValue = N6."Numeral Value"[0] + 1 ;
+	S.MaxValue = N6."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
- 		S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",6)[1] ;
+ 		S."Numeral Value"[S.MaxArrayPos] = N6."Numeral Value"[1] ;
        }
 	else {
-		S("Numeral Value")[2] = N("Numeral Value",6)[1];
-		S("MaxArrayPos") = 2;
+		S."Numeral Value"[2] = N6."Numeral Value"[1];
+		S.MaxArrayPos = 2;
 	}
-	S("MaxArrayPos") = S("MaxArrayPos")+1;
+	S.MaxArrayPos = S.MaxArrayPos+1;
 	single();
 @@POST
 @RULES
@@ -442,27 +442,27 @@ _ordinalList <-
 @@RULES
 @POST
 	#add the lone numeral
-	S("Numeral Value")[0] = N("Numeral Value",1);
+	S."Numeral Value"[0] = N1."Numeral Value";
 
 	#add the sequence of values explicitly to the array
-	S("Numeral Value")[1] = N("Numeral Value",6)[0];
-	S("MaxArrayPos") = 2;
-	S("MinValue") = N("Numeral Value",6)[0] ;
-	S("CurrentValue") = N("Numeral Value",6)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",6)[1];
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+	S."Numeral Value"[1] = N6."Numeral Value"[0];
+	S.MaxArrayPos = 2;
+	S.MinValue = N6."Numeral Value"[0] ;
+	S.CurrentValue = N6."Numeral Value"[0] + 1 ;
+	S.MaxValue = N6."Numeral Value"[1];
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
        }
 	else {
-		S("Numeral Value")[2] = N("Numeral Value",6)[1];
-		S("MaxArrayPos") = 2;
+		S."Numeral Value"[2] = N6."Numeral Value"[1];
+		S.MaxArrayPos = 2;
 	}
-	S("MaxArrayPos") = S("MaxArrayPos")+1;
+	S.MaxArrayPos = S.MaxArrayPos+1;
 	single();
 @@POST
 @RULES
@@ -477,26 +477,26 @@ _ordinalList <-
 @@RULES
 
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1)[0];
-	S("MaxArrayPos") = 1;
-	S("MinValue") = N("Numeral Value",1)[0] ;
-	S("CurrentValue") = N("Numeral Value",1)[0] + 1 ;
-	S("MaxValue") = N("Numeral Value",1)[1];
+	S."Numeral Value"[0] = N1."Numeral Value"[0];
+	S.MaxArrayPos = 1;
+	S.MinValue = N1."Numeral Value"[0] ;
+	S.CurrentValue = N1."Numeral Value"[0] + 1 ;
+	S.MaxValue = N1."Numeral Value"[1];
 	#add the sequence of values explicitly to the array
-       if ( S("MinValue") < S("MaxValue")) {
-		while ( S("MinValue") < S("MaxValue") ) {
-			S("Numeral Value")[S("MaxArrayPos")] = S("CurrentValue") ;
-			S("MaxArrayPos")++;
-			S("MinValue")++;
-			S("CurrentValue")++;
+       if ( S.MinValue < S.MaxValue) {
+		while ( S.MinValue < S.MaxValue ) {
+			S."Numeral Value"[S.MaxArrayPos] = S.CurrentValue ;
+			S.MaxArrayPos++;
+			S.MinValue++;
+			S.CurrentValue++;
 		}
        }
 	else {
-		S("Numeral Value")[1] = N("Numeral Value",1)[1];
-		S("MaxArrayPos") = 1;
+		S."Numeral Value"[1] = N1."Numeral Value"[1];
+		S.MaxArrayPos = 1;
 	}
 	#add the lone numeral
-	S("Numeral Value")[S("MaxArrayPos")] = N("Numeral Value",6);
+	S."Numeral Value"[S.MaxArrayPos] = N6."Numeral Value";
 	single();
 @@POST
 @RULES
@@ -511,9 +511,9 @@ _ordinalList <-
 @@RULES
 
 @POST
-	S("Numeral Value")[0] = N("Numeral Value",1);
-	S("Numeral Value")[1] = N("Numeral Value",6);
-	S("MaxArrayPos") = 1;
+	S."Numeral Value"[0] = N1."Numeral Value";
+	S."Numeral Value"[1] = N6."Numeral Value";
+	S.MaxArrayPos = 1;
 	single();
 @@POST
 @RULES

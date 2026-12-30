@@ -8,39 +8,39 @@
 ###############################################
 
 @CODE
-G("dict") = findhierconcept("dict",findroot());
-G("alphas") = findhierconcept("a",G("dict"));
-G("letter") = down(G("alphas"));
+G.dict = findhierconcept("dict",findroot());
+G.alphas = findhierconcept("a",G.dict);
+G.letter = down(G.alphas);
 
-G("nouns") = 0;
-G("adjectives") = 0;
-G("adverbs") = 0;
-G("unmarked") = 0;
-G("knowns") = 0;
+G.nouns = 0;
+G.adjectives = 0;
+G.adverbs = 0;
+G.unmarked = 0;
+G.knowns = 0;
 
-while (G("letter"))
+while (G.letter)
 	{
-	G("subletter") = down(G("letter"));
-	while (G("subletter"))
+	G.subletter = down(G.letter);
+	while (G.subletter)
 		{
-		G("word") = down(G("subletter"));
-		while (G("word"))
+		G.word = down(G.subletter);
+		while (G.word)
 			{
-			G("word name") = conceptname(G("word"));
-			G("attrs") = findattrs(G("word"));
-			G("classified") = 0;
+			G."word name" = conceptname(G.word);
+			G.attrs = findattrs(G.word);
+			G.classified = 0;
 			
-			if (G("attrs"))
+			if (G.attrs)
 				{				
-				if (attrname(G("attrs")) == "pos")
+				if (attrname(G.attrs) == "pos")
 					{
-					G("vals") = attrvals(G("attrs"));
-					while (G("vals"))
+					G.vals = attrvals(G.attrs);
+					while (G.vals)
 						{
-						addnumval(G("word"),getstrval(G("vals")),1);
-						G("vals") = nextval(G("vals"));
+						addnumval(G.word,getstrval(G.vals),1);
+						G.vals = nextval(G.vals);
 						}
-					rmattr(G("word"),"pos");
+					rmattr(G.word,"pos");
 					}
 
 #				while (G("attrs"))
@@ -350,27 +350,27 @@ while (G("letter"))
 #						}
 #					}
 
-				if (G("classified") == 0)
-					"rest.txt" << G("word name") << "\n";
-				G("unmarked")++;
-				"unmarked.txt" << G("word name") << "\n";
+				if (G.classified == 0)
+					"rest.txt" << G."word name" << "\n";
+				G.unmarked++;
+				"unmarked.txt" << G."word name" << "\n";
 				}
 
-			G("word") = next(G("word"));
+			G.word = next(G.word);
 			}
-		G("subletter") = next(G("subletter"));
+		G.subletter = next(G.subletter);
 		}
-	G("letter") = next(G("letter"));
+	G.letter = next(G.letter);
 	}
 	
-"output.txt" << "    Knowns: " << G("knowns") << "\n";
-"output.txt" << "  Unmarked: " << G("unmarked") << "\n";
-"output.txt" << "     nouns: " << G("nouns") << "\n";
-"output.txt" << "adjectives: " << G("adjectives") << "\n";
-"output.txt" << "     verbs: " << G("verbs") << "\n";
-"output.txt" << "   adverbs: " << G("adverbs") << "\n";
+"output.txt" << "    Knowns: " << G.knowns << "\n";
+"output.txt" << "  Unmarked: " << G.unmarked << "\n";
+"output.txt" << "     nouns: " << G.nouns << "\n";
+"output.txt" << "adjectives: " << G.adjectives << "\n";
+"output.txt" << "     verbs: " << G.verbs << "\n";
+"output.txt" << "   adverbs: " << G.adverbs << "\n";
 "output.txt" << "-------------------\n";
-"output.txt" << "    diff: " << str(G("unmarked") - G("nouns") - G("adverbs") - G("verbs") - G("adjectives")) << "\n";
+"output.txt" << "    diff: " << str(G.unmarked - G.nouns - G.adverbs - G.verbs - G.adjectives) << "\n";
 
 
 @@CODE
