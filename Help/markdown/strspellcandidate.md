@@ -28,6 +28,8 @@ The single best-matching candidate from the given space-separated list, adjusted
 
 The candidate list is typically the string returned by [spellcandidates](spellcandidates.md).
 
+From 5.1.5, words are compared letter by letter in every alphabet. Before, they were compared byte by byte, so distances between words with letters outside ASCII were too large.
+
 ## Example
 
 ```

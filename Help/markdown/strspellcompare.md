@@ -28,6 +28,8 @@ An integer "distance" between the two words.  The smaller the number, the more s
 
 The smaller the number returned, indicates the fewer amount of corrections necessary to get from one word string to the other.
 
+From 5.1.5, words are compared letter by letter in every alphabet. Before, they were compared byte by byte, so distances between words with letters outside ASCII were too large.
+
 ## Example
 
 ```

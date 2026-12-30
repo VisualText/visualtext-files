@@ -8,6 +8,8 @@ Match a punctuation token.
 
 ## Remarks
 
+Signs such as `$`, `€`, `+` and `©` are punctuation tokens too. From 5.1.6, so are arrows, math signs and bullets (`⇒`, `≤`, `●`), which were emoji tokens before.
+
 ## Example
 
 ```

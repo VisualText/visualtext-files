@@ -20,7 +20,13 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
+(5.1.6) **CHANGED:** arrows, math signs and bullets (`⇒`, `≤`, `●`) are punctuation tokens, not emoji. A rule that matched them with `_xEMOJI` must use [_xPUNCT](_xPUNCT.md). Emoji and Chinese characters are now recognized by Unicode's own data, and a flag such as Scotland's is one token.
+
+(5.1.5) **FIXED:** [attrwithval](attrwithval.md) gave the opposite answer: 1 when the value did not match. An analyzer that worked around this must drop the workaround. **Every alphabet.** These now work on whole characters in any alphabet: [strspellcompare](strspellcompare.md), [strspellcandidate](strspellcandidate.md), [deaccent](deaccent.md), [dejunk](dejunk.md), [rematch](rematch.md), [refind](refind.md), [resubst](resubst.md), [regexp](regexp.md), [regexpi](regexpi.md), [dirlist](dirlist.md), [strtrim](strtrim.md), [strclean](strclean.md), [numrange](numrange.md), [length](length.md) and [lengthr](lengthr.md). `.dict` phrases ignore case in every alphabet, and Persian and Sinhala words are no longer split at the invisible joiners inside them. **FIXED:** in a compiled analyzer, `regexpi` was case-sensitive and `lengthr` counted bytes.
+
 (5.1.4) **The weight of a form.** A [reading](readings.md) from a morphology file or transducer shows its [weight](Morphology_Files.md#weights) if it isn't 0, and a condition can ask for it: `inflections("child","number=plural weight=0")` gives *children* without *childes*.
+
+(5.1.3) **FIXED:** letters outside ASCII. [strisalpha](strisalpha.md) was false for Cyrillic words, and [_xCAP](_xCAP.md) and [_xCAPLET](_xCAPLET.md) never matched a capital outside ASCII. A `.dict` word could lose its first letter. A string of more than 511 bytes in a pass file did not load. Accents, vowel signs and tone marks written as separate characters split the word they were in; they are now part of it, so `strisalpha("бо́г")` is 1.
 
 (5.1.1) **No guesses at names.** An ending with [guess=lower](Morphology_Files.md#guessing) in a morphology file is not tried on an unknown word that has a capital letter. The Portuguese file uses it, so *Fernando* is no longer read as a verb form.
 

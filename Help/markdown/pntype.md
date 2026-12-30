@@ -41,6 +41,8 @@ Use `pntype` when code walks the tree with [pndown](pndown.md) and [pnnext](pnne
 
 **NEW 4.2.10**
 
+From 5.1.6, `emoji` is only what Unicode calls emoji. Arrows, math signs and bullets (`⇒`, `≤`, `●`) are `punct`; before, they were `emoji`.
+
 ## Example
 
 ```

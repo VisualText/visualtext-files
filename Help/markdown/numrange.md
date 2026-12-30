@@ -30,6 +30,8 @@ Succeeds (keeps the match) if the leaf token is numeric and its value lies withi
 
 The leaf token must convert to a number; a non-numeric token reports an error and fails. The range must be valid: both numbers non-negative and number1 not greater than number2, otherwise the action reports a bad-range error and fails. This is a single-leaf-token action: if the matched node covers more than one leaf token, the action automatically fails.
 
+From 5.1.5, the digits of every script are read, so `numrange(1,20)` matches `１２`. Before, they were read as 0.
+
 ## Example
 
 ```
