@@ -51,7 +51,7 @@ Each input's logs and trees go in `<input>_log` next to the input, or in the
 
 | Switch | What it does |
 |---|---|
-| `-TIMELIMIT seconds` | Stop an input's analysis that runs longer, at its next while turn or pass; the run then exits 2. |
+| `-TIMELIMIT seconds` | Stop an input's analysis that runs longer, at its next loop turn or pass; the run then exits 2. |
 | `-ZONES 40-45` | Zone mode: run only these zones. A zone (`7`), a range (`40-45`) or a list (`3,40-45`), counted from 1 as in the `z040-ana###.tree` names; the other zones get only the passes before the `zone` line (engine 4.2.50). See [Large Files](largefiles.md). |
 
 ## Compiled analyzers

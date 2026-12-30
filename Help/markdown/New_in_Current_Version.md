@@ -20,6 +20,8 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
+(5.1.7) **More than `while`.** NLP++ has a [for](for.md) loop, and [break](break.md) and [continue](continue.md) for both kinds of loop. They are keywords in code only: a rule still matches the words *for*, *break* and *continue*. A user-defined function with one of these names must be renamed.
+
 (5.1.6) **CHANGED:** arrows, math signs and bullets (`⇒`, `≤`, `●`) are punctuation tokens, not emoji. A rule that matched them with `_xEMOJI` must use [_xPUNCT](_xPUNCT.md). Emoji and Chinese characters are now recognized by Unicode's own data, and a flag such as Scotland's is one token.
 
 (5.1.5) **FIXED:** [attrwithval](attrwithval.md) gave the opposite answer: 1 when the value did not match. An analyzer that worked around this must drop the workaround. **Every alphabet.** These now work on whole characters in any alphabet: [strspellcompare](strspellcompare.md), [strspellcandidate](strspellcandidate.md), [deaccent](deaccent.md), [dejunk](dejunk.md), [rematch](rematch.md), [refind](refind.md), [resubst](resubst.md), [regexp](regexp.md), [regexpi](regexpi.md), [dirlist](dirlist.md), [strtrim](strtrim.md), [strclean](strclean.md), [numrange](numrange.md), [length](length.md) and [lengthr](lengthr.md). `.dict` phrases ignore case in every alphabet, and Persian and Sinhala words are no longer split at the invisible joiners inside them. **FIXED:** in a compiled analyzer, `regexpi` was case-sensitive and `lengthr` counted bytes.
