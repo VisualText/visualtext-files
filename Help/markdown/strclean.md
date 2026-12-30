@@ -24,6 +24,8 @@ Returns the input string with leading and trailing whitespace removed and repeat
 
 ## Remarks
 
+From 5.1.5, all Unicode white space counts, including the no-break space and the wide space of Chinese and Japanese text.
+
 ## Example
 
 ```

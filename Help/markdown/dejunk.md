@@ -24,6 +24,15 @@ String with characters converted to non-accented variants or to question marks i
 
 ## Remarks
 
+From 5.1.5, `dejunk` works on whole characters:
+
+- Accents are removed as in [deaccent](deaccent.md).
+- Curly quotes, dashes, `…` and special spaces become `"`, `'`, `-`, `...` and a plain space. Digits of other scripts become 0 to 9.
+- Other signs, such as `№` and `©`, become `?`.
+- **Letters of other alphabets are kept**, so the result can still hold characters outside ASCII.
+
+Before, each byte was converted on its own, which turned any text outside ASCII into garbage.
+
 ## Example
 
 ```
