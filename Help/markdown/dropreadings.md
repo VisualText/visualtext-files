@@ -15,7 +15,7 @@ returnedNumber = dropreadings(node,condition)
 ```
 returnedNumber - type: int
 
-node - type: parse tree node, such as N(1)
+node - type: parse tree node, such as N1
 
 condition - type: string
 ```
@@ -45,7 +45,7 @@ Part-of-speech variables that the tokenizer set, such as "noun" and "verb", are 
 
 @POST
 
-dropreadings(N(2),"pos=verb");
+dropreadings(N2,"pos=verb");
 
 @RULES
 

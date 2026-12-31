@@ -37,7 +37,7 @@ If a relative path is supplied, then the current analyzer project folder is assu
 ```
 take("e:\\apps\\tester\\companies.kb");
 
-take("\\data\\myadditions.kb"); # Starts from G("$apppath"),
+take("\\data\\myadditions.kb"); # Starts from G.$apppath,
  project folder.
 ```
 

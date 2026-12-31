@@ -50,11 +50,11 @@ C:\Program Files\TextAI\VisualText\Docs\ReleaseReport.txt.
 
 When the POST region includes group and excise actions, the numbering of rule elements is affected. For example, if element 3 is to be excised, then referring to elements 4, 5, etc. subsequently is invalid. Therefore, operations on rule elements should proceed from right to left, that is from high-numbered rule elements to lower-numbered elements. For example, the following POST actions will work as expected:
 
-N("status",4) = "good"; excise(2,3);
+N4.status = "good"; excise(2,3);
 
 The node matching element 4 gets a variable named "status" with value "good", after which the nodes matching elements 2 and 3 are excised. But if written this way:
 
-excise(2,3); N("status",4) = "good";
+excise(2,3); N4.status = "good";
 
 there may no longer be an element 4 after the excise action, or a different rule element may be referred to than expected. Conditionally excising rule elements would further complicate the tracking of rule element numbers.
 
@@ -64,7 +64,7 @@ While group actions may be repeated in a POST Region (*but see below*), the user
 
 ·         GROUP action differs in compiled versus interpreted versions of an analyzer In interpreted NLP++, a group action such as **group(5,7,"_list")** collapses elements 5 through 7 under a new node called _list, which is numbered 5, with the subsequent element (which was numbered 8) now numbered as 6.  But in compiled code, 5 through 7 are collapsed as before, but now elements 6 and 7 are retained with zero nodes, and numbering is *unchanged*.  That is, element 8 is still number 8.  This discrepancy will be fixed in a subsequent version.
 
-·         Some NLP++ actions will not accept general NLP++ expressions as arguments. For example, **singler**(1,3) is valid, but singler(G("lo"),G("hi")) will result in a syntax error.
+·         Some NLP++ actions will not accept general NLP++ expressions as arguments. For example, **singler**(1,3) is valid, but singler(G.lo,G.hi) will result in a syntax error.
 
 ·         Partly constrained wildcards don’t work in some cases.  The following example
 
@@ -112,16 +112,16 @@ In the first, case, _adj is found "inside" the current parse tree node only once
 
 ·         KB Phrase.  A knowledge base PHRASE is implemented merely as the first element in the phrase.  Thus, fetching the phrase and then adding a new first element requires re-fetching the phrase.
 
-`G("phrase") = findphrase(G("some concept"));  # Fetch the "phrase", i.e., the first node.`
+`G.phrase = findphrase(G."some concept");  # Fetch the "phrase", i.e., the first node.`
 
-`addnode(G("phrase"),"nodename", 1);           # Add a new first node of phrase.`
+`addnode(G.phrase,"nodename", 1);           # Add a new first node of phrase.`
 
-In the above, G("phrase") no longer points to the first node in the phrase.  A workaround is to track the first node in a phrase, or to re-fetch the phrase as needed using findphrase, as below
+In the above, G.phrase no longer points to the first node in the phrase.  A workaround is to track the first node in a phrase, or to re-fetch the phrase as needed using findphrase, as below
 
 ` `
 
-`G("phrase") = findphrase(G("some concept"));  # Fetch the "phrase", i.e., the first node.`
+`G.phrase = findphrase(G."some concept");  # Fetch the "phrase", i.e., the first node.`
 
-`addnode(G("phrase"),"nodename", 1);           # Add a new first node of phrase.`
+`addnode(G.phrase,"nodename", 1);           # Add a new first node of phrase.`
 
-`G("phrase") = findphrase(G("some concept"));  # Re-fetch the first node of phrase.`
+`G.phrase = findphrase(G."some concept");  # Re-fetch the first node of phrase.`

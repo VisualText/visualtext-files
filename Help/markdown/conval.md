@@ -33,11 +33,11 @@ An attribute's value can be a concept, and conval returns attribute values of th
 First, create the concepts named words and noun as children to the root of the KB, then make the concept book a child of **words**.
 
 ```
-G("words") = makeconcept(findroot(), "words");
+G.words = makeconcept(findroot(), "words");
 
-G("noun") = makeconcept(findroot(),"noun");
+G.noun = makeconcept(findroot(),"noun");
 
-G("noun_book") = makeconcept(G("words"),"book");
+G.noun_book = makeconcept(G.words,"book");
 ```
 
 The KB editor at this point looks like:
@@ -47,19 +47,19 @@ The KB editor at this point looks like:
 Next, give book the attribute "is a" and make the concept noun be the value of book's attribute "is a":
 
 ```
-G("an_attr") = addattr(G("noun_book"),"is a");
+G.an_attr = addattr(G.noun_book,"is a");
 
-addconval(G("noun_book"), "is a", G("noun"));
+addconval(G.noun_book, "is a", G.noun);
 ```
 
 The remaining code fetches the value of the "is a" attribute, i.e., the noun concept, and prints its name:
 
 ```
-G("bConcept") = conval(G("noun_book"),"is a");
+G.bConcept = conval(G.noun_book,"is a");
 ```
 
 ```
-"output.txt" << conceptname(G("bConcept")) << "\n";
+"output.txt" << conceptname(G.bConcept) << "\n";
 ```
 
 This prints the following to output.txt:

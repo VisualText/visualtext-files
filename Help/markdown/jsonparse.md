@@ -31,7 +31,7 @@ The inverse of [jsonwrite](jsonwrite.md). The members of the JSON object become 
 Pair it with [readfile](readfile.md) to load a file:
 
 ```
-jsonparse(readfile(G("$apppath") + "/data/config.json"), G("kb"));
+jsonparse(readfile(G.$apppath + "/data/config.json"), G.kb);
 ```
 
 Before this existed, the way to get JSON into an analyzer was the `json2kbb` Python library pass, which converts `kb/user/*.json` to `.kbb` before the tokenizer. That still works, but it requires Python on the machine — which the npm and pypi distributions of the engine do not provide — and it will not overwrite an existing `.kbb`, so editing the `.json` appears to do nothing until you delete the `.kbb`. `jsonparse` has neither problem.
@@ -55,11 +55,11 @@ A top-level object is required, and trailing content after it is an error, so a 
 ```
 @CODE
 
-L("text") = readfile(G("$apppath") + "/data/settings.json");
-G("cfg")  = makeconcept(findroot(),"cfg");
+L.text = readfile(G.$apppath + "/data/settings.json");
+G.cfg  = makeconcept(findroot(),"cfg");
 
-if (jsonparse(L("text"),G("cfg"))) {
-    G("threshold") = numval(findvals(findconcept(G("cfg"),"tuning"),"threshold"));
+if (jsonparse(L.text,G.cfg)) {
+    G.threshold = numval(findvals(findconcept(G.cfg,"tuning"),"threshold"));
 }
 
 @@CODE

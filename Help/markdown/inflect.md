@@ -82,8 +82,8 @@ To put a word of the text in another form, take the root from its reading:
 
 @POST
 
-L("r") = findreading(N(1),"pos=verb");
-"output.txt" << N("$text",1) << ": " << inflect(strval(L("r"),"root"),"pos=verb tense=past") << "\n";
+L.r = findreading(N1,"pos=verb");
+"output.txt" << N1.$text << ": " << inflect(strval(L.r,"root"),"pos=verb tense=past") << "\n";
 
 @RULES
 

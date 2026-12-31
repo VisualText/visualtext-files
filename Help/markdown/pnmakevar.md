@@ -128,11 +128,11 @@ Nothing. Creates the named variable on the given node and sets it to the supplie
 
 Functionally equivalent to statements such as
 
-N("name", 3) = "xyz";
+N3.name = "xyz";
 
 But, whereas with the G, N, X, and S references the variable name must be a literal string, pnmakevar allows string-valued NLP++ expressions to specify the variable name.  For example:
 
-pnmakevar(N(3), "na" + "me", "xyz");
+pnmakevar(N3, "na" + "me", "xyz");
 
 In this way, the name of a variable can be created dynamically.
 
@@ -141,7 +141,7 @@ In this way, the name of a variable can be created dynamically.
 ```
 @POST
 
-pnmakevar(N(1), "pos", "noun");     # Make a "pos" string variable on the matched node.
+pnmakevar(N1, "pos", "noun");     # Make a "pos" string variable on the matched node.
 
 @RULES
 

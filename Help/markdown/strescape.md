@@ -41,8 +41,8 @@ Escaping adds the escape character before each instance of the characters to esc
 
 ```
 @CODE
-G("out") = strescape("a,b,c", ",", "\\");
-"output.txt" << G("out") << "\n";
+G.out = strescape("a,b,c", ",", "\\");
+"output.txt" << G.out << "\n";
 # writes: a\,b\,c
 @@CODE
 ```

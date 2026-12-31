@@ -30,10 +30,10 @@ The value is set for one run (from the command line) or one `analyze()` call (fr
 
 ```
 @CODE
-    if (G("$datum") == "json")
-        G("format") = "json";
+    if (G.$datum == "json")
+        G.format = "json";
     else
-        G("format") = "text";
+        G.format = "text";
 @@CODE
 ```
 

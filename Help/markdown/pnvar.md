@@ -33,7 +33,7 @@ NLP++ currently doesn't let you parameterize things like **N**("tmp",1).  That 
 ```
 @POST
 
-G("pos") = pnvar(N(1), "pos");     # Fetch the "pos" variable from the matched node.
+G.pos = pnvar(N1, "pos");     # Fetch the "pos" variable from the matched node.
 
 @RULES
 

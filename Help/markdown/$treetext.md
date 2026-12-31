@@ -32,7 +32,7 @@ Uses the parse tree as input, not text buffer. $treetext is analogous to $text. 
 
 ```
 @POST
-    "output.txt" << N("$treetext",1) << "\n";
+    "output.txt" << N1.$treetext << "\n";
 @@POST
 
 @RULES

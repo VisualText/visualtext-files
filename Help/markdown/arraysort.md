@@ -45,12 +45,12 @@ The source array is not modified; a new array comes back.
 ```
 @CODE
 
-L("words") = split("cherry apple banana"," ");
-"out.txt" << strjoin(arraysort(L("words")),",")     << "\n";  # apple,banana,cherry
+L.words = split("cherry apple banana"," ");
+"out.txt" << strjoin(arraysort(L.words),",")     << "\n";  # apple,banana,cherry
 
-L("nums") = split("10 2 100"," ");
-"out.txt" << strjoin(arraysort(L("nums"),1),",")    << "\n";  # 2,10,100
-"out.txt" << strjoin(arraysort(L("nums"),1,1),",")  << "\n";  # 100,10,2
+L.nums = split("10 2 100"," ");
+"out.txt" << strjoin(arraysort(L.nums,1),",")    << "\n";  # 2,10,100
+"out.txt" << strjoin(arraysort(L.nums,1,1),",")  << "\n";  # 100,10,2
 
 @@CODE
 ```

@@ -27,11 +27,11 @@ Returns 1 (int) if the node was removed successfully, otherwise 0.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("node") = addcnode(G("vp"),"verb");
+G.node = addcnode(G.vp,"verb");
 
-rmnode(G("node"));
+rmnode(G.node);
 ```
 
 ## See Also

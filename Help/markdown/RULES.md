@@ -14,17 +14,17 @@ In order to reset the actions that apply to a RULES Region, one must reset actio
 
 **Example:**
 
-@POST N("noun", 3) = "true";
+@POST N3.noun = "true";
 
 single(); @RULES _np <- _det _quan _xALPHA @@ _np <- _det _xALPHA @@
 
 In the above, we want to mark alphabetic tokens as possible nouns based on their context. But the code in the POST Region sets a variable called "noun" to "true" in the node matching the THIRD element of each rule in the RULES Region. However, this will fail, since the second rule has only two elements on the right hand side. Therefore, this example must be rewritten as
 
-@POST N("noun", 3) = "true";
+@POST N3.noun = "true";
 
 single(); @RULES _np <- _det _quan _xALPHA @@
 
-@POST N("noun", 2) = "true";
+@POST N2.noun = "true";
 
 single(); @RULES _np <- _det _xALPHA @@
 

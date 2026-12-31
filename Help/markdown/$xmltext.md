@@ -32,7 +32,7 @@ Returns the cleaned-up text covered by the node as a string, the same as $raw bu
 
 ```
 @POST
-    "output.xml" << N("$xmltext",1) << "\n";
+    "output.xml" << N1.$xmltext << "\n";
 @@POST
 
 @RULES

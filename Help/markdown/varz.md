@@ -30,7 +30,7 @@ This is the complement of [var](var.md): it succeeds in exactly the cases where 
 
 ## Example
 
-# The example counts nouns that have a zero feature (i.e., node variable) called "mass". @PRE <1,1> varz("mass"); @POST ++G("count nonmass nouns"); @RULES _xNIL <- _noun @@
+# The example counts nouns that have a zero feature (i.e., node variable) called "mass". @PRE <1,1> varz("mass"); @POST ++G."count nonmass nouns"; @RULES _xNIL <- _noun @@
 
 ## See Also
 

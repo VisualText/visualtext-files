@@ -27,7 +27,7 @@ Returns the root node of the current parse tree.
 ```
 @POST
 
-L("top") = pndown(pnroot());     # First child under the root of the parse tree.
+L.top = pndown(pnroot());     # First child under the root of the parse tree.
 
 @RULES
 

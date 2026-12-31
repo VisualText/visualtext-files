@@ -119,7 +119,7 @@ Unlike pnmakevar, pnreplaceval overwrites a variable that already has a value.
 ```
 @POST
 
-pnreplaceval(N(1), "pos", "verb");     # Set the node's "pos" variable to "verb".
+pnreplaceval(N1, "pos", "verb");     # Set the node's "pos" variable to "verb".
 
 @RULES
 

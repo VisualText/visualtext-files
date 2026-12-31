@@ -30,7 +30,7 @@ True if wordString1 occurs as a substring of wordString2 ignoring letter case, o
 
 ```
 @POST
-if (strcontainsnocase("CAT", N("$text",1)))
+if (strcontainsnocase("CAT", N1.$text))
     excise(1,1);
 @@RULES
 _word <- _xWILD @@

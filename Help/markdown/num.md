@@ -32,8 +32,8 @@ Digits from other scripts count too: `num("１２")` (full-width) is 12 and `num
 
 ```
 @CODE
-G("count") = num("123");
-"output.txt" << G("count") << "\n";   # 123
+G.count = num("123");
+"output.txt" << G.count << "\n";   # 123
 @@CODE
 ```
 

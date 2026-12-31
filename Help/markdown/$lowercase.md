@@ -31,8 +31,8 @@ Returns **1** if the token is all lowercase and **0** if not. If multiple words 
 
 ```
 @POST
-    if (N("$lowercase",1))
-        N("common",1) = 1;
+    if (N1.$lowercase)
+        N1.common = 1;
 @@POST
 
 @RULES

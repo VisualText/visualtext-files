@@ -27,13 +27,13 @@ The number of nodes (int) in *aConcept*'s phrase.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-makephrase(G("vp"),"verb");
+makephrase(G.vp,"verb");
 
-addcnode(G("vp"),"adverb");
+addcnode(G.vp,"adverb");
 
-N("len") = phraselength(G("vp"));
+N.len = phraselength(G.vp);
 ```
 
 ## See Also

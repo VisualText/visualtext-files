@@ -33,8 +33,8 @@ NLP++ is loosely typed, and a function given the wrong kind of value often fails
 ```
 @CODE
 
-L("x") = 4.5;
-"output.txt" << isfloat(L("x")) << "\n";   # 1
+L.x = 4.5;
+"output.txt" << isfloat(L.x) << "\n";   # 1
 
 @@CODE
 ```

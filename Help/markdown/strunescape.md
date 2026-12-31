@@ -49,8 +49,8 @@ Unescaping removes the escape char preceding each instance of the escaped chars.
 
 ```
 @CODE
-G("out") = strunescape("a\\,b\\,c", ",", "\\");
-"output.txt" << G("out") << "\n";
+G.out = strunescape("a\\,b\\,c", ",", "\\");
+"output.txt" << G.out << "\n";
 # writes: a,b,c
 @@CODE
 ```

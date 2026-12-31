@@ -31,11 +31,11 @@ The dictionary is a specialized part of the KB hierarchy used to store and looku
 ```
 
 ```
-L("con") = dictfirst();
+L.con = dictfirst();
 ```
 
 ```
-while (L("con"))
+while (L.con)
 ```
 
 ```
@@ -43,11 +43,11 @@ while (L("con"))
 ```
 
 ```
-  "output.txt" << conceptname(L("con") << "\n";
+  "output.txt" << conceptname(L.con << "\n";
 ```
 
 ```
-  L("con") = dictnext(L("con"));
+  L.con = dictnext(L.con);
 ```
 
 ```

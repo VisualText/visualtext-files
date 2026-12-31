@@ -40,14 +40,14 @@ Moving a concept within its current parent makes it that parent's last child. To
 
 ```
 @CODE
-L("top") = makeconcept(findroot(), "top");
-L("a") = makeconcept(L("top"), "a");
-L("b") = makeconcept(L("a"), "b");
-makeconcept(L("b"), "b1");
-L("c") = makeconcept(L("top"), "c");
+L.top = makeconcept(findroot(), "top");
+L.a = makeconcept(L.top, "a");
+L.b = makeconcept(L.a, "b");
+makeconcept(L.b, "b1");
+L.c = makeconcept(L.top, "c");
 
-moveconcept(L("b"), L("c"));
-"output.txt" << conceptpath(findconcept(L("b"), "b1")) << "\n";
+moveconcept(L.b, L.c);
+"output.txt" << conceptpath(findconcept(L.b, "b1")) << "\n";
 ```
 
 This writes `"concept" "top" "c" "b" "b1"`: `b` and its child `b1` are now under `c`, and `a` has no children.

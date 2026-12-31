@@ -33,7 +33,7 @@ Unlike the function called **suffix**, **strstartswith** does a simple check for
 ```
 @POST
 
-if (!strstartswith(N("$text",1),"ing"))
+if (!strstartswith(N1.$text,"ing"))
 
  fail();
 

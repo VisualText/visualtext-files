@@ -20,7 +20,7 @@ Nothing is returned to NLP++, and no action is performed on the parse tree. Its 
 
 ## Example
 
-# Increment the count of nouns, # without reducing _noun to anything. @CHECK ++G("noun count"); @POST  noop();  # If absent, then _noun will reduce to _xNIL. @RULES _xNIL <- _noun @@
+# Increment the count of nouns, # without reducing _noun to anything. @CHECK ++G."noun count"; @POST  noop();  # If absent, then _noun will reduce to _xNIL. @RULES _xNIL <- _noun @@
 
 ## See Also
 

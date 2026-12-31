@@ -11,12 +11,12 @@ break;
 This finds the first child node that has the text "stop":
 
 ```
-for (L("node") = pndown(L("parent")); L("node"); L("node") = pnnext(L("node"))) {
-    if (pnvar(L("node"),"$text") == "stop") break;
+for (L.node = pndown(L.parent); L.node; L.node = pnnext(L.node)) {
+    if (pnvar(L.node,"$text") == "stop") break;
 }
 ```
 
-After the loop, `L("node")` is that node, or empty if there is none.
+After the loop, `L.node` is that node, or empty if there is none.
 
 ## Notes
 

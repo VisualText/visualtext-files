@@ -30,8 +30,8 @@ $input returns "D:\apps\Resume\input\Dev1\rez.txt" if the input file is "rez.txt
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Input file: " << G("$input") << "\n";
+    L.file = "output.txt";
+    L.file << "Input file: " << G.$input << "\n";
 @@CODE
 ```
 

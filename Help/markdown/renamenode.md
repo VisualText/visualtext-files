@@ -45,11 +45,11 @@ Returns 1 (int) if the node was renamed successfully, otherwise 0.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("phr") = makephrase(G("vp"),"verb");
+G.phr = makephrase(G.vp,"verb");
 
-renamenode(G("phr"),"verb","verbnode");
+renamenode(G.phr,"verb","verbnode");
 ```
 
 ## See Also

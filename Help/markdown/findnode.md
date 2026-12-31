@@ -41,13 +41,13 @@ The matching node (CON), or none if no node matches. For the name form, the firs
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("phr") = makephrase(G("vp"),"verb");
+G.phr = makephrase(G.vp,"verb");
 
-addnode(G("phr"),"adverb",2);
+addnode(G.phr,"adverb",2);
 
-G("node") = findnode(G("phr"),"adverb");
+G.node = findnode(G.phr,"adverb");
 ```
 
 ## See Also

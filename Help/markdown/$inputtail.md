@@ -30,8 +30,8 @@ $inputtail returns "txt" if the input file is "rez.txt".
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Input tail: " << G("$inputtail") << "\n";
+    L.file = "output.txt";
+    L.file << "Input tail: " << G.$inputtail << "\n";
 @@CODE
 ```
 

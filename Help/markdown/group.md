@@ -20,7 +20,7 @@ num2 - type: int (the last rule element in the range)
 labelString - type: str
 ```
 
-The range is given by rule element **numbers**, not nodes: write `group(1,2,"_np")`, not `group(N(1),N(2),"_np")`. Passing nodes stops the rule's @POST code with the error `group: Arg must be integer`.
+The range is given by rule element **numbers**, not nodes: write `group(1,2,"_np")`, not `group(N1,N2,"_np")`. Passing nodes stops the rule's @POST code with the error `group: Arg must be integer`.
 
 ## Returns
 
@@ -37,9 +37,9 @@ Unlike other reduce actions, **group** can be repeated.  The phrase element mod
 ```
 @POST
 
-L("n") = group(1,2,"_np");
+L.n = group(1,2,"_np");
 
-"output.txt" << pnname(L("n")) << "\n";
+"output.txt" << pnname(L.n) << "\n";
 
 @RULES
 

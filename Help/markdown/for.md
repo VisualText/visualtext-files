@@ -15,8 +15,8 @@ statement or block
 This prints 0 to 9:
 
 ```
-for (L("i") = 0; L("i") < 10; L("i")++) {
-    "output.txt" << L("i") << "\n";
+for (L.i = 0; L.i < 10; L.i++) {
+    "output.txt" << L.i << "\n";
 }
 ```
 
@@ -24,7 +24,7 @@ Any of the three parts can be left out, but both semicolons must stay. With no t
 
 ```
 for (;;) {
-    if (++L("i") > 10) break;
+    if (++L.i > 10) break;
 }
 ```
 
@@ -35,32 +35,32 @@ Most NLP++ loops walk a list. With **for**, the step that moves to the next item
 The children of a concept:
 
 ```
-for (L("con") = down(L("parent")); L("con"); L("con") = next(L("con"))) {
-    "output.txt" << conceptname(L("con")) << "\n";
+for (L.con = down(L.parent); L.con; L.con = next(L.con)) {
+    "output.txt" << conceptname(L.con) << "\n";
 }
 ```
 
 The children of a parse tree node:
 
 ```
-for (L("node") = pndown(L("parent")); L("node"); L("node") = pnnext(L("node"))) {
-    "output.txt" << pnvar(L("node"),"$text") << "\n";
+for (L.node = pndown(L.parent); L.node; L.node = pnnext(L.node)) {
+    "output.txt" << pnvar(L.node,"$text") << "\n";
 }
 ```
 
 The attributes of a concept:
 
 ```
-for (L("attr") = findattrs(L("con")); L("attr"); L("attr") = nextattr(L("attr"))) {
-    "output.txt" << attrname(L("attr")) << "\n";
+for (L.attr = findattrs(L.con); L.attr; L.attr = nextattr(L.attr)) {
+    "output.txt" << attrname(L.attr) << "\n";
 }
 ```
 
 The values of an attribute:
 
 ```
-for (L("val") = findvals(L("con"),"attr"); L("val"); L("val") = nextval(L("val"))) {
-    "output.txt" << getstrval(L("val")) << "\n";
+for (L.val = findvals(L.con,"attr"); L.val; L.val = nextval(L.val)) {
+    "output.txt" << getstrval(L.val) << "\n";
 }
 ```
 

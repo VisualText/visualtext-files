@@ -40,7 +40,7 @@ if (interactive())
 ```
 
 ```
-   G("out") = "buf.txt";
+   G.out = "buf.txt";
 ```
 
 ```
@@ -48,11 +48,11 @@ else
 ```
 
 ```
-   G("out") = cbuf();
+   G.out = cbuf();
 ```
 
 ```
-G("out") << "Hello output!" << "\n";
+G.out << "Hello output!" << "\n";
 ```
 
 ```

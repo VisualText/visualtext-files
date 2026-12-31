@@ -30,8 +30,8 @@ Returns **1** if the node exists and **0** if the node does not exist.
 
 ```
 @POST
-    if (N("$exists",2))
-        N("hasmodifier",1) = 1;
+    if (N2.$exists)
+        N1.hasmodifier = 1;
 @@POST
 
 @RULES

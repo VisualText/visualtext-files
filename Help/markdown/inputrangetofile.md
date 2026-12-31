@@ -24,11 +24,11 @@ Offsets are zero based.
 
 ## Example
 
-G("out") = openfile("c:\\tmp.txt");
+G.out = openfile("c:\\tmp.txt");
 
-inputrangetofile(0,9,G("out"));   # Print the first 10 characters of the input text.
+inputrangetofile(0,9,G.out);   # Print the first 10 characters of the input text.
 
-closefile(G("out"));
+closefile(G.out);
 
 ## See Also
 

@@ -86,7 +86,7 @@ How it works:
 - **Read.** Each zone then runs the passes after the `zone` line **on its own**.
   Everything outside the zone is hidden, so its rules, `@PATH _ROOT ...` and
   `@CODE` work as they would on a document that is just that zone. `@CODE` and
-  `@POSTCODE` run once per zone, and `G("$isfirstzone")` and `G("$islastzone")` are
+  `@POSTCODE` run once per zone, and `G.$isfirstzone` and `G.$islastzone` are
   1 in the first and last zone.
 - **Keep what it says.** The KB and `G()` carry from zone to zone, as they do from
   file to file in a folder run. Node offsets count from the start of the document,
@@ -179,16 +179,16 @@ reports on the whole package:
 ```
 # fields.nlp, after the zone line: runs once per form.
 @CODE
-G("forms")++;
-L("form") = pndown(pnroot());       # the one form in view
-"forms.txt" << strtrim(pnvar(pndown(L("form")),"$text")) << "\n";
+G.forms++;
+L.form = pndown(pnroot());       # the one form in view
+"forms.txt" << strtrim(pnvar(pndown(L.form),"$text")) << "\n";
 @@CODE
 ```
 
 ```
 # summary.nlp, after the endzone line: runs once.
 @CODE
-"forms.txt" << G("forms") << " forms" << "\n";
+"forms.txt" << G.forms << " forms" << "\n";
 @@CODE
 ```
 
@@ -202,7 +202,7 @@ makes the cover page a `_form` of its own.
   whose analysis does not need another part's tree. Anything a later zone needs
   from an earlier one goes in the KB or `G()`.
 - **Mind @CODE.** It runs once per zone now. Code that sets up the document goes
-  before the `zone` line, or checks `G("$isfirstzone")`. Code that writes one file
+  before the `zone` line, or checks `G.$isfirstzone`. Code that writes one file
   for the whole document (a header, a closing tag, a KB dump) goes after `endzone`.
   A pass that does whole-document work in every zone grows with the KB: a KB dump in
   every paragraph of a book made a 26-second run take 181 seconds.

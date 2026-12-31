@@ -27,13 +27,13 @@ The first node (CON) in the given node's list, or none if there is none.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("phr") = makephrase(G("vp"),"verb");
+G.phr = makephrase(G.vp,"verb");
 
-G("node") = firstnode(G("phr"));
+G.node = firstnode(G.phr);
 
-G("first") = listnode(G("node"));
+G.first = listnode(G.node);
 ```
 
 ## See Also

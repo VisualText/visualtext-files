@@ -37,21 +37,21 @@ if(findconcept(findroot(),"myConcept"))
 
 rmconcept(findconcept(findroot(),"myConcept"));
 
-G("aConcept") = makeconcept(findroot(), "myConcept");
+G.aConcept = makeconcept(findroot(), "myConcept");
 
 # remove values of existing attribute.
 
-G("result") = rmvals(G("aConcept"),"myAttr");
+G.result = rmvals(G.aConcept,"myAttr");
 
-"output.txt" << "G(result) should be 0, is " << G("result") << "\n"; addstrval(G("aConcept"),"myAttr","myVal1");
+"output.txt" << "G(result) should be 0, is " << G.result << "\n"; addstrval(G.aConcept,"myAttr","myVal1");
 
-addstrval(G("aConcept"),"myAttr","myVal2");
+addstrval(G.aConcept,"myAttr","myVal2");
 
-G("anAttr") = findattr(G("aConcept"),"myAttr");
+G.anAttr = findattr(G.aConcept,"myAttr");
 
-G("aVal") = attrvals(G("anAttr"));
+G.aVal = attrvals(G.anAttr);
 
-G("result") = rmval(G("anAttr"), G("aVal"));
+G.result = rmval(G.anAttr, G.aVal);
 ```
 
 ## See Also
