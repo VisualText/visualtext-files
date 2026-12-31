@@ -49,19 +49,19 @@ Differs from `rmchildren` in that `rmchild` deletes a named child, while `rmchil
 This example creates and deletes a child concept by name:
 
 ```
-G("myConcept") = makeconcept(findroot(),"a concept");
+G.myConcept = makeconcept(findroot(),"a concept");
 
-G("result") = rmchild(G("myConcept"),"a concept");
+G.result = rmchild(G.myConcept,"a concept");
 ```
 
 This one does it by number:
 
 ```
-G("aParent")= makeconcept(findroot(),"a concept")
+G.aParent= makeconcept(findroot(),"a concept")
 
-G("aChild") = makeconcept(G("aParent"),"a child");
+G.aChild = makeconcept(G.aParent,"a child");
 
-G("result") = rmchild(G("aParent"),1);
+G.result = rmchild(G.aParent,1);
 ```
 
 ## See Also

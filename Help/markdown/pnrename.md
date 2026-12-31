@@ -31,7 +31,7 @@ Returns the interned new name string. It is an error if no rename string is supp
 ```
 @POST
 
-pnrename(N(1), "_propernoun");     # Rename the matched node.
+pnrename(N1, "_propernoun");     # Rename the matched node.
 
 @RULES
 

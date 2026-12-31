@@ -38,27 +38,27 @@ if(findconcept(findroot(), "apples"))
 
 rmconcept(findconcept(findroot(), "apples"));
 
-G("apples") = makeconcept(findroot(), "apples");
+G.apples = makeconcept(findroot(), "apples");
 
-addstrval(G("apples"), "color", "red");
+addstrval(G.apples, "color", "red");
 
-addstrval(G("apples"), "taste", "good");
+addstrval(G.apples, "taste", "good");
 ```
 
 ```
 # remove all attributes
 
-rmattrs(G("apples"));
+rmattrs(G.apples);
 
-addstrval(G("apples"), "color", "red");
+addstrval(G.apples, "color", "red");
 
-addstrval(G("apples"), "taste", "good");
+addstrval(G.apples, "taste", "good");
 ```
 
 ```
 # only remove named attribute
 
-rmattr(G("apples"),"color");
+rmattr(G.apples,"color");
 ```
 
 The KB Editor should look like this:

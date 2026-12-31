@@ -40,22 +40,22 @@ A quick way to get a node's variables.
 
 ```
   "output.txt"
- << N("$text",1) << "\n";
+ << N1.$text << "\n";
 ```
 
 ```
-  S("names")
- = pnvarnames(N(1));
+  S.names
+ = pnvarnames(N1);
 ```
 
 ```
   "output.txt"
- << S("names") << "\n";
+ << S.names << "\n";
 ```
 
 ```
   while
- (S("names")[++G("ii")])  #
+ (S.names[++G.ii])  #
  Traverse node's variables.
 ```
 
@@ -65,17 +65,17 @@ A quick way to get a node's variables.
 
 ```
     "output.txt"
- << S("names")[ G("ii") ] << ": ";
+ << S.names[ G.ii ] << ": ";
 ```
 
 ```
-    G("val")
- = pnvar(N(1),S("names")[ G("ii") ]);
+    G.val
+ = pnvar(N1,S.names[ G.ii ]);
 ```
 
 ```
     "output.txt"
- << G("val") << "\n";     #
+ << G.val << "\n";     #
  Print variable's values.
 ```
 

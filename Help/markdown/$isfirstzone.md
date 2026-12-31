@@ -34,7 +34,7 @@ With `nlp -ZONES 40-45` (engine 4.2.50), only those zones run, and `$isfirstzone
 
 ```
 @CODE
-    if (G("$isfirstzone"))
+    if (G.$isfirstzone)
         "summary.txt" << "zone\twords\n";
 @@CODE
 ```

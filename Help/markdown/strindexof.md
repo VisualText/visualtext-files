@@ -37,9 +37,9 @@ Because "not found" is -1 and 0 is a legitimate result meaning "at the very star
 ```
 @CODE
 
-L("at") = strindexof("hello world","world");     # 6
-if (L("at") >= 0) {
-    L("tail") = strpiece(L("s"),L("at"),strlength(L("s")) - 1);
+L.at = strindexof("hello world","world");     # 6
+if (L.at >= 0) {
+    L.tail = strpiece(L.s,L.at,strlength(L.s) - 1);
 }
 
 @@CODE

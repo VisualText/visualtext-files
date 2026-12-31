@@ -27,13 +27,13 @@ The last node (CON) in *aPhrase*, or none if the phrase is empty.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("phr") = makephrase(G("vp"),"verb");
+G.phr = makephrase(G.vp,"verb");
 
-addnode(G("phr"),"adverb",2);
+addnode(G.phr,"adverb",2);
 
-G("node") = lastnode(G("phr"));
+G.node = lastnode(G.phr);
 ```
 
 ## See Also

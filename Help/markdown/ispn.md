@@ -33,9 +33,9 @@ NLP++ is loosely typed, and a function given the wrong kind of value often fails
 ```
 @CODE
 
-L("n") = N("head", 1);
-if (ispn(L("n")))
-    "output.txt" << pnname(L("n")) << "\n";
+L.n = N1.head;
+if (ispn(L.n))
+    "output.txt" << pnname(L.n) << "\n";
 
 @@CODE
 ```

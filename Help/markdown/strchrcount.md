@@ -30,7 +30,7 @@ characterString must consist of a single character.
 
 ## Example
 
-G("count") = strchrcount("abcabc","b");
+G.count = strchrcount("abcabc","b");
 
 # This should evaluate to 2, for the two occurrences of "b" in "abcabc".
 

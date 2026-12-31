@@ -35,7 +35,7 @@ The related function **strendswith** merely does a literal check for the end par
 ```
 @CHECK
 
-if (!suffix(N("$text",1),"s"))
+if (!suffix(N1.$text,"s"))
 
 fail();
 

@@ -40,7 +40,7 @@ Pnvartype looks up the variable named var_str on the given pnode and returns a n
 ```
 @POST
 
-if (pnvartype(N(1), "pos") == 0)     # 0 means the value is a string.
+if (pnvartype(N1, "pos") == 0)     # 0 means the value is a string.
    single();
 
 @RULES

@@ -47,10 +47,10 @@ If the starting node has no dictionary word concept, or that word concept has no
 ## Example
 
 ```
-DICTphraselookup(N("n"), "k", "k_match", "k_list", 1);
+DICTphraselookup(N.n, "k", "k_match", "k_list", 1);
 ```
 
-Here `N("n")` is the current parse tree node that begins a candidate phrase, `"k"` is the dictionary concept attribute that points into the phrase hierarchy, `"k_match"` is the attribute marking a full match, `"k_list"` is the name used to gather the matches, and `1` skips punctuation during the walk.
+Here `N.n` is the current parse tree node that begins a candidate phrase, `"k"` is the dictionary concept attribute that points into the phrase hierarchy, `"k_match"` is the attribute marking a full match, `"k_list"` is the name used to gather the matches, and `1` skips punctuation during the walk.
 
 ## See Also
 

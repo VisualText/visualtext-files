@@ -39,19 +39,19 @@ An empty or unreadable file gives an empty array. Guard a loop over it by testin
 ```
 @CODE
 
-L("lines") = readlines(G("$apppath") + "/data/terms.txt");
+L.lines = readlines(G.$apppath + "/data/terms.txt");
 
 # Guard on the first element, not the count -- see Remarks.
-if (strlength(L("lines")[0])) {
-    L("len") = arraylength(L("lines"));
-    L("i") = 0;
-    while (L("i") < L("len")) {
-        L("line") = L("lines")[L("i")];
+if (strlength(L.lines[0])) {
+    L.len = arraylength(L.lines);
+    L.i = 0;
+    while (L.i < L.len) {
+        L.line = L.lines[L.i];
         # Skip blank lines and "#" comments.
-        if (strlength(L("line")) && !strstartswith(L("line"),"#")) {
-            addword(L("line"));
+        if (strlength(L.line) && !strstartswith(L.line,"#")) {
+            addword(L.line);
         }
-        L("i")++;
+        L.i++;
     }
 }
 

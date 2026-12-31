@@ -74,10 +74,10 @@ with `en-full.dict`). Any other `…full.kbb` is a domain knowledge base, such a
 
 ```
 @CODE
-L("lemmas") = findconcept(findroot(),"lemmas");    # en-lemmas-full.kbb
-L("con") = findconcept(L("lemmas"),"running");      # loaded now, if not already
-if (L("con"))
-    "out.txt" << strval(L("con"),"root") << "\n";  # run
+L.lemmas = findconcept(findroot(),"lemmas");    # en-lemmas-full.kbb
+L.con = findconcept(L.lemmas,"running");      # loaded now, if not already
+if (L.con)
+    "out.txt" << strval(L.con,"root") << "\n";  # run
 @@CODE
 ```
 
@@ -107,14 +107,14 @@ already in memory, and return **1** on success / **0** if the file wasn't found.
 
 ```
 @CODE
-if (!num(G("loadedMedical"))) {
+if (!num(G.loadedMedical)) {
     if (loadkbb("medical.kbb"))
-        G("loadedMedical") = 1;
+        G.loadedMedical = 1;
 }
 @@CODE
 ```
 
-Guarding with a global (`G("loadedMedical")`) ensures the file is loaded **once**, the
+Guarding with a global (`G.loadedMedical`) ensures the file is loaded **once**, the
 first time that code path runs, and skipped afterwards.
 
 ## When to use it

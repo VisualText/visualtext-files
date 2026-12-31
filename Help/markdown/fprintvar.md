@@ -26,7 +26,7 @@ Writes the value(s) of the global variable **varName** to **fileName**.  If the 
 
 Old-style.  Use NLP++ syntax such as
 
-"output.txt" << G("varname") << "\n";
+"output.txt" << G.varname << "\n";
 
 ## Example
 

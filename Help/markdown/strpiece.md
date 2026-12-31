@@ -37,7 +37,7 @@ A position outside the string, or an end before the start, gives an empty string
 **Older code that computes a position can change meaning.** Before 4.2.15 a negative position ran off the start of the string. Now it counts from the end, so a position worked out as `strlength(s) - k` goes wrong when `s` is shorter than `k`: the result is negative and wraps round to the end instead. `strpiece(",", 0, strlength(",") - 2)` was meant to be empty and is now `,` -- and a loop that trims a trailing character this way never ends on a one-character string. Write the from-the-end position directly instead:
 
 ```
-L("trimmed") = strpiece(L("s"), 0, -2);    # not strpiece(L("s"), 0, strlength(L("s")) - 2)
+L.trimmed = strpiece(L.s, 0, -2);    # not strpiece(L.s, 0, strlength(L.s) - 2)
 ```
 
 It gives the same result for any string long enough, and an empty one for a string too short. `strlength(s) - 1` is still safe, because it is -1 only for an empty string, where every position gives an empty result. Any larger subtraction can wrap, including one that subtracts another length, such as `strlength(s) - strlength(suffix) - 1`. If short strings are expected, test the length first; that also keeps err.log clean.
@@ -46,8 +46,8 @@ It gives the same result for any string long enough, and an empty one for a stri
 
 ```
 @CODE
-G("piece") = strpiece("hello", 1, 3);
-"output.txt" << G("piece") << "\n";
+G.piece = strpiece("hello", 1, 3);
+"output.txt" << G.piece << "\n";
 # Writes "ell"
 @@CODE
 ```

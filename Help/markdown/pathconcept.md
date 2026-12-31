@@ -33,19 +33,19 @@ if (findconcept(findroot(),"parent"))
 
 rmconcept(findconcept(findroot(),"parent"));
 
-G("childConcept") = makeconcept(makeconcept(findroot(),"parent"),"child");
+G.childConcept = makeconcept(makeconcept(findroot(),"parent"),"child");
 
-G("the path") = conceptpath(G("childConcept"));
+G."the path" = conceptpath(G.childConcept);
 
-"output.txt" << "The path is: " << G("the path") << "\n";
+"output.txt" << "The path is: " << G."the path" << "\n";
 
-G("the concept") = pathconcept(G("the path"));
+G."the concept" = pathconcept(G."the path");
 
-"output.txt" << "The concept is: " << conceptname(G("the concept")) << "\n";
+"output.txt" << "The concept is: " << conceptname(G."the concept") << "\n";
 
-G("garbage") = pathconcept("foo bar");
+G.garbage = pathconcept("foo bar");
 
-"output.txt" << "garbage is: " << G("garbage");
+"output.txt" << "garbage is: " << G.garbage;
 ```
 
 Writes the following to output.txt:

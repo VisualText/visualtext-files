@@ -33,11 +33,11 @@ Concepts can have zero or more attributes. Each attribute can have zero or more 
 ```
 @CODE
 
-L("pi") = makeconcept(findroot(), "pi");
+L.pi = makeconcept(findroot(), "pi");
 
-replaceval(L("pi"),"val",3.14);
+replaceval(L.pi,"val",3.14);
 
-"output.txt" << "pi = " << fltval(L("pi"), "val") << "\n";
+"output.txt" << "pi = " << fltval(L.pi, "val") << "\n";
 ```
 
 Prints out the following to output.txt:

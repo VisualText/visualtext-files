@@ -35,11 +35,11 @@ All concepts have names (see `makeconcept`) and need to be rooted in the concept
 In this example, we show how we can create a concept like noun and assign it as the value of a word's attribute. We create the concepts named **words** and **noun** as children to the root of the KB (**concept**), and then make the concept **book** a child of **words**.
 
 ```
-G("words") = makeconcept(findroot(), "words");
+G.words = makeconcept(findroot(), "words");
 
-G("noun") = makeconcept(findroot(),"noun");
+G.noun = makeconcept(findroot(),"noun");
 
-G("noun_book") = makeconcept(G("words"),"book");
+G.noun_book = makeconcept(G.words,"book");
 ```
 
 The KB editor at this point looks like:
@@ -49,19 +49,19 @@ The KB editor at this point looks like:
 Next, give **book** the attribute "**is a"** and make the concept **noun** be the value of **book**'s attribute "**is a**":
 
 ```
-G("an_attr") = addattr(G("noun_book"),"is a");
+G.an_attr = addattr(G.noun_book,"is a");
 
-addconval(G("noun_book"), "is a", G("noun"));
+addconval(G.noun_book, "is a", G.noun);
 ```
 
 The remaining code finds the first child of **words** named **book,** gets the concept which is the value of the attribute **"is a" **and prints out its name ('noun') to output.txt:
 
 ```
-G("aConcept") = getconcept(G("words"),"book");
+G.aConcept = getconcept(G.words,"book");
 
-G("anotherConcept") = getconval(findvals(G("aConcept"),"is a"));
+G.anotherConcept = getconval(findvals(G.aConcept,"is a"));
 
-"output.txt" << conceptname(G("anotherConcept")) << "\n";
+"output.txt" << conceptname(G.anotherConcept) << "\n";
 ```
 
 ## See Also

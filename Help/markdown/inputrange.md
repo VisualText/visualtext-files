@@ -34,7 +34,7 @@ Offsets are zero based.
 
 ## Example
 
-G("str") = inputrange(0,9);   # Fetch the first 10 characters of the input text as a string.
+G.str = inputrange(0,9);   # Fetch the first 10 characters of the input text as a string.
 
 ## See Also
 

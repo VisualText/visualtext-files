@@ -40,15 +40,15 @@ The source array is not modified; a new array comes back.
 ```
 @CODE
 
-L("abcd") = split("a b c d"," ");
+L.abcd = split("a b c d"," ");
 
-"out.txt" << strjoin(arrayslice(L("abcd"),1,3),",")  << "\n";   # b,c
-"out.txt" << strjoin(arrayslice(L("abcd"),2),",")    << "\n";   # c,d
-"out.txt" << strjoin(arrayslice(L("abcd"),3,99),",") << "\n";   # d
-"out.txt" << strjoin(arrayslice(L("abcd"),2,2),",")  << "\n";   # (empty)
+"out.txt" << strjoin(arrayslice(L.abcd,1,3),",")  << "\n";   # b,c
+"out.txt" << strjoin(arrayslice(L.abcd,2),",")    << "\n";   # c,d
+"out.txt" << strjoin(arrayslice(L.abcd,3,99),",") << "\n";   # d
+"out.txt" << strjoin(arrayslice(L.abcd,2,2),",")  << "\n";   # (empty)
 
 # Drop a header line off a data file.
-L("rows") = arrayslice(readlines(L("path")),1);
+L.rows = arrayslice(readlines(L.path),1);
 
 @@CODE
 ```

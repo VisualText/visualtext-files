@@ -38,7 +38,7 @@ From 4.2.31, **mkdir** creates the directory directly. Before 4.2.31 it ran the 
 ```
 @CODE
 
-if (!mkdir(G("$apppath") + "/output/by date"))
+if (!mkdir(G.$apppath + "/output/by date"))
     "output.txt" << "Could not make the output directory\n";
 
 @@CODE

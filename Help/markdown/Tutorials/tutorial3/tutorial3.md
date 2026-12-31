@@ -101,7 +101,7 @@ The @@ symbol marks the end of a rule.
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -206,7 +206,7 @@ Not all noun phrases have two adjectives like 'quick' and 'brown' in the phrase 
 ```
 
 ```
-G("hello") = 0;
+G.hello = 0;
 ```
 
 ```
@@ -317,7 +317,7 @@ Your Ana Tab should look like this:
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -377,7 +377,7 @@ Your prepositional phrase pass file (PP) should look like this:
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -404,7 +404,7 @@ And the verb phrase pass file (VP) should look like this:
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -453,7 +453,7 @@ Finally, the sentence pass file named Sentence should look like this:
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```

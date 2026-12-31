@@ -30,8 +30,8 @@ Rule numbering is relative to the pass currently executing. See also [$passnum](
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Pass " << G("$passnum") << " rule " << G("$rulenum") << "\n";
+    L.file = "output.txt";
+    L.file << "Pass " << G.$passnum << " rule " << G.$rulenum << "\n";
 @@CODE
 ```
 

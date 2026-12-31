@@ -28,7 +28,7 @@ True if every character in the string is alphabetic, otherwise false.
 
 ```
 @POST
-if (strisalpha(N("$text",1)))
+if (strisalpha(N1.$text))
     excise(1,1);
 @@RULES
 _word <- _xWILD @@

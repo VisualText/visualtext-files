@@ -28,8 +28,8 @@ Returns the input string converted entirely to lowercase.
 
 ```
 @CODE
-G("out") = strtolower("Hello World");
-"output.txt" << G("out") << "\n";   # hello world
+G.out = strtolower("Hello World");
+"output.txt" << G.out << "\n";   # hello world
 @@CODE
 ```
 

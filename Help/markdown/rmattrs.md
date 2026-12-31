@@ -23,7 +23,7 @@ aConcept - type: con
 
 ## Remarks
 
-Removes all attributes of the given concept except for hidden system attributes. Differs from `rmattr` in that `rmattr` removes values of a specific attribute (e.g. `rmattr(G("apples"),"color");`) while `rmattrs` removes all attributes.
+Removes all attributes of the given concept except for hidden system attributes. Differs from `rmattr` in that `rmattr` removes values of a specific attribute (e.g. `rmattr(G.apples,"color");`) while `rmattrs` removes all attributes.
 
 ## Example
 
@@ -34,19 +34,19 @@ if(findconcept(findroot(), "apples"))
 
 rmconcept(findconcept(findroot(), "apples"));
 
-G("apples") = makeconcept(findroot(), "apples");
+G.apples = makeconcept(findroot(), "apples");
 
-addstrval(G("apples"), "color", "red");
+addstrval(G.apples, "color", "red");
 
-addstrval(G("apples"), "taste", "good");
+addstrval(G.apples, "taste", "good");
 
-rmattrs(G("apples"));
+rmattrs(G.apples);
 
-addstrval(G("apples"), "color", "red");
+addstrval(G.apples, "color", "red");
 
-addstrval(G("apples"), "taste", "good");
+addstrval(G.apples, "taste", "good");
 
-rmattr(G("apples"),"color");
+rmattr(G.apples,"color");
 ```
 
 The KB Editor should look like this:

@@ -31,7 +31,7 @@ Only the first character is tested, not the whole string.
 ```
 @CHECK
 
-if (strislower(N("$text",1)))
+if (strislower(N1.$text))
 
  fail();
 

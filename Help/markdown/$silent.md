@@ -37,10 +37,10 @@ Because of that, `$silent` is mostly useful for skipping work whose only product
 ```
 @CODE
     # Nothing this pass produces can be written under -SILENT, so skip it.
-    if (G("$silent"))
+    if (G.$silent)
         exitpass();
 
-    "report.txt" << "clauses: " << str(G("clause count")) << "\n";
+    "report.txt" << "clauses: " << str(G."clause count") << "\n";
 @@CODE
 ```
 

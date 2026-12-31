@@ -33,7 +33,7 @@ Note that the variableName must evaluate to a variable reference (G, S, X, N).
 ```
 @POST
 
-G("len") = arraylength(N("vals",1));   # Count the values in the matched node's "vals" variable.
+G.len = arraylength(N1.vals);   # Count the values in the matched node's "vals" variable.
 
 @RULES
 

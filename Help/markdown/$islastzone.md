@@ -34,9 +34,9 @@ With `nlp -ZONES 40-45` (engine 4.2.50), only those zones run, and `$islastzone`
 
 ```
 @CODE
-    G("zones")++;
-    if (G("$islastzone"))
-        "summary.txt" << G("zones") << " zones\n";
+    G.zones++;
+    if (G.$islastzone)
+        "summary.txt" << G.zones << " zones\n";
 @@CODE
 ```
 

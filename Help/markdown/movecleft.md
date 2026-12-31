@@ -31,15 +31,15 @@ If you try to move a concept beyond the first concept, a message is written to t
 
 "output.txt" << "move\n";
 
-G("alpha") = makeconcept(findroot(),"first");
+G.alpha = makeconcept(findroot(),"first");
 
-G("beta") = makeconcept(findroot(),"second");
+G.beta = makeconcept(findroot(),"second");
 
-G("gamma") = makeconcept(findroot(),"third");
+G.gamma = makeconcept(findroot(),"third");
 
-movecleft(G("gamma"));
+movecleft(G.gamma);
 
-movecright(G("alpha"));
+movecright(G.alpha);
 ```
 
 This prints the following to output.txt:

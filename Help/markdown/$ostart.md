@@ -28,7 +28,7 @@ Returns the start offset of the referenced node in the input text as an integer.
 
 ```
 @POST
-    "output.txt" << N("$ostart",1) << "\n";
+    "output.txt" << N1.$ostart << "\n";
 @@POST
 
 @RULES

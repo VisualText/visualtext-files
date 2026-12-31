@@ -31,12 +31,12 @@ Names are compared the way [sortchilds](sortchilds.md) compares child concepts, 
 
 ```
 @CODE
-L("con") = makeconcept(findroot(), "word");
-addstrval(L("con"), "zeta", "z");
-addstrval(L("con"), "alpha", "2");
-addstrval(L("con"), "alpha", "1");
-addstrval(L("con"), "Mid", "m");
-sortattrs(L("con"));
+L.con = makeconcept(findroot(), "word");
+addstrval(L.con, "zeta", "z");
+addstrval(L.con, "alpha", "2");
+addstrval(L.con, "alpha", "1");
+addstrval(L.con, "Mid", "m");
+sortattrs(L.con);
 ```
 
 Before sorting, the attributes are listed as `zeta`, `alpha`, `Mid`. After sorting, they are `alpha`, `Mid`, `zeta`, and `alpha` still has the values `2`, `1` in that order.

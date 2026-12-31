@@ -30,8 +30,8 @@ This function also accepts a string arg.
 
 ```
 @CODE
-G("out") = str(42);
-"output.txt" << G("out") << "\n";   # 42
+G.out = str(42);
+"output.txt" << G.out << "\n";   # 42
 @@CODE
 ```
 

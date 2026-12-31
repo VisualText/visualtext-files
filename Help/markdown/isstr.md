@@ -33,8 +33,8 @@ NLP++ is loosely typed, and a function given the wrong kind of value often fails
 ```
 @CODE
 
-if (isstr(N("lemma", 1)))
-    "lemmas.txt" << N("lemma", 1) << "\n";
+if (isstr(N1.lemma))
+    "lemmas.txt" << N1.lemma << "\n";
 
 @@CODE
 ```

@@ -32,8 +32,8 @@ A letter that its alphabet counts as a letter of its own is kept. Russian `ё` b
 
 ```
 @CODE
-G("out") = deaccent("café résumé");
-"output.txt" << G("out") << "\n";
+G.out = deaccent("café résumé");
+"output.txt" << G.out << "\n";
 # writes: cafe resume
 @@CODE
 ```

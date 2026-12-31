@@ -30,8 +30,8 @@ From 5.1.5, all Unicode white space counts, including the no-break space and the
 
 ```
 @CODE
-G("out") = strclean("  hello    big   world  ");
-"output.txt" << G("out") << "\n";   # hello big world
+G.out = strclean("  hello    big   world  ");
+"output.txt" << G.out << "\n";   # hello big world
 @@CODE
 ```
 

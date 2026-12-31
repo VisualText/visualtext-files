@@ -28,8 +28,8 @@ Returns the input string converted entirely to uppercase.
 
 ```
 @CODE
-G("out") = strtoupper("Hello World");
-"output.txt" << G("out") << "\n";   # HELLO WORLD
+G.out = strtoupper("Hello World");
+"output.txt" << G.out << "\n";   # HELLO WORLD
 @@CODE
 ```
 

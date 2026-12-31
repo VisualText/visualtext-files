@@ -44,10 +44,10 @@ Placing it in kb/user auto-loads it. A formula is recognized only when every one
 
 Parsing approach: Group each maximal run of adjacent alpha/number tokens into a node, reconstruct the run's raw text (this handles NaCl, CaCO3 and other formulas that tokenize as a single alpha token), and parse it character by character: greedy longest match (a valid two-letter symbol beats a one-letter one); a trailing digit-count applies to the last symbol of the run; every symbol must be in the dictionary.
 
-Knowledge base & output (required approach): Build results under a global root concept G("formulas") — one numbered concept per formula (formula1, formula2, ...) carrying a "formula" attribute, each holding one numbered child per element (elements1, elements2, ...) carrying "symbol" and "count". Leave output.nlp as the template's two calls:
+Knowledge base & output (required approach): Build results under a global root concept G.formulas — one numbered concept per formula (formula1, formula2, ...) carrying a "formula" attribute, each holding one numbered child per element (elements1, elements2, ...) carrying "symbol" and "count". Leave output.nlp as the template's two calls:
 
-    SaveKB("formulas.kbb", G("formulas"), 2);
-    JsonKB("formulas.json", G("formulas"));
+    SaveKB("formulas.kbb", G.formulas, 2);
+    JsonKB("formulas.json", G.formulas);
 
 That makes JsonKB produce formulas.json automatically, of the form:
 

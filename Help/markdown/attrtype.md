@@ -33,11 +33,11 @@ This allows for calling the correct function, either getstrval, getnumval, or ge
 ```
 @CODE
 
-G("apple") = makeconcept(findroot(),"apple");
+G.apple = makeconcept(findroot(),"apple");
 
-addstrval(G("apple"),"color","red");
+addstrval(G.apple,"color","red");
 
 # prints 0 (string)
 
-"output.txt" << "type = " << attrtype(G("apple"),"color") << "\n";
+"output.txt" << "type = " << attrtype(G.apple,"color") << "\n";
 ```

@@ -258,7 +258,7 @@ Now let's create a new pass in our analyzer sequence that will rename a _compani
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -328,7 +328,7 @@ One of the helpful features of VisualText, is the ability to extract specific pa
 ```
 
 ```
-G("hello") = 0;
+G.hello = 0;
 ```
 
 ```
@@ -347,7 +347,7 @@ G("hello") = 0;
 ```
  "output.txt"
  << "Found company: "
- << N("$text") << "\n";
+ << N.$text << "\n";
 ```
 
 ```
@@ -373,7 +373,7 @@ The first line of code can be broken down into two parts: what is to the left of
 
 The first item to the right of the output operator is "Found company: ". This basically says, print the text "Found company: " in the output file. Material enclosed in double quotes is printed literally.
 
-The next thing that gets printed to the output.txt is indicated by `N("$text")`. This means 'get the text in the last node element' (i.e., the text contained in _companies) and append it to the output file.  (If there were more than one element in the right hand side of the rule, you could specify which element to extract the text from with a second argument to N, for example, the second element's text could be extracted with the expression `N("$text",2)`.)
+The next thing that gets printed to the output.txt is indicated by `N.$text`. This means 'get the text in the last node element' (i.e., the text contained in _companies) and append it to the output file.  (If there were more than one element in the right hand side of the rule, you could specify which element to extract the text from with a second argument to N, for example, the second element's text could be extracted with the expression `N2.$text`.)
 
 Our last item, is `"`\n". This adds a newline.
 
@@ -442,7 +442,7 @@ Notice that the output file is placed into directories created by the system cor
 Note that the main output file, named output.txt by default, is special and is bound to the View Output File button. If you had named the output file something like foo.txt, with a print statement like
 
 ```
-"foo.txt" << "found companies : " << N("$text") << "\n";
+"foo.txt" << "found companies : " << N.$text << "\n";
 ```
 
 then the View Output File button would not display the file foo.txt.
@@ -452,9 +452,9 @@ To view such an output file, use the View Dump Files button. ![](../../../helps/
 This will list all the files with a .txt extension in the current log folder, or default output folder associated with an input file. If you were to have two output files created by:
 
 ```
-"foo.txt" << "found companies : " << N("$text") << "\n";
+"foo.txt" << "found companies : " << N.$text << "\n";
 
-"foo2.txt" << "found companies : " << N("$text") << "\n";
+"foo2.txt" << "found companies : " << N.$text << "\n";
 ```
 
 then you could use the View Dump Files pulldown list to choose between them:

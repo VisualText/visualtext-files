@@ -37,11 +37,11 @@ Numeric and float elements are rendered as text, so an array of mixed types stil
 ```
 @CODE
 
-L("parts") = split("a b c"," ");
-"out.txt" << strjoin(L("parts"),"-") << "\n";      # a-b-c
+L.parts = split("a b c"," ");
+"out.txt" << strjoin(L.parts,"-") << "\n";      # a-b-c
 
 # Round trip: re-join what split took apart, with a new separator.
-L("csv") = strjoin(readlines(L("path")),",");
+L.csv = strjoin(readlines(L.path),",");
 
 @@CODE
 ```

@@ -27,7 +27,7 @@ There is one and only one root in the KB. You need to call this function at leas
 ## Example
 
 ```
-G("the root") = findroot();
+G."the root" = findroot();
 ```
 
 ## See Also

@@ -39,7 +39,7 @@ if (interactive())
 ```
 
 ```
-   G("out") = "out.txt";
+   G.out = "out.txt";
 ```
 
 ```
@@ -47,11 +47,11 @@ else
 ```
 
 ```
-   G("out") = cout();
+   G.out = cout();
 ```
 
 ```
-G("out") << "Hello output stream!" << "\n";
+G.out << "Hello output stream!" << "\n";
 ```
 
 ```

@@ -29,11 +29,11 @@ If you try to print out an attribute directly, you'll get an error. This functio
 ## Example
 
 ```
-G("myConcept") = makeconcept(findroot(),"a concept");
+G.myConcept = makeconcept(findroot(),"a concept");
 
-G("myAttr") = addattr(G("myConcept"),"an attribute");
+G.myAttr = addattr(G.myConcept,"an attribute");
 
-"output.txt" << attrname(G("myAttr")) << "\n";
+"output.txt" << attrname(G.myAttr) << "\n";
 ```
 
 This prints out

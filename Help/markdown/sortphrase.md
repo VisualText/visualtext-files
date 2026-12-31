@@ -27,13 +27,13 @@ Returns 1 (int) if the phrase was sorted successfully, otherwise 0.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-makephrase(G("vp"),"verb");
+makephrase(G.vp,"verb");
 
-addcnode(G("vp"),"adverb");
+addcnode(G.vp,"adverb");
 
-sortphrase(G("vp"));
+sortphrase(G.vp);
 ```
 
 ## See Also

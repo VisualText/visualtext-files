@@ -35,13 +35,13 @@ if(findconcept(findroot(),"apples"))
 
 rmconcept(findconcept(findroot(),"apples"));
 
-G("apples") = makeconcept(findroot(),"apples");
+G.apples = makeconcept(findroot(),"apples");
 
-addstrval(G("apples"),"have","seeds");
+addstrval(G.apples,"have","seeds");
 
-renameconcept(G("apples"),"fruit");
+renameconcept(G.apples,"fruit");
 
-"output.txt" << conceptname(G("apples")) << "\n";
+"output.txt" << conceptname(G.apples) << "\n";
 ```
 
 This prints the following to output.txt:

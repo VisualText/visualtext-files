@@ -33,17 +33,17 @@ If the attribute doesn't exist yet, `addnumval` will create it. If the concept i
 ```
 @CODE
 
-G("Malibu") = makeconcept(findroot(), "Malibu");
+G.Malibu = makeconcept(findroot(), "Malibu");
 
-addstrval(G("Malibu"),"Latitude Direction","North");
+addstrval(G.Malibu,"Latitude Direction","North");
 
-addstrval(G("Malibu"),"Longitude Direction","West");
+addstrval(G.Malibu,"Longitude Direction","West");
 
-addnumval(G("Malibu"),"Latitude value",33);
+addnumval(G.Malibu,"Latitude value",33);
 
-addnumval(G("Malibu"),"Longitude value",118);
+addnumval(G.Malibu,"Longitude value",118);
 
-addsval(G("Malibu"),"Route",1+2);
+addsval(G.Malibu,"Route",1+2);
 ```
 
 ## See Also

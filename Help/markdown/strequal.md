@@ -30,7 +30,7 @@ True if string1 is identical to string2, otherwise false.
 
 ```
 @POST
-if (strequal(N("$text",1), "dog"))
+if (strequal(N1.$text, "dog"))
     excise(1,1);
 @@RULES
 _word <- _xWILD @@

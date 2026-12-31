@@ -39,10 +39,10 @@ Before `$dev`, NLP++ had no way to ask which mode the engine was running in, so 
 ```
 @CODE
     # Diagnostic passes run only when the caller asked for them.
-    G("verbose") = G("$dev");
+    G.verbose = G.$dev;
 
-    if (G("verbose"))
-        "trace.txt" << "pass " << str(G("$passnum")) << " reached\n";
+    if (G.verbose)
+        "trace.txt" << "pass " << str(G.$passnum) << " reached\n";
 @@CODE
 ```
 
@@ -50,7 +50,7 @@ A pass whose only job is diagnostics can bail out immediately:
 
 ```
 @CODE
-    if (!G("$dev"))
+    if (!G.$dev)
         exitpass();
 @@CODE
 ```

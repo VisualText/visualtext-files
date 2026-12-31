@@ -30,8 +30,8 @@ From 5.1.5, all Unicode white space counts, including the no-break space and the
 
 ```
 @CODE
-G("out") = strtrim("   hello   ");
-"output.txt" << G("out") << "\n";   # hello
+G.out = strtrim("   hello   ");
+"output.txt" << G.out << "\n";   # hello
 @@CODE
 ```
 

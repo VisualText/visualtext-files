@@ -32,7 +32,7 @@ The comparison is defined only numerically. If the variable holds a string value
 
 ## Example
 
-# The example counts nouns with a variable called "count" whose value is greater than 5. @PRE <1,1> vargt("count",5); @POST ++G("count high-count nouns"); @RULES _xNIL <- _noun @@
+# The example counts nouns with a variable called "count" whose value is greater than 5. @PRE <1,1> vargt("count",5); @POST ++G."count high-count nouns"; @RULES _xNIL <- _noun @@
 
 ## See Also
 

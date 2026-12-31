@@ -28,7 +28,7 @@ True if every character in the string is a digit, otherwise false.
 
 ```
 @POST
-if (strisdigit(N("$text",1)))
+if (strisdigit(N1.$text))
     excise(1,1);
 @@RULES
 _num <- _xWILD @@

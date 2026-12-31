@@ -41,7 +41,7 @@ Loading a large analyzer takes several seconds, so this matters most for many sm
 
 ```
 @CODE
-    if (G("$isdirrun")) {
+    if (G.$isdirrun) {
         "summary.txt" << "Processing a directory of files.\n";
     }
 @@CODE

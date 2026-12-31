@@ -39,13 +39,13 @@ NOTES: The file named by filename should have been created by a call to openfile
 Say that you have 80% confidence that you've found a name. You could write this into a global variable as
 
 ```
-G("name confidence") = 80;
+G."name confidence" = 80;
 ```
 
 Now you want to account for a new piece of evidence. Say the standalone confidence of that evidence is 70%. You could combine this as
 
 ```
-G("name confidence") = G("name confidence") %% 70;
+G."name confidence" = G."name confidence" %% 70;
 ```
 
 which will yield a new percent confidence between 80% and 100%.
@@ -62,7 +62,7 @@ NLP++ expressions are modeled on the C/C++ programming languages and can be nest
 
 Assignment expressions can be nested, just as in C/C++. For example
 
-G("a") = G("b") = 0;
+G.a = G.b = 0;
 
 sets the global variables named "a" and "b" to 0.
 

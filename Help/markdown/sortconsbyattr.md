@@ -51,11 +51,11 @@ The given unsorted array is unchanged.
 ```
 
 ```
-G("sorted concepts") = sortconsbyattr(G("unsorted concepts"),"count",1,0);
+G."sorted concepts" = sortconsbyattr(G."unsorted concepts","count",1,0);
 ```
 
 ```
-G("unsorted concepts") = 0; # Explicitly remove the unsorted array.
+G."unsorted concepts" = 0; # Explicitly remove the unsorted array.
 ```
 
 ## See Also

@@ -30,7 +30,7 @@ True if string1 occurs as a substring of string2, otherwise false.
 
 ```
 @POST
-if (strcontains("cat", N("$text",1)))
+if (strcontains("cat", N1.$text))
     excise(1,1);
 @@RULES
 _word <- _xWILD @@

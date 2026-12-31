@@ -59,9 +59,9 @@ This pass lists the words that can be verbs, each with its root, its tense, and 
 @NODES _ROOT
 
 @POST
-L("r") = findreading(N(1),"pos=verb");
-"output.txt" << N("$text",1) << " " << strval(L("r"),"root")
-  << " " << strval(L("r"),"tense") << " " << numval(L("r"),"guess") << "\n";
+L.r = findreading(N1,"pos=verb");
+"output.txt" << N1.$text << " " << strval(L.r,"root")
+  << " " << strval(L.r,"tense") << " " << numval(L.r,"guess") << "\n";
 
 @RULES
 _xNIL <- _xALPHA [reading="pos=verb"] @@

@@ -31,7 +31,7 @@ Pnup is a primitive that does not fetch the parent.  (An NLP++ **pnparent** fun
 ```
 @POST
 
-L("parent") = pnup(pndown(N(1)));     # Back up to the parent of the first child.
+L.parent = pnup(pndown(N1));     # Back up to the parent of the first child.
 
 @RULES
 

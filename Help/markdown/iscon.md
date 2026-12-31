@@ -33,9 +33,9 @@ NLP++ is loosely typed, and a function given the wrong kind of value often fails
 ```
 @CODE
 
-L("c") = findconcept(findroot(), "colors");
-if (!iscon(L("c")))
-    L("c") = makeconcept(findroot(), "colors");
+L.c = findconcept(findroot(), "colors");
+if (!iscon(L.c))
+    L.c = makeconcept(findroot(), "colors");
 
 @@CODE
 ```

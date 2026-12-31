@@ -39,8 +39,8 @@ The source array is not modified; a new array comes back.
 ```
 @CODE
 
-L("abc") = split("a b c"," ");
-"out.txt" << strjoin(push("z",L("abc")),",") << "\n";   # z,a,b,c
+L.abc = split("a b c"," ");
+"out.txt" << strjoin(push("z",L.abc),",") << "\n";   # z,a,b,c
 
 @@CODE
 ```

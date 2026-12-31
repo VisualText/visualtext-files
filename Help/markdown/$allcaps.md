@@ -30,8 +30,8 @@ None.
 
 ```
 @POST
-    if (N("$allcaps",1))
-        N("acronym",1) = 1;
+    if (N1.$allcaps)
+        N1.acronym = 1;
 @@POST
 
 @RULES

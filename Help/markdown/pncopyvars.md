@@ -43,7 +43,7 @@ The first form copies variables from node 1 to node 2, or copies from node 1 to 
 ```
 @POST
 
-pncopyvars(N(2)); # Copy head _noun variables to _np node.
+pncopyvars(N2); # Copy head _noun variables to _np node.
 
 single();
 

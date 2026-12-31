@@ -40,7 +40,7 @@ In the table below, a **name** must be a STR, **parent** is a CON, **attr_str** 
 | [**wordpath(str)**](wordpath.md) | **STR** | Get entire path of dictionary concept for the given string. |
 | [**findwordpath(str)**](findwordpath.md) | **STR** | Find entire path of dictionary concept for the given string. (If not present, don't add the word.) |
 | [**wordindex(str)**](wordindex.md) | **CON** | Fetch index entry for dictionary concept. Gets index concept that str would be added under. |
-| [**findhierconcept(name, hier)**](findhierconcept.md) | **CON** | Find a concept in the subhierarchy of a given concept. e.g.: G("returnedConcept") = findhierconcept("child",G("ancestor")); finds the concept named "child" anywhere under the concept pointed to by G("ancestor"). |
+| [**findhierconcept(name, hier)**](findhierconcept.md) | **CON** | Find a concept in the subhierarchy of a given concept. e.g.: G.returnedConcept = findhierconcept("child",G.ancestor); finds the concept named "child" anywhere under the concept pointed to by G.ancestor. |
 | [**dictfindword(str)**](dictfindword.md) | **CON** | Find dictionary concept in dictionary hierarchy of KB. |
 | [**dictfirst()**](dictfirst.md) | **CON** | Fetch the first word-concept in the KB dictionary hierarchy.** (New in 1.6)** |
 | [**dictnext(con)**](dictnext.md) | **CON** | Fetch the word following the given word in the KB dictionary hierarchy.** (New in 1.6)** |
@@ -68,7 +68,7 @@ In the table below, a **name** must be a STR, **parent** is a CON, **attr_str** 
 | [**getconcept(parent, name)**](getconcept.md) | **CON** | Get or make named concept under parent. |
 | [**addword(str)**](addword.md) | **CON** | Add dictionary concept to the dictionary within the KB, if not present. In either case, fetch the dictionary concept for the word. |
 | [**dictgetword(str)**](dictgetword.md) | **CON** | Same as *addword*; more principled function name. |
-| [**sortconsbyattr(arr_c, attr_s, numeric_b, descending_b)**](sortconsbyattr.md) | **ARR** | Given an array (multi-valued variable) of KB concepts, sort the concepts by the given attribute. numeric_b = 1 if num, 0 if string type attribute. descending_b = 1 if descending order, 0 if ascending. E.g., *G("sorted") = sortconsbyattr(G("cons"),"count",1,0);* will sort an array of KB concepts by their "count" attribute in ascending order, assigning a new sorted array to G("sorted"). The given array in G("cons") is left unaltered. **New in 1.6** |
+| [**sortconsbyattr(arr_c, attr_s, numeric_b, descending_b)**](sortconsbyattr.md) | **ARR** | Given an array (multi-valued variable) of KB concepts, sort the concepts by the given attribute. numeric_b = 1 if num, 0 if string type attribute. descending_b = 1 if descending order, 0 if ascending. E.g., *G.sorted = sortconsbyattr(G.cons,"count",1,0);* will sort an array of KB concepts by their "count" attribute in ascending order, assigning a new sorted array to G.sorted. The given array in G.cons is left unaltered. **New in 1.6** |
 | **Functions that Move and Remove** |   |   |
 | [**rmconcept(con)**](rmconcept.md) | **BOOL** | Remove concept **con** from Knowledge Base. Removes entire subhierarchy. |
 | [**rmchild(con, str)**](rmchild.md) | **BOOL** | Remove child named **str** from parent concept **con**. |

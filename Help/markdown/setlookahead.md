@@ -27,7 +27,7 @@ Not a reduce action per se, but works in tandem with reduce actions.
 ```
 @POST
 
-if (N(3))
+if (N3)
 
  single();
 

@@ -29,7 +29,7 @@ Must appear in a @CHECK or @POST region.
 ```
 @POST
 
-G("text") = phrasetext();     # Text matched by the whole right-hand side.
+G.text = phrasetext();     # Text matched by the whole right-hand side.
 
 @RULES
 

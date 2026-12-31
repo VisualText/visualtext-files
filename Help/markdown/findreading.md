@@ -15,7 +15,7 @@ returnedConcept = findreading(node,condition)
 ```
 returnedConcept - type: knowledge base concept
 
-node - type: parse tree node, such as N(1)
+node - type: parse tree node, such as N1
 
 condition - type: string
 ```
@@ -41,7 +41,7 @@ The condition is one string of attribute=value pairs, written like a line of a *
 
 @POST
 
-N("stem",1) = strval(findreading(N(1),"pos=verb"),"root");
+N1.stem = strval(findreading(N1,"pos=verb"),"root");
 
 @RULES
 

@@ -32,7 +32,7 @@ Use it where an analyzer has to do something differently per platform, such as b
 
 ```
 @CODE
-if (G("$os") == "windows")
+if (G.$os == "windows")
     system("dir > listing.txt");
 else
     system("ls > listing.txt");

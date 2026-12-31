@@ -37,31 +37,31 @@ Run the following code using the KB shown above:
 
 # Find 'mother' in the KB
 
-G("First") = findhierconcept("mother", findroot());
+G.First = findhierconcept("mother", findroot());
 
 # goto parent concept (female)
 
-G("Second") = up(G("First"));
+G.Second = up(G.First);
 
-"output.txt" << conceptname(G("Second")) << "\n";
+"output.txt" << conceptname(G.Second) << "\n";
 
 # go back down to 'mother'
 
-G("First") = down(G("Second"));
+G.First = down(G.Second);
 
-"output.txt" << conceptname(G("First")) << "\n";
+"output.txt" << conceptname(G.First) << "\n";
 
 # find mother's first sibling, which should be 'daughter'
 
-G("Second") = next(G("First"));
+G.Second = next(G.First);
 
-"output.txt" << conceptname(G("Second")) << "\n";
+"output.txt" << conceptname(G.Second) << "\n";
 
 # find daughter's previous sibling, which should be mother
 
-G("First") = prev(G("Second"));
+G.First = prev(G.Second);
 
-"output.txt" << conceptname(G("First")) << "\n";
+"output.txt" << conceptname(G.First) << "\n";
 ```
 
 The output should look like:

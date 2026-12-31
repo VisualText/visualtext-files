@@ -31,7 +31,7 @@ Must appear in a @CHECK or @POST region. The element number must be greater than
 ```
 @POST
 
-L("first") = eltnode(2);     # First node matched by the 2nd rule element.
+L.first = eltnode(2);     # First node matched by the 2nd rule element.
 
 @RULES
 
