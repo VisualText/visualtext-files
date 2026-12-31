@@ -32,7 +32,7 @@ If the second argument is a non-empty string, the value is compared as a string;
 
 ## Example
 
-# The example counts nouns with variable called "number" whose value is "plural". @PRE <1,1> vareq("number","plural"); @POST ++G("count plural nouns"); @RULES _xNIL <- _noun @@
+# The example counts nouns with variable called "number" whose value is "plural". @PRE <1,1> vareq("number","plural"); @POST ++G."count plural nouns"; @RULES _xNIL <- _noun @@
 
 ## See Also
 

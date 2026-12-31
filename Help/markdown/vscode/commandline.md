@@ -33,7 +33,7 @@ missing its value, stops the run with a message and exit status 1.
 | `-IN input` | The input file, or a folder of them (a folder run). Or give it as the first plain argument. |
 | `-OUT folder` | The folder for this run's logs and trees, in place of `<input>_log`; made if missing (engine 4.2.51). Or give it as the second plain argument. |
 | `-STDIN` | Load the analyzer once, then analyze one input file path per line of standard input; a blank line or the end of input ends the run. See [$isdirrun](../$isdirrun.md). |
-| `-DATUM value` | A string the analyzer reads as [`G("$datum")`](../$datum.md), such as the output format the caller wants. |
+| `-DATUM value` | A string the analyzer reads as [`G.$datum`](../$datum.md), such as the output format the caller wants. |
 
 Each input's logs and trees go in `<input>_log` next to the input, or in the
 `-OUT` folder. Files the analyzer writes itself (`"out.txt" << ...`) go there too.

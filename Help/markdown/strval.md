@@ -37,9 +37,9 @@ if(findconcept(findroot(),"apple"))
 
 rmconcept(findconcept(findroot(),"apple"));
 
-G("apple") = makeconcept(findroot(), "apple");
+G.apple = makeconcept(findroot(), "apple");
 
-addstrval(G("apple"),"color","red");
+addstrval(G.apple,"color","red");
 
 
 
@@ -47,35 +47,35 @@ addstrval(G("apple"),"color","red");
 
 "output.txt" << "getstrval = " <<
 
-getstrval(findvals(G("apple"), "color")) << "\n";
+getstrval(findvals(G.apple, "color")) << "\n";
 
 "output.txt" << "strval = " <<
 
-strval(G("apple"),"color") << "\n";
+strval(G.apple,"color") << "\n";
 
 "output.txt" << "attrwithval = " <<
 
-attrwithval(G("apple"), "color", "red") << "\n";
+attrwithval(G.apple, "color", "red") << "\n";
 
 
 
 # change
 
-attrchange(G("apple"), "color", "red", "blue")
+attrchange(G.apple, "color", "red", "blue")
 
 "output.txt" << "changing apples' color from red to blue\n"
 
 << "attrwithval = " <<
 
-attrwithval(G("apple"), "color", "blue") << "\n";
+attrwithval(G.apple, "color", "blue") << "\n";
 
 
 
 # remove attrs, vals and concept
 
-rmattrval(G("apple"), "color", "red");
+rmattrval(G.apple, "color", "red");
 
-rmconcept(G("apple");
+rmconcept(G.apple;
 ```
 
 Outputs:

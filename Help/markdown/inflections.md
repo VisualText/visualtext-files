@@ -42,12 +42,12 @@ With **en-morph.kbb** in **kb/user**:
 ```
 @CODE
 
-L("forms") = inflections("sing","pos=verb");
-L("i") = 0;
-while (L("i") < arraylength(L("forms")))
+L.forms = inflections("sing","pos=verb");
+L.i = 0;
+while (L.i < arraylength(L.forms))
     {
-    "output.txt" << L("forms")[L("i")] << "\n";
-    L("i")++;
+    "output.txt" << L.forms[L.i] << "\n";
+    L.i++;
     }
 
 @@CODE

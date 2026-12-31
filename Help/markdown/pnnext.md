@@ -29,7 +29,7 @@ Returns the node's right sibling. Returns nothing if the node is the last in its
 ```
 @POST
 
-L("sib") = pnnext(N(1));     # Node to the right of the first matched node.
+L.sib = pnnext(N1);     # Node to the right of the first matched node.
 
 @RULES
 

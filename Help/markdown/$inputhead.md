@@ -30,8 +30,8 @@ $inputhead returns "rez" if the input file is "rez.txt".
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Input head: " << G("$inputhead") << "\n";
+    L.file = "output.txt";
+    L.file << "Input head: " << G.$inputhead << "\n";
 @@CODE
 ```
 

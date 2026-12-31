@@ -32,7 +32,7 @@ When the analyzer runs on its own, from VisualText or the command line, `callcon
 
 ```
 @POST
-addstrval(callconcept(),"color",strtolower(N("$text",1)));
+addstrval(callconcept(),"color",strtolower(N1.$text));
 
 @RULES
 _xNIL <- _xALPHA @@

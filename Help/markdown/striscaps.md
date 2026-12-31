@@ -31,7 +31,7 @@ Unlike strisupper, which tests only the first character, striscaps checks every 
 ```
 @CHECK
 
-if (striscaps(N("$text",1)))
+if (striscaps(N1.$text))
 
  fail();
 

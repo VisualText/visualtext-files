@@ -28,8 +28,8 @@ Returns the input string with title capitalization (the first letter capitalized
 
 ```
 @CODE
-G("out") = strtotitle("hello world");
-"output.txt" << G("out") << "\n";   # Hello world
+G.out = strtotitle("hello world");
+"output.txt" << G.out << "\n";   # Hello world
 @@CODE
 ```
 

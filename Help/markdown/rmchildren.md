@@ -33,19 +33,19 @@ if(findconcept(findroot(),"a concept"))
 
 rmconcept(findconcept(findroot(),"a concept"));
 
-G("aParent")= makeconcept(findroot(),"a concept")
+G.aParent= makeconcept(findroot(),"a concept")
 
-G("aChild") = makeconcept(G("aParent"),"a child");
+G.aChild = makeconcept(G.aParent,"a child");
 
-G("aChild") = makeconcept(G("aParent"),"a sibling");
+G.aChild = makeconcept(G.aParent,"a sibling");
 
-rmchildren(G("aParent"));
+rmchildren(G.aParent);
 
-G("aChild") = makeconcept(G("aParent"),"a child");
+G.aChild = makeconcept(G.aParent,"a child");
 
-G("aChild") = makeconcept(G("aParent"),"a sibling");
+G.aChild = makeconcept(G.aParent,"a sibling");
 
-rmchild(G("aParent"),"a sibling");
+rmchild(G.aParent,"a sibling");
 ```
 
 ## See Also

@@ -43,19 +43,19 @@ rmconcept(findconcept(findroot(),"apple"));
 
 # Create the apple concept
 
-G("apple") = makeconcept(findroot(),"apple");
+G.apple = makeconcept(findroot(),"apple");
 
 # Apples have color
 
-addstrval(G("apple"),"have","color");
+addstrval(G.apple,"have","color");
 
 # Apple's color is red
 
-addstrval(G("apple"),"color","red");
+addstrval(G.apple,"color","red");
 
 # Apple's color is also green and yellow
 
-addstrval(G("apple"),"color","green and yellow");
+addstrval(G.apple,"color","green and yellow");
 ```
 
 The code creates a KB like this:
@@ -69,49 +69,49 @@ The following code accesses the KB's attributes and values:
 ```
 # Find apple's attribute list
 
-G("attrList") = findattrs(G("apple"));
+G.attrList = findattrs(G.apple);
 
 # Find the list of values of the first attribute
 
-G("valList") = attrvals(G("attrList"));
+G.valList = attrvals(G.attrList);
 
 # print out the first attribute's name and value
 
-if(attrname(G("attrList"))){
+if(attrname(G.attrList)){
 
 "output.txt" << "1) first attribute of apple is: "
 
-<< attrname(G("attrList")) << "\n";
+<< attrname(G.attrList) << "\n";
 
 "output.txt" << "2) first value of that attribute is: "
 
-<< getstrval(G("valList")) << "\n";}
+<< getstrval(G.valList) << "\n";}
 
 # get the next attribute
 
-G("nextAttr") = nextattr(G("attrList"));
+G.nextAttr = nextattr(G.attrList);
 
-if(attrname(nextattr(G("attrList"))))
+if(attrname(nextattr(G.attrList)))
 
 "output.txt" << "3) next attribute of apple is: "
 
-<< attrname(G("nextAttr")) << "\n";
+<< attrname(G.nextAttr) << "\n";
 
 # get the list of values of the second attribute
 
-G("valList") = attrvals(G("nextAttr"));
+G.valList = attrvals(G.nextAttr);
 
 # print the first value's name
 
 "output.txt" << "4) first value of that attribute is: "
 
-<< getstrval(G("valList")) << "\n";
+<< getstrval(G.valList) << "\n";
 
 # print the second value of the second attribute
 
 "output.txt" << "5) second value of that attribute is: "
 
-<< getstrval(nextval(G("valList"))) << "\n";
+<< getstrval(nextval(G.valList)) << "\n";
 ```
 
 ```

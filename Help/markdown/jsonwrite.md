@@ -51,10 +51,10 @@ One long-standing quirk of the NLP++ original is reproduced exactly, because exi
 ```
 @CODE
 
-G("results") = makeconcept(findroot(),"results");
-# ... passes accumulate into G("results") ...
+G.results = makeconcept(findroot(),"results");
+# ... passes accumulate into G.results ...
 
-jsonwrite("output.json",G("results"));
+jsonwrite("output.json",G.results);
 
 @@CODE
 ```

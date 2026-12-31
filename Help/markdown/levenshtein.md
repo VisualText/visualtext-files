@@ -30,7 +30,7 @@ Does not allow an empty string.
 
 ## Example
 
-L("distance") = levenshtein("hello","hell");
+L.distance = levenshtein("hello","hell");
 
 # This should evaluate to 1.
 

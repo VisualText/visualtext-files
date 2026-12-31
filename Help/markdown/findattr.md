@@ -31,15 +31,15 @@ If a bad concept is passed, a warning is written to output log file - "warning: 
 ## Example
 
 ```
-G("myConcept") = makeconcept(findroot(),"a concept");
+G.myConcept = makeconcept(findroot(),"a concept");
 
-G("myAttr") = addattr(G("myConcept"),"an attribute");
+G.myAttr = addattr(G.myConcept,"an attribute");
 
-"output.txt" << attrname(findattr(G("myConcept"),"an attribute")) << "\n";
+"output.txt" << attrname(findattr(G.myConcept,"an attribute")) << "\n";
 
-G("junk") = findattr(G("myConcept"),"duh");
+G.junk = findattr(G.myConcept,"duh");
 
-"output.txt" << "junk = " << G("junk");
+"output.txt" << "junk = " << G.junk;
 ```
 
 This prints the following to output.txt:

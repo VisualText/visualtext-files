@@ -11,9 +11,9 @@ continue;
 This prints only the child nodes that are words:
 
 ```
-for (L("node") = pndown(L("parent")); L("node"); L("node") = pnnext(L("node"))) {
-    if (pntype(L("node")) != "alpha") continue;
-    "output.txt" << pnvar(L("node"),"$text") << "\n";
+for (L.node = pndown(L.parent); L.node; L.node = pnnext(L.node)) {
+    if (pntype(L.node) != "alpha") continue;
+    "output.txt" << pnvar(L.node,"$text") << "\n";
 }
 ```
 

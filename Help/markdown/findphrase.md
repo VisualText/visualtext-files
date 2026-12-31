@@ -27,11 +27,11 @@ The phrase (PHR) attached to *aConcept*. If the concept has no phrase, an empty/
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-makephrase(G("vp"),"verb");
+makephrase(G.vp,"verb");
 
-G("phr") = findphrase(G("vp"));
+G.phr = findphrase(G.vp);
 ```
 
 ## See Also

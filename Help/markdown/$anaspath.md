@@ -30,8 +30,8 @@ $anaspath returns "D\apps\Resume" assuming the app directory is "D\apps\".
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Analyzers parent: " << G("$anaspath") << "\n";
+    L.file = "output.txt";
+    L.file << "Analyzers parent: " << G.$anaspath << "\n";
 @@CODE
 ```
 

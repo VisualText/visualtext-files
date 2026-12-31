@@ -31,7 +31,7 @@ Must appear in a @CHECK or @POST region. The element number must be greater than
 ```
 @POST
 
-L("last") = lasteltnode(2);     # Last node matched by the 2nd rule element.
+L.last = lasteltnode(2);     # Last node matched by the 2nd rule element.
 
 @RULES
 

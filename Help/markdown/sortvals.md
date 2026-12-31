@@ -27,13 +27,13 @@ Nothing. This is a side-effecting CODE action: it sorts the string values held i
 ```
 @CODE
 
-G("xx") = "abacus";
+G.xx = "abacus";
 
-G("xx")[1] = "aardvark";
+G.xx[1] = "aardvark";
 
 sortvals("xx");
 
-"output.txt" << G("xx") << "\n";
+"output.txt" << G.xx << "\n";
 ```
 
 ## See Also

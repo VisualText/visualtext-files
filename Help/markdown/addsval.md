@@ -37,9 +37,9 @@ Sometimes it is convenient to treat a number like a string. In this case, you ca
 ```
 
 ```
-G("Malibu") = makeconcept(findroot(), "Malibu");
+G.Malibu = makeconcept(findroot(), "Malibu");
 
-addsval(G("Malibu"),"Route",1+2);
+addsval(G.Malibu,"Route",1+2);
 ```
 
 ## See Also

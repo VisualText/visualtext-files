@@ -23,14 +23,14 @@ concept - type: con
 An attribute if the concept has an attribute. If the concept has no attributes, a null attribute structure is returned. You test to see whether anything was returned with code like:
 
 ```
-G("result") = findattrs(G("foo"));
+G.result = findattrs(G.foo);
 
-if(G("result"))
+if(G.result)
 
-"output.txt" << "G(result) = " << attrname(G("result")) << "\n";
+"output.txt" << "G(result) = " << attrname(G.result) << "\n";
 ```
 
-In this example, while G("foo") is a concept, it has no attributes.
+In this example, while G.foo is a concept, it has no attributes.
 
 ## Remarks
 
@@ -41,31 +41,31 @@ Similar to findattr, except you don't pass the function the name of the attribut
 In this example, we create the concept of *apples*, and give them the attribute *have *with value *color*. This is sort of like saying 'Apples have color.' Then we give apples the attribute *color* who's value is *red*, then the values of color *green* and *yellow*
 
 ```
-G("root") = findroot();
+G.root = findroot();
 
 # look for apples in the concept hierarchy
 
-G("apple") = findconcept(G("root"),"apple");
+G.apple = findconcept(G.root,"apple");
 
 # if you find them, kill them (to start fresh)
 
-if (G("apple")) rmconcept(G("apple"));
+if (G.apple) rmconcept(G.apple);
 
 # Apples exist
 
-G("apple") = makeconcept(G("root"),"apple");
+G.apple = makeconcept(G.root,"apple");
 
 # Apples have color
 
-addstrval(G("apple"),"have","color");
+addstrval(G.apple,"have","color");
 
 # Apple's color is red
 
-addstrval(G("apple"),"color","red");
+addstrval(G.apple,"color","red");
 
 # Apple's color is also green and yellow
 
-addstrval(G("apple"),"color","green and yellow");
+addstrval(G.apple,"color","green and yellow");
 ```
 
 ```
@@ -75,73 +75,73 @@ addstrval(G("apple"),"color","green and yellow");
 ```
 # Find apple's attribute list
 
-G("attrList") = findattrs(G("apple"));
+G.attrList = findattrs(G.apple);
 
 # Find the first attribute's name
 
-G("attrName") = attrname(G("attrList"));
+G.attrName = attrname(G.attrList);
 
 # Find the list of values of the attribute
 
-G("valList") = attrvals(G("attrList"));
+G.valList = attrvals(G.attrList);
 
 # get the first value
 
-G("valName") = getstrval(G("valList"));
+G.valName = getstrval(G.valList);
 
 # print out the first attribute's name and value
 
-If(G("attrName")){
+If(G.attrName){
 
 "output.txt" << "first attribute of apple is: "
 
-<< G("attrName") << "\n";
+<< G.attrName << "\n";
 
 "output.txt" << "first value of that attribute is: "
 
-<< G("valName") << "\n";
+<< G.valName << "\n";
 
 }
 
 # get the next attribute
 
-G("nextAttr") = nextattr(G("attrList"));
+G.nextAttr = nextattr(G.attrList);
 
 # get its name
 
-G("attrName") = attrname(G("nextAttr"));
+G.attrName = attrname(G.nextAttr);
 
-If(G("attrName")){
+If(G.attrName){
 
 "output.txt" << "next attribute of apple is: "
 
-<< G("attrName") << "\n";
+<< G.attrName << "\n";
 
 }
 
 # get the list of values of the second attribute
 
-G("valList") = attrvals(G("nextAttr"));
+G.valList = attrvals(G.nextAttr);
 
 # get the first value's name
 
-G("valName") = getstrval(G("valList"));
+G.valName = getstrval(G.valList);
 
 # print it out
 
 "output.txt" << "first value of that attribute is: "
 
-<< G("valName") << "\n";
+<< G.valName << "\n";
 
 # get the second value of the second attribute
 
-G("nextValName") = getstrval(nextval(G("valList")));
+G.nextValName = getstrval(nextval(G.valList));
 
 # print it out
 
 "output.txt" << "second value of that attribute is: "
 
-<< G("nextValName") << "\n";
+<< G.nextValName << "\n";
 ```
 
 This prints the following to output.txt:

@@ -61,8 +61,8 @@ To test an ordinary node variable that happens to be named "reading", use [vareq
 
 @POST
 
-L("r") = findreading(N(2),"pos=verb");
-"output.txt" << strval(L("r"),"root") << "\n";
+L.r = findreading(N2,"pos=verb");
+"output.txt" << strval(L.r,"root") << "\n";
 
 @RULES
 

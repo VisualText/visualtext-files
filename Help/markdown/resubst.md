@@ -53,14 +53,14 @@ From 5.1.5, this works on any alphabet: `.` and a class such as `[а-я]` match 
 @CODE
 
 # Collapse any run of whitespace to a single blank.
-L("clean") = resubst(L("text")," +"," ");
+L.clean = resubst(L.text," +"," ");
 
 # Normalize line endings so LF and CRLF files compare equal.
-L("flat") = resubst(readfile(L("path")),"\r?\n","|");
+L.flat = resubst(readfile(L.path),"\r?\n","|");
 
 # Swap the two halves of each token, using backreferences.
 # "a1 b2 c3" becomes "1a 2b 3c".
-L("swapped") = resubst("a1 b2 c3","([a-z])([0-9])","$2$1");
+L.swapped = resubst("a1 b2 c3","([a-z])([0-9])","$2$1");
 
 @@CODE
 ```

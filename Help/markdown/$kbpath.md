@@ -30,8 +30,8 @@ $kbpath returns "D\apps\Resume\input\Dev1\kb\user" assuming the app directory is
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "KB path: " << G("$kbpath") << "\n";
+    L.file = "output.txt";
+    L.file << "KB path: " << G.$kbpath << "\n";
 @@CODE
 ```
 

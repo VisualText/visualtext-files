@@ -35,8 +35,8 @@ From 5.1.5, words are compared letter by letter in every alphabet. Before, they 
 ```
 @CODE
 
-L("cands") = spellcandidates("recieve");
-"output.txt" << strspellcandidate("recieve", L("cands")) << "\n";
+L.cands = spellcandidates("recieve");
+"output.txt" << strspellcandidate("recieve", L.cands) << "\n";
 
 @@CODE
 ```

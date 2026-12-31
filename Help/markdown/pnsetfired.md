@@ -31,7 +31,7 @@ Pnsetfired sets the fired flag of the given pnode. The num argument must be 0 or
 ```
 @POST
 
-pnsetfired(N(1), 1);     # Mark the first matched node as fired.
+pnsetfired(N1, 1);     # Mark the first matched node as fired.
 
 @RULES
 

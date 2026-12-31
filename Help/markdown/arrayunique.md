@@ -35,11 +35,11 @@ The source array is not modified; a new array comes back.
 ```
 @CODE
 
-L("seen") = split("a b a c b"," ");
-"out.txt" << strjoin(arrayunique(L("seen")),",") << "\n";   # a,b,c
+L.seen = split("a b a c b"," ");
+"out.txt" << strjoin(arrayunique(L.seen),",") << "\n";   # a,b,c
 
 # Compose: distinct values, sorted.
-"out.txt" << strjoin(arraysort(arrayunique(L("seen"))),",") << "\n";
+"out.txt" << strjoin(arraysort(arrayunique(L.seen)),",") << "\n";
 
 @@CODE
 ```

@@ -33,7 +33,7 @@ If a bad concept is passed (e.g., a string, not a handle to a concept), an NLP++
 ## Example
 
 ```
-G("myConcept") = makeconcept(findroot(),"a concept");
+G.myConcept = makeconcept(findroot(),"a concept");
 ```
 
 ```
@@ -41,7 +41,7 @@ or
 ```
 
 ```
-G("myConcept") = makeconcept(findroot(),"a concept", 3);
+G.myConcept = makeconcept(findroot(),"a concept", 3);
 ```
 
 ## See Also

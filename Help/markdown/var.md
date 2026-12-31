@@ -30,7 +30,7 @@ The variable is read directly from the matched node. PRE actions disregard the *
 
 ## Example
 
-# The example counts nouns that have a non-zero feature (i.e., node variable) called "mass". @PRE <1,1> var("mass"); @POST ++G("count mass nouns"); @RULES _xNIL <- _noun @@
+# The example counts nouns that have a non-zero feature (i.e., node variable) called "mass". @PRE <1,1> var("mass"); @POST ++G."count mass nouns"; @RULES _xNIL <- _noun @@
 
 ## See Also
 

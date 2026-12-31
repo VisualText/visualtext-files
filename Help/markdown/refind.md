@@ -38,10 +38,10 @@ Full ECMAScript syntax, as with [rematch](rematch.md). Pass `"i"` as the flags a
 Test the result before indexing it. Check the **first element**, not the count: assigning an empty array to a variable collapses it back to no value, and [arraylength](arraylength.md) reports 1 for a variable holding no value, so a count test would read 1 on a failed match.
 
 ```
-L("g") = refind(L("s"),"([a-z]+)-([0-9]+)");
-if (strlength(L("g")[0])) {
-    L("word") = L("g")[1];
-    L("num")  = num(L("g")[2]);
+L.g = refind(L.s,"([a-z]+)-([0-9]+)");
+if (strlength(L.g[0])) {
+    L.word = L.g[1];
+    L.num  = num(L.g[2]);
 }
 ```
 
@@ -57,11 +57,11 @@ From 5.1.5, this works on any alphabet: `.` and a class such as `[а-я]` match 
 @CODE
 
 # Pull the key and value out of a "name = widget" configuration line.
-L("g") = refind(L("line"),"^([a-z]+) *= *(.+)$");
+L.g = refind(L.line,"^([a-z]+) *= *(.+)$");
 
-if (strlength(L("g")[0])) {
-    "out.txt" << "key="   << L("g")[1]
-              << " value=" << L("g")[2] << "\n";
+if (strlength(L.g[0])) {
+    "out.txt" << "key="   << L.g[1]
+              << " value=" << L.g[2] << "\n";
 }
 
 @@CODE

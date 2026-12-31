@@ -29,13 +29,13 @@ Old-style function slated for replacement.
 ```
 @CODE
 
-G("strs") = "abc";
+G.strs = "abc";
 
-G("strs")[1] = "def";
+G.strs[1] = "def";
 
 gtolower("strs");
 
-"output.txt" << G("strs") << "\n";
+"output.txt" << G.strs << "\n";
 ```
 
 ## See Also

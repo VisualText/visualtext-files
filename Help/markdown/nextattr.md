@@ -43,23 +43,23 @@ rmconcept(findconcept(findroot(),"apple"));
 
 # Create the apple concept
 
-G("apple") = makeconcept(findroot(),"apple");
+G.apple = makeconcept(findroot(),"apple");
 
 # Apples have color
 
-addstrval(G("apple"),"have","color");
+addstrval(G.apple,"have","color");
 
 # Apple's color is red
 
-addstrval(G("apple"),"color","red");
+addstrval(G.apple,"color","red");
 
 # Apple's weigh 3 something or others
 
-addnumval(G("apple"),"weight",3);
+addnumval(G.apple,"weight",3);
 
 # Apple's color is also green and yellow
 
-addstrval(G("apple"),"color","green and yellow");
+addstrval(G.apple,"color","green and yellow");
 ```
 
 The code creates a KB like this:
@@ -77,43 +77,43 @@ The following code accesses the KB's attributes and values:
 
 # Find apple's attribute's
 
-G("attrList") = findattrs(G("apple"));
+G.attrList = findattrs(G.apple);
 
 # cycle through all of apple's attributes
 
-G("attr counter") = 1;
+G."attr counter" = 1;
 
-while(G("attrList")){
+while(G.attrList){
 
-"output.txt" << G("attr counter") << ")\t" <<
+"output.txt" << G."attr counter" << ")\t" <<
 
-attrname(G("attrList")) << "\n";
+attrname(G.attrList) << "\n";
 
 # get the attribute's list of values
 
-G("valList") = attrvals(G("attrList"));
+G.valList = attrvals(G.attrList);
 
 # cycle through all the values
 
-G("val counter") = 1;
+G."val counter" = 1;
 
-while(G("valList")) {
+while(G.valList) {
 
-"output.txt" << "\t" << G("val counter") << ")\t" <<
+"output.txt" << "\t" << G."val counter" << ")\t" <<
 
-getsval(G("valList")) << "\n";
+getsval(G.valList) << "\n";
 
-G("valList") = nextval(G("valList"));
+G.valList = nextval(G.valList);
 
-G("val counter")++;
+G."val counter"++;
 
 }
 
 # get the next attribute
 
-G("attrList") = nextattr(G("attrList"));
+G.attrList = nextattr(G.attrList);
 
-G("attr counter")++;
+G."attr counter"++;
 
 }
 ```

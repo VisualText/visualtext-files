@@ -32,8 +32,8 @@ A copy of `string` with occurrences of oldString replaced by newString.
 
 ```
 @CODE
-G("fixed") = strsubst("a-b-c", "-", "_");
-"output.txt" << G("fixed") << "\n";
+G.fixed = strsubst("a-b-c", "-", "_");
+"output.txt" << G.fixed << "\n";
 # Writes "a_b_c"
 @@CODE
 ```

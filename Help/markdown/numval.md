@@ -35,13 +35,13 @@ Concepts can have zero or more attributes. Each attribute can have zero or more 
 
 # create a range
 
-G("range") = makeconcept(findroot(), "range");
+G.range = makeconcept(findroot(), "range");
 
-addnumval(G("range"),"min",33);
+addnumval(G.range,"min",33);
 
-addnumval(G("range"),"min",34);
+addnumval(G.range,"min",34);
 
-addnumval(G("range"),"max",118);
+addnumval(G.range,"max",118);
 
 
 
@@ -49,13 +49,13 @@ addnumval(G("range"),"max",118);
 
 "output.txt" << "range = " <<
 
-getnumval(findvals(G("range"), "max")) -
+getnumval(findvals(G.range, "max")) -
 
-getnumval(findvals(G("range"), "min")) << "\n";
+getnumval(findvals(G.range, "min")) << "\n";
 
 "output.txt" <<
 
-numval(G("range"),"min") << "\n";
+numval(G.range,"min") << "\n";
 ```
 
 Prints out the following to output.txt:

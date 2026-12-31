@@ -31,8 +31,8 @@ Returns **1** if the token is a capitalized word and **0** if not.
 
 ```
 @POST
-    if (N("$cap",1))
-        N("proper",1) = 1;
+    if (N1.$cap)
+        N1.proper = 1;
 @@POST
 
 @RULES

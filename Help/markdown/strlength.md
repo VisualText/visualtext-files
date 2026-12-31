@@ -28,8 +28,8 @@ The number of characters (Unicode code points) in `string`.
 
 ```
 @CODE
-G("len") = strlength("hello");
-"output.txt" << G("len") << "\n";
+G.len = strlength("hello");
+"output.txt" << G.len << "\n";
 # Writes 5
 @@CODE
 ```

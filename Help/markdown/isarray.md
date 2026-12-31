@@ -33,9 +33,9 @@ NLP++ is loosely typed, and a function given the wrong kind of value often fails
 ```
 @CODE
 
-L("a")[0] = "x";
-L("a")[1] = "y";
-"output.txt" << isarray(L("a")) << "\n";   # 1
+L.a[0] = "x";
+L.a[1] = "y";
+"output.txt" << isarray(L.a) << "\n";   # 1
 
 @@CODE
 ```

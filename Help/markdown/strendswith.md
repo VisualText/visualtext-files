@@ -33,7 +33,7 @@ Unlike the function called **suffix**, **strendswith** does a simple check for t
 ```
 @POST
 
-if (!strendswith(N("$text",1),"ing"))
+if (!strendswith(N1.$text,"ing"))
 
  fail();
 

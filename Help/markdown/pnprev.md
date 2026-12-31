@@ -29,7 +29,7 @@ Returns the node's left sibling. Returns nothing if the node is the first in its
 ```
 @POST
 
-L("sib") = pnprev(N(2));     # Node to the left of the second matched node.
+L.sib = pnprev(N2);     # Node to the left of the second matched node.
 
 @RULES
 

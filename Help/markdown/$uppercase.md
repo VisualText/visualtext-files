@@ -31,8 +31,8 @@ Returns **1** if the token is all uppercase and **0** if not. If multiple words 
 
 ```
 @POST
-    if (N("$uppercase",1))
-        N("acronym",1) = 1;
+    if (N1.$uppercase)
+        N1.acronym = 1;
 @@POST
 
 @RULES

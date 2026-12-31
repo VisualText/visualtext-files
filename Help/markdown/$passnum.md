@@ -30,8 +30,8 @@ Pass numbering reflects the order of passes in the analyzer sequence. See also [
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Pass: " << G("$passnum") << "\n";
+    L.file = "output.txt";
+    L.file << "Pass: " << G.$passnum << "\n";
 @@CODE
 ```
 

@@ -30,8 +30,8 @@ True if string1 sorts lexically (alphabetically) after string2, otherwise false.
 
 ```
 @CODE
-G("after") = strgreaterthan("banana", "apple");
-"output.txt" << G("after") << "\n";
+G.after = strgreaterthan("banana", "apple");
+"output.txt" << G.after << "\n";
 # prints 1 because "banana" sorts after "apple"
 @@CODE
 ```

@@ -74,7 +74,7 @@ An analyzer returns results two ways, depending on whether it emits **text** or
 Domain analyzers (telephone, email, addresses, …) don't return text — they **build a
 knowledge base (KB)** of what they found and serialize it to **`output.json`**. In NLP++
 this is done in a final pass with the `KBFuncs` library's `JsonKB` function, e.g.
-`JsonKB("output.json", G("telephone"));`. Read it back as a native object:
+`JsonKB("output.json", G.telephone);`. Read it back as a native object:
 
 **Python**
 ```python

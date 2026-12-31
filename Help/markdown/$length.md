@@ -30,8 +30,8 @@ Returns the length of the node's text as an integer.
 
 ```
 @POST
-    if (N("$length",1) > 3)
-        N("long",1) = 1;
+    if (N1.$length > 3)
+        N1.long = 1;
 @@POST
 
 @RULES

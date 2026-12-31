@@ -30,7 +30,7 @@ Returns the cleaned-up text covered by the node as a string, gathered from the i
 
 ```
 @POST
-    "output.txt" << N("$raw",1) << "\n";
+    "output.txt" << N1.$raw << "\n";
 @@POST
 
 @RULES

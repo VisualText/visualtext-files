@@ -30,7 +30,7 @@ The knowledge base is loaded once for a directory run or a `-STDIN` stream and i
 
 ```
 @CODE
-    if (G("$isfirstfile")) {
+    if (G.$isfirstfile) {
         "summary.txt" << "Header\n";
     }
 @@CODE

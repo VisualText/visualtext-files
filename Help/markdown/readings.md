@@ -15,7 +15,7 @@ returnedArray = readings(node)
 ```
 returnedArray - type: array of knowledge base concepts
 
-node - type: parse tree node, such as N(1)
+node - type: parse tree node, such as N1
 ```
 
 ## Returns
@@ -37,7 +37,7 @@ A word has readings if its **.dict** file has a **.kbb** file of the same name w
 A node that a rule builds has no readings of its own. To pass them up from a word:
 
 ```
-S("readings") = readings(N(1));
+S.readings = readings(N1);
 ```
 
 **NEW 4.3.0**
@@ -53,12 +53,12 @@ A word analyzed by a [transducer](Transducers.md) has readings too (engine 5.0.0
 
 @POST
 
-L("r") = readings(N(1));
-L("i") = 0;
-while (L("c") = L("r")[L("i")])
+L.r = readings(N1);
+L.i = 0;
+while (L.c = L.r[L.i])
     {
-    "output.txt" << strval(L("c"),"pos") << " " << strval(L("c"),"root") << ", ";
-    L("i")++;
+    "output.txt" << strval(L.c,"pos") << " " << strval(L.c,"root") << ", ";
+    L.i++;
     }
 
 @RULES

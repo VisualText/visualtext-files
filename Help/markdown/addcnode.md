@@ -43,11 +43,11 @@ The newly created node (CON) that was added to the end of *aConcept*'s phrase.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-makephrase(G("vp"),"verb");
+makephrase(G.vp,"verb");
 
-G("node") = addcnode(G("vp"),"adverb");
+G.node = addcnode(G.vp,"adverb");
 ```
 
 ## See Also

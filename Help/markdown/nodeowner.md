@@ -29,11 +29,11 @@ This usurps the functionality formerly given to the *nodeconcept* function.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("node") = addcnode(G("vp"),"verb");
+G.node = addcnode(G.vp,"verb");
 
-G("owner") = nodeowner(G("node"));
+G.owner = nodeowner(G.node);
 ```
 
 ## See Also

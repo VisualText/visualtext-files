@@ -31,9 +31,9 @@ The argument must be an output stream returned by [openfile](openfile.md). Closi
 ```
 @CODE
 
-G("file") = openfile("c:\\tmp.txt");
+G.file = openfile("c:\\tmp.txt");
 
-closefile(G("file"));
+closefile(G.file);
 
 @@CODE
 ```

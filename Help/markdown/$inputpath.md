@@ -30,8 +30,8 @@ $inputpath returns "D\apps\Resume\input\Dev1" assuming input file "rez.txt" resi
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Input path: " << G("$inputpath") << "\n";
+    L.file = "output.txt";
+    L.file << "Input path: " << G.$inputpath << "\n";
 @@CODE
 ```
 

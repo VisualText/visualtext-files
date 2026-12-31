@@ -83,7 +83,7 @@ In Tutorial 4, you added a POST Region directing your analyzer to create an outp
 ```
 
 ```
-  G("companyCount") =
+  G.companyCount =
  0; # Set to
  0 (the default).
 ```
@@ -107,11 +107,11 @@ In Tutorial 4, you added a POST Region directing your analyzer to create an outp
 ```
 
 ```
-  if(G("companyCount"))
+  if(G.companyCount)
 ```
 
 ```
-    G("companyCount") = G("companyCount") + 1;
+    G.companyCount = G.companyCount + 1;
 ```
 
 ```
@@ -119,7 +119,7 @@ In Tutorial 4, you added a POST Region directing your analyzer to create an outp
 ```
 
 ```
-    G("companyCount") = 1;
+    G.companyCount = 1;
 ```
 
 ```
@@ -130,13 +130,13 @@ In Tutorial 4, you added a POST Region directing your analyzer to create an outp
 ```
   "output.txt"
  << "Found company: "
- << N("$text") << ".
+ << N.$text << ".
  Found "
 ```
 
 ```
     <<
- G("companyCount")
+ G.companyCount
  << " companies so far\n";
 ```
 
@@ -174,7 +174,7 @@ The line `@`NODES` _ROOT` specifies the context in which the rule is applied by 
 Finally, the POST Region contains code "actions" that will be applied whenever there is a match in the RULES Region. The first part of our POST Region,
 
 ```
-G("companyCount")
+G.companyCount
 ```
 
 creates a new global variable (G) named companyCount, if one has not been previously created.  There is no need to declare the variable in advance.
@@ -185,26 +185,26 @@ The next part of the POST Region specifies printing to an output file. The code 
 
 "Found Company: Company Name. Found n companies so far."
 
-Note that expressions to the right of the output operator can be variables such as G("companyCount"), literal text surrounded by double quotes (e.g. "Found company: ") or formatting characters ("\n" for newline or "\t" for a tab space). Note also that it is possible to chain together a series of operations within a single NLP++ statement, as we did here using multiple output operators.
+Note that expressions to the right of the output operator can be variables such as G.companyCount, literal text surrounded by double quotes (e.g. "Found company: ") or formatting characters ("\n" for newline or "\t" for a tab space). Note also that it is possible to chain together a series of operations within a single NLP++ statement, as we did here using multiple output operators.
 
 The last part of the POST Region, `single``()`; as we learned in Tutorial 4, is an instruction to the rule engine to perform a standard (or "single-tier") reduction.
 
 ## Node Variables
 
-We first saw the variable N in [Tutorial 4](../tutorial4/tutorial4.md#N__$text__). The node variable is associated with nodes that match elements on the right hand side of rules and is written in the following way
+We first saw the variable N in [Tutorial 4](../tutorial4/tutorial4.md#N__$text__). The node variable is associated with nodes that match elements on the right hand side of rules and is written with the element's position on the right hand side of the rule after the N, and the variable's name after the dot. For element 3 and a variable called name:
 
 ```
-N("variable-name", position-on-right-hand-side-of-rule).
+N3.name
 ```
 
-A related form is, for example, N(3), which evaluates to the first parse tree node matching rule element 3.
+A related form is, for example, N3, which evaluates to the first parse tree node matching rule element 3.
 
 The positions are from 1 to N, and if there is only 1 then the position reference can be omitted as it has been in our rule statement. The $ prefix in the argument `N``(`"$text"`)`, indicates this is a special NLP++ variable name, and is reserved. There are a number of reserved variables that return useful information. See the [Special NLP++ Variables](../../NLP_PP_Stuff/Special_Variables.md) for a complete list of special reserved variables.
 
 N`(`"$text"`)` in our statement extracts the text under the last node of the right hand side of the rule, i.e., whatever is in _companies. In short, the expression
 
 ```
-"output.txt" << N("$text")
+"output.txt" << N.$text
 ```
 
 extracts whatever is in _companies and puts it into the output.txt file.
@@ -212,13 +212,13 @@ extracts whatever is in _companies and puts it into the output.txt file.
 The text could also be assigned to another variable associated with the node, such as:
 
 ```
-N("string",1) = N("$text",1);
+N1.string = N1.$text;
 ```
 
 and that text could be sent to an output file with the expression:
 
 ```
-"output.txt" << N("string",1);
+"output.txt" << N1.string;
 ```
 
 Note the difference between the node variables `N``("string")` and `N``("$text")`. Variables prefixed with the $ are special reserved variables that act like functions.
@@ -240,7 +240,7 @@ Now, let's look at a neat way to simplify the counting code in the POST Region. 
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -261,7 +261,7 @@ L("hello") = 0;
 ```
 
 ```
-++G("companyCount");
+++G.companyCount;
 ```
 
 ```
@@ -276,13 +276,13 @@ L("hello") = 0;
 ```
     "output.txt"
  << "Found company: "
- << N("$text") << ".
+ << N.$text << ".
  Found "
 ```
 
 ```
  <<
- G("companyCount")
+ G.companyCount
  << " companies so far\n";
 ```
 
@@ -303,7 +303,7 @@ _noun <- _companies [s]
  @@
 ```
 
-Notice that the "if" and "else" statements have been replaced by the single statement: "++G("companyCount"). The  ++ operator means 'increment the value of the variable by one'.  To decrement something, you can use the decrement operator, --.  When a variable is first used, its value is set to 0 by default.
+Notice that the "if" and "else" statements have been replaced by the single statement: "++G.companyCount. The  ++ operator means 'increment the value of the variable by one'.  To decrement something, you can use the decrement operator, --.  When a variable is first used, its value is set to 0 by default.
 
 In addition to the increment and decrement operators, NLP++ also supports the standard arithmetic operators, add(+), substract(-), multiply(*), and divide(/), as well as the logical operators AND(&&), OR(||), and NOT(!). One of the text operators include the concatenation operator (+). You'll see how the + operator works in the next section. For a complete list of NLP++ operators see the [Operators and Expressions](../../NLP_PP_Stuff/Operators_and_Expressions.md) topic.
 
@@ -318,7 +318,7 @@ Suppose we wanted to build a list of the companies that have been mentioned in o
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -340,7 +340,7 @@ L("hello") = 0;
 ```
 
 ```
-++G("companyCount");
+++G.companyCount;
 ```
 
 ```
@@ -355,13 +355,13 @@ L("hello") = 0;
 ```
 "output.txt"
  << "Found company: "
- << N("$text") << ".
+ << N.$text << ".
  Found "
 ```
 
 ```
   <<
- G("companyCount")
+ G.companyCount
  << " companies so far: ";
 ```
 
@@ -371,12 +371,12 @@ L("hello") = 0;
 
 ```
 if
- (G("outputString"))
+ (G.outputString)
 ```
 
 ```
-  G("outputString") = G("outputString") + ",
- " + N("$text");
+  G.outputString = G.outputString + ",
+ " + N.$text;
 ```
 
 ```
@@ -384,7 +384,7 @@ else
 ```
 
 ```
-  G("outputString") = N("$text");
+  G.outputString = N.$text;
 ```
 
 ```
@@ -394,7 +394,7 @@ else
 
 ```
 "output.txt"
- << G("outputString") << "\n";
+ << G.outputString << "\n";
 ```
 
 ```
@@ -452,7 +452,7 @@ A *head noun* is a technical linguistic term, like *subject*, or *indirect objec
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -478,7 +478,7 @@ L("hello") = 0;
 ```
 
 ```
-  S("head") = N("$text");
+  S.head = N.$text;
 ```
 
 ```
@@ -570,7 +570,7 @@ Now that we are extracting the head nouns from noun phrases, let's extract the h
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -586,11 +586,11 @@ L("hello") = 0;
 ```
 
 ```
-  S("directObject") = N("head",5);
+  S.directObject = N5.head;
 ```
 
 ```
-  S("indirectObject") = N("head",3);
+  S.indirectObject = N3.head;
 ```
 
 ```
@@ -612,7 +612,7 @@ _VP <- _verb _xWHITE
 ```
 
 ```
-  S("directObject") = N("head",3);
+  S.directObject = N3.head;
 ```
 
 ```
@@ -634,7 +634,7 @@ _VP <- _verb _xWHITE
 ```
 
 ```
-  S("directObject") = N("head",5);
+  S.directObject = N5.head;
 ```
 
 ```
@@ -656,7 +656,7 @@ _VP <- _verb _xWHITE
 ```
 
 ```
-  S("directObject") = N("head",3);
+  S.directObject = N3.head;
 ```
 
 ```
@@ -687,7 +687,7 @@ _VP <- _verb @@
 The line
 
 ```
-S("directObject") = N("head", 5);
+S.directObject = N5.head;
 ```
 
 handles sentences like "John gave Mary the book" where "the book" is the direct object, i.e. the 5th element, _NP. The rule takes the value of a variable named head associated with the 5th element (an NP) of the right hand side of the following syntactic rule, and copies it to a variable named directObject associated with the suggested node on the left hand side of the syntactic rule (the VP).  The value of the variable head was assigned in the preceding NP pass.
@@ -715,7 +715,7 @@ The purpose of the roles pass is to extract the subject and object of a sentence
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -732,7 +732,7 @@ L("hello") = 0;
 ```
 
 ```
-  X("subject",2) = N("head");
+  X2.subject = N.head;
 ```
 
 ```
@@ -753,7 +753,7 @@ _xNIL
 ```
 
 ```
-  X("object",2) = N("directObject");
+  X2.object = N.directObject;
 ```
 
 ```
@@ -790,7 +790,7 @@ The `@PATH ``_ROOT _S` syntax instructs the rule matching engine to look only at
 X(variable-name,position) is the prototype of the fourth variable type. The line
 
 ```
-X("subject",2) = N("head");
+X2.subject = N.head;
 ```
 
 assigns to the second context node in the @PATH list, that is, _S, a variable named subject. The rule engine copies into that variable the value of the variable named head which is associated with the (default) first element of the syntactic rule (i.e., _NP).
@@ -816,7 +816,7 @@ Finally, let's create another pass file to print out the subject and object role
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -841,25 +841,25 @@ L("hello") = 0;
 
 ```
   if
- (N("subject"))
+ (N.subject)
 ```
 
 ```
     "output.txt"
  << "subject: " <<
- N("subject")
+ N.subject
  << "\n";
 ```
 
 ```
   if
- (N("object"))
+ (N.object)
 ```
 
 ```
     "output.txt"
  << "object: " <<
- N("object")
+ N.object
  << "\n";
 ```
 

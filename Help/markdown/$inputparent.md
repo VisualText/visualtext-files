@@ -30,8 +30,8 @@ $inputparent returns "Dev1" assuming input file is "D\apps\Resume\input\Dev1\tex
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Input parent: " << G("$inputparent") << "\n";
+    L.file = "output.txt";
+    L.file << "Input parent: " << G.$inputparent << "\n";
 @@CODE
 ```
 

@@ -33,7 +33,7 @@ NLP++ is loosely typed, and a function given the wrong kind of value often fails
 ```
 @CODE
 
-if (isnum(N("count", 1)) && N("count", 1) > 2)
+if (isnum(N1.count) && N1.count > 2)
     "output.txt" << "frequent\n";
 
 @@CODE

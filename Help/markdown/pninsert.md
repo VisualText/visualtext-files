@@ -32,7 +32,7 @@ Can only be used within the @CODE region, not meant to be used in rule action re
 
 ## Example
 
-# Get the root node of the parse tree, go to its first child, add a _BLANKLINE node after the child. # This function helps place separators and other markers or sentinels into a parse tree. L("n") = pndown(pnroot()); pninsert("_BLANKLINE",L("n"),1);
+# Get the root node of the parse tree, go to its first child, add a _BLANKLINE node after the child. # This function helps place separators and other markers or sentinels into a parse tree. L.n = pndown(pnroot()); pninsert("_BLANKLINE",L.n,1);
 
 ## See Also
 

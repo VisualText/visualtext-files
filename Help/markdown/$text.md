@@ -32,7 +32,7 @@ Uses the original text buffer, rather than the subtree under the node, in order 
 
 ```
 @POST
-    "output.txt" << N("$text",1) << "\n";
+    "output.txt" << N1.$text << "\n";
 @@POST
 
 @RULES
