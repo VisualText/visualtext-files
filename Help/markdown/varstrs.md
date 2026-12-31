@@ -22,7 +22,7 @@ Nothing. This is a side-effecting CODE action: it creates the empty multi-string
 
 ## Remarks
 
-Obsolete, slated for removal.  Use NLP++ array code instead, e.g., G("tmp") = 0; G("tmp") = "abc"; G("tmp")[1] = "def";
+Obsolete, slated for removal.  Use NLP++ array code instead, e.g., G.tmp = 0; G.tmp = "abc"; G.tmp[1] = "def";
 
 ## Example
 

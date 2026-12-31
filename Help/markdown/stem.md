@@ -41,7 +41,7 @@ The irregular forms are in the engine's `data/words/en-stems.txt`, one `word ste
 ```
 @CODE
 
-G("stem") = stem("lounging");
+G.stem = stem("lounging");
 
 @@CODE
 ```

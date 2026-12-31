@@ -29,7 +29,7 @@ Returns the node's first child. Returns nothing if the node is a leaf (has no ch
 ```
 @POST
 
-L("child") = pndown(N(1));     # First child of the first matched node.
+L.child = pndown(N1);     # First child of the first matched node.
 
 @RULES
 

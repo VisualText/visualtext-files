@@ -33,7 +33,7 @@ New in 2.7.3.2.
 ```
 @POST
 
-pnrpushval(N(1), "tags", "noun");     # Push "noun" onto the end of the node's "tags" variable.
+pnrpushval(N1, "tags", "noun");     # Push "noun" onto the end of the node's "tags" variable.
 
 @RULES
 

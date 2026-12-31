@@ -32,7 +32,7 @@ Use `$islastfile` to write results collected across every file of a directory ru
 
 ```
 @CODE
-    if (G("$islastfile")) {
+    if (G.$islastfile) {
         "summary.txt" << "Done processing all files.\n";
     }
 @@CODE

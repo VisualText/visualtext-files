@@ -39,21 +39,21 @@ if (findconcept(findroot(),"ontology"))
 
 rmconcept(findconcept(findroot(),"ontology"));
 
-G("ontology") = makeconcept(findroot(), "ontology");
+G.ontology = makeconcept(findroot(), "ontology");
 
-G("animal") = makeconcept(G("ontology"),"animal");
+G.animal = makeconcept(G.ontology,"animal");
 
-G("human") = makeconcept(G("animal"),"human");
+G.human = makeconcept(G.animal,"human");
 
-G("man") = makeconcept(G("human"),"man");
+G.man = makeconcept(G.human,"man");
 
-addstrval(G("man"),"gender", "male");
+addstrval(G.man,"gender", "male");
 
-G("bachelor") = makeconcept(G("man"),"bachelor");
+G.bachelor = makeconcept(G.man,"bachelor");
 
-G("result") = inheritval(G("bachelor"), "gender", G("man"));
+G.result = inheritval(G.bachelor, "gender", G.man);
 
-"output.txt" << "bachelor's gender: " << G("result") << "\n";
+"output.txt" << "bachelor's gender: " << G.result << "\n";
 ```
 
 Prints the following to output.txt:

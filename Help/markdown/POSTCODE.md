@@ -21,17 +21,17 @@ Count the letters a pass reduces, then report the count once the pass is done:
 
 ```
 @CODE
-G("letters") = 0;
+G.letters = 0;
 @@CODE
 
 @POSTCODE
-"output.txt" << "letters: " << G("letters") << "\n";
+"output.txt" << "letters: " << G.letters << "\n";
 @@POSTCODE
 
 @NODES _ROOT
 
 @POST
-  G("letters") = G("letters") + 1;
+  G.letters = G.letters + 1;
   single();
 @RULES
 _letter <- _xALPHA @@
@@ -50,11 +50,11 @@ The POSTCODE Region can also end the file:
 _pair <- _letter _xWHITE [s] _letter @@
 
 @POSTCODE
-L("n") = pndown(pnroot());
-while (L("n")) {
-    if (pnname(L("n")) == "_pair")
-        "output.txt" << "pair: " << pnvar(L("n"), "$text") << "\n";
-    L("n") = pnnext(L("n"));
+L.n = pndown(pnroot());
+while (L.n) {
+    if (pnname(L.n) == "_pair")
+        "output.txt" << "pair: " << pnvar(L.n, "$text") << "\n";
+    L.n = pnnext(L.n);
 }
 ```
 

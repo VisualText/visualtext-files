@@ -27,8 +27,8 @@ Return a string of all the unique characters in a string. They are returned in t
 
 ```
 @CODE
-G("uniq") = struniquechars("mississippi");
-"output.txt" << G("uniq") << "\n";
+G.uniq = struniquechars("mississippi");
+"output.txt" << G.uniq << "\n";
 # Writes "misp"
 @@CODE
 ```

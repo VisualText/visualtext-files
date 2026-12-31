@@ -35,19 +35,19 @@ Now the split function is available also, for getting at the components of a fil
 ```
 
 ```
-G("array") = unpackdirs(G("$input"));
+G.array = unpackdirs(G.$input);
 ```
 
 ```
-"output.txt" << "file=" << G("$input") << "\n";
+"output.txt" << "file=" << G.$input << "\n";
 ```
 
 ```
-"output.txt" << "dirs=" << G("array") << "\n";
+"output.txt" << "dirs=" << G.array << "\n";
 ```
 
 ```
-"output.txt" << "split=" << split(G("$input"),"\\") << "\n";
+"output.txt" << "split=" << split(G.$input,"\\") << "\n";
 ```
 
 ```

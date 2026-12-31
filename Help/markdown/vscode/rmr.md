@@ -181,7 +181,7 @@ Build the tree in the knowledge base with [makeconcept](../makeconcept.md),
 save it with `SaveKB`, one of the functions of the library pass `KBFuncs`:
 
 ```
-SaveKB("rmr.kbb",G("rmr"),2);
+SaveKB("rmr.kbb",G.rmr,2);
 ```
 
 `JsonKB`, in the same pass, does not write the JSON shown above: it puts a list one
@@ -196,42 +196,42 @@ Give the analyzer an `rmr.json` as its input text and parse it with
 ```
 @DECL
 # "entity2" is the child "entities2" of the sentence
-Label(L("sent"),L("ref")) {
-    L("name") = strsubst(L("ref"),"entity","entities");
-    L("name") = strsubst(L("name"),"event","events");
-    L("con") = findconcept(findconcept(L("sent"),L("name")),"concept");
-    return strval(L("con"),"label");
+Label(L.sent,L.ref) {
+    L.name = strsubst(L.ref,"entity","entities");
+    L.name = strsubst(L.name,"event","events");
+    L.con = findconcept(findconcept(L.sent,L.name),"concept");
+    return strval(L.con,"label");
 }
 @@DECL
 
 @CODE
-L("in") = findconcept(findroot(),"input");
-if (L("in"))
-    rmconcept(L("in"));
-L("in") = makeconcept(findroot(),"input");
-jsonparse(readfile(G("$input")),L("in"));
+L.in = findconcept(findroot(),"input");
+if (L.in)
+    rmconcept(L.in);
+L.in = makeconcept(findroot(),"input");
+jsonparse(readfile(G.$input),L.in);
 
-L("i") = 1;
-L("sent") = findconcept(L("in"),"sentences1");
-while (L("sent")) {
-    L("j") = 1;
-    L("event") = findconcept(L("sent"),"events1");
-    while (L("event")) {
-        "who.txt" << strval(findconcept(L("event"),"concept"),"label");
-        L("k") = 1;
-        L("arg") = findconcept(L("event"),"arguments1");
-        while (L("arg")) {
-            "who.txt" << " " << strval(L("arg"),"slot") << "="
-                << Label(L("sent"),strval(L("arg"),"ref"));
-            L("k")++;
-            L("arg") = findconcept(L("event"),"arguments" + str(L("k")));
+L.i = 1;
+L.sent = findconcept(L.in,"sentences1");
+while (L.sent) {
+    L.j = 1;
+    L.event = findconcept(L.sent,"events1");
+    while (L.event) {
+        "who.txt" << strval(findconcept(L.event,"concept"),"label");
+        L.k = 1;
+        L.arg = findconcept(L.event,"arguments1");
+        while (L.arg) {
+            "who.txt" << " " << strval(L.arg,"slot") << "="
+                << Label(L.sent,strval(L.arg,"ref"));
+            L.k++;
+            L.arg = findconcept(L.event,"arguments" + str(L.k));
         }
         "who.txt" << "\n";
-        L("j")++;
-        L("event") = findconcept(L("sent"),"events" + str(L("j")));
+        L.j++;
+        L.event = findconcept(L.sent,"events" + str(L.j));
     }
-    L("i")++;
-    L("sent") = findconcept(L("in"),"sentences" + str(L("i")));
+    L.i++;
+    L.sent = findconcept(L.in,"sentences" + str(L.i));
 }
 @@CODE
 ```

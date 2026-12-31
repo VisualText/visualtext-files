@@ -30,8 +30,8 @@ Evaluates to **0** if the node has a left sibling and **1 **if the referenced no
 
 ```
 @POST
-    if (N("$start",1))
-        N("firstchild",1) = 1;
+    if (N1.$start)
+        N1.firstchild = 1;
 @@POST
 
 @RULES

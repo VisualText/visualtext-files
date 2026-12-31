@@ -37,7 +37,7 @@ New in 06/14/26.
 ```
 @POST
 
-L("np") = pnpush(N(1), "_np");     # Group the matched node under a new _np parent.
+L.np = pnpush(N1, "_np");     # Group the matched node under a new _np parent.
 
 @RULES
 

@@ -269,15 +269,15 @@ OUTPUT
 DATUM
  STRING. This arg has been available for many 2.x VisualText versions,
  but hasn't been documented prior to 2.4.0.1.  It
- is a string that gets passed to the G("$datum") global variable
+ is a string that gets passed to the G.$datum global variable
  of the called analyzer.  Typically,
  one can separate values with a pipe character ('|') in the datum string,
  and use something like
 ```
 
 ```
-    L("arr")
- = split(G("$datum"),"|");
+    L.arr
+ = split(G.$datum,"|");
 ```
 
 ```

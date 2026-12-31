@@ -32,8 +32,8 @@ The second argument must be a single character (one Unicode code point); otherwi
 
 ```
 @CODE
-G("tail") = strchr("foo.bar.txt", ".");
-"output.txt" << G("tail") << "\n";
+G.tail = strchr("foo.bar.txt", ".");
+"output.txt" << G.tail << "\n";
 # Writes ".bar.txt"
 @@CODE
 ```

@@ -39,11 +39,11 @@ Paths may use forward slashes or backslashes on Windows. Use [fileexists](fileex
 ```
 @CODE
 
-L("path") = G("$apppath") + "/data/config.txt";
+L.path = G.$apppath + "/data/config.txt";
 
-if (fileexists(L("path"))) {
-    L("text") = readfile(L("path"));
-    "out.txt" << "config is " << str(strlength(L("text"))) << " bytes\n";
+if (fileexists(L.path)) {
+    L.text = readfile(L.path);
+    "out.txt" << "config is " << str(strlength(L.text)) << " bytes\n";
 }
 
 @@CODE

@@ -35,7 +35,7 @@ Useful as a way to convert density of hits in a file to a confidence value. For 
 ```
 @CODE
 
-G("confidence") = hitconf(5, 100, 17);
+G.confidence = hitconf(5, 100, 17);
 
 @@CODE
 ```

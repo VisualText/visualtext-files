@@ -30,7 +30,7 @@ True if string1 differs from string2, otherwise false.
 
 ```
 @POST
-if (strnotequal(N("$text",1), "the"))
+if (strnotequal(N1.$text, "the"))
     excise(1,1);
 @@RULES
 _word <- _xWILD @@

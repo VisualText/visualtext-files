@@ -29,11 +29,11 @@ The concept (CON) that the given node is a proxy for, or none if the node has no
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("node") = addcnode(G("vp"),G("verb"));
+G.node = addcnode(G.vp,G.verb);
 
-G("con") = nodeconcept(G("node"));
+G.con = nodeconcept(G.node);
 ```
 
 ## See Also

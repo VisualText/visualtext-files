@@ -32,7 +32,7 @@ Can only be used within the @CODE region, not meant to be used in rule action re
 
 ## Example
 
-# Switch places of first two children of parse tree root (assumes they exist). L("n1") = pndown(pnroot()); L("n2") = pnnext(L("n1")); pnmove(L("n1"),L("n2"),1);
+# Switch places of first two children of parse tree root (assumes they exist). L.n1 = pndown(pnroot()); L.n2 = pnnext(L.n1); pnmove(L.n1,L.n2,1);
 
 ## See Also
 

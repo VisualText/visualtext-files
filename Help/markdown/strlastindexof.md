@@ -36,9 +36,9 @@ Matching is case sensitive. As with [strindexof](strindexof.md), test against -1
 @CODE
 
 # Take the basename off a path returned by dirlist.
-L("cut") = strlastindexof(L("path"),"/");
-if (L("cut") >= 0) {
-    L("name") = strpiece(L("path"),L("cut") + 1,strlength(L("path")) - 1);
+L.cut = strlastindexof(L.path,"/");
+if (L.cut >= 0) {
+    L.name = strpiece(L.path,L.cut + 1,strlength(L.path) - 1);
 }
 
 @@CODE

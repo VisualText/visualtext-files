@@ -30,7 +30,7 @@ True if wordString1 differs from wordString2 ignoring letter case, otherwise fal
 
 ```
 @POST
-if (strnotequalnocase(N("$text",1), "the"))
+if (strnotequalnocase(N1.$text, "the"))
     excise(1,1);
 @@RULES
 _word <- _xWILD @@

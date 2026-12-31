@@ -48,9 +48,9 @@ Naming a transducer that isn't there is an error.
 
 @POST
 
-L("r") = morph(N("$text",1));
-if (L("r")[0])
-    "output.txt" << N("$text",1) << ": " << strval(L("r")[0],"root") << "\n";
+L.r = morph(N1.$text);
+if (L.r[0])
+    "output.txt" << N1.$text << ": " << strval(L.r[0],"root") << "\n";
 
 @RULES
 

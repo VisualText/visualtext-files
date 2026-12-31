@@ -30,8 +30,8 @@ Returns the base directory path of the current application as a string (e.g., "D
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "App path: " << G("$apppath") << "\n";
+    L.file = "output.txt";
+    L.file << "App path: " << G.$apppath << "\n";
 @@CODE
 ```
 

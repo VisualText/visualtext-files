@@ -32,7 +32,7 @@ Numbering rule elements with comments makes for a convenient reference when usin
 
 ![](../../helps/VisualText_Basics/Figure4b.gif)
 
-The NLP++ node function N("$text",1) refers to the text for rule element 1, N("$text",3) the text for rule element 3, and N("$text",5) the text for rule element 5. In standard rule format, if a person deletes a rule element with the right-click menu, the rule elements will be renumbered automatically to facilitate the user in renumbering of the NLP++ node function "N" by hand. In the future, node function renumbering will be automatic with such edits.
+The NLP++ node function N1.$text refers to the text for rule element 1, N3.$text the text for rule element 3, and N5.$text the text for rule element 5. In standard rule format, if a person deletes a rule element with the right-click menu, the rule elements will be renumbered automatically to facilitate the user in renumbering of the NLP++ node function "N" by hand. In the future, node function renumbering will be automatic with such edits.
 
 ## One-Per-Line and Element Editing
 

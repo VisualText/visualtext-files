@@ -33,8 +33,8 @@ Combine with [arraysort](arraysort.md) only when you need something other than a
 ```
 @CODE
 
-L("abc") = split("a b c"," ");
-"out.txt" << strjoin(arrayreverse(L("abc")),",") << "\n";   # c,b,a
+L.abc = split("a b c"," ");
+"out.txt" << strjoin(arrayreverse(L.abc),",") << "\n";   # c,b,a
 
 @@CODE
 ```

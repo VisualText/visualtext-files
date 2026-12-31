@@ -33,7 +33,7 @@ Useful when a single rule element matches multiple nodes (for example, a `[plus]
 ```
 @POST
 
-G("pos") = varinlist("pos", 2);     # First "pos" value among the nodes matching the 2nd element.
+G.pos = varinlist("pos", 2);     # First "pos" value among the nodes matching the 2nd element.
 
 @RULES
 

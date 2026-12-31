@@ -41,24 +41,24 @@ This function requires a filename ending in a ".kb" extension.
 ```
 
 ```
-G("root") = findroot();
+G.root = findroot();
 ```
 
 ```
-G("conc") = makeconcept(G("root"),
+G.conc = makeconcept(G.root,
  "companies");
 ```
 
 ```
-makeconcept(G("conc"), "ford");
+makeconcept(G.conc, "ford");
 ```
 
 ```
-makeconcept(G("conc"), "gm");
+makeconcept(G.conc, "gm");
 ```
 
 ```
-kbdumptree(G("conc"), "c:\\companies.kb");
+kbdumptree(G.conc, "c:\\companies.kb");
 ```
 
 ```

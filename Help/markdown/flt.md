@@ -35,7 +35,7 @@ This function also accepts a float arg.
 ```
 @CODE
 
-G("val") = flt("345.67");
+G.val = flt("345.67");
 
 @@CODE
 ```

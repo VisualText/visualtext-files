@@ -101,7 +101,7 @@ dbexecstmt("SELECT * FROM employee;");
 ```
 
 ```
-dbbindcol(1,"varchar",50,&G("employee name"),&G("result1"));
+dbbindcol(1,"varchar",50,&G."employee name",&G.result1);
 ```
 
 ```
@@ -117,11 +117,11 @@ while (dbfetch())
 ```
 
 ```
-   if (G("result1"))
+   if (G.result1)
 ```
 
 ```
-      "output.txt" << G("employee name") << "\n";
+      "output.txt" << G."employee name" << "\n";
 ```
 
 ```

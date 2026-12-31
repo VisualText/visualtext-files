@@ -44,9 +44,9 @@ Files should not be placed in the application's input folder since VisualText wi
 ```
 @CODE
 
-G("file") = openfile("c:\\tmp.txt");
+G.file = openfile("c:\\tmp.txt");
 
-closefile(G("file"));
+closefile(G.file);
 
 @@CODE
 ```

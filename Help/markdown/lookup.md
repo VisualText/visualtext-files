@@ -37,9 +37,9 @@ The code **lookup("Words", "dict.words", "word")** looks up all the values in th
 ```
 @CODE
 
-G("Words")[0] = "aardvark";
+G.Words[0] = "aardvark";
 
-G("Words")[1] = "abacus";
+G.Words[1] = "abacus";
 
 gtolower("Words");
 
@@ -57,7 +57,7 @@ lookup("Words","dict.words","word");
 
 @POST
 
-N("unknown word") = 1;
+N."unknown word" = 1;
 
 @RULES
 

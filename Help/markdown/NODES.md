@@ -34,9 +34,9 @@ If one context node is inside the subtree of another context node, then the buri
 
 #### Common Error 3: Using the X() Context Variable with a Position Number
 
-With NODES as the selector in a pass file, it is usually a mistake to write expressions such as X(2) or X("varname", 3). That is because these variables refer to the second and third node, respectively, when traversing down a parse tree **path**, starting at the root node. That is, they are appropriate for use with the PATH Selector.
+With NODES as the selector in a pass file, it is usually a mistake to write expressions such as X2 or X3.varname. That is because these variables refer to the second and third node, respectively, when traversing down a parse tree **path**, starting at the root node. That is, they are appropriate for use with the PATH Selector.
 
-Because the names in a NODES Selector are independent of each other, you will, in general, not know the distance of the current context node from the root of the parse tree. So, in this case, the correct variables are X() and X("varname"), which refer to the current context node selected by NODES.
+Because the names in a NODES Selector are independent of each other, you will, in general, not know the distance of the current context node from the root of the parse tree. So, in this case, the correct variables are X() and X.varname, which refer to the current context node selected by NODES.
 
 ## See Also
 

@@ -29,9 +29,9 @@ Removes concept and its entire subhierarchy.  If a bad concept is passed (e.g.,
 ## Example
 
 ```
-G("myConcept") = makeconcept(findroot(),"a concept");
+G.myConcept = makeconcept(findroot(),"a concept");
 
-rmconcept(G("myConcept"));
+rmconcept(G.myConcept);
 ```
 
 ## See Also

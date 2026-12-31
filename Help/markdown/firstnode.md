@@ -27,11 +27,11 @@ The first node (CON) in *aPhrase*, or none if the phrase is empty.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-G("phr") = makephrase(G("vp"),"verb");
+G.phr = makephrase(G.vp,"verb");
 
-G("node") = firstnode(G("phr"));
+G.node = firstnode(G.phr);
 ```
 
 ## See Also

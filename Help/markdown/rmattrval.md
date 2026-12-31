@@ -33,11 +33,11 @@ Nothing
 ## Example
 
 ```
-G("Malibu") = makeconcept(findroot(), "Malibu");
+G.Malibu = makeconcept(findroot(), "Malibu");
 
-addstrval(G("Malibu"),"Latitude Direction","North");
+addstrval(G.Malibu,"Latitude Direction","North");
 
-rmattrval(G("Malibu"),"Latitude Direction","North");
+rmattrval(G.Malibu,"Latitude Direction","North");
 ```
 
 ## See Also

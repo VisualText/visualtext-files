@@ -38,11 +38,11 @@ With an empty *charString*, `split` returns the string's characters: `split("hé
 
 @CODE
 
-L("arr") = split("ab|cd|efg", "|");
+L.arr = split("ab|cd|efg", "|");
 
-"output.txt" << L("arr") << "\n";
+"output.txt" << L.arr << "\n";
 
-"output.txt" << L("arr")[2] << "\n";
+"output.txt" << L.arr[2] << "\n";
 
 prints out:
 

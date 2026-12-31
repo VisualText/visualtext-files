@@ -34,7 +34,7 @@ This was the first of a set of functions for loading an analyzer once and runnin
 
 @CODE
 
-L("ana present") = findana("TAIParse");
+L."ana present" = findana("TAIParse");
 
 ## See Also
 

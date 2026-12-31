@@ -31,19 +31,19 @@ Returns the child reached by descending the "singlet chain" below the node. Desc
 
 @POST
 
-  G("last") = lasteltnode(4);               # Get last noun node.
+  G.last = lasteltnode(4);               # Get last noun node.
 
-  G("noun sem") = pnsingletdown(G("last")); # Get semantic node under _noun.
+  G."noun sem" = pnsingletdown(G.last); # Get semantic node under _noun.
 
-  if (G("noun sem")                         # If got a semantic guy, eg "_house",
+  if (G."noun sem"                         # If got a semantic guy, eg "_house",
 
-      && (G("name") = pnname(G("noun sem")))# (and get the name of the node)
+      && (G.name = pnname(G."noun sem"))# (and get the name of the node)
 
-      && strchr(G("noun sem"),"_") )        # and it's nonliteral.
+      && strchr(G."noun sem","_") )        # and it's nonliteral.
 
      {
 
-     group(1,4,G("name"));                  # "Promote" the sem, eg, "_house".
+     group(1,4,G.name);                  # "Promote" the sem, eg, "_house".
 
      group(1,1,"_np");  # Now layer on the np.  Note numbering has changed.
 

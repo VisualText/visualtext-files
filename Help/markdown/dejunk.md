@@ -37,8 +37,8 @@ Before, each byte was converted on its own, which turned any text outside ASCII 
 
 ```
 @CODE
-G("out") = dejunk("smart "quotes" and dashes");
-"output.txt" << G("out") << "\n";
+G.out = dejunk("smart "quotes" and dashes");
+"output.txt" << G.out << "\n";
 # non-simple-ASCII chars are replaced or removed
 @@CODE
 ```

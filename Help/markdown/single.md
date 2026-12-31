@@ -20,7 +20,7 @@ Nothing is returned to NLP++. As a side effect, the entire set of nodes that mat
 
 ## Example
 
-# Since @POST is non-empty, you must explicitly specify reduction. @POST  ++G("nouns");  single();  # NEEDED, or computer will not reduce to _noun. @RULES _noun <- computer @@ # In this case, @POST is empty, so single() occurs by default. @POST @RULES _noun <- sheep @@
+# Since @POST is non-empty, you must explicitly specify reduction. @POST  ++G.nouns;  single();  # NEEDED, or computer will not reduce to _noun. @RULES _noun <- computer @@ # In this case, @POST is empty, so single() occurs by default. @POST @RULES _noun <- sheep @@
 
 ## See Also
 

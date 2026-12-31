@@ -48,11 +48,11 @@ From 5.1.6, `emoji` is only what Unicode calls emoji. Arrows, math signs and bul
 ```
 @CODE
 
-L("n") = pndown(pnroot());
-while (L("n")) {
-    if (pntype(L("n")) != "white")
-        "tokens.txt" << pnname(L("n")) << "\t" << pntype(L("n")) << "\n";
-    L("n") = pnnext(L("n"));
+L.n = pndown(pnroot());
+while (L.n) {
+    if (pntype(L.n) != "white")
+        "tokens.txt" << pnname(L.n) << "\t" << pntype(L.n) << "\n";
+    L.n = pnnext(L.n);
 }
 
 @@CODE

@@ -27,11 +27,11 @@ Returns 1 (int) if the concept's phrase was removed successfully, otherwise 0.
 ## Example
 
 ```
-G("vp") = makeconcept(findroot(),"verb phrase");
+G.vp = makeconcept(findroot(),"verb phrase");
 
-makephrase(G("vp"),"verb");
+makephrase(G.vp,"verb");
 
-rmcphrase(G("vp"));
+rmcphrase(G.vp);
 ```
 
 ## See Also

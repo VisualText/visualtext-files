@@ -69,7 +69,7 @@ Notice the R next to the new pass in the Ana Tab. This lets you know that it as 
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -141,7 +141,7 @@ There's a way to build a more efficient and compact list, such as the list of ad
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```
@@ -331,7 +331,7 @@ The PRE Region places conditions on individual rule elements and operates during
 ```
 
 ```
-L("hello") = 0;
+L.hello = 0;
 ```
 
 ```

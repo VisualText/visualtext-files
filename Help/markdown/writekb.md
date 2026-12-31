@@ -31,7 +31,7 @@ The entire KB currently in memory is written to the given directory as a set of 
 ```
 @CODE
 
-writekb(G("$apppath") + "\\kb\\user");
+writekb(G.$apppath + "\\kb\\user");
 ```
 
 ## See Also

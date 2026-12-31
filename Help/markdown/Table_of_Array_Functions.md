@@ -26,9 +26,9 @@ These functions never modify the array given to them; each returns a new array.
 The functions that can find nothing — `arrayslice`, `arrayunique`, [refind](refind.md), [dirlist](dirlist.md), [readlines](readlines.md) — return an **empty array**. Note that assigning an empty array to a variable collapses it back to no value, and `arraylength` reports **1** for a variable holding no value. So guard a loop by testing the first element, not the count:
 
 ```
-L("hits") = arrayslice(L("rows"),1);
-if (strlength(L("hits")[0])) {
-    # ... safe to loop over L("hits") ...
+L.hits = arrayslice(L.rows,1);
+if (strlength(L.hits[0])) {
+    # ... safe to loop over L.hits ...
 }
 ```
 

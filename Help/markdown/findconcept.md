@@ -49,21 +49,21 @@ If **parentConcept** is not in the KB, that is, if you don't have a handle on a 
 ```
 # get a handle on the root
 
-G("the root") = findroot();
+G."the root" = findroot();
 
 # make the child concept
 
-makeconcept(G("the root"),"child");
+makeconcept(G."the root","child");
 
 # do something else ...
 
 # later on, get the string variant
 
-G("the child") = findconcept(G("the root"),"child");
+G."the child" = findconcept(G."the root","child");
 
 # fetch the numeric variant
 
-G("same concept") = findconcept(G("the root"), 1);
+G."same concept" = findconcept(G."the root", 1);
 ```
 
 ## See Also

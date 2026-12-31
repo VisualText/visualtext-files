@@ -32,7 +32,7 @@ Analogous to $treetext.
 
 ```
 @POST
-    "output.txt" << N("$treeraw",1) << "\n";
+    "output.txt" << N1.$treeraw << "\n";
 @@POST
 
 @RULES

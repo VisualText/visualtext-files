@@ -29,9 +29,9 @@ If the concept is bad, an error appears in the output log window.
 ## Example
 
 ```
-G("childConcept") = makeconcept(makeconcept(findroot(), "parent"), "child");
+G.childConcept = makeconcept(makeconcept(findroot(), "parent"), "child");
 
-"output.txt" << conceptpath(G("childConcept"));
+"output.txt" << conceptpath(G.childConcept);
 ```
 
 Writes the following to output.txt:

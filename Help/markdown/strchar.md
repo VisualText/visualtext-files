@@ -32,8 +32,8 @@ Indexing is by Unicode code point, not by byte, so a multi-byte UTF-8 character 
 
 ```
 @CODE
-G("ch") = strchar("hello", 1);
-"output.txt" << G("ch") << "\n";
+G.ch = strchar("hello", 1);
+"output.txt" << G.ch << "\n";
 # Writes "e"
 @@CODE
 ```

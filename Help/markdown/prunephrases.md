@@ -35,13 +35,13 @@ Phrases may be used to implement arbitrary sequential knowledge. For example, th
 
 # hierarchy will lose all its samples!
 
-G("root") = findroot(); # Get the root concept of the KB.
+G.root = findroot(); # Get the root concept of the KB.
 
-G("gram") = findconcept(G("root"), "gram"); # Get root of Gram hierarchy.
+G.gram = findconcept(G.root, "gram"); # Get root of Gram hierarchy.
 
 
 
-prunephrases(G("gram")); # Remove all the samples in the Gram hierarchy!
+prunephrases(G.gram); # Remove all the samples in the Gram hierarchy!
 
 @@CODE
 ```

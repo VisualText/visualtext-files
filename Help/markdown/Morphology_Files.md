@@ -50,13 +50,13 @@ This pass lists the [readings](readings.md) of every word:
 @NODES _ROOT
 
 @POST
-L("r") = readings(N(1));
-L("i") = 0;
-while (L("c") = L("r")[L("i")])
+L.r = readings(N1);
+L.i = 0;
+while (L.c = L.r[L.i])
     {
-    "output.txt" << N("$text",1) << ": " << strval(L("c"),"pos")
-      << " " << strval(L("c"),"root") << " " << strval(L("c"),"tense") << "\n";
-    L("i")++;
+    "output.txt" << N1.$text << ": " << strval(L.c,"pos")
+      << " " << strval(L.c,"root") << " " << strval(L.c,"tense") << "\n";
+    L.i++;
     }
 
 @RULES
@@ -115,15 +115,15 @@ A class can be there only for guessing, with no words that use it.
 Since engine 5.1.4, the reading of such a form has the attribute **weight**. A weight of 0 is not written on a reading, but a condition can ask for it:
 
 ```
-L("all") = inflections("child","number=plural");             # children, childes
-L("best") = inflections("child","number=plural weight=0");   # children
+L.all = inflections("child","number=plural");             # children, childes
+L.best = inflections("child","number=plural weight=0");   # children
 ```
 
 It works wherever a condition does, as in `_xALPHA [reading="pos=verb weight=0"]`. In engine 5.1.1 and earlier, **weight=0** fits nothing.
 
 **weight=1** says that another form with the same meaning is preferred. It doesn't say that a form is rare or wrong. *Childes* is a mistake, but *burnt* is good English, and the Spanish file has all the *-se* subjunctives that way: *cantase* after *cantara*. So use **weight=0** to choose words to write. Don't use it to search a text, or ordinary words will be missed.
 
-The weight is not put on the word's node, as other attributes are when all the readings agree. Get it from the reading, with `numval(findreading(N(1),"pos=verb"),"weight")`.
+The weight is not put on the word's node, as other attributes are when all the readings agree. Get it from the reading, with `numval(findreading(N1,"pos=verb"),"weight")`.
 
 ## Mistakes
 

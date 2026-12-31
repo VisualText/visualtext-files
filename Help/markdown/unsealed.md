@@ -14,7 +14,7 @@ The @NODES selector starts at the root of the parse tree, then looks only within
 
 ## Example
 
-# This rule "roughs out" a set of nodes ending in a period, creating a _sentence node. # This rule also makes such a _sentence node accessible to further rule matching. @RULES _sentence [unsealed] <-  _xWILD [fail=( \. )] \. @@ # Say that in a subsequent pass (shown below), we want to process _np nodes within _sentence # nodes in order to count the nouns within noun phrases.  The @NODES _np # specifier will only look for _np nodes within ancestors that are *unsealed*.  If the # sentence rule above doesn't use unsealed, then noun phrases within those # sentences won't be traversed. @NODES _np @POST  ++X("nouns"); @RULES _xNIL <- _noun @@
+# This rule "roughs out" a set of nodes ending in a period, creating a _sentence node. # This rule also makes such a _sentence node accessible to further rule matching. @RULES _sentence [unsealed] <-  _xWILD [fail=( \. )] \. @@ # Say that in a subsequent pass (shown below), we want to process _np nodes within _sentence # nodes in order to count the nouns within noun phrases.  The @NODES _np # specifier will only look for _np nodes within ancestors that are *unsealed*.  If the # sentence rule above doesn't use unsealed, then noun phrases within those # sentences won't be traversed. @NODES _np @POST  ++X.nouns; @RULES _xNIL <- _noun @@
 
 ## See Also
 

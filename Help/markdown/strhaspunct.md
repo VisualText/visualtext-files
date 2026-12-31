@@ -28,7 +28,7 @@ True if the string contains at least one punctuation character, otherwise false.
 
 ```
 @POST
-if (strhaspunct(N("$text",1)))
+if (strhaspunct(N1.$text))
     excise(1,1);
 @@RULES
 _token <- _xWILD @@

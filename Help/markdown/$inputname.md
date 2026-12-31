@@ -30,8 +30,8 @@ $inputname returns "rez.txt" if the input file is "rez.txt".
 
 ```
 @CODE
-    L("file") = "output.txt";
-    L("file") << "Input name: " << G("$inputname") << "\n";
+    L.file = "output.txt";
+    L.file << "Input name: " << G.$inputname << "\n";
 @@CODE
 ```
 

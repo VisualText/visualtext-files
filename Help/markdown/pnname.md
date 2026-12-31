@@ -29,7 +29,7 @@ Returns the node's name as a string. For nonliteral nodes this is the rule name 
 ```
 @POST
 
-if (pnname(N(1)) == "_noun")
+if (pnname(N1) == "_noun")
    single();
 
 @RULES

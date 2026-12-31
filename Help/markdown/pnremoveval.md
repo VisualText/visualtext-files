@@ -31,7 +31,7 @@ Pnremoveval removes the variable named var_str, along with all of its values, fr
 ```
 @POST
 
-pnremoveval(N(1), "tags");     # Remove the "tags" variable from the matched node.
+pnremoveval(N1, "tags");     # Remove the "tags" variable from the matched node.
 
 @RULES
 

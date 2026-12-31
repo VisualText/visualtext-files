@@ -31,17 +31,17 @@ Operates like the Unix **uniq** utility: it only removes duplicates that are adj
 ```
 @CODE
 
-G("strs") = "abc";
+G.strs = "abc";
 
-G("strs")[1] = "def";
+G.strs[1] = "def";
 
 gtolower("strs");
 
-"output.txt" << G("strs") << "\n";
+"output.txt" << G.strs << "\n";
 
 guniq("strs");
 
-"output.txt" << G("strs") << "\n";
+"output.txt" << G.strs << "\n";
 ```
 
 ## See Also

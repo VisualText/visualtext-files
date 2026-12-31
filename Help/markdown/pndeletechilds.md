@@ -27,7 +27,7 @@ Nothing. Deletes the entire subtree beneath the given node, leaving the node its
 ```
 @POST
 
-pndeletechilds(N(1));     # Remove the children of the first matched node.
+pndeletechilds(N1);     # Remove the children of the first matched node.
 
 @RULES
 

@@ -38,7 +38,7 @@ The optional pattern is a glob matched case-insensitively against the entry **na
 When nothing matches, the result is an empty array. Guard a loop over it by testing the **first element** rather than the count: assigning an empty array to a variable collapses it back to no value, and [arraylength](arraylength.md) reports 1 for a variable holding no value, so a count test would run the loop once over a phantom entry.
 
 ```
-if (strlength(L("files")[0])) {
+if (strlength(L.files[0])) {
     # ... safe to loop ...
 }
 ```
@@ -46,7 +46,7 @@ if (strlength(L("files")[0])) {
 To recover the bare name of an entry, split on `/` and take the last piece, or match it with [refind](refind.md):
 
 ```
-L("name") = refind(L("path"),"[^/]+$")[0];
+L.name = refind(L.path,"[^/]+$")[0];
 ```
 
 From 5.1.5, the pattern ignores case in every alphabet, and `?` matches one character rather than one byte.
@@ -57,15 +57,15 @@ From 5.1.5, the pattern ignores case in every alphabet, and `?` matches one char
 @CODE
 
 # Load every dictionary sitting in the analyzer's data folder.
-L("files") = dirlist(G("$apppath") + "/data", "*.dict");
+L.files = dirlist(G.$apppath + "/data", "*.dict");
 
 # Guard on the first element, not the count -- see Remarks.
-if (strlength(L("files")[0])) {
-    L("len") = arraylength(L("files"));
-    L("i") = 0;
-    while (L("i") < L("len")) {
-        "out.txt" << "loading " << L("files")[L("i")] << "\n";
-        L("i")++;
+if (strlength(L.files[0])) {
+    L.len = arraylength(L.files);
+    L.i = 0;
+    while (L.i < L.len) {
+        "out.txt" << "loading " << L.files[L.i] << "\n";
+        L.i++;
     }
 }
 

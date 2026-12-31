@@ -30,8 +30,8 @@ MIchigan, or abcD
 
 ```
 @POST
-    if (N("$mixcap",1))
-        N("mixedcase",1) = 1;
+    if (N1.$mixcap)
+        N1.mixedcase = 1;
 @@POST
 
 @RULES

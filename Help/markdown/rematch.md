@@ -47,13 +47,13 @@ From 5.1.5, this works on any alphabet: `.` and a class such as `[а-я]` match 
 @CODE
 
 # Anchored, so the whole token must be an ISBN-looking string.
-if (rematch(N("$text"),"^[0-9]{3}-[0-9]{10}$")) {
-    N("isbn") = 1;
+if (rematch(N.$text,"^[0-9]{3}-[0-9]{10}$")) {
+    N.isbn = 1;
 }
 
 # Unanchored search, ignoring case.
-if (rematch(L("line"),"error|warning","i")) {
-    G("problems")++;
+if (rematch(L.line,"error|warning","i")) {
+    G.problems++;
 }
 
 @@CODE
