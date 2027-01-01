@@ -20,6 +20,12 @@ The ANSI version shares the same source code with the Unicode version, but repli
 
 ## Miscellaneous
 
+(5.3.0) **Shorthand assignment.** `L.a += 2` is short for `L.a = L.a + 2`. Also `-=`, `*=`, `/=`, `%=` and `%%=`. See [Operators and Expressions](NLP_PP_Stuff/Operators_and_Expressions.md#shorthand-assignment).
+
+(5.3.0) **Warnings for misspelled variables.** The engine warns of **G** and **L** variables that are read but never set, and suggests the name you may have meant. See [Variables](NLP_PP_Stuff/About_NLP++_Variables.md#misspelled-variables).
+
+(5.3.0) **CHANGED:** a number returned by your own function can be compared directly. `if (L.a > Five())` was an error, and `Five() == 5` was always false. `%` and `%%` work on it too.
+
 (5.2.0) **Dot notation for variables.** `L.con` is the same as `L("con")`, `N2.pos` the same as `N("pos", 2)`, and `N2` the same as `N(2)`. A name with a space keeps its quotes: `L."from value"`. The older notation works as before, and the two can be mixed. The VS Code extension can convert an analyzer. See [Dot Notation](NLP_PP_Stuff/About_NLP++_Variables.md#dot-notation).
 
 (5.2.0) **Words without spaces.** Thai, Lao, Khmer, Burmese, Japanese and Chinese are written without spaces between words. Put `words` in the second column of the tokenizer's line in `analyzer.seq`, as in `dicttok	words	#`, and the `tokenize`, `dicttok` and `dicttokz` tokenizers split such text into words with ICU's dictionaries: `我爱中国人民` becomes `我`, `爱`, `中国`, `人民`. Without `words` nothing changes. A `.dict` entry matches however ICU cuts the text, as long as it ends where a token ends. The words are ICU's choice, so a different version of ICU can cut a text differently. `cmltok` and `chartok` ignore the option and say so in the error log. **FIXED**, with or without the option: a `.dict` entry lost the letters right before a Chinese character, so `お金` and `T恤` never matched.

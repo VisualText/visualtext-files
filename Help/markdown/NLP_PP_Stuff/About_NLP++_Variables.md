@@ -115,6 +115,16 @@ The first run only shows what would change, in every analyzer under the folder. 
 
 The conversion changes how variables are written, never their names, and leaves strings, comments and rules alone. The converted analyzer does exactly what it did before.
 
+## Misspelled Variables
+
+A variable that was never set has no value, and using it is not an error. So a misspelled name gives a wrong answer without a message. When an analyzer is loaded, the engine looks for these and writes a warning in `logs/make_ana.log` (engine 5.3.0). With `-DEV` the warning is also on the console:
+
+```
+[Warning: G.cuont is read but never set in this analyzer. Did you mean G.count?]
+```
+
+**G** variables are checked over the whole analyzer and **L** variables within their pass file. **N**, **S** and **X** variables are not checked, because dictionaries set them too. A warning never changes what the analyzer does, so you can ignore one for a variable that you leave unset on purpose.
+
 ## Special Node References
 
 **N**, **X**, and **S** can, in addition to referring to a node's variables, refer to the node itself. Thus **N**(2) refers to the first node that matched element 2 of the matched rule. **N**() and **N**(0) refer to the last rule element's (first or only) node. Similarly, **X**(2) refers to the second context node in the @PATH dominating the current rule. **S**() refers to the suggested concept.
