@@ -191,7 +191,7 @@ The last part of the POST Region, `single``()`; as we learned in Tutorial 4, is 
 
 ## Node Variables
 
-We first saw the variable N in [Tutorial 4](../tutorial4/tutorial4.md#N__$text__). The node variable is associated with nodes that match elements on the right hand side of rules and is written with the element's position on the right hand side of the rule after the N, and the variable's name after the dot. For element 3 and a variable called name:
+We first saw the variable N in [Tutorial 4](../tutorial4/tutorial4.md#print-something-to-output-file). The node variable is associated with nodes that match elements on the right hand side of rules and is written with the element's position on the right hand side of the rule after the N, and the variable's name after the dot. For element 3 and a variable called name:
 
 ```
 N3.name
