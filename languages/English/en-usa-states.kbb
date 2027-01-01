@@ -100,3 +100,51 @@ states
   wv: abbrev=1, state="west virginia"
   wi: abbrev=1, state=wisconsin
   wy: abbrev=1, state=wyoming
+  district of columbia: abbrev=DC
+  puerto rico: abbrev=PR
+  guam: abbrev=GU
+  virgin islands: abbrev=VI
+  american samoa: abbrev=AS
+  northern mariana islands: abbrev=MP
+  armed forces americas: abbrev=AA
+  armed forces europe: abbrev=AE
+  armed forces pacific: abbrev=AP
+  dc: abbrev=1, state="district of columbia"
+  pr: abbrev=1, state="puerto rico"
+  gu: abbrev=1, state=guam
+  vi: abbrev=1, state="virgin islands"
+  as: abbrev=1, state="american samoa"
+  mp: abbrev=1, state="northern mariana islands"
+  aa: abbrev=1, state="armed forces americas"
+  ae: abbrev=1, state="armed forces europe"
+  ap: abbrev=1, state="armed forces pacific"
+  ala: abbrev=AL
+  ariz: abbrev=AZ
+  ark: abbrev=AR
+  calif: abbrev=CA
+  colo: abbrev=CO
+  conn: abbrev=CT
+  del: abbrev=DE
+  fla: abbrev=FL
+  ill: abbrev=IL
+  ind: abbrev=IN
+  kan: abbrev=KS
+  kans: abbrev=KS
+  mass: abbrev=MA
+  mich: abbrev=MI
+  minn: abbrev=MN
+  miss: abbrev=MS
+  mont: abbrev=MT
+  neb: abbrev=NE
+  nebr: abbrev=NE
+  nev: abbrev=NV
+  okla: abbrev=OK
+  ore: abbrev=OR
+  oreg: abbrev=OR
+  penn: abbrev=PA
+  tenn: abbrev=TN
+  tex: abbrev=TX
+  wash: abbrev=WA
+  wis: abbrev=WI
+  wisc: abbrev=WI
+  wyo: abbrev=WY

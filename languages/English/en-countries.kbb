@@ -261,3 +261,35 @@ countries
   zambia: iso2=zm, iso3=zmb
   zimbabwe: iso2=zw, iso3=zwe
   åland islands: iso2=ax, iso3=ala
+  usa: iso2=us, iso3=usa
+  us: iso2=us, iso3=usa
+  united states: iso2=us, iso3=usa
+  america: iso2=us, iso3=usa
+  uk: iso2=gb, iso3=gbr
+  united kingdom: iso2=gb, iso3=gbr
+  great britain: iso2=gb, iso3=gbr
+  britain: iso2=gb, iso3=gbr
+  england: iso2=gb, iso3=gbr
+  scotland: iso2=gb, iso3=gbr
+  wales: iso2=gb, iso3=gbr
+  russia: iso2=ru, iso3=rus
+  vietnam: iso2=vn, iso3=vnm
+  syria: iso2=sy, iso3=syr
+  laos: iso2=la, iso3=lao
+  ivory coast: iso2=ci, iso3=civ
+  czech republic: iso2=cz, iso3=cze
+  brunei: iso2=bn, iso3=brn
+  north macedonia: iso2=mk, iso3=mkd
+  macedonia: iso2=mk, iso3=mkd
+  palestine: iso2=ps, iso3=pse
+  holland: iso2=nl, iso3=nld
+  burma: iso2=mm, iso3=mmr
+  cape verde: iso2=cv, iso3=cpv
+  east timor: iso2=tl, iso3=tls
+  swaziland: iso2=sz, iso3=swz
+  vatican city: iso2=va, iso3=vat
+  the gambia: iso2=gm, iso3=gmb
+  the bahamas: iso2=bs, iso3=bhs
+  the netherlands: iso2=nl, iso3=nld
+  the philippines: iso2=ph, iso3=phl
+  uae: iso2=ae, iso3=are
