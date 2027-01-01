@@ -123,15 +123,19 @@ The conversion changes how variables are written, never their names, and leaves 
 
 NLP++ is a *loosely typed* language.  The same variable can be assigned an integer in one statement and a string in the next.  Type is determined by usage -- there are no type declarations for variables.
 
-**G**("tmp") = 123;
+```
+G.tmp = 123;
 
-**G**("tmp") = "abc";
+G.tmp = "abc";
+```
 
 Variables can take multiple values, in which case they are called **arrays**.  Each value in an array can be of an arbitrary data type:
 
-**G**("tmp")[0] = 123;
+```
+G.tmp[0] = 123;
 
-**G**("tmp")[1] = "abc";
+G.tmp[1] = "abc";
+```
 
 See the [Data Types](Variable_types.md) topic for more details about arrays and other data types.
 
