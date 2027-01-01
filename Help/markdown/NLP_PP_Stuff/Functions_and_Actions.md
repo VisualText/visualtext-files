@@ -16,51 +16,31 @@ Functions have no template or declaration -- only a definition.  Even so, you m
 
 ```
 @DECL
-```
 
-xuf(**L**("var"))
-
+xuf(L.var)
 {
-
-"output.txt" << **L**("var") << "\n";
-
-**L**("local") = 3;   `# create a local variable.`
-
-"output.txt" << **L**("local") << "\n";
-
-**return **1+2;
-
+"output.txt" << L.var << "\n";
+L.local = 3;   # create a local variable.
+"output.txt" << L.local << "\n";
+return 1+2;
 }
 
-facto(**L**("num"))  `# recursive factorial function.`
-
+facto(L.num)   # recursive factorial function.
 {
-
-**if **(**L**("num") <= 0)
-
-**return **1;
-
-**return ****L**("num") * facto(**L**("num") - 1);
-
+if (L.num <= 0)
+    return 1;
+return L.num * facto(L.num - 1);
 }
 
-```
 @@DECL
-```
 
-```
 @CODE
-```
 
-**G**("x")[2] = 3;
-
-"output.txt" << **G**("x") << "\n";
-
-xuf(**G**("x"));
-
+G.x[2] = 3;
+"output.txt" << G.x << "\n";
+xuf(G.x);
 "output.txt" << "4! = " << facto(4) << "\n";
 
-```
 @@CODE
 ```
 

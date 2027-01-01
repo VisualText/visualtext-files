@@ -22,7 +22,14 @@ If you need a customized tokenization pass to handle OCR output (already exists,
 
 **dicttok** also puts a **CTRL** attribute on control characters to help manage control characters (e.g., using feature-based matching), as in the code snippet below.
 
-**@PRE** <2,2> **vareq**(**"CTRL"**,128);  # Match ASCII 128 = €** @POST** "output.txt" << "Found ctrl = " << **N**("$text",2) << "\n";** @RULES**** _xNIL** <- â** _xCTRL**** _xALPHA**** @@**
+```
+@PRE
+<2,2> vareq("CTRL",128);   # Match ASCII 128 = €
+@POST
+"output.txt" << "Found ctrl = " << N2.$text << "\n";
+@RULES
+_xNIL <- â _xCTRL _xALPHA @@
+```
 
 will match the character (€) in the following text and output it.
 
