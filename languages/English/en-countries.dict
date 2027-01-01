@@ -262,3 +262,38 @@ yemen country=1 iso2=ye iso3=yem pos=noun
 zambia country=1 iso2=zm iso3=zmb pos=noun
 zimbabwe country=1 iso2=zw iso3=zwe pos=noun
 åland islands country=1 iso2=ax iso3=ala pos=noun
+
+# Common names
+
+usa country=1 iso2=us iso3=usa pos=noun
+us country=1 iso2=us iso3=usa pos=noun
+united states country=1 iso2=us iso3=usa pos=noun
+america country=1 iso2=us iso3=usa pos=noun
+uk country=1 iso2=gb iso3=gbr pos=noun
+united kingdom country=1 iso2=gb iso3=gbr pos=noun
+great britain country=1 iso2=gb iso3=gbr pos=noun
+britain country=1 iso2=gb iso3=gbr pos=noun
+england country=1 iso2=gb iso3=gbr pos=noun
+scotland country=1 iso2=gb iso3=gbr pos=noun
+wales country=1 iso2=gb iso3=gbr pos=noun
+russia country=1 iso2=ru iso3=rus pos=noun
+vietnam country=1 iso2=vn iso3=vnm pos=noun
+syria country=1 iso2=sy iso3=syr pos=noun
+laos country=1 iso2=la iso3=lao pos=noun
+ivory coast country=1 iso2=ci iso3=civ pos=noun
+czech republic country=1 iso2=cz iso3=cze pos=noun
+brunei country=1 iso2=bn iso3=brn pos=noun
+north macedonia country=1 iso2=mk iso3=mkd pos=noun
+macedonia country=1 iso2=mk iso3=mkd pos=noun
+palestine country=1 iso2=ps iso3=pse pos=noun
+holland country=1 iso2=nl iso3=nld pos=noun
+burma country=1 iso2=mm iso3=mmr pos=noun
+cape verde country=1 iso2=cv iso3=cpv pos=noun
+east timor country=1 iso2=tl iso3=tls pos=noun
+swaziland country=1 iso2=sz iso3=swz pos=noun
+vatican city country=1 iso2=va iso3=vat pos=noun
+the gambia country=1 iso2=gm iso3=gmb pos=noun
+the bahamas country=1 iso2=bs iso3=bhs pos=noun
+the netherlands country=1 iso2=nl iso3=nld pos=noun
+the philippines country=1 iso2=ph iso3=phl pos=noun
+uae country=1 iso2=ae iso3=are pos=noun

@@ -105,3 +105,57 @@ wv s=state abbrev=1 state="west virginia" pos=noun
 wi s=state abbrev=1 state=wisconsin pos=noun
 wy s=state abbrev=1 state=wyoming pos=noun
 
+
+# DISTRICT, TERRITORIES AND MILITARY "STATES"
+
+district of columbia s=state abbrev=DC pos=noun
+puerto rico s=state abbrev=PR pos=noun
+guam s=state abbrev=GU pos=noun
+virgin islands s=state abbrev=VI pos=noun
+american samoa s=state abbrev=AS pos=noun
+northern mariana islands s=state abbrev=MP pos=noun
+armed forces americas s=state abbrev=AA pos=noun
+armed forces europe s=state abbrev=AE pos=noun
+armed forces pacific s=state abbrev=AP pos=noun
+dc s=state abbrev=1 state="district of columbia" pos=noun
+pr s=state abbrev=1 state="puerto rico" pos=noun
+gu s=state abbrev=1 state=guam pos=noun
+vi s=state abbrev=1 state="virgin islands" pos=noun
+as s=state abbrev=1 state="american samoa" pos=noun
+mp s=state abbrev=1 state="northern mariana islands" pos=noun
+aa s=state abbrev=1 state="armed forces americas" pos=noun
+ae s=state abbrev=1 state="armed forces europe" pos=noun
+ap s=state abbrev=1 state="armed forces pacific" pos=noun
+
+# TRADITIONAL ABBREVIATIONS: Calif., Wash., Mass.
+
+ala s=state abbrev=AL pos=noun
+ariz s=state abbrev=AZ pos=noun
+ark s=state abbrev=AR pos=noun
+calif s=state abbrev=CA pos=noun
+colo s=state abbrev=CO pos=noun
+conn s=state abbrev=CT pos=noun
+del s=state abbrev=DE pos=noun
+fla s=state abbrev=FL pos=noun
+ill s=state abbrev=IL pos=noun
+ind s=state abbrev=IN pos=noun
+kan s=state abbrev=KS pos=noun
+kans s=state abbrev=KS pos=noun
+mass s=state abbrev=MA pos=noun
+mich s=state abbrev=MI pos=noun
+minn s=state abbrev=MN pos=noun
+miss s=state abbrev=MS pos=noun
+mont s=state abbrev=MT pos=noun
+neb s=state abbrev=NE pos=noun
+nebr s=state abbrev=NE pos=noun
+nev s=state abbrev=NV pos=noun
+okla s=state abbrev=OK pos=noun
+ore s=state abbrev=OR pos=noun
+oreg s=state abbrev=OR pos=noun
+penn s=state abbrev=PA pos=noun
+tenn s=state abbrev=TN pos=noun
+tex s=state abbrev=TX pos=noun
+wash s=state abbrev=WA pos=noun
+wis s=state abbrev=WI pos=noun
+wisc s=state abbrev=WI pos=noun
+wyo s=state abbrev=WY pos=noun
