@@ -17,8 +17,25 @@ Most NLP++ operators are modeled on the C programming language. The main additio
 | ** ****< > <= == != >=** | Relational operators | Left to right |
 | **&& \|\|** | Logical AND, OR | Left to right |
 | **=** | Assignment | Right to left (multiple assignment works) |
-| ***= /= += -= %%=** | Shorthand assignment (unimplemented) | Right to left |
+| **\*= /= %= += -= %%=** | [Shorthand assignment](#shorthand-assignment) | Right to left |
 | **<<** | Output operator | Left to right |
+
+## Shorthand Assignment
+
+`L.a += 2` is short for `L.a = L.a + 2` (engine 5.3.0). The others work the same way:
+
+```
+L.total += L.price;
+L.total -= 5;
+L.total *= 2;
+L.total /= 3;
+L.total %= 10;
+G."name confidence" %%= 70;
+L.text += " and more";
+L.list[L.i] += 1;
+```
+
+They work on every kind of variable. A variable with no value yet counts as 0, or as empty text. An array needs an index.
 
 ## Output Operator
 
